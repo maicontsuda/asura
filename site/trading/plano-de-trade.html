@@ -2,17 +2,17 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo de Estratégia</title>
+    <title>Plano de Trade - Modelo de Operação</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
             margin: 0;
             padding: 0;
         }
         header {
-            background-color: #2a2a2a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
@@ -20,114 +20,123 @@
             margin: 0;
             font-size: 24px;
         }
-        .container {
-            max-width: 900px;
-            margin: 20px auto;
+        section {
+            background-color: #1e1e1e;
             padding: 20px;
-            background-color: #2e2e2e;
-            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #ff4081;
         }
         h2 {
-            color: #00bcd4;
-            margin-top: 30px;
+            margin-top: 0;
+            font-size: 20px;
+            border-bottom: 2px solid #ff4081;
+            padding-bottom: 8px;
         }
         p {
             line-height: 1.6;
         }
         ul {
-            margin: 10px 0;
             padding-left: 20px;
         }
         .checklist {
-            margin-top: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
-        .checklist input[type="checkbox"] {
-            margin-right: 10px;
+        .checklist li {
+            margin-bottom: 10px;
         }
-        .registro {
-            margin-top: 30px;
-            background-color: #3e3e3e;
+        .checklist li::before {
+            content: "✅ ";
+            color: #ff4081;
+        }
+        .aviso {
+            background-color: #2a2a2a;
             padding: 15px;
-            border-radius: 6px;
+            font-size: 14px;
+            margin-top: 40px;
+            border-left: 4px solid #ff4081;
         }
-        .registro table {
+        .template {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin-top: 40px;
+            border-left: 4px solid #ff4081;
+        }
+        .template table {
             width: 100%;
             border-collapse: collapse;
         }
-        .registro th, .registro td {
+        .template th, .template td {
             border: 1px solid #444;
-            padding: 8px;
+            padding: 10px;
             text-align: center;
         }
-        .registro th {
-            background-color: #444;
-        }
-        .aviso {
-            margin-top: 40px;
-            padding: 20px;
-            background-color: #2e2e2e;
-            border-left: 5px solid #00bcd4;
-            font-style: italic;
+        .template th {
+            background-color: #333;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo de Estratégia</h1>
+        <h1>Plano de Trade - Modelo de Operação</h1>
     </header>
-    <div class="container">
+    <section>
         <h2>Objetivos</h2>
-        <p>Objetivo principal do plano de trade é estabelecer um método estruturado e consistente para a realização de operações no mercado financeiro, visando a preservação do capital e o crescimento contínuo do patrimônio. O plano deve ser baseado em regras claras, evitando emoções e impulso.</p>
-
+        <p>Defina claramente os objetivos de curto, médio e longo prazo. Exemplo: Objetivo de curto prazo: acumular 5% de lucro em 1 semana. Objetivo de médio prazo: atingir 15% em 1 mês. Objetivo de longo prazo: acumular 50% em 1 ano.</p>
+    </section>
+    <section>
         <h2>Mercados</h2>
-        <p>Operações serão realizadas nos mercados de ações, forex e criptomoedas. O foco será em ativos de alta liquidez e volatilidade moderada, como EUR/USD, GBP/USD, e ações de grandes empresas do índice S&P 500.</p>
-
-        <h2>Horários</h2>
-        <p>Operações serão realizadas entre 08:00 e 16:00 (horário de Brasília), em dias úteis. O horário de fechamento das operações será às 15:30, com análise de fechamento das tendências do dia.</p>
-
+        <p>Escolha os mercados que você pretende operar. Exemplo: Ações do Brasil, Índice Bovespa, Forex EUR/USD, Criptomoedas BTC/USD.</p>
+    </section>
+    <section>
+        < <h2>Horários</h2>
+        <p>Defina os horários de operação. Exemplo: Operações de 9h às 15h (horário de Brasília) em mercados de ações e forex. Horários de 21h às 3h para operações de criptomoedas.</p>
+    </section>
+    <section>
         <h2>Regras de Entrada e Saída</h2>
-        <ul>
-            <li>Entrada: apenas após sinalização de tendência clara (mais de 3 velas de alta ou baixa).</li>
-            <li>Saída: uso de stop loss e take profit predefinidos, com regra de 1:2 (stop loss menor que take profit).</li>
-            <li>Reforço: entrada de segunda posição apenas se a tendência for confirmada por indicadores técnicos.</li>
-        </ul>
-
+        <p>Estabeleça regras claras para entradas e saídas. Exemplo: Entrada em níveis de suporte com confirmação de candle. Saída automática ao atingir 5% de lucro ou 10% de perda. Use stop loss e take profit fixos.</p>
+    </section>
+    <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Limite máximo de perdas diária é de 2% do capital investido. Caso o limite seja atingido, todas as operações do dia são encerradas e uma análise de causa é realizada.</p>
-
+        <p>Defina o limite máximo de perdas que você aceita por dia. Exemplo: 3% do capital total. Este limite deve ser rígido e não ultrapassado em nenhuma circunstância.</p>
+    </section>
+    <section>
         <h2>Checklist Antes de Abrir Operação</h2>
-        <div class="checklist">
-            <p><input type="checkbox"> Verificar condições de mercado</p>
-            <p><input type="checkbox"> Confirmar indicadores técnicos</p>
-            <p><input type="checkbox"> Verificar posição de stop loss</p>
-            <p><input type="checkbox"> Revisar análise de risco/benefício</p>
-            <p><input type="checkbox"> Confirmar que não há emoção envolvida</p>
-        </div>
-
-        <h2>Template de Registro</h2>
-        <div class="registro">
-            <table>
+        <ul class="checklist">
+            <li>Verificar se o mercado está em tendência ou em range.</li>
+            <li>Confirmar a confiabilidade do sinal.</li>
+            <li>Verificar se o stop loss está alinhado ao plano.</li>
+            <li>Confirmar que o capital está dentro dos limites.</li>
+            <li>Verificar se o horário de operação está compatível.</li>
+        </ul>
+    </section>
+    <section class="template">
+        <h2>Template de Registro de Operações</h2>
+        <table>
+            <thead>
                 <tr>
                     <th>Data</th>
                     <th>Ativo</th>
                     <th>Entrada</th>
-                    <th>Stop Loss</th>
-                    <th>Take Profit</th>
-                    <th>Resultado</th>
+                    <th>Saída</th>
+                    <th>Lucro/Perda</th>
+                    <th>Observações</th>
                 </tr>
+            </thead>
+            <tbody>
                 <tr>
-                    <td>2025-04-05</td>
-                    <td>EUR/USD</td>
-                    <td>1.0850</td>
-                    <td>1.0820</td>
-                    <td>1.0870</td>
-                    <td>+100 pips</td>
+                    <td>2025-04-01</td>
+                    <td>BTC/USD</td>
+                    <td>30.000</td>
+                    <td>31.500</td>
+                    <td>+5%</td>
+                    <td>Stop loss ativo</td>
                 </tr>
-            </table>
-        </div>
-    </div>
+            </tbody>
+        </table>
+    </section>
     <div class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem risco e podem resultar em perdas.</p>
+        <p><strong>Aviso:</strong> O conteúdo aqui apresentado é apenas educacional e não é uma recomendação de investimento. As estratégias e operações mencionadas não garantem lucro e podem resultar em perdas. Consulte um profissional antes de investir.</p>
     </div>
 </body>
 </html>
