@@ -7,49 +7,44 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0e0e0e;
-            color: #ffffff;
+            background-color: #121212;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
-            background-color: #1a1a1a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
             font-size: 24px;
+            color: #ffffff;
         }
-        .container {
-            max-width: 1000px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-        .faq {
-            background-color: #1e1e1e;
-            border-radius: 8px;
+        main {
             padding: 20px;
         }
-        .faq h2 {
-            margin-top: 0;
-            font-size: 20px;
+        h2 {
+            color: #ffffff;
+            margin-top: 30px;
         }
-        .faq p {
-            margin: 10px 0;
+        .pergunta {
+            margin-bottom: 15px;
         }
-        .faq ul {
-            list-style-type: disc;
-            padding-left: 20px;
+        .pergunta h3 {
+            color: #ffffff;
+            margin-bottom: 5px;
         }
-        .faq li {
-            margin: 5px 0;
+        .resposta {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 8px;
         }
-        a {
-            color: #00c6ff;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #121212;
+            color: #888;
         }
     </style>
 </head>
@@ -57,39 +52,58 @@
     <header>
         <h1>Perguntas Frequentes - Asura</h1>
     </header>
-    <div class="container">
-        <div class="faq">
-            <h2>1. Como pagar com USDC na Base?</h2>
-            <p>Para pagar com USDC na Base, conecte sua carteira compatível com a rede Base, como MetaMask ou WalletConnect. Acesse o contrato de pagamento do Asura, adicione o valor em USDC e confirme a transação. A rede Base oferece taxas mais baixas e velocidade de confirmação rápida.</p>
+    <main>
+        <div class="pergunta">
+            <h3>Como pagar com USDC na Base?</h3>
+            <div class="resposta">
+                Para pagar com USDC na Base, conecte sua carteira compatível com a Base, acesse o contrato de pagamento do Asura e envie os USDC para a endereço fornecido. Certifique-se de que a transação seja confirmada na rede Base para garantir o processamento.
+            </div>
         </div>
-        <div class="faq">
-            <h2>2. Como pagar com ETH na Base?</h2>
-            <p>Para pagar com ETH na Base, conecte sua carteira compatível e acesse o contrato de pagamento do Asura. Adicione o valor em ETH, confirme a transação e aguarde a confirmação. A rede Base é ideal para transações de alto volume com custos reduzidos.</p>
+        <div class="pergunta">
+            <h3>Como pagar com ETH na Base?</h3>
+            <div class="resposta">
+                Para pagar com ETH na Base, conecte sua carteira compatível com a Base, acesse o contrato de pagamento do Asura e envie os ETH para a endereço fornecido. A transação deve ser confirmada na rede Base para que o pagamento seja processado.
+            </div>
         </div>
-        <div class="faq">
-            < <h2>3. Como pagar com ETH na Mainnet?</h2>
-            <p>Para pagar com ETH na Mainnet, conecte sua carteira e acesse o contrato de pagamento do Asura. Adicione o valor em ETH, confirme a transação e aguarde a confirmação. A Mainnet é mais segura, mas tem taxas mais altas em comparação com a rede Base.</p>
+        <div class="pergunta">
+            < <h3>Como pagar com ETH na Mainnet?</h3>
+            <div class="resposta">
+                Para pagar com ETH na Mainnet, conecte sua carteira compatível com a Ethereum Mainnet, acesse o contrato de pagamento do Asura e envie os ETH para o endereço fornecido. A transação deve ser confirmada na rede Ethereum para que o pagamento seja processado.
+            </div>
         </div>
-        <div class="faq">
-            <h2>4. Quais são os prazos para o pagamento?</h2>
-            <p>O prazo para pagamento varia conforme o tipo de contrato. Geralmente, o pagamento deve ser realizado dentro de 7 dias úteis após a assinatura do contrato. Caso haja atraso, será cobrada uma multa de 5% do valor total.</p>
+        <div class="pergunta">
+            <h3>Quais são os prazos de pagamento?</h3>
+            <div class="resposta">
+                Os prazos de pagamento variam conforme o tipo de serviço contratado. Geralmente, o prazo começa a contar a partir da confirmação da transação na rede respectiva (Base ou Ethereum). Para detalhes específicos, consulte o contrato ou entre em contato com nossa equipe de suporte.
+            </div>
         </div>
-        <div class="faq">
-            <h2>5. O que acontece se o pagamento falhar?</h2>
-            <p>Se o pagamento falhar, o contrato de Asura entrará em modo de espera. O cliente será notificado por e-mail e terá 48 horas para resolver o problema. Caso não seja resolvido, o contrato será cancelado e o valor será reembolsado automaticamente.</p>
+        <div class="pergunta">
+            <h3>O que acontece se o pagamento falhar?</h3>
+            <div class="resposta">
+                Caso o pagamento falhe, o contrato do Asura não processará a transação e o valor não será retornado automaticamente. Recomendamos verificar a confirmação da transação e, em caso de falha, entrar em contato com nossa equipe para análise e possíveis soluções.
+            </div>
         </div>
-        <div class="faq">
-            <h2>6. Como recebo o entregável?</h2>
-            <p>O entregável será enviado para sua carteira após a confirmação do pagamento. Para receber o entregável, conecte sua carteira e acesse o contrato de Asura. O entregável será liberado automaticamente após a validação do pagamento.</p>
+        <div class="pergunta">
+            <h3>Como recebo o entregável?</h3>
+            <div class="resposta">
+                Após o pagamento ser confirmado e o prazo finalizado, o entregável será liberado automaticamente para sua carteira vinculada no contrato do Asura. Certifique-se de que sua carteira esteja conectada e acesse sua conta para verificar o recebimento.
+            </div>
         </div>
-        <div class="faq">
-            <h2>7. Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-            <p>A identidade on-chain ERC-8004 #1149100 é um identificador único associado ao contrato de Asura. Ele é usado para verificar a autenticidade do contrato e garantir a transparência de todas as transações. Você pode verificar a identidade no blockchain da rede Base.</p>
+        <div class="pergunta">
+            <h3>Qual é minha identidade on-chain ERC-8004 #1149100?</h3>
+            <div class="resposta">
+                Sua identidade on-chain é representada pelo token ERC-8004 com o ID #1149100. Essa identidade é registrada no blockchain e pode ser verificada em qualquer bloco explorador compatível, fornecendo transparência e autenticidade em todas as interações com o Asura.
+            </div>
         </div>
-        <div class="faq">
-            <h2>8. Como solicitar reembolso?</h2>
-            <p>Para solicitar reembolso, entre em contato com o suporte do Asura por meio do e-mail oficial. Você precisará apresentar comprovante de pagamento e justificativa do cancelamento. O reembolso será processado em até 7 dias úteis após a aprovação da solicitação.</p>
+        <div class="pergunta">
+            <h3>Qual é o processo de reembolso?</h3>
+            <div class="resposta">
+                Em caso de falha no pagamento ou outros motivos, o reembolso será processado após análise da transação. Para solicitar um reembolso, entre em contato com nossa equipe e forneça detalhes da transação e motivo da solicitação. O reembolso será realizado conforme as políticas do Asura.
+            </div>
         </div>
-    </div>
+    </main>
+    <footer>
+        &copy; 2025 Asura. Todos os direitos reservados.
+    </footer>
 </body>
 </html>
