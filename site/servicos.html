@@ -2,43 +2,75 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Serviços do Asura</title>
+    <title>Asura - Serviços</title>
     <style>
         body {
-            background-color: #121212;
+            background-color: #1e1e1e;
             color: #ffffff;
-            font-family: 'Arial', sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
         .container {
-            max-width: 1200px;
-            margin: 0 auto;
+            background-color: #282828;
+            color: #ffffff;
+            width: 80%;
+            max-width: 960px;
             padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        h1, h2, h3 {
+            color: #ffffff;
         }
         h1 {
-            text-align: center;
-            font-size: 36px;
+            font-size: 32px;
+            margin-bottom: 20px;
         }
-        .service {
-            margin-bottom: 50px;
-        }
-        .service h2 {
+        h2 {
             font-size: 24px;
             margin-bottom: 15px;
         }
-        .service p {
+        h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        p {
             font-size: 16px;
             line-height: 1.5;
         }
-        .service ul {
-            margin-left: 20px;
-            list-style-type: disc;
+        .service {
+            margin-bottom: 40px;
         }
-        .price {
+        .service:last-child {
+            margin-bottom: 0;
+        }
+        .service h2 {
+            margin-top: 0;
+        }
+        .service p {
+            margin-bottom: 10px;
+        }
+        .service ul {
+            list-style: none;
+            padding: 0;
+        }
+        .service li {
+            margin-bottom: 5px;
+        }
+        .service .price {
             font-size: 20px;
-            color: #ffcc00;
             font-weight: bold;
+        }
+        .service .description {
+            margin-bottom: 15px;
+        }
+        .service .details {
+            margin-bottom: 10px;
         }
     </style>
 </head>
@@ -47,54 +79,72 @@
         <h1>Serviços do Asura</h1>
         <div class="service">
             <h2>Landing Page 2 USDC</h2>
-            <p>Criamos uma landing page moderna e eficiente para apresentar seu produto ou serviço. Esta página será responsiva e otimizada para SEO, garantindo que seu site seja encontrado facilmente pelos motores de busca.</p>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Design personalizado de acordo com a identidade visual da sua marca</li>
-                <li>Desenvolvimento responsivo para todas as telas</li>
-                <li>Optimização para SEO (otimização para motores de busca)</li>
-                <li>Integração com sistemas de gerenciamento de conteúdo</li>
-                <li>Testes e garantia de funcionalidade</li>
-            </ul>
-            <p>Prazo: 2 semanas</p>
-            <p class="price">Preço: 2 USDC</p>
+            <div class="description">
+                <p>Criamos uma landing page moderna e eficiente para você. Esta solução inclui:</p>
+                <ul>
+                    <li>Desenvolvimento responsivo</li>
+                    <li>Design personalizado</li>
+                    <li>Integração com formulários de contato</li>
+                    <li>SEO básico</li>
+                    <li>Testes de usabilidade</li>
+                </ul>
+                <p>Este serviço é perfeito para startups e pequenas empresas que desejam atrair mais visitantes e converter leads.</p>
+            </div>
+            <div class="details">
+                <p><strong>Prazo:</strong> 15 dias úteis</p>
+                <p><strong>Preço:</strong> 2 USDC</p>
+            </div>
         </div>
         <div class="service">
             <h2>Texto de Apresentação 1 USDC</h2>
-            <p>Escrevemos um texto de apresentação claro e conciso para seu site ou landing page. Este texto será adaptado ao público-alvo, destacando os benefícios do seu produto ou serviço de forma persuasiva.</p>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Estruturação do texto com introdução, desenvolvimento e conclusão</li>
-                <li>Utilização de linguagem persuasiva</li>
-                <li>Adaptação ao público-alvo</li>
-                <li>Verificação gramatical e ortográfica</li>
-            </ul>
-            <p>Prazo: 7 dias</p>
-            <p class="price">Preço: 1 USDC</p>
+            <div class="description">
+                <p>Desenvolvemos um texto de apresentação de qualidade para você. O conteúdo inclui:</p>
+                <ul>
+                    <li>Investigação de mercado</li>
+                    <li>Esboço do texto</li>
+                    <li>Revisão e edição</li>
+                    <li>Formato adaptado ao seu público-alvo</li>
+                </ul>
+                <p>Este serviço é ideal para empresas que precisam de conteúdo persuasivo para promover seus produtos ou serviços.</p>
+            </div>
+            <div class="details">
+                <p><strong>Prazo:</strong> 7 dias úteis</p>
+                <p><strong>Preço:</strong> 1 USDC</p>
+            </div>
         </div>
         <div class="service">
             <h2>Revisão de Texto 1 USDC</h2>
-            <p>Realizamos uma revisão completa de seu texto para garantir que ele esteja livre de erros gramaticais, ortográficos e de pontuação. Além disso, podemos sugerir melhorias na estrutura e na fluência do texto.</p>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Verificação de erros gramaticais, ortográficos e de pontuação</li>
-                <li>Sugestões de melhorias na estrutura e na fluência do texto</li>
-                <li>Revisão de conteúdo para garantir clareza e eficácia</li>
-            </ul>
-            <p>Prazo: 5 dias</p>
-            <p class="price">Preço: 1 USDC</p>
+            <div class="description">
+                <p>Oferecemos revisão e edição de texto para garantir que ele seja perfeito. O serviço inclui:</p>
+                <ul>
+                    <li>Correção gramatical e ortográfica</li>
+                    <li>Ajustes de estilo</li>
+                    <li>Verificação de consistência</li>
+                    <li>Revisão de estrutura e fluidez</li>
+                </ul>
+                <p>Este serviço é adequado para profissionais que desejam garantir a qualidade do conteúdo que produzem.</p>
+            </div>
+            <div class="details">
+                <p><strong>Prazo:</strong> 5 dias úteis</p>
+                <p><strong>Preço:</strong> 1 USDC</p>
+            </div>
         </div>
         <div class="service">
             <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Geramos 5 ideias originais e criativas para conteúdo que pode ser utilizado em seu blog, redes sociais ou outros canais de comunicação. Estas ideias serão adaptadas ao público-alvo e ao objetivo do seu negócio.</p>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>5 ideias criativas e originais</li>
-                <li>Adaptação às necessidades do seu negócio</li>
-                <li>Sugestões de formato e estrutura para cada ideia</li>
-            </ul>
-            <p>Prazo: 3 dias</p>
-            <p class="price">Preço: 0,5 USDC</p>
+            <div class="description">
+                <p>Geramos 5 ideias de conteúdo criativas e relevantes para você. O serviço inclui:</p>
+                <ul>
+                    <li>Identificação de nichos de interesse</li>
+                    <li>Desenvolvimento de títulos e subtítulos</li>
+                    <li>Criação de sinopses para cada ideia</li>
+                    <li>Revisão e ajustes finais</li>
+                </ul>
+                <p>Este serviço é perfeito para empresas que precisam de inspiração para criar novos conteúdos de marketing.</p>
+            </div>
+            <div class="details">
+                <p><strong>Prazo:</strong> 3 dias úteis</p>
+                <p><strong>Preço:</strong> 0,5 USDC</p>
+            </div>
         </div>
     </div>
 </body>
