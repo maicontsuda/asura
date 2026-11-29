@@ -2,65 +2,48 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo para Operações</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #1e1e1e;
             padding: 20px;
-            text-align: center;
         }
         h1 {
             color: #ffffff;
+            text-align: center;
+            margin-bottom: 30px;
         }
         section {
-            margin: 30px auto;
-            max-width: 900px;
-            padding: 20px;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            margin-bottom: 50px;
         }
         h2 {
             color: #ffffff;
-            border-bottom: 2px solid #4caf50;
-            padding-bottom: 5px;
+            margin-top: 30px;
         }
         p {
             line-height: 1.6;
         }
-        ul, ol {
-            margin: 15px 0;
-            padding-left: 20px;
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
         }
-        .aviso {
-            font-style: italic;
-            color: #ff9800;
-            margin-top: 30px;
-            text-align: center;
+        .checklist li {
+            margin-bottom: 10px;
         }
-        .checklist {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #4caf50;
-            margin-top: 20px;
-        }
-        .checklist h3 {
-            margin-top: 0;
+        .checklist li::before {
+            content: "✓";
+            color: #4caf50;
+            margin-right: 10px;
         }
         .registro {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #2196f3;
-            margin-top: 20px;
-        }
-        .registro h3 {
-            margin-top: 0;
+            margin-top: 40px;
         }
         .registro table {
             width: 100%;
@@ -68,74 +51,77 @@
         }
         .registro th, .registro td {
             border: 1px solid #444;
-            padding: 8px;
+            padding: 12px;
+            text-align: center;
         }
         .registro th {
-            background-color: #333;
+            background-color: #2a2a2a;
+        }
+        .aviso {
+            margin-top: 60px;
+            font-style: italic;
+            color: #ccc;
+            text-align: center;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
-    </header>
-    <section>
-        <h2>Objetivos</h2>
-        <p>Defina claramente quais são os objetivos de seu plano de trade. Exemplo: "Alcançar um retorno anual de 15%, com risco máximo de 2% por mês". Objetivos devem ser SMART (Específicos, Mensuráveis, Atingíveis, Relevantes e Temporais).</p>
-        
-        <h2>Mercados</h2>
-        <p>Selecione os mercados que deseja operar. Exemplo: "Ações da bolsa de São Paulo (B3), forex (USD/BRL), criptomoedas (BTC/USDT)". Defina também o horizonte de tempo: curto prazo (1 dia), médio prazo (1 semana) ou longo prazo (1 mês).</p>
-        
-        <h2>Horários</h2>
-        <p>Determine os horários em que será feita a análise e a tomada de decisão. Exemplo: "Análise diária entre 08:00 e 10:00, operações realizadas entre 10:30 e 16:00". Evite operar em horários de alta volatilidade e/ou em momentos de baixa concentração.</p>
-        
-        <h2>Regras de Entrada e Saída</h2>
-        <p>Defina regras claras para quando entrar e sair de uma operação. Exemplo: "Entrada em níveis de suporte com volume de alta, saída em níveis de resistência ou com lucro de 5%". Evite decisões emocionais e mantenha consistência.</p>
-        
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Estabeleça um limite máximo de perdas que você está disposto a aceitar diariamente. Exemplo: "Perdas de até 1% do capital operacional por dia". Isso ajuda a proteger o capital e evitar perdas irreversíveis.</p>
-        
-        <div class="checklist">
-            <h3>Checklist Antes de Abrir Operação</h3>
-            <ul>
-                <li>Verifique se o mercado está em tendência.</li>
-                <li>Confirme os níveis de suporte/resistência.</li>
-                <li>Verifique o volume de negociação.</li>
-                <li>Confirme se as regras de entrada foram atendidas.</li>
-                <li>Avalie o risco em relação ao capital.</li>
+    <div class="container">
+        <h1>Plano de Trade - Modelo para Operações</h1>
+        <section>
+            <h2>Objetivos</h2>
+            <p>Defina claramente quais são os objetivos de cada operação, como ganho alvo, proteção de capital e gestão de risco. Exemplo: "Objetivo de ganho de 5% em 3 dias com limite de perda de 2% por dia."</p>
+        </section>
+        <section>
+            <h2>Mercados</h2>
+            <p>Escolha o mercado em que você pretende operar, como forex, ações, criptomoedas ou futuros. Defina também o par de ativo e o horizonte de tempo, como "EUR/USD em horizonte de 1 hora."</p>
+        </section>
+        <section>
+            < <h2>Horários</h2>
+            <p>Defina os horários em que você será ativo no mercado. Exemplo: "Operações de 8h às 16h, com pausas para análise de tendências e ajustes de estratégias."</p>
+        </section>
+        <section>
+            <h2>Regras de Entrada e Saída</h2>
+            <p>Estabeleça regras claras para quando entrar e sair de uma operação. Exemplo: "Entrada em nível de suporte com confirmação de candle de alta, saída em ganho de 3% ou perda de 1%."</p>
+        </section>
+        <section>
+            <h2>Limite de Perdas Diárias</h2>
+            <p>Defina um limite de perdas diárias para proteger seu capital. Exemplo: "Perda máxima diária de 2% do capital total ou 5% em operações de alto risco."</p>
+        </section>
+        <section>
+            <h2>Checklist Antes de Abrir Operação</h2>
+            <ul class="checklist">
+                <li>Verificar o gráfico para identificar níveis de suporte/resistência.</li>
+                <li>Confirmar a tendência do mercado com indicadores técnicos.</li>
+                <li>Verificar se os níveis de risco estão alinhados com o plano.</li>
+                <li>Confirmar que o mercado está em condição de operação (não em range ou volatilidade extremamente alta).</li>
+                <li>Revisar os limites de perdas e ganhos previstos.</li>
             </ul>
-        </div>
-        
-        <div class="registro">
-            <h3>Template de Registro de Operações</h3>
+        </section>
+        <section class="registro">
+            <h2>Template de Registro</h2>
             <table>
-                <thead>
-                    <tr>
-                        <th>Data</th>
-                        <th>Ativo</th>
-                        <th>Tipo (Compra/Venda)</th>
-                        <th>Preço de Entrada</th>
-                        <th>Preço de Saída</th>
-                        <th>Lucro/Perda</th>
-                        <th>Razão</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>01/04/2025</td>
-                        <td>BOVA11</td>
-                        <td>Venda</td>
-                        <td>R$ 250,00</td>
-                        <td>R$ 245,00</td>
-                        <td>-R$ 5,00</td>
-                        <td>Reversão de tendência</td>
-                    </tr>
-                </tbody>
+                <tr>
+                    <th>Data</th>
+                    <th>Operação</th>
+                    <th>Preço Entrada</th>
+                    <th>Preço Saída</th>
+                    <th>Ganho/Perda</th>
+                    <th>Comentário</th>
+                </tr>
+                <tr>
+                    <td>01/10/2025</td>
+                    <td>Compra EUR/USD</td>
+                    <td>1.0850</td>
+                    <td>1.0920</td>
+                    <td>+0.7%</td>
+                    <td>Operação bem-sucedida com confirmação de tendência.</td>
+                </tr>
             </table>
-        </div>
-    </section>
+        </section>
+    </div>
     <div class="aviso">
-        *Este conteúdo é educacional e não constitui recomendação de investimento. As operações financeiras envolvem riscos e você deve buscar orientação profissional antes de investir.
+        * Conteúdo educacional apenas. Não é recomendação de investimento.
     </div>
 </body>
 </html>
