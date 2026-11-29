@@ -1,71 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Garantias do Serviço</title>
     <style>
         body {
-            background-color: #141414;
-            color: #e0e0e0;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
             margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
-        .container {
-            background-color: #222;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-            padding: 20px;
-            max-width: 800px;
-            width: 90%;
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 0;
+            text-align: center;
         }
-        h1 {
-            color: #8bc34a;
-            font-size: 2.5em;
-            margin-bottom: 20px;
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        main {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #ffffff;
+            margin-bottom: 10px;
         }
         p {
-            margin-bottom: 15px;
+            font-size: 1em;
         }
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
+        .box {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
         }
-        .footer {
-            margin-top: 20px;
+        .box h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        .box p {
+            color: #cccccc;
+        }
+        footer {
             text-align: center;
-            font-size: 0.8em;
-            color: #616161;
+            padding: 20px;
+            background-color: #1e1e1e;
+            color: #888;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <header>
         <h1>Garantias do Serviço</h1>
-        <p>Nossa equipe se compromete a entregar um trabalho que atenda exatamente ao briefing fornecido. No entanto, se o entregável não atender às expectativas, trabalharemos para resolver o problema. Vamos detalhar o que acontece em cada situação:</p>
-        <h2>Se o entregável não atender o briefing</h2>
-        <p>Se o trabalho entregue não atender ao briefing fornecido, trabalharemos para corrigir o problema. Podemos realizar até três (3) ajustes gratuitos para que o resultado atenda às suas necessidades. Se os ajustes não resolverem o problema, discutiremos alternativas de resolução, que podem incluir uma reavaliação do projeto ou ajustes adicionais com custo adicional.</p>
-        <h2>Quantos ajustes são permitidos</h2>
-        <p>No nosso serviço, temos até três (3) ajustes gratuitos para corrigir problemas menores. A cada ajuste adicional, haverá um custo adicional, que será estipulado no momento da discussão das alternativas.</p>
-        <h2>Prazo de resposta</h2>
-        <p>Em caso de problemas ou dúvidas, responderemos a qualquer comunicação dentro de 24 horas. No entanto, para ajustes mais complexos, podemos precisar de até 7 dias úteis para implementar as mudanças.</p>
-        <h2>O que não é coberto</h2>
-        <p>Alguns aspectos não estão incluídos no serviço, como:</p>
-        <ul>
-            <li>Revisões substanciais do briefing após o início do projeto.</li>
-            <li>Alterações significativas no escopo do projeto sem aviso prévio.</li>
-            <li>Testes de funcionalidade ou integração com outros sistemas não especificados no briefing.</li>
-            <li>Correções que não sejam tecnicamente possíveis com os recursos fornecidos.</li>
-        </ul>
-        <p>Estas garantias e termos são para sua informação. No entanto, é importante verificar todos os detalhes com nossa equipe antes de iniciar qualquer projeto.</p>
-    </div>
-    <div class="footer">
-        <p>&copy; 2023 Serviço XYZ. Todos os direitos reservados.</p>
-    </div>
+    </header>
+    <main>
+        <section>
+            <h2>O que acontece se o entregável não atender o briefing?</h2>
+            <div class="box">
+                <p>Se o entregável não atender as especificações descritas no briefing, o serviço será refeito integralmente, sem custos adicionais. O objetivo é garantir que o resultado final esteja alinhado com as expectativas e necessidades do cliente. Caso haja alguma divergência que não possa ser resolvida com ajustes, o cliente será informado imediatamente e terá opções para redefinir o escopo do projeto.</p>
+            </div>
+        </section>
+        <section>
+            <h2>Quantos ajustes são permitidos?</h2>
+            <div class="box">
+                <p>Fornece-se até 3 ajustes gratuitos após o envio do entregável. Cada ajuste deve estar relacionado à correção de erros ou à adaptação de elementos que não atendam ao briefing. Caso o cliente solicite mais de 3 ajustes, será necessário acordar uma nova revisão ou ajuste de preços, conforme o escopo do projeto.</p>
+            </div>
+        </section>
+        <section>
+            < <h2>Prazo de resposta para ajustes</h2>
+            <div class="box">
+                <p>Os ajustes serão respondidos em até 48 horas úteis após a solicitação. Em caso de urgência ou demanda especial, o prazo pode ser reduzido com antecedência e acordo prévio. A entrega do entregável final será agendada após a conclusão de todos os ajustes solicitados.</p>
+            </div>
+        </section>
+        <section>
+            <h2>O que não é coberto?</h2>
+            <div class="box">
+                <p>Não são cobertos ajustes que envolvam mudanças de conceito, redefinição de escopo ou demandas que não estejam alinhadas com o briefing original. Alterações que exigem desenvolvimento de novos recursos, redesign completo ou integração com novos sistemas não estão incluídas na garantia. O cliente deve informar quais mudanças estão previstas no início do projeto para evitar custos adicionais.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 - Termos de Garantia. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
