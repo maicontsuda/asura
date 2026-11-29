@@ -13,36 +13,34 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
         header h1 {
             margin: 0;
             font-size: 2em;
         }
-        main {
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
             padding: 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        section {
-            margin-bottom: 30px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
         }
         h2 {
             color: #ff9800;
             margin-top: 30px;
         }
         p {
-            font-size: 1em;
-        }
-        ul {
-            margin-left: 20px;
+            margin-bottom: 15px;
         }
         .aviso {
             background-color: #2e2e2e;
             padding: 15px;
             border-left: 5px solid #ff9800;
             margin-top: 30px;
+        }
+        .aviso p {
             font-style: italic;
         }
         a {
@@ -58,34 +56,30 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <section>
-            <h2>Risco por Operação</h2>
-            <p>Em operações financeiras, é fundamental limitar o risco por operação a entre 1% e 2% do seu capital total. Isso significa que, em cada transação, você não deve expor mais do que esse percentual ao risco de perda. Esse limite ajuda a proteger sua carteira contra perdas significativas e garante que você possa lidar com uma sequência de operações sem se exaurir.</p>
-        </section>
-        <section>
-            <h2>Stop Loss e Take Profit</h2>
-            <p>O <strong>stop loss</strong> é uma ordem que limita as perdas ao fechar uma operação em um ponto específico, enquanto o <strong>take profit</strong> é o ponto em que você decide encerrar a operação para garantir lucro. Esses dois elementos são fundamentais para manter controle sobre suas exposições e seguir uma estratégia disciplinada.</p>
-        </section>
-        <section>
-            <h2>Position Sizing</h2>
-            <p>O <strong>position sizing</strong> refere-se ao tamanho da posição que você decide abrir em cada operação. Ele deve ser calculado com base no risco por operação e no nível de stop loss. A ideia é garantir que, mesmo em uma operação perdida, você não comprometa sua estratégia de longo prazo.</p>
-        </section>
-        <section>
-            <h2>Risco/Retorno</h2>
-            <p>O <strong>risco/retorno</strong> é uma métrica que compara o risco de uma operação com o potencial de lucro. Um bom risco/retorno é geralmente de 1:2 ou 1:3, o que significa que você está disposto a perder 1 unidade para ganhar 2 ou 3. Isso ajuda a garantir que suas operações sejam lucrativas no longo prazo.</p>
-        </section>
-        <section>
-            <h2>Drawdown</h2>
-            <p>O <strong>drawdown</strong> é a perda máxima que você sofre em seu capital em um determinado período. É importante monitorá-lo para evitar que ele ultrapasse o seu limite de tolerância. Um drawdown excessivo pode indicar que sua estratégia está sendo aplicada de forma inadequada ou que o risco não está sendo bem gerenciado.</p>
-        </section>
-        <section>
-            <h2>Por Que a Maioria Perde Dinheiro</h2>
-            <p>Muitas pessoas perdem dinheiro em operações porque não seguem uma gestão de risco adequada. Eles muitas vezes ignoram o risco por operação, não definem stop loss ou take profit, e abrem posições muito grandes. Além disso, a falta de disciplina e o emocionalismo podem levar a decisões irracionais, especialmente em momentos de volatilidade.</p>
-        </section>
+    <div class="container">
+        <p>A gestão de risco é um dos pilares fundamentais para o sucesso em operações financeiras. Ela envolve a identificação, avaliação e controle dos riscos associados a cada posição, visando proteger o capital e garantir a sustentabilidade no longo prazo.</p>
+
+        <h2>Risco por Operação</h2>
+        <p>É recomendável que cada operação tenha um risco máximo de 1 a 2% do capital total. Isso significa que, em caso de perda, o impacto sobre o capital será limitado, permitindo que o trader continue operando sem comprometer sua posição financeira.</p>
+
+        <h2>Stop Loss e Take Profit</h2>
+        <p>O stop loss é um limite de perda pré-definido que protege o investidor em caso de movimento adverso no mercado. Já o take profit é o ponto de venda que define o objetivo da operação. Ambos são ferramentas essenciais para controlar o risco e maximizar os ganhos.</p>
+
+        <h2>Position Sizing</h2>
+        <p>O position sizing refere-se ao tamanho da posição que o trader decide abrir. Ele deve ser calculado com base no risco tolerável e no potencial de ganho, evitando que uma única operação comprometa o capital.</p>
+
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno é a relação entre o risco assumido e o potencial de ganho. É importante que essa relação seja equilibrada, geralmente com um risco menor do que o potencial retorno, para que a operação seja viável.</p>
+
+        <h2>Drawdown</h2>
+        <p>O drawdown é a perda acumulada em relação ao valor máximo atingido. Ele mede o impacto emocional e financeiro de uma sequência de perdas, sendo fundamental para a análise de performance.</p>
+
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro por não seguir disciplina na gestão de risco, operar com posição excessiva, não respeitar os limites de perda e não ter uma estratégia clara. A falta de planejamento e controle emocional é uma das principais causas de falência no mercado.</p>
+
         <div class="aviso">
-            Este conteúdo é educacional e não constitui recomendação de investimento. As estratégias apresentadas devem ser testadas em ambientes de prática antes de serem aplicadas em operações reais.
+            <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As operações financeiras envolvem riscos e você deve buscar orientação profissional antes de investir.</p>
         </div>
-    </main>
+    </div>
 </body>
 </html>
