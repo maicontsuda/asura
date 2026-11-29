@@ -7,57 +7,63 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1e1e2f;
-            color: #f5f5f5;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
         }
+
         header {
-            background-color: #2a2a3e;
-            padding: 20px;
+            background-color: #1e1e1e;
+            padding: 20px 0;
             text-align: center;
         }
+
         h1 {
             margin: 0;
             font-size: 2.5em;
         }
-        .container {
+
+        section {
+            padding: 30px 20px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: #2a2a3e;
-            border-radius: 10px;
-            box-shadow: 0 0 15px #00000033;
+            margin: 0 auto;
+            border-bottom: 1px solid #333;
         }
-        .section {
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.8em;
+            color: #ffcc00;
+        }
+
+        .option {
             margin-bottom: 40px;
         }
-        .section h2 {
-            border-bottom: 2px solid #6c6c87;
-            padding-bottom: 5px;
-            margin-bottom: 15px;
+
+        .option h3 {
+            margin-top: 0;
+            color: #ffffff;
         }
-        .table {
-            width: 100%;
-            border-collapse: collapse;
+
+        .option p {
+            margin-top: 10px;
+            font-size: 1em;
         }
-        .table th, .table td {
-            padding: 12px;
-            border: 1px solid #4a4a6a;
-            text-align: left;
-        }
-        .table th {
-            background-color: #3a3a54;
-        }
-        .table tr:nth-child(even) {
-            background-color: #2a2a3e;
-        }
-        .table tr:hover {
-            background-color: #3a3a54;
-        }
-        .footer {
+
+        footer {
             text-align: center;
-            margin-top: 60px;
-            font-size: 0.9em;
-            color: #999;
+            padding: 20px 0;
+            background-color: #1e1e1e;
+            color: #888;
+        }
+
+        a {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -65,126 +71,41 @@
     <header>
         <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
-    <div class="container">
-        <div class="section">
-            <h2>Preço Relativo</h2>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>Opção</th>
-                        <th>Preço Relativo</th>
-                        <th>Justificativa</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Asura</td>
-                        <td>Alto</td>
-                        <td>Contratação de um profissional com experiência e suporte contínuo, sem custos ocultos.</td>
-                    </tr>
-                    <tr>
-                        <td>Freelancer</td>
-                        <td>Médio</td>
-                        <td>Preço variável conforme habilidade e experiência, com risco de custos extras.</td>
-                    </tr>
-                    <tr>
-                        < <td>Agência</td>
-                        <td>Baixo</td>
-                        <td>Preço geralmente mais baixo, mas pode incluir custos indiretos como administração e margem de lucro.</td>
-                    </tr>
-                </tbody>
-            </table>
+
+    <section>
+        <div class="option">
+            <h3>Asura</h3>
+            <p>O Asura é uma plataforma de contratação de profissionais especializados, ideal para projetos que exigem expertise específica, mas que não requerem uma equipe completa. A vantagem é a flexibilidade e o acesso a profissionais com experiência comprovada.</p>
+            <p><strong>Preço relativo:</strong> Médio, dependendo do projeto e da complexidade.</p>
+            <p><strong>Prazo:</strong> Pode variar conforme a disponibilidade do profissional, mas geralmente é flexível.</p>
+            <p><strong>Processo:</strong> Envio de proposta, avaliação e contratação via plataforma.</p>
+            <p><de><strong>Vantagens:</strong> Flexibilidade, custo eficiente e profissionais com experiência.</p>
+            <p><strong>Limitações:</strong> Menor controle sobre o processo e comunicação direta com o profissional.</p>
         </div>
-        <div class="section">
-            <h2>Prazo</h2>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>Opção</th>
-                        <th>Prazo</th>
-                        <th>Justificativa</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Asura</td>
-                        <td>Curto a médio prazo</td>
-                        <td>Flexibilidade para ajustar o tempo de contrato conforme necessidade.</td>
-                    </tr>
-                    <tr>
-                        <td>Freelancer</td>
-                        <td>Curto a médio prazo</td>
-                        <td>Projetos geralmente limitados a um período específico, com possibilidade de extensão.</td>
-                    </tr>
-                    <tr>
-                        <td>Agência</td>
-                        <td>Longo prazo</td>
-                        <td>Contratos de longo prazo são comuns, exigindo planejamento antecipado.</td>
-                    </tr>
-                </tbody>
-            </table>
+
+        <div class="option">
+            <h3>Freelancer</h3>
+            <p>Contratar um freelancer é uma opção popular para projetos menores ou específicos. Geralmente, o freelancer trabalha de forma autônoma e pode oferecer soluções criativas e ágeis.</p>
+            <p><strong>Preço relativo:</strong> Baixo a médio, dependendo da experiência e da complexidade do trabalho.</p>
+            <p><strong>Prazo:</strong> Pode ser ajustável conforme o orçamento e a disponibilidade do freelancer.</p>
+            <p><strong>Processo:</strong> Contratação direta, com negociação de termos e entrega do projeto.</p>
+            <p><strong>Vantagens:</strong> Baixo custo, liberdade de escolha e flexibilidade.</p>
+            <p><strong>Limitações:</strong> Menor garantia de qualidade e falta de suporte contínuo.</p>
         </div>
-        <div class="section">
-            <h2>Processo</h2>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>Opção</th>
-                        <th>Processo</th>
-                        <th>Justificativa</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Asura</td>
-                        <td>Experiência e suporte contínuo</td>
-                        <td>Processo mais estruturado e com orientação técnica contínua.</td>
-                    </tr>
-                    <tr>
-                        <td>Freelancer</td>
-                        <td>Contratação direta</td>
-                        <td>Processo mais simples, mas com risco de não alinhamento de expectativas.</td>
-                    </tr>
-                    <tr>
-                        <td>Agência</td>
-                        <td>Processo burocrático</td>
-                        <td>Requer etapas de negociação, contrato e gestão de múltiplos profissionais.</td>
-                    </tr>
-                </tbody>
-            </table>
+
+        <div class="option">
+            <h3>Agência</h3>
+            <p>Contratar uma agência é a opção mais cara, mas também oferece maior suporte, expertise em equipe e gestão de projeto. É ideal para iniciativas complexas ou que exigem alinhamento estratégico.</p>
+            <p><strong>Preço relativo:</strong> Alto, dependendo do porte da agência e do escopo do projeto.</p>
+            <p><strong>Prazo:</strong> Geralmente mais longo, já que envolve planejamento e execução em equipe.</p>
+            <p><strong>Processo:</strong> Contratação da agência, com gestão de recursos e supervisão do projeto.</p>
+            <p><strong>Vantagens:</strong> Suporte completo, qualidade garantida e gestão profissional.</p>
+            <p><strong>Limitações:</strong> Custo elevado e menor flexibilidade de escolha.</p>
         </div>
-        <div class="section">
-            <h2>Vantagens e Limitações</h2>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>Opção</th>
-                        <th>Vantagens</th>
-                        <th>Limitações</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Asura</td>
-                        <td>Alta qualidade, suporte contínuo, foco em resultados.</td>
-                        <td>Preço elevado, dependência de um único profissional.</td>
-                    </tr>
-                    <tr>
-                        <td>Freelancer</td>
-                        <td>Flexibilidade, possibilidade de personalização.</td>
-                        <td>Risco de inconsistência, falta de suporte contínuo.</td>
-                    </tr>
-                    <tr>
-                        <td>Agência</td>
-                        <td>Equipe especializada, gestão centralizada.</td>
-                        <td>Preço mais alto, custos indiretos e burocracia.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-    <div class="footer">
-        &copy; 2025 - Comparação entre Asura, Freelancer e Agência
-    </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Comparação de Contratação de Profissionais</p>
+    </footer>
 </body>
 </html>
