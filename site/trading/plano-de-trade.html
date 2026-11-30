@@ -2,178 +2,137 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             margin: 0;
             padding: 0;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
-            margin: 0;
-            font-size: 24px;
             color: #ffffff;
         }
-
         section {
+            margin: 30px auto;
+            max-width: 1000px;
             background-color: #1e1e1e;
             padding: 20px;
-            margin: 20px 0;
-            border-left: 4px solid #ff4081;
+            border-radius: 8px;
         }
-
         h2 {
-            color: #ff4081;
+            color: #ffffff;
             margin-top: 0;
         }
-
         p {
             line-height: 1.6;
         }
-
-        ul {
+        ul, ol {
+            margin: 15px 0;
             padding-left: 20px;
         }
-
-        .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #ff4081;
-            padding: 15px;
-            margin: 30px 0;
-            color: #ff4081;
-            font-weight: bold;
+        .checklist li {
+            margin: 8px 0;
         }
-
-        .checklist {
-            background-color: #2e2e2e;
-            padding: 15px;
-            border: 1px solid #ff4081;
-            margin: 20px 0;
+        .checklist input[type="checkbox"] {
+            margin-right: 10px;
         }
-
-        .checklist h3 {
-            color: #ff4081;
-        }
-
-        .checklist ul {
-            list-style-type: square;
-        }
-
         .registro {
-            background-color: #2e2e2e;
-            padding: 15px;
-            border: 1px solid #ff4081;
-            margin: 20px 0;
+            margin-top: 30px;
         }
-
         .registro h3 {
-            color: #ff4081;
+            margin-top: 20px;
+            color: #ffffff;
         }
-
         .registro table {
             width: 100%;
             border-collapse: collapse;
         }
-
         .registro th, .registro td {
-            border: 1px solid #555;
-            padding: 8px;
-            text-align: left;
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
         }
-
         .registro th {
-            background-color: #333;
+            background-color: #2a2a2a;
         }
-
-        .registro tr:nth-child(even) {
-            background-color: #222;
+        footer {
+            background-color: #1e1e1e;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #888;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações</h1>
+        <h1>Plano de Trade - Modelo de Estratégia</h1>
     </header>
-
     <section>
         <h2>Objetivos</h2>
-        <p>
-            Definir metas claras e mensuráveis para cada operação, como o lucro esperado, o tempo de detenção e o risco máximo tolerável. Os objetivos devem ser realistas e alinhados com a estratégia de negociação.
-        </p>
-    </section>
-
-    <section>
+        <p>Defina claramente o que você busca com a estratégia de trade. Exemplo: Obter lucro mensal de 10%, manter um risco máximo de 2% por operação, manter disciplina e evitar emoções.</p>
+        
         <h2>Mercados</h2>
-        <p>
-            Escolher mercados específicos com base em conhecimento técnico, fundamentos e volatilidade. Exemplo: ações de empresas de tecnologia, forex (USD/BRL), ou futuros de índices.
-        </p>
-    </section>
-
-    <section>
+        <p>Selecione os mercados em que você planeja operar. Exemplo: Forex (EUR/USD, GBP/USD), CFDs de ações, criptomoedas (BTC/USD), ou índices (Nasdaq, DAX).</p>
+        
         <h2>Horários</h2>
-        <p>
-            Definir horários de entrada e saída com base no comportamento do mercado. Exemplo: operações no horário comercial de segunda a sexta-feira, com entrada às 10:00 e saída às 16:00.
-        </p>
-    </section>
-
-    <section>
+        <p>Defina os horários em que você operará. Exemplo: Operar apenas entre 08:00 e 16:00 (horário de Brasília), evitar operações em horários de alta volatilidade ou em dias de notícias importantes.</p>
+        
         <h2>Regras de Entrada e Saída</h2>
-        <p>
-            Estabelecer condições claras para abrir e fechar operações, como níveis de suporte/resistência, indicadores técnicos, e padrões de candlestick. Exemplo: entrar em compra ao romper um nível de suporte com volume elevado.
-        </p>
-    </section>
-
-    <section>
+        <p>Defina claramente os critérios de entrada e saída. Exemplo: Entrar com stop loss a 20 pips abaixo da entrada, take profit a 50 pips acima, e saída imediata em caso de ruptura de stop.</p>
+        
         <h2>Limite de Perdas Diárias</h2>
-        <p>
-            Definir um limite de perdas diário que não ultrapasse 2% do capital total. Isso evita perdas excessivas e protege a carteira em operações mal-sucedidas.
-        </p>
-    </section>
-
-    <div class="aviso">
-        Este conteúdo é educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem riscos e você deve buscar orientação profissional.
-    </div>
-
-    <section class="checklist">
-        <h3>Checklist Antes de Abrir Operação</h3>
-        <ul>
-            <li>Verificar se o mercado está em tendência.</li>
-            <li>Confirmar os níveis de suporte/resistência.</li>
-            <li>Verificar o volume de negociação.</li>
-            <li>Confirmar a validade da estratégia.</li>
-            <li>Verificar o limite de perdas diário.</li>
+        <p>Estabeleça um limite máximo de perdas por dia para proteger seu capital. Exemplo: Não perder mais do que 3% do capital em um único dia de operações.</p>
+        
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <ul class="checklist">
+            <li><input type="checkbox"> Verificar condições de mercado</li>
+            <li><input type="checkbox"> Confirmar análise técnica e fundamentalista</li>
+            <li><input type="checkbox"> Verificar se o plano está alinhado com o objetivo</li>
+            <li><input type="checkbox"> Confirmar que o stop e take estão definidos</li>
+            <li><input type="checkbox"> Verificar se há notícias relevantes</li>
+            <li><input type="checkbox"> Confirmar que estou em mentalidade de trade</li>
         </ul>
+        
+        <h2>Template de Registro</h2>
+        <div class="registro">
+            <table>
+                <tr>
+                    <th>Data</th>
+                    <th>Operação</th>
+                    <th>Entrada</th>
+                    <th>Stop Loss</th>
+                    <th>Take Profit</th>
+                    <th>Resultado</th>
+                </tr>
+                <tr>
+                    <td>01/10/2025</td>
+                    <td>Compra EUR/USD</td>
+                    <td>1.0820</td>
+                    <td>1.0800</td>
+                    <td>1.0850</td>
+                    <td>+30 pips</td>
+                </tr>
+                <tr>
+                    <td>02/10/2025</td>
+                    <td>Venda GBP/USD</td>
+                    <td>1.2850</td>
+                    <td>1.2870</td>
+                    <td>1.2820</td>
+                    <td>-30 pips</td>
+                </tr>
+            </table>
+        </div>
     </section>
-
-    <section class="registro">
-        <h3>Template de Registro de Operação</h3>
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Ativo</th>
-                <th>Entrada</th>
-                <th>Saída</th>
-                <th>Resultado</th>
-                <th>Comentário</th>
-            </tr>
-            <tr>
-                <td>01/05/2025</td>
-                <td>APPL</td>
-                <td>195.00</td>
-                <td>197.50</td>
-                <td>+1.25%</td>
-                <td>Entrada em suporte com volume elevado.</td>
-            </tr>
-        </table>
-    </section>
+    <footer>
+        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As estratégias apresentadas são ilustrativas e devem ser adaptadas conforme o seu perfil de risco e conhecimento.</p>
+    </footer>
 </body>
 </html>
