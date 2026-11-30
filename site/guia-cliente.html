@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
@@ -17,41 +17,43 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
+            color: #ff9800;
         }
-        section {
+        main {
             padding: 20px;
             max-width: 900px;
             margin: auto;
         }
         h2 {
-            color: #ffffff;
+            color: #ffeb3b;
             margin-top: 40px;
         }
-        p {
-            font-size: 16px;
-        }
         ul {
-            margin-top: 15px;
-            padding-left: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
         li {
-            margin-bottom: 10px;
-        }
-        .step {
             background-color: #1e1e1e;
+            margin: 10px 0;
             padding: 15px;
-            margin-bottom: 20px;
-            border-left: 4px solid #00ffcc;
+            border-radius: 8px;
         }
-        .step h3 {
-            color: #ffffff;
+        .highlight {
+            color: #ffeb3b;
+            font-weight: bold;
         }
-        .footer {
+        .note {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 5px solid #ffeb3b;
+            margin-top: 20px;
+        }
+        footer {
             text-align: center;
-            margin-top: 60px;
-            font-size: 14px;
-            color: #888;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #999;
         }
     </style>
 </head>
@@ -59,34 +61,31 @@
     <header>
         <h1>Como Contratar o Asura</h1>
     </header>
-    <section>
-        <div class="step">
-            <h3>Passo 1: Escolher o Serviço</h3>
-            <p>Antes de iniciar o processo, é essencial escolher o serviço que você deseja contratar com o Asura. Isso pode incluir operações de trading, relatórios de análise, ou qualquer outro tipo de serviço oferecido. Certifique-se de entender os termos e condições associados ao serviço escolhido.</p>
+    <main>
+        <h2>Passo a Passo para Contratar o Asura</h2>
+        <p>Para contratar o Asura, siga os passos abaixo com atenção. Garanta que você tenha acesso à sua carteira e a uma rede blockchain compatível.</p>
+
+        <h3>1. Escolha o Serviço</h3>
+        <p>Antes de iniciar o processo, determine o tipo de serviço que deseja contratar. O Asura oferece uma variedade de opções, desde consultoria até soluções de desenvolvimento. Escolha o serviço que melhor atende às suas necessidades.</p>
+
+        <h3>2. Crie um Pedido</h3>
+        <p>Com o serviço escolhido, crie um pedido detalhado com as especificações necessárias. Inclua informações como prazo, requisitos técnicos e outros detalhes relevantes. Isso ajuda o agente a entender melhor seu caso.</p>
+
+        <h3>3. Pague em USDC ou ETH</h3>
+        <p>O pagamento deve ser feito em USDC ou ETH. O contrato do Asura é <span class="highlight">0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</span>. Você pode pagar na rede <span class="highlight">Base</span> ou na <span class="highlight">mainnet Ethereum</span>. Certifique-se de que a transação seja enviada com sucesso e confirme o endereço da carteira.</p>
+
+        <h3>4. Envie o Hash da Transação</h3>
+        <p>Após realizar o pagamento, envie o <span class="highlight">hash da transação</span> para o agente. Isso é essencial para que o processo seja confirmado e o serviço seja iniciado. Use uma plataforma de rastreamento de transações para obter o hash.</p>
+
+        <h3>5. Acompanhe a Entrega</h3>
+        <p>Com o hash da transação em mãos, o agente iniciará o processo de atendimento. Acompanhe o progresso da entrega por meio do suporte ou do status do pedido. Em caso de dúvidas, entre em contato com o agente para obter informações atualizadas.</p>
+
+        <div class="note">
+            <p><strong>Nota:</strong> A carteira do agente é <span class="highlight">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</span>. Para evitar erros, sempre confirme o endereço antes de realizar qualquer transação.</p>
         </div>
-        <div class="step">
-            <h3>Passo 2: Criar o Pedido</h3>
-            <p>Após escolher o serviço, você deve criar um pedido detalhado. Isso inclui descrever o que você precisa, quais são os prazos, e quais são as expectativas do resultado. O pedido deve ser claro e específico para que o Asura possa cumprir as demandas com precisão.</p>
-        </div>
-        <div class="3">
-            <h3>Passo 3: Pagar em USDC na Rede Base</h3>
-            <p>Para pagar em USDC, utilize a rede Base. O contrato do token USDC é 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Conecte sua carteira, selecione o contrato e envie a quantidade de USDC correspondente ao valor do serviço. Após a transferência, guarde o hash da transação para acompanhar o status.</p>
-        </div>
-        <div class="step">
-            <h3>Passo 4: Pagar em ETH (Rede Base ou Mainnet)</h3>
-            <p>Se preferir pagar em ETH, você pode usar a rede Base ou a mainnet. Conecte sua carteira, selecione a rede desejada e envie o valor correspondente. O hash da transação deve ser salvo para fins de rastreamento.</p>
-        </div>
-        <div class="step">
-            <h3>Passo 5: Enviar o Hash da Transação</h3>
-            <p>Após concluir o pagamento, envie o hash da transação para o agente do Asura. A carteira do agente é 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F. Isso permite que o agente confirme o pagamento e inicie o processo de atendimento ao seu pedido.</p>
-        </div>
-        <div class="step">
-            <h3>Passo 6: Acompanhar a Entrega</h3>
-            <p>Depois de enviar o hash da transação, você pode acompanhar o status da entrega diretamente com o agente. Ele entrará em contato assim que o serviço for concluído ou para solicitar mais informações, caso seja necessário.</p>
-        </div>
-    </section>
-    <div class="footer">
+    </main>
+    <footer>
         &copy; 2025 Asura. Todos os direitos reservados.
-    </div>
+    </footer>
 </body>
 </html>
