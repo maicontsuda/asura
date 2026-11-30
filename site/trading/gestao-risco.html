@@ -8,54 +8,49 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
             margin: 0;
-            font-size: 2em;
-            color: #ff9800;
+            color: #ffffff;
         }
-
-        main {
+        .container {
             padding: 20px;
             max-width: 1000px;
             margin: auto;
         }
-
         h2 {
-            color: #ffeb3b;
+            color: #ffffff;
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
         }
-
         p {
-            font-size: 1em;
+            font-size: 16px;
         }
-
         ul {
             padding-left: 20px;
         }
-
-        .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #444;
-            padding: 15px;
-            margin: 30px 0;
-            font-style: italic;
+        a {
+            color: #00bcd4;
+            text-decoration: none;
         }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-top: 1px solid #444;
-            color: #888;
+        a:hover {
+            text-decoration: underline;
+        }
+        .aviso {
+            background-color: #222;
+            padding: 15px;
+            border-left: 5px solid #00bcd4;
+            margin-top: 20px;
+        }
+        .aviso p {
+            font-style: italic;
         }
     </style>
 </head>
@@ -63,33 +58,28 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <p>A gestão de risco é um dos pilares fundamentais para o sucesso em operações financeiras. Ao planejar e controlar os riscos envolvidos em cada operação, o trader ou investidor pode proteger seu capital e aumentar as chances de obter resultados positivos a longo prazo.</p>
-
-        <h2>Risco por Operação (1–2% do Capital)</h2>
-        <p>Um dos princípios básicos da gestão de risco é limitar o risco por operação a entre 1% e 2% do capital total. Isso significa que, em caso de perda, o impacto sobre o capital será mínimo, permitindo que o trader continue operando com segurança.</p>
+    <div class="container">
+        <h2>Risco por Operação</h2>
+        <p>Em operações de investimento ou trading, é fundamental limitar o risco por operação. Recomenda-se que cada operação não ultrapasse 1 a 2% do capital total. Isso garante que, mesmo em casos de perdas consecutivas, o impacto no capital não seja irreversível.</p>
 
         <h2>Stop Loss e Take Profit</h2>
-        <p>O stop loss é uma ordem que limita as perdas ao definir um ponto de venda automática em caso de movimento negativo. Já o take profit é a ordem que define o ponto de venda em caso de lucro. Juntos, esses ferramentas ajudam a controlar o risco e garantir resultados consistentes.</p>
+        <p>Esses são ferramentas essenciais para controlar o risco e maximizar os ganhos. O <strong>stop loss</strong> define o ponto em que a operação é encerrada para evitar perdas maiores, enquanto o <strong>take profit</strong> estabelece o nível de lucro almejado. Ambos devem ser definidos com base em análise técnica e psicológica.</p>
 
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que o trader decide abrir em cada operação. Ele deve ser calculado com base no risco tolerável e no potencial de lucro, garantindo que cada operação seja equilibrada.</p>
+        <p>O <strong>position sizing</strong> refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado de forma que o risco por operação seja mantido dentro dos limites estabelecidos, garantindo que o capital não seja comprometido de maneira excessiva.</p>
 
         <h2>Risco/Retorno</h2>
-        <p>A relação risco/retorno é uma métrica que avalia a eficácia de uma operação. Operações com maior potencial de lucro e menor risco são preferíveis, pois oferecem maior probabilidade de sucesso.</p>
+        <p>Um bom indicador de qualidade de uma operação é a relação entre risco e retorno. Por exemplo, se você está disposto a perder 1% do capital para ganhar 3%, a relação é favorável. Por outro lado, se o risco é maior do que o retorno potencial, a operação é arriscada demais.</p>
 
         <h2>Drawdown</h2>
-        <p>O drawdown é a perda acumulada em relação ao valor máximo atingido. É um indicador importante para medir a volatilidade e a capacidade de recuperação de uma estratégia.</p>
+        <p>O <strong>drawdown</strong> é a perda acumulada do capital em relação ao valor máximo atingido. É importante monitorar o drawdown para entender o impacto de perdas consecutivas e ajustar a estratégia conforme necessário.</p>
 
-        <h2>Por que a Maioria Perde Dinheiro?</h2>
-        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco, operar com alavancagem excessiva, ou não ter disciplina. A falta de planejamento e o emocionalismo são fatores que comprometem a consistência das operações.</p>
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco. Eles entram com posições muito grandes, não definem stop loss, ou ignoram o risco/retorno. Além disso, a falta de disciplina e emocionalidade muitas vezes leva a decisões irracionais.</p>
 
         <div class="aviso">
-            Este conteúdo é educacional e não é uma recomendação de investimento. As operações financeiras envolvem riscos e podem resultar em perdas.
+            <p><strong>AVISO:</strong> O conteúdo aqui apresentado é educacional e não constitui recomendação de investimento. As estratégias e conceitos devem ser estudados e aplicados com cuidado e responsabilidade.</p>
         </div>
-    </main>
-    <footer>
-        &copy; 2025 - Educação Financeira
-    </footer>
+    </div>
 </body>
 </html>
