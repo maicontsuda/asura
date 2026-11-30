@@ -13,25 +13,22 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 40px;
+            padding: 20px;
             text-align: center;
         }
         header h1 {
             margin: 0;
-            font-size: 2.5em;
-            color: #ff9800;
-        }
-        main {
-            padding: 40px 40px 60px;
-            max-width: 1000px;
-            margin: auto;
+            font-size: 2em;
         }
         section {
-            margin-bottom: 60px;
+            padding: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
         }
         h2 {
-            color: #ff9800;
-            margin-bottom: 15px;
+            color: #ffffff;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
         }
         ul {
             list-style-type: none;
@@ -40,18 +37,27 @@
         li {
             margin-bottom: 10px;
         }
-        .erro {
-            color: #ff4081;
-        }
-        .revisao {
-            color: #00bcd4;
-        }
-        footer {
+        .criterios {
             background-color: #1e1e1e;
-            text-align: center;
             padding: 20px;
-            font-size: 0.9em;
-            color: #999;
+            border-radius: 8px;
+        }
+        .erros {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .como-revisar {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -59,46 +65,121 @@
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
-    <main>
-        <section>
-            <h2>Landing Page</h2>
-            <p>Para garantir uma landing page de qualidade, siga os critérios abaixo:</p>
+    <section>
+        <h2>Landing Page</h2>
+        <div class="criterios">
+            <p><strong>Critérios de Aceite:</strong></p>
             <ul>
-                <li><strong>Critérios de Aceite:</strong> Objetivo claro, chamada para ação (CTA) forte, design responsivo, conteúdo relevante e otimizado para conversão.</li>
-                <li><strong>Erros Comuns:</strong> Texto confuso, falta de informações essenciais, design desorganizado, carregamento lento ou não responsivo.</li>
-                <li><strong>Como Revisar:</strong> Teste a navegação, verifique se o CTA é visível, valide o conteúdo técnico e faça testes de usabilidade com usuários.</li>
+                <li>Objetivo claro e direcionado ao público-alvo.</li>
+                <li>Chamada para ação (CTA) visível e persuasiva.</li>
+                <li>Conteúdo conciso e informativo, sem excesso de texto.</li>
+                <li>Design responsivo e compatível com todos os dispositivos.</li>
+                <li>Elementos visuais alinhados ao tom da marca.</li>
             </ul>
-        </section>
-        <section>
-            <h2>Texto de Apresentação</h2>
-            <p>Para um texto de apresentação eficaz, siga os critérios abaixo:</p>
+            <p><strong>Erros Comuns a Evitar:</strong></p>
             <ul>
-                <li><strong>Critérios de Aceite:</strong> Linguagem clara, estrutura lógica, tom adequado ao público-alvo e conteúdo informativo.</li>
-                <li><strong>Erros Comuns:</strong> Redundâncias, erros gramaticais, falta de foco e uso inadequado de termos técnicos.</li>
-                <li><strong>Como Revisar:</strong> Releia com atenção, faça uma revisão de estilo, verifique a coerência e valide com terceiros.</li>
+                <li>Texto excessivo sem foco principal.</li>
+                <li>CTA pouco destacado ou ambíguo.</li>
+                <li>Imagens de baixa qualidade ou irrelevantes.</li>
+                <li>Formulários de contato sem validação ou campo obrigatório.</li>
+                <li>Conteúdo duplicado ou falta de originalidade.</li>
             </ul>
-        </section>
-        <section>
-            <h2>Revisão de Texto</h2>
-            <p>Para uma revisão de texto de qualidade, siga os critérios abaixo:</p>
+            <p><strong>Como Revisar Antes de Entregar:</strong></p>
             <ul>
-                <li><strong>Critérios de Aceite:</strong> Correção de erros gramaticais, clareza, consistência e adequação ao público-alvo.</li>
-                <li><strong>Erros Comuns:</strong> Erros de concordância, pontuação incorreta, uso impropério de palavras e falta de coerência.</li>
-                <li><strong>Como Revisar:</strong> Leia o texto em voz alta, use ferramentas de correção, faça uma revisão de estilo e verifique a fluidez.</li>
+                <li>Teste o CTA em diferentes dispositivos e navegadores.</li>
+                <li>Verifique a clareza das informações e a usabilidade da página.</li>
+                <li>Reveja a coerência visual e a consistência da marca.</li>
+                <li>Certifique-se de que todos os links e formulários funcionam corretamente.</li>
+                <li>Verifique a velocidade de carregamento da página.</li>
             </ul>
-        </section>
-        <section>
-            <h2>5 Ideias de Conteúdo</h2>
-            <p>Para criar conteúdo de qualidade, siga os critérios abaixo:</p>
+        </div>
+    </section>
+    <section>
+        <h2>Texto de Apresentação</h2>
+        <div class="criterios">
+            <p><strong>Critérios de Aceite:</strong></p>
             <ul>
-                <li><strong>Critérios de Aceite:</strong> Informação valiosa, estrutura clara, linguagem acessível e compatível com o objetivo do conteúdo.</li>
-                <li><strong>Erros Comuns:</strong> Falta de originalidade, informações desatualizadas, linguagem excessivamente técnica ou excessivamente simples.</li>
-                <li><strong>Como Revisar:</strong> Valide a precisão das informações, verifique a clareza do conteúdo e valide com o público-alvo.</li>
+                <li>Tom de voz consistente com a identidade da marca.</li>
+                <li>Conteúdo informativo e engajador, sem excesso de jargão.</li>
+                <li>Palavras-chave relevantes para SEO.</li>
+                <li>Estilo de escrita claro e fácil de compreender.</li>
+                <li>Alinhado com o público-alvo e suas expectativas.</li>
             </ul>
-        </section>
-    </main>
-    <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
-    </footer>
+            <p><strong>Erros Comuns a Evitar:</strong></p>
+            <ul>
+                <li>Texto muito técnico ou complexo para o público-alvo.</li>
+                <li>Falta de clareza ou informações irrelevantes.</li>
+                <li>Repetição excessiva ou falta de originalidade.</li>
+                <li>Erros gramaticais ou de pontuação.</li>
+                <li>Palavras-chave mal posicionadas ou excessivas.</li>
+            </ul>
+            <p><strong>Como Revisar Antes de Entregar:</strong></p>
+            <ul>
+                <li>Reveja a coerência do tom e o alinhamento com a marca.</li>
+                <li>Verifique a clareza e a estrutura do texto.</li>
+                <li>Teste o conteúdo com um público-alvo para validar a eficácia.</li>
+                <li>Reveja a gramática, a pontuação e a ortografia.</li>
+                <li>Use ferramentas de SEO para validar o posicionamento das palavras-chave.</li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <h2>Revisão de Texto</h2>
+        <div class="criterios">
+            <p><strong>Critérios de Aceite:</strong></p>
+            <ul>
+                <li>Texto revisado com atenção a erros gramaticais e de pontuação.</li>
+                <li>Coerência de ideias e estrutura lógica.</li>
+                <li>Tom de voz adequado ao público e ao objetivo.</li>
+                <li>Palavras-chave posicionadas de forma natural.</li>
+                <li>Estilo de escrita consistente e profissional.</li>
+            </ul>
+            <p><strong>Erros Comuns a Evitar:</strong></p>
+            <ul>
+                <li>Erros de gramática, ortografia ou pontuação.</li>
+                <li>Falta de coesão ou coernência entre as ideias.</li>
+                <li>Uso excessivo de palavras repetidas ou jargão.</li>
+                <li>Texto desorganizado ou com estrutura confusa.</li>
+                <li>Ignorar o público-alvo e o contexto da publicação.</li>
+            </ul>
+            <p><strong>Como Revisar Antes de Entregar:</strong></p>
+            <ul>
+                <li>Leia o texto em voz alta para identificar erros e melhorar a fluidez.</li>
+                <li>Use ferramentas de revisão gramatical e ortográfica.</li>
+                <li>Verifique a coerência e a lógica do conteúdo.</li>
+                <li>Reveja o tom e o estilo de escrita.</li>
+                <li>Teste o texto com um leitor de pré-lançamento para validação final.</li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <h2>5 Ideias de Conteúdo</h2>
+        <div class="criterios">
+            <p><strong>Critérios de Aceite:</strong></p>
+            <ul>
+                <li>Ideias alinhadas ao público-alvo e ao objetivo da marca.</li>
+                <li>Conteúdo original, relevante e envolvente.</li>
+                <li>Variedade de formatos (artigos, listas, tutoriais, etc).</li>
+                <li>Palavras-chave estratégicas e naturalmente integradas.</li>
+                <li>Compatibilidade com o plano de conteúdo e metas de SEO.</li>
+            </ul>
+            <p><strong>Erros Comuns a Evitar:</strong></p>
+            <ul>
+                <li>Ideias genéricas ou sem foco claro.</li>
+                <li>Formatos inadequados para o público ou plataforma.</li>
+                <li>Conteúdo duplicado ou já publicado anteriormente.</li>
+                <li>Falta de originalidade ou inovação.</li>
+                <li>Ignorar o tom da marca ou o público-alvo.</li>
+            </ul>
+            <p><strong>Como Revisar Antes de Entregar:</strong></p>
+            <ul>
+                <li>Valide as ideias com base em dados de audiência e tendências.</li>
+                <li>Reveja a relevância e a originalidade do conteúdo.</li>
+                <li>Teste as ideias com um público-alvo para validar a eficácia.</li>
+                <li>Verifique a integração de palavras-chave e a qualidade de conteúdo.</li>
+                <li>Reveja a consistência com o plano de conteúdo e as metas da marca.</li>
+            </ul>
+        </div>
+    </section>
 </body>
 </html>
