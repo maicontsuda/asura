@@ -1,156 +1,183 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
+<head>
     <meta charset="UTF-8">
-    <title>Glossário de Termos do Mercado de Investimentos</title>
+    <title>Glossário de Termos de Mercado</title>
     <style>
-      body {
-        background-color: #1a1a1a;
-        color: #ffffff;
-        font-family: 'Arial', sans-serif;
-        margin: 0;
-        padding: 20px;
-      }
-      .glossario {
-        max-width: 800px;
-        margin: 0 auto;
-      }
-      h1 {
-        text-align: center;
-        color: #ff8c00;
-      }
-      .termo {
-        margin-bottom: 20px;
-      }
-      .termo h2 {
-        color: #ff4500;
-      }
-      .termo p {
-        margin: 5px 0;
-      }
-      .termo code {
-        background-color: #333;
-        color: #00ff00;
-        padding: 2px 4px;
-        border-radius: 4px;
-      }
+        body {
+            background-color: #1e1e1e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            background-color: #282828;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .glossario {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .termo {
+            background-color: #333333;
+            border-radius: 4px;
+            padding: 15px;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+            text-align: justify;
+        }
+        .termo h2 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+        .termo p {
+            margin: 5px 0;
+            font-size: 1em;
+        }
+        .termo span {
+            color: #ff6f69;
+        }
     </style>
-  </head>
-  <body>
-    <div class="glossario">
-      <h1>Glossário de Termos do Mercado de Investimentos</h1>
-      <div class="termo">
-        <h2>pip</h2>
-        <p>Pequena unidade de medida de variação no preço de uma moeda. Exemplo: 1 pip em uma taxa de câmbio 1.2000 é 0.0001.</p>
-      </div>
-      <div class="termo">
-        <h2>spread</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo. Exemplo: Um spread de 1 pip em uma taxa de câmbio 1.2000 é 0.0001.</p>
-      </div>
-      <div class="termo">
-        <h2>lote</h2>
-        <p>Quantidade padrão de um ativo negociado em uma transação. Exemplo: 1 lote do petróleo WTI é 1.000 barris.</p>
-      </div>
-      <div class="termo">
-        <h2>alavancagem</h2>
-        <p>Multiplicação do valor de uma posição, usando dinheiro emprestado. Exemplo: 1:10 alavancagem significa poder negociar 10 vezes mais do que o capital disponível.</p>
-      </div>
-      <div class="termo">
-        <h2>margin</h2>
-        <p>Dinheiro depositado para garantir as posições abertas. Exemplo: Para abrir uma posição de 1 lote, pode ser necessário um depósito mínimo de 1000 USD.</p>
-      </div>
-      <div class="termo">
-        <h2>stop</h2>
-        <p>Ordem que define o preço de saída para uma posição. Exemplo: Um stop loss de 100 pips protege uma posição contra perdas excessivas.</p>
-      </div>
-      <div class="termo">
-        <h2>take profit</h2>
-        <p>Ordem que define o preço de saída para uma posição lucrativa. Exemplo: Um take profit de 200 pips garante que uma posição seja encerrada com um ganho específico.</p>
-      </div>
-      <div class="termo">
-        <h2>long</h2>
-        <p>Posição que espera um aumento no preço do ativo. Exemplo: Comprar um lote de petróleo WTI espera que o preço suba.</p>
-      </div>
-      <div class="termo">
-        <h2>short</h2>
-        <p>Posição que espera um decréscimo no preço do ativo. Exemplo: Vender um lote de petróleo WTI espera que o preço caia.</p>
-      </div>
-      <div class="termo">
-        <h2>gap</h2>
-        <p>Intervalo de preços onde nenhuma negociação ocorre. Exemplo: Um gap na abertura do mercado após um feriado pode indicar grande demanda.</p>
-      </div>
-      <div class="termo">
-        <h2>volume</h2>
-        <p>Quantidade de um ativo negociada durante um período. Exemplo: Um volume alto de ações de uma empresa indica interesse do mercado.</p>
-      </div>
-      <div class="termo">
-        <h2>RSI</h2>
-        <p>Índice de Força Relativa que mede a pressão de compra vs venda. Exemplo: Um RSI acima de 70 indica sobrecompra.</p>
-      </div>
-      <div class="termo">
-        <h2>MACD</h2>
-        <p>Moving Average Convergence Divergence que mede a diferença entre médias móveis. Exemplo: Um cruzamento do MACD para cima sugere uma tendência de alta.</p>
-      </div>
-      <div class="termo">
-        <h2>suporte</h2>
-        <p>Nível de preço que impede o movimento para baixo. Exemplo: Um suporte de 1.2000 impede que o preço do câmbio caia abaixo desse nível.</p>
-      </div>
-      <div class="termo">
-        <h2>resistência</h2>
-        <p>Nível de preço que impede o movimento para cima. Exemplo: Uma resistência de 1.2000 impede que o preço do câmbio suba acima desse nível.</p>
-      </div>
-      <div class="termo">
-        <h2>drawdown</h2>
-        <p>Perda máxima de capital em relação ao pico mais recente. Exemplo: Um drawdown de 20% após um pico indica uma perda significativa.</p>
-      </div>
-      <div class="termo">
-        <h2>equity</h2>
-        <p>Capital total incluindo lucros e perdas. Exemplo: Um equity de 5000 USD inclui lucros de 1000 USD e perdas de 500 USD.</p>
-      </div>
-      <div class="termo">
-        <h2>margem livre</h2>
-        <p>Margem disponível para novas posições. Exemplo: Uma margem livre de 2000 USD permite abrir posições até um valor de 2000 USD.</p>
-      </div>
-      <div class="termo">
-        <h2>ordem limitada</h2>
-        <p>Ordem que define um preço específico para entrada ou saída. Exemplo: Uma ordem limitada de compra a 1.2000 entra no mercado se o preço atingir essa marca.</p>
-      </div>
-      <div class="termo">
-        <h2>spread bid-ask</h2>
-        <p>Diferença entre o preço de compra (bid) e venda (ask) de um ativo. Exemplo: Um spread bid-ask de 2 pips em uma taxa de câmbio 1.2000 é 0.0002.</p>
-      </div>
-      <div class="termo">
-        <h2>spread de mercado</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo no mercado. Exemplo: Um spread de mercado de 5 pips em uma taxa de câmbio 1.2000 é 0.0005.</p>
-      </div>
-      <div class="termo">
-        <h2>spread interbancário</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo entre bancos. Exemplo: Um spread interbancário de 3 pips em uma taxa de câmbio 1.2000 é 0.0003.</p>
-      </div>
-      <div class="termo">
-        <h2>spread intraday</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo durante um dia. Exemplo: Um spread intraday de 2 pips em uma taxa de câmbio 1.2000 é 0.0002.</p>
-      </div>
-      <div class="termo">
-        <h2>spread diário</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo em um dia. Exemplo: Um spread diário de 4 pips em uma taxa de câmbio 1.2000 é 0.0004.</p>
-      </div>
-      <div class="termo">
-        <h2>spread semanal</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo em uma semana. Exemplo: Um spread semanal de 6 pips em uma taxa de câmbio 1.2000 é 0.0006.</p>
-      </div>
-      <div class="termo">
-        <h2>spread mensal</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo em um mês. Exemplo: Um spread mensal de 8 pips em uma taxa de câmbio 1.2000 é 0.0008.</p>
-      </div>
-      <div class="termo">
-        <h2>spread trimestral</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo em um trimestre. Exemplo: Um spread trimestral de 10 pips em uma taxa de câmbio 1.2000 é 0.0010.</p>
-      </div>
-      <div class="termo">
-        <h2>spread anual</h2>
-        <p>Diferença entre o preço de compra e venda de um ativo em um ano. Exemplo: Um spread anual de 12 pips em uma taxa de câmbio 1.2000 é 0.0012.</p>
-      </div>
+</head>
+<body>
+    <div class="container">
+        <h1>Glossário de Termos de Mercado</h1>
+        <div class="glossario">
+            <div class="termo">
+                <h2>Pip</h2>
+                <p>Pequena unidade de medida de movimento em uma moeda. Por exemplo, 1 pip é igual a 0,0001 no Euro-Dólar.</p>
+            </div>
+            <div class="termo">
+                <h2>Spread</h2>
+                <p>Distância entre o preço de compra e venda de um ativo. Menor spread significa menor diferença entre as duas cotas.</p>
+            </div>
+            <div class="termo">
+                <h2>Lote</h2>
+                <p>Quantidade padrão de um instrumento financeiro negociado em uma única transação. Um lote padrão equivale a 100.000 unidades da moeda.</p>
+            </div>
+            <div class="termo">
+                <h2>Alavancagem</h2>
+                <p>Mecanismo que permite aos traders negociar posições financeiras com um investimento inicial menor do que o valor total da posição.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem</h2>
+                <p>Fundos depositados em uma conta de negociação para garantir a performance das posições abertas.</p>
+            </div>
+            <div class="termo">
+                <h2>Stop</h2>
+                <p>Ordem que define o preço de entrada ou saída em que uma posição será automaticamente fechada para evitar maiores perdas.</p>
+            </div>
+            <div class="termo">
+                <h2>Take Profit</h2>
+                <p>Ordem que define o preço de saída em que uma posição será automaticamente fechada para garantir lucros.</p>
+            </div>
+            <div class="termo">
+                <h2>Long</h2>
+                <p>Posição que espera que o preço de um ativo suba, comprando-o a um preço mais baixo e vendendo-o a um preço mais alto.</p>
+            </div>
+            <div class="termo">
+                <h2>Short</h2>
+                <p>Posição que espera que o preço de um ativo desça, vendendo-o a um preço mais alto e comprando-o a um preço mais baixo.</p>
+            </div>
+            <div class="termo">
+                <h2>Gap</h2>
+                <p>Diferença entre os preços de fechamento e abertura de um ativo, geralmente devido a eventos imprevistos.</p>
+            </div>
+            <div class="termo">
+                <h2>Volume</h2>
+                <p>Quantidade total de negócios realizados em um determinado período de tempo em um mercado.</p>
+            </div>
+            <div class="termo">
+                <h2>RSI</h2>
+                <p>Índice de Força Relativa que mede o nível de sobrecompra ou sobrevenda de um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>MACD</h2>
+                <p>Índice de Diferença de Médias Móveis que ajuda a identificar tendências e reversões de mercado.</p>
+            </div>
+            <div class="termo">
+                <h2>Suporte</h2>
+                <p>Nível de preço em que a demanda é forte o suficiente para impedir que o preço desça.</p>
+            </div>
+            <div class="termo">
+                <h2>Resistência</h2>
+                <p>Nível de preço em que a oferta é forte o suficiente para impedir que o preço suba.</p>
+            </div>
+            <div class="termo">
+                <h2>Drawdown</h2>
+                <p>Perda máxima relativa em valor de uma conta de negociação durante um período de tempo.</p>
+            </div>
+            <div class="termo">
+                <h2>Equity</h2>
+                <p>Valor total de uma conta de negociação, incluindo fundos depositados e lucros/perdas acumulados.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem Livre</h2>
+                <p>Fundos disponíveis em uma conta de negociação para novas operações, após o cálculo das posições abertas.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Limitada</h2>
+                <p>Ordem que estabelece um preço específico para a entrada ou saída em uma negociação.</p>
+            </div>
+            <div class="termo">
+                <h2>Stop-Limit</h2>
+                <p>Ordem que combina o melhor da ordem stop e limit, criando um preço mínimo para entrar ou sair de uma posição.</p>
+            </div>
+            <div class="termo">
+                <h2>Take Profit Limit</h2>
+                <p>Ordem que define um preço máximo para a saída de uma posição, garantindo lucros em caso de atingimento.</p>
+            </div>
+            <div class="termo">
+                <h2>Order Book</h2>
+                <p>Registro de todas as ordens de compra e venda em um mercado, organizadas por preço.</p>
+            </div>
+            <div class="termo">
+                <h2>Spread Betting</h2>
+                <p>Técnica de aposta onde o lucro ou perda é baseada no movimento do preço de um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Forex</h2>
+                <p>Market onde moedas são negociadas, permitindo a troca de uma moeda por outra.</p>
+            </div>
+            <div class="termo">
+                <h2>Candlestick</h2>
+                <p>Gráfico que apresenta o movimento do preço de um ativo em um determinado período, incluindo abertura, fechamento, alta e baixa.</p>
+            </div>
+            <div class="termo">
+                <h2>Volatilidade</h2>
+                <p>Nível de variação do preço de um ativo ao longo do tempo, indicando o grau de risco.</p>
+            </div>
+            <div class="termo">
+                <h2>Dividendo</h2>
+                <p>Quantia paga pelos acionistas de uma empresa, normalmente em dinheiro ou ações.</p>
+            </div>
+            <div class="termo">
+                <h2>Dividendo Ex</h2>
+                <p>Data em que a posse de uma ação não garante o direito a receber o próximo pagamento de dividendo.</p>
+            </div>
+            <div class="termo">
+                <h2>Dividendo Franking</h2>
+                <p>Sistema de impostos australianos que permite que parte do imposto já pago sobre a renda de dividendos seja creditado ao investidor.</p>
+            </div>
+            <div class="termo">
+                <h2>Dividendo de Ações</h2>
+                <p>Forma de dividendo onde o investidor recebe ações em vez de dinheiro.</p>
+            </div>
+        </div>
     </div>
-  </body>
+</body>
 </html>
