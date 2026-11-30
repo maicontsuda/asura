@@ -2,139 +2,116 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
-            background-color: #121212;
-            color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
-            padding: 0;
-        }
-
-        header {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #1e1e1e;
+            color: #f0f0f0;
             padding: 20px;
-            text-align: center;
-            font-size: 24px;
-            font-weight: bold;
         }
-
-        section {
+        h1 {
+            color: #00ffcc;
+            margin-bottom: 20px;
+        }
+        .section {
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 8px;
             padding: 20px;
-            margin: 10px 0;
-            background-color: #1e1e1e;
-            border-left: 4px solid #ff4081;
+            margin-bottom: 30px;
         }
-
-        h2 {
-            color: #ff4081;
-            margin-top: 0;
+        .section h2 {
+            color: #00ffcc;
+            margin-bottom: 10px;
         }
-
-        p {
+        .section p {
             line-height: 1.6;
         }
-
-        ul {
+        .checklist ul {
+            list-style-type: disc;
             padding-left: 20px;
         }
-
-        .checklist {
-            background-color: #2a2a2a;
+        .checklist li {
+            margin-bottom: 8px;
+        }
+        .template {
+            background-color: #333;
+            border: 1px solid #555;
+            border-radius: 6px;
             padding: 15px;
-            border-left: 4px solid #4caf50;
-            margin-top: 15px;
+            margin-top: 20px;
         }
-
-        .checklist h3 {
-            color: #4caf50;
+        .template h3 {
+            color: #00ffcc;
+            margin-bottom: 10px;
         }
-
-        .registro {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 4px solid #2196f3;
-            margin-top: 15px;
+        .template p {
+            margin-bottom: 5px;
         }
-
-        .registro h3 {
-            color: #2196f3;
-        }
-
-        footer {
-            background-color: #1e1e1e;
-            text-align: center;
-            padding: 15px;
-            font-size: 14px;
-            color: #888;
-        }
-
         .aviso {
-            background-color: #1e1e1e;
+            background-color: #222;
+            border: 1px solid #555;
+            border-radius: 6px;
             padding: 15px;
-            border-left: 4px solid #f44336;
-            margin-top: 15px;
-        }
-
-        .aviso h3 {
-            color: #f44336;
+            margin-top: 30px;
+            font-style: italic;
         }
     </style>
 </head>
 <body>
-    <header>
-        Plano de Trade - Modelo para Operações
-    </header>
-
-    <section>
+    <h1>Plano de Trade - Modelo de Estratégia</h1>
+    
+    <div class="section">
         <h2>Objetivos</h2>
-        <p>Definir metas claras e mensuráveis para cada operação. Exemplos: obter 5% de lucro em 3 dias, reduzir o risco de perda a 2% por operação.</p>
-    </section>
+        <p>Definir metas claras de lucro e limites de perda para cada operação. Estabelecer uma estratégia de longo prazo com base em análise técnica e psicológica. Garantir que cada operação seja baseada em regras predefinidas, evitando emoções e decisões impulsivas.</p>
+    </div>
 
-    <section>
+    <div class="section">
         <h2>Mercados</h2>
-        <p>Selecionar ativos com alto volume e liquidez. Exemplos: ações, forex, criptomoedas. Especificar horizonte de tempo: intradiário, diário, semanal.</p>
-    </section>
+        <p>Operar no mercado de ações, futuros ou criptomoedas. Escolher ativos com liquidez e volatilidade controlada. Priorizar mercados com horários de negociação compatíveis com o horário de operação e análise.</p>
+    </div>
 
-    <section>
+    <div class:
         <h2>Horários</h2>
-        <p>Definir horários de operação e pausas. Exemplo: operar de 9h às 15h, com pausa para análise de 15h às 16h.</p>
-    </section>
+        <p>Operar entre 09h00 e 15h00, horário de Brasília. Verificar horários de fechamento de posições para evitar riscos de overnight. Acompanhar notícias e eventos macroeconômicos que possam impactar o mercado.</p>
+    </div>
 
-    <section>
+    <div class="section">
         <h2>Regras de Entrada e Saída</h2>
-        <p>Entrar apenas em condições específicas (ex: breakout, candle de confirmação). Sair com lucro ou perda definida (ex: 5% de lucro, 2% de perda).</p>
-    </section>
+        <p>Entrar apenas com sinais de confirmação técnica (ex: cruzamento de médias, breakout). Sair com stop loss definido e take profit alinhado com o objetivo de lucro. Evitar tentar "puxar" uma operação que já está em movimento.</p>
+    </div>
 
-    <section>
+    <div class="section">
         <h2>Limite de Perdas Diárias</h2>
-        <p>Estabelecer um limite máximo de perda por dia. Exemplo: 2% do capital. Evitar operar com mais de 3 operações por dia.</p>
-    </section>
+        <p>Definir um limite máximo de perdas diárias, por exemplo, 2% do capital total. Parar imediatamente as operações se atingir esse limite. Reavaliar e ajustar o plano após cada semana de operação.</p>
+    </div>
 
-    <div class="checklist">
-        <h3>Checklist Antes de Abrir Operação</h3>
+    <div class="section checklist">
+        <h2>Checklist Antes de Abrir Operação</h2>
         <ul>
-            <li>Confirmação técnica do ativo.</li>
-            <li>Verificação de volume e liquidez.</li>
-            <li>Revisão do plano de trade.</li>
-            <li>Verificação do estado emocional.</li>
-            <li>Confirmar o limite de perda.</li>
+            <li>Verificar se o mercado está em tendência clara.</li>
+            <li>Confirmar os níveis de suporte e resistência.</li>
+            <li>Verificar se há notícias relevantes para o ativo.</li>
+            <li>Assegurar que o stop loss e take profit estão definidos.</li>
+            <li>Confirmar que o plano de trade está alinhado com o objetivo da operação.</li>
         </ul>
     </div>
 
-    <div class="registro">
-        <h3>Template de Registro</h3>
-        <p>Data: [data] | Ativo: [ativo] | Entrada: [hora] | Saída: [hora] | Resultado: [lucro/perda] | Observações: [anote detalhes da operação]</p>
+    <div class="section template">
+        <h3>Template de Registro de Operações</h3>
+        <p><strong>Data:</strong> [Data]<br>
+        <strong>Ativo:</strong> [Ativo]<br>
+        <strong>Horário:</strong> [Horário]<br>
+        <strong>Sinal:</strong> [Sinal]<br>
+        <strong>Stop Loss:</strong> [Preço]<br>
+        <strong>Take Profit:</strong> [Preço]<br>
+        <strong>Resultado:</strong> [Resultado]</p>
     </div>
 
     <div class="aviso">
-        <h3>Aviso Legal</h3>
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. Nenhum conselho financeiro é oferecido. O trading envolve riscos e pode resultar em perdas.</p>
+        Este conteúdo é educacional e não constitui recomendação de investimento. As estratégias e opiniões expressas aqui não devem ser consideradas como conselhos profissionais.
     </div>
-
-    <footer>
-        &copy; 2025 Plano de Trade - Modelo para Operações
-    </footer>
 </body>
 </html>
