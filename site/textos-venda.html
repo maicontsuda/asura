@@ -1,13 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Modelos de Venda para Pequenos Negócios</title>
     <style>
         body {
-            background-color: #222;
+            background-color: #111;
             color: #fff;
-            font-family: 'Arial', sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
             display: flex;
@@ -19,61 +19,78 @@
             max-width: 800px;
             width: 100%;
             padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            background-color: rgba(34, 34, 34, 0.8);
         }
         .modelos {
-            margin-bottom: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
         }
-        .modelos h2 {
-            color: #4CAF50;
+        .modelo {
+            background-color: rgba(52, 52, 52, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+            text-align: center;
         }
-        .modelos p {
+        .modelo h2 {
+            margin: 0;
+            font-size: 24px;
+            color: #fff;
+        }
+        .modelo p {
             margin: 10px 0;
+            font-size: 18px;
+            color: #cfcfcf;
         }
-        .modelos a {
-            color: #4CAF50;
+        .modelo a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
             text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
         }
-        .modelos a:hover {
-            text-decoration: underline;
+        .modelo a:hover {
+            background-color: #0056b3;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="modelos">
-            <h2>Cafeteria</h2>
-            <p>Venha desfrutar do melhor café da cidade em nossa cafeteria. Nosso café é torrado e moído diariamente para garantir o sabor autêntico e a aromática perfeita. Experimente nossos deliciosos cafés especiais, doces e sanduíches feitos com ingredientes frescos. Visite-nos agora e aproveite o melhor do café com um serviço de primeira!</p>
-            <a href="#">Agendar Visita</a>
-        </div>
-
-        <div class="modelos">
-            <h2>Doceria</h2>
-            <p>Adoramos fazer doces que vão deixar seu paladar encantado! Nosso açúcar é puramente natural, e cada receita é cuidadosamente elaborada. Experimente nossas delícias caseiras, doces artesanais, bolos e cupcakes de sabores variados. Visite-nos e saboreie a verdadeira essência do doce!</p>
-            <a href="#">Ver Cardápio</a>
-        </div>
-
-        <div class="modelos">
-            <h2>Floricultura</h2>
-            <p>Transforme seu lar com flores frescas e belas. Nossa floricultura oferece uma ampla variedade de flores, arranjos e plantas. Cada peça é cuidadosamente cuidada para garantir a beleza e a longevidade. Adornem sua casa ou seu jardim com as flores mais frescas e mais lindas do mercado. Visite-nos e sinta o cheiro das flores!</p>
-            <a href="#">Ver Arranjos</a>
-        </div>
-
-        <div class="modelos">
-            <h2>Barbearia</h2>
-            <p>Peça a melhor barba que você já teve. Nossa barbearia oferece serviços de barba e cabelo de alto nível. Nosso barbeiro tem anos de experiência e usa produtos de qualidade. Venha relaxar e deixe-nos cuidar de você. Você merece o melhor. Agende já sua visita!</p>
-            <a href="#">Agendar Corte</a>
-        </div>
-
-        <div class="modelos">
-            <h2>Petshop</h2>
-            <p>Seu animal de estimação merece o melhor! Nossa petshop oferece um amplo leque de produtos e serviços para cães, gatos e outros animais. Nosso foco está em garantir a saúde e o bem-estar do seu pet. Venha nos visitar e veja por si mesmo a diferença que fazemos. Você vai amar!</p>
-            <a href="#">Ver Produtos</a>
-        </div>
-
-        <div class="modelos">
-            <h2>Loja de Roupa</h2>
-            <p>Venha vestir-se com estilo e comodidade em nossa loja de roupas. Nossa coleção é composta por itens de qualidade, com cortes modernos e designs únicos. Cada peça é selecionada com cuidado para garantir que você encontre o que procura. Visite-nos e encontre a roupa perfeita para você!</p>
-            <a href="#">Ver Coleções</a>
+            <div class="modelo">
+                <h2>Café da Manhã com Sabor</h2>
+                <p>Transforme a experiência de seus clientes com café da manhã gourmet. Nossos produtos oferecem variedade, qualidade e sabor inigualável. Aumente a retenção de clientes e a rentabilidade do seu negócio.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
+            <div class="modelo">
+                <h2>Doces para Todos os Tempos</h2>
+                <p>Crie momentos especiais com nossos doces finos. Perfeitos para festas, café da tarde ou café da manhã. A satisfação dos seus clientes garante a continuidade do seu sucesso.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
+            <div class="modelo">
+                <h2>Floricultura com Cuidado</h2>
+                <p>Ofereça flores frescas e de alta qualidade. Nossas plantas e arranjos são cuidadosamente criados para proporcionar alegria e beleza a cada momento. Aumente a visibilidade e a satisfação do seu cliente.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
+            <div class="modelo">
+                <h2>Barbearia Moderna e Profissional</h2>
+                <p>Transforme a experiência do seu cliente com cortes modernos e técnicas avançadas. Ofereça serviços de barba, corte e penteado com qualidade e profissionalismo. Crie um ambiente de luxo e sofisticação.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
+            <div class="modelo">
+                <h2>Petshop com Cuidado</h2>
+                <p>Proporcione cuidados de alta qualidade para os pets de seus clientes. Nossos serviços de lavagem, tosa e cuidados veterinários são perfeitos para manter os pets saudáveis e felizes. Aumente a fidelidade dos clientes.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
+            <div class="modelo">
+                <h2>Loja de Roupa com Estilo</h2>
+                <p>Ofereça uma ampla gama de roupas de alta qualidade para seu cliente. Nossas coleções são sempre atualizadas e criadas para atender a todas as suas necessidades. Aumente a visibilidade e a satisfação do seu cliente.</p>
+                <a href="#comprar">Compre Agora</a>
+            </div>
         </div>
     </div>
 </body>
