@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f0f0f0;
             line-height: 1.6;
         }
         header {
@@ -19,6 +19,13 @@
         h1 {
             margin: 0;
             font-size: 2em;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff4d4d;
+            font-weight: bold;
         }
         section {
             padding: 20px;
@@ -35,13 +42,19 @@
             margin: 1em 0;
             padding-left: 20px;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            border-top: 3px solid #ffcc00;
+        .sessoes {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+        .sessoes div {
+            background-color: #2a2a2a;
             padding: 15px;
-            margin-top: 30px;
-            font-size: 0.9em;
-            text-align: center;
+            border-radius: 8px;
+        }
+        .sessoes h3 {
+            margin: 0 0 10px 0;
+            color: #ffcc00;
         }
         footer {
             text-align: center;
@@ -56,35 +69,31 @@
         <h1>Fundamentos do Mercado Forex</h1>
     </header>
     <section>
-        <h2>O que é o Forex?</h2>
-        <p>O Forex, ou mercado cambial, é o maior mercado financeiro do mundo, onde as moedas são negociadas 24 horas por dia, 5 dias por semana. Ele é composto por uma rede global de instituições e traders que trocam moedas em pares, como USD/EUR ou BRL/USD.</p>
-
-        <h2>Pares de Moedas</h2>
-        <p>Os pares de moedas são as combinações de duas moedas que são negociadas no mercado. O primeiro elemento do par é a moeda base e o segundo é a moeda contra. Exemplos comuns incluem USD/EUR (dólar americano contra euro), GBP/USD (libra esterlina contra dólar americano) e BRL/USD (real brasileiro contra dólar americano).</p>
-
-        <h2>Pip</h2>
-        <p>O pip (percentual ponto de intercâmbio) é a unidade de medida mais comum no mercado forex. Representa uma alteração de 0,0001 no valor da cotação de uma moeda. Por exemplo, se o USD/EUR sobe de 1,1200 para 1,1201, houve um movimento de 1 pip.</p>
-
-        <h2>Lote</h2>
-        <p>Um lote é a unidade de negociação padrão no mercado forex. Um lote padrão equivale a 100.000 unidades da moeda base. Existem também lotes menores, como mini-lotes (10.000 unidades) e micro-lotes (1.000 unidades).</p>
-
-        <h2>Alavancagem</h2>
-        <p>A alavancagem é o recurso que permite aos traders investir com um capital menor, ampliando o potencial de lucro, mas também o risco. Com alavancagem de 1:100, por exemplo, um investidor pode controlar um lote com apenas 1.000 unidades de moeda.</p>
-
-        <h2>Spread</h2>
-        <p>O spread é a diferença entre o preço de compra e venda de uma moeda. É a margem de lucro da corretora e é expressa em pips. Um spread menor indica maior liquidez e menor custo de transação.</p>
-
-        <h2>Horários de Sessão</h2>
-        <p>O mercado forex opera em três principais zonas horárias: Tóquio, Londres e Nova York. A sessão de Tóquio é de 19h a 1h (horário de Brasília), a de Londres de 21h a 4h e a de Nova York de 23h a 12h (horário de Brasília).</p>
-
-        <h2>Participantes do Mercado</h2>
-        <p>Os principais participantes do mercado forex incluem bancos centrais, banqueiros de investimento, corretoras, instituições financeiras, traders profissionais e investidores individuais. Cada um desempenha um papel diferente na formação dos preços.</p>
+        <div class="aviso">
+            Este conteúdo é educacional e não constitui recomendação de investimento.
+        </div>
+        <p>O mercado forex, ou mercado cambial, é o maior mercado financeiro do mundo, onde as moedas são compradas e vendidas em tempo real. Ele opera 24 horas por dia, 5 dias por semana, e envolve a troca de pares de moedas, como USD/EUR, GBP/JPY e outros.</p>
+        <p>Os pares de moedas são formados por duas moedas, onde uma é a moeda base e a outra é a moeda cotada. O valor do par indica quantas unidades da moeda cotada são necessárias para comprar uma unidade da moeda base.</p>
+        <p>Um pip é a unidade de medida mínima de movimento de um par de moedas. Geralmente representa 0,0001 em pares como EUR/USD, mas pode variar dependendo do par. O spread é a diferença entre o preço de compra e venda de uma moeda, e é cobrado pela corretora.</p>
+        <p>Um lote é a unidade de negociação padrão no mercado forex. Um lote padrão equivale a 100.000 unidades da moeda base. A alavancagem é o recurso que permite investir com capital menor, ampliando o potencial de lucro, mas também aumentando o risco.</p>
+        <div class="sessoes">
+            <div>
+                <h3>Sessão de Tóquio</h3>
+                <p>Abre às 10:00 (horário de Brasília) e fecha às 16:00. É a sessão mais ativa de segunda a quinta-feira.</p>
+            </div>
+            <div>
+                <h3>Sessão de Londres</h3>
+                <p>Abre às 16:00 e fecha às 22:00. É a sessão mais movimentada de quinta-feira a sexta-feira.</p>
+            </div>
+            <div>
+                <h3>Sessão de Nova York</h3>
+                <p>Abre às 22:00 (horário de Brasília) e fecha às 4:00 do dia seguinte. É a sessão mais ativa de sexta-feira a segunda-feira.</p>
+            </div>
+        </div>
+        <p>Os participantes principais do mercado forex incluem bancos centrais, instituições financeiras, corretoras, traders profissionais e investidores individuais. O mercado é altamente líquido e dinâmico, oferecendo oportunidades de negociação para todos os níveis.</p>
     </section>
-    <div class="aviso">
-        <p>Conteúdo educacional. Não é recomendação de investimento.</p>
-    </div>
     <footer>
-        <p>&copy; 2025 - Fundamentos do Mercado Forex</p>
+        © 2025 Fundamentos do Mercado Forex – Conteúdo educacional.
     </footer>
 </body>
 </html>
