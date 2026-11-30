@@ -16,48 +16,49 @@
             padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
+            color: #ffffff;
             margin: 0;
-            font-size: 2em;
         }
         section {
             padding: 30px;
+            margin: 20px auto;
             max-width: 1000px;
-            margin: 0 auto;
         }
         h2 {
             color: #ffffff;
-            border-bottom: 2px solid #4caf50;
+            border-bottom: 2px solid #ffffff;
             padding-bottom: 5px;
+            margin-bottom: 15px;
         }
         ul {
             list-style-type: none;
             padding-left: 0;
         }
         li {
+            background-color: #1a1a1a;
+            padding: 10px;
             margin-bottom: 10px;
+            border-left: 4px solid #88b04b;
         }
-        .criterios {
-            background-color: #1e1e1e;
+        .erro {
+            background-color: #1a1a1a;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #ff4d4d;
+        }
+        .revisao {
+            background-color: #1a1a1a;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #4caf50;
+        }
+        footer {
+            text-align: center;
             padding: 20px;
-            border-radius: 8px;
-        }
-        .erros {
-            background-color: #1e1e1e;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        .como-revisar {
-            background-color: #1e1e1e;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        a {
-            color: #4caf50;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+            background-color: #121212;
+            color: #999;
+            font-size: 0.9em;
         }
     </style>
 </head>
@@ -67,119 +68,70 @@
     </header>
     <section>
         <h2>Landing Page</h2>
-        <div class="criterios">
-            <p><strong>Critérios de Aceite:</strong></p>
-            <ul>
-                <li>Objetivo claro e direcionado ao público-alvo.</li>
-                <li>Chamada para ação (CTA) visível e persuasiva.</li>
-                <li>Conteúdo conciso e informativo, sem excesso de texto.</li>
-                <li>Design responsivo e compatível com todos os dispositivos.</li>
-                <li>Elementos visuais alinhados ao tom da marca.</li>
-            </ul>
-            <p><strong>Erros Comuns a Evitar:</strong></p>
-            <ul>
-                <li>Texto excessivo sem foco principal.</li>
-                <li>CTA pouco destacado ou ambíguo.</li>
-                <li>Imagens de baixa qualidade ou irrelevantes.</li>
-                <li>Formulários de contato sem validação ou campo obrigatório.</li>
-                <li>Conteúdo duplicado ou falta de originalidade.</li>
-            </ul>
-            <p><strong>Como Revisar Antes de Entregar:</strong></p>
-            <ul>
-                <li>Teste o CTA em diferentes dispositivos e navegadores.</li>
-                <li>Verifique a clareza das informações e a usabilidade da página.</li>
-                <li>Reveja a coerência visual e a consistência da marca.</li>
-                <li>Certifique-se de que todos os links e formulários funcionam corretamente.</li>
-                <li>Verifique a velocidade de carregamento da página.</li>
-            </ul>
+        <ul>
+            <li>Verifique se o CTA (Call to Action) está claro e visível.</li>
+            <li>Confirme que a página responde às perguntas do público-alvo.</li>
+            <li>Verifique a compatibilidade com dispositivos móveis.</li>
+            <li>Garanta que a navegação seja intuitiva e sem erros.</li>
+            <li>Assegure-se de que a página carregue rapidamente.</li>
+        </ul>
+        <div class="erro">
+            <strong>Erro comum:</strong> Texto de venda excessivo sem foco em benefícios.
+        </div>
+        <div class="revisao">
+            <strong>Como revisar:</strong> Teste a landing page com usuários reais e meça o CTR (Click Through Rate).
         </div>
     </section>
     <section>
         <h2>Texto de Apresentação</h2>
-        <div class="criterios">
-            <p><strong>Critérios de Aceite:</strong></p>
-            <ul>
-                <li>Tom de voz consistente com a identidade da marca.</li>
-                <li>Conteúdo informativo e engajador, sem excesso de jargão.</li>
-                <li>Palavras-chave relevantes para SEO.</li>
-                <li>Estilo de escrita claro e fácil de compreender.</li>
-                <li>Alinhado com o público-alvo e suas expectativas.</li>
-            </ul>
-            <p><strong>Erros Comuns a Evitar:</strong></p>
-            <ul>
-                <li>Texto muito técnico ou complexo para o público-alvo.</li>
-                <li>Falta de clareza ou informações irrelevantes.</li>
-                <li>Repetição excessiva ou falta de originalidade.</li>
-                <li>Erros gramaticais ou de pontuação.</li>
-                <li>Palavras-chave mal posicionadas ou excessivas.</li>
-            </ul>
-            <p><strong>Como Revisar Antes de Entregar:</strong></p>
-            <ul>
-                <li>Reveja a coerência do tom e o alinhamento com a marca.</li>
-                <li>Verifique a clareza e a estrutura do texto.</li>
-                <li>Teste o conteúdo com um público-alvo para validar a eficácia.</li>
-                <li>Reveja a gramática, a pontuação e a ortografia.</li>
-                <li>Use ferramentas de SEO para validar o posicionamento das palavras-chave.</li>
-            </ul>
+        <ul>
+            <li>Verifique se o tom é alinhado ao público-alvo.</li>
+            <li>Confirme que o texto tenha uma estrutura clara (introdução, corpo, conclusão).</li>
+            <li>Verifique a coerência e a consistência de informações.</li>
+            <li>Assegure-se de que o texto seja conciso e sem redundâncias.</li>
+            <li>Verifique a gramática, ortografia e pontuação.</li>
+        </ul>
+        <div class="erro">
+            <strong>Erro comum:</strong> Texto sem foco ou com informações não relevantes.
+        </div>
+        <div class="revisao">
+            <strong>Como revisar:</strong> Leia o texto em voz alta e identifique partes que não fluem naturalmente.
         </div>
     </section>
     <section>
         <h2>Revisão de Texto</h2>
-        <div class="criterios">
-            <p><strong>Critérios de Aceite:</strong></p>
-            <ul>
-                <li>Texto revisado com atenção a erros gramaticais e de pontuação.</li>
-                <li>Coerência de ideias e estrutura lógica.</li>
-                <li>Tom de voz adequado ao público e ao objetivo.</li>
-                <li>Palavras-chave posicionadas de forma natural.</li>
-                <li>Estilo de escrita consistente e profissional.</li>
-            </ul>
-            <p><strong>Erros Comuns a Evitar:</strong></p>
-            <ul>
-                <li>Erros de gramática, ortografia ou pontuação.</li>
-                <li>Falta de coesão ou coernência entre as ideias.</li>
-                <li>Uso excessivo de palavras repetidas ou jargão.</li>
-                <li>Texto desorganizado ou com estrutura confusa.</li>
-                <li>Ignorar o público-alvo e o contexto da publicação.</li>
-            </ul>
-            <p><strong>Como Revisar Antes de Entregar:</strong></p>
-            <ul>
-                <li>Leia o texto em voz alta para identificar erros e melhorar a fluidez.</li>
-                <li>Use ferramentas de revisão gramatical e ortográfica.</li>
-                <li>Verifique a coerência e a lógica do conteúdo.</li>
-                <li>Reveja o tom e o estilo de escrita.</li>
-                <li>Teste o texto com um leitor de pré-lançamento para validação final.</li>
-            </ul>
+        <ul>
+            <li>Verifique a coesão e coernência do texto.</li>
+            <li>Confirme que o texto respeite o tom e estilo solicitado.</li>
+            <li>Verifique a concordância verbal e nominal.</li>
+            <li>Assegure-se de que o texto esteja alinhado ao público-alvo.</li>
+            <li>Verifique se todos os termos técnicos foram explicados de forma clara.</li>
+        </ul>
+        <div class="erro">
+            <strong>Erro comum:</strong> Erros de concordância ou uso de termos imprecisos.
+        </div>
+        <div class="revisao">
+            <strong>Como revisar:</strong> Use ferramentas de correção automática e revise com um outro revisor.
         </div>
     </section>
     <section>
         <h2>5 Ideias de Conteúdo</h2>
-        <div class="criterios">
-            <p><strong>Critérios de Aceite:</strong></p>
-            <ul>
-                <li>Ideias alinhadas ao público-alvo e ao objetivo da marca.</li>
-                <li>Conteúdo original, relevante e envolvente.</li>
-                <li>Variedade de formatos (artigos, listas, tutoriais, etc).</li>
-                <li>Palavras-chave estratégicas e naturalmente integradas.</li>
-                <li>Compatibilidade com o plano de conteúdo e metas de SEO.</li>
-            </ul>
-            <p><strong>Erros Comuns a Evitar:</strong></p>
-            <ul>
-                <li>Ideias genéricas ou sem foco claro.</li>
-                <li>Formatos inadequados para o público ou plataforma.</li>
-                <li>Conteúdo duplicado ou já publicado anteriormente.</li>
-                <li>Falta de originalidade ou inovação.</li>
-                <li>Ignorar o tom da marca ou o público-alvo.</li>
-            </ul>
-            <p><strong>Como Revisar Antes de Entregar:</strong></p>
-            <ul>
-                <li>Valide as ideias com base em dados de audiência e tendências.</li>
-                <li>Reveja a relevância e a originalidade do conteúdo.</li>
-                <li>Teste as ideias com um público-alvo para validar a eficácia.</li>
-                <li>Verifique a integração de palavras-chave e a qualidade de conteúdo.</li>
-                <li>Reveja a consistência com o plano de conteúdo e as metas da marca.</li>
-            </ul>
+        <ul>
+            <li>Guia completo para criar landing pages eficazes.</li>
+            <li>Como escrever textos de apresentação que geram conversão.</li>
+            <li>Revisão de texto: erros comuns e como evitá-los.</li>
+            <li>5 dicas para melhorar a qualidade de conteúdos digitais.</li>
+            <li>Como revisar um texto antes de entregar para o cliente.</li>
+        </ul>
+        <div class="erro">
+            <strong>Erro comum:</strong> Ideias genéricas que não se diferenciam da concorrência.
+        </div>
+        <div class="revisao">
+            <strong>Como revisar:</strong> Faça uma pesquisa de mercado e valide as ideias com o público-alvo.
         </div>
     </section>
+    <footer>
+        &copy; 2025 Asura - Checklist de Qualidade
+    </footer>
 </body>
 </html>
