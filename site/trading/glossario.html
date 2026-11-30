@@ -5,135 +5,171 @@
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #1e1e1e;
-            padding: 20px;
-            text-align: center;
-        }
-        header h1 {
+            font-family: Arial, sans-serif;
             margin: 0;
-            font-size: 2em;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            width: 80%;
+            max-width: 800px;
+            text-align: center;
         }
         .glossario {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
+            margin: 20px 0;
             padding: 20px;
+            background-color: #212121;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #f44336;
         }
         .termo {
-            background-color: #2a2a2a;
-            border: 1px solid #444;
-            border-radius: 8px;
-            padding: 15px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
         }
         .termo h2 {
-            margin-top: 0;
-            color: #ffffff;
+            font-size: 1.5em;
+            margin-bottom: 5px;
         }
         .termo p {
-            margin: 10px 0 0 0;
-            font-size: 0.95em;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
-            font-size: 0.9em;
+            font-size: 1em;
         }
     </style>
 </head>
 <body>
-    <header>
+    <div class="container">
         <h1>Glossário de Termos de Mercado</h1>
-    </header>
-    <div class="glossario">
-        <div class="termo">
-            <h2>Pip</h2>
-            <p>Unidade de medida da variação de preços em forex. Exemplo: Se o EUR/USD sobe de 1.1200 para 1.1205, houve um movimento de 5 pips.</p>
-        </div>
-        <div class="termo">
-            <h2>Spread</h2>
-            <p>Diferença entre o preço de compra e venda de um ativo. Exemplo: Se o spread do EUR/USD é 1.5 pips, o comprador paga 1.5 pips a mais.</p>
-        </div>
-        <div class="termo">
-            <h2>Lote</h2>
-            <p>Unidade de negociação. Um lote padrão é 100.000 unidades da moeda base. Exemplo: Comprar 1 lote de EUR/USD significa adquirir 100.000 euros.</p>
-        </div>
-        <div class="termo">
-            <h2>Alavancagem</h2>
-            <p>Capacidade de negociar com capital maior do que o disponível. Exemplo: Com alavancagem de 1:100, um investidor pode controlar 100.000 USD com apenas 1.000 USD.</p>
-        </div>
-        <div class="termo">
-            <h2>Margem</h2>
-            <p>Quantia de capital que o investidor deposita como garantia. Exemplo: Para um lote de 100.000 USD com alavancagem 1:100, a margem necessária é 1.000 USD.</p>
-        </div>
-        <div class="termo">
-            <h2>Stop</h2>
-            <p>Ordem que limita perdas ao encerrar a posição. Exemplo: Um stop de 50 pips abaixo do preço de entrada protege contra perdas excessivas.</p>
-        </div>
-        <div class="termo">
-            <h2>Take Profit</h2>
-            <p>Ordem que limita ganhos ao encerrar a posição. Exemplo: Um take profit de 100 pips acima do preço de entrada garante lucro.</p>
-        </div>
-        <div class="termo">
-            <h2>Long</h2>
-            <p>Posição comprada esperando que o preço suba. Exemplo: Comprar EUR/USD com a expectativa de que o euro suba.</p>
-        </div>
-        <div class="termo">
-            <h2>Short</h2>
-            <p>Posição vendida esperando que o preço desça. Exemplo: Vender EUR/USD com a expectativa de que o euro caia.</p>
-        </div>
-        <div class="termo">
-            <h2>Gap</h2>
-            <p>Variação brusca no preço entre uma sessão e outra. Exemplo: O preço pode abrir em 1.1200 após fechar em 1.1150.</p>
-        </div>
-        <div class="termo">
-            <h2>Volume</h2>
-            <p>Quantidade de negócios realizados em um ativo. Exemplo: Um volume alto pode indicar maior liquidez.</p>
-        </div>
-        <div class="termo">
-            <h2>RSI</h2>
-            <p>Índice de Força Relativa que mede a velocidade e a mudança de preços. Exemplo: RSI acima de 70 indica sobrecompra.</p>
-        </div>
-        <div class="termo">
-            <h2>MACD</h2>
-            <p>Índice de médias móveis que ajuda a identificar tendências. Exemplo: Quando a linha MACD cruza para cima, pode indicar um aumento de tendência.</p>
-        </div>
-        <div class="termo">
-            <h2>Suporte</h2>
-            <p>Nível de preço onde o ativo tende a encontrar demanda. Exemplo: Um suporte pode ser rompido se o preço cair abaixo.</p>
-        </div>
-        <div class="termo">
-            <h2>Resistência</h2>
-            <p>Nível de preço onde o ativo tende a encontrar oferta. Exemplo: Um nível de resistência pode ser quebrado se o preço subir acima.</p>
-        </div>
-        <div class="termo">
-            <h2>Drawdown</h2>
-            <p>Perda acumulada de capital em relação ao valor inicial. Exemplo: Um drawdown de 20% significa que o investidor perdeu 20% do capital inicial.</p>
-        </div>
-        <div class="termo">
-            <h2>Equity</h2>
-            <p>Valor total do capital disponível no conta. Exemplo: Se o investidor tem 10.000 USD e um drawdown de 20%, a equity seria 8.000 USD.</p>
-        </div>
-        <div class="termo">
-            <h2>Margem Livre</h2>
-            <p>Quantia disponível para negociação após o uso da margem. Exemplo: Se a margem total é 10.000 USD e o investidor usou 5.000 USD, a margem livre é 5.000 USD.</p>
-        </div>
-        <div class="termo">
-            <h2>Ordem Limitada</h2>
-            <p>Ordem que é executada apenas no preço especificado. Exemplo: Comprar EUR/USD a 1.1200, apenas se o preço atingir esse nível.</p>
+        <div class="glossario">
+            <div class="termo">
+                <h2>Pip</h2>
+                <p>Pequena unidade de medida para preços de moedas, geralmente 1/100 ou 1/1000 do valor nominal de uma moeda.</p>
+            </div>
+            <div class="termo">
+                <h2>Spread</h2>
+                <p>Diferença entre a oferta e a demanda de um ativo, representando a margem de lucro do corretor.</p>
+            </div>
+            <div class="termo">
+                <h2>Lote</h2>
+                <p>Quantidade padrão de uma ação ou instrumento financeiro negociado em uma transação.</p>
+            </div>
+            <div class="termo">
+                <h2>Alavancagem</h2>
+                <p>Relação entre o valor total de um investimento e o capital próprio utilizado, permitindo o controle de grandes quantidades de ações com pouco dinheiro.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem</h2>
+                <p>Depósito exigido para garantir a execução de uma operação de compra ou venda de ações ou outros instrumentos financeiros.</p>
+            </div>
+            <div class="termo">
+                <h2>Stop</h2>
+                <p>Ordem de venda ou compra que é executada automaticamente quando o preço atinge um determinado nível, limitando os perdas.</p>
+            </div>
+            <div class="termo">
+                <h2>Take Profit</h2>
+                <p>Ordem de venda ou compra que é executada automaticamente quando o preço atinge um determinado nível, limitando os ganhos.</p>
+            </div>
+            <div class="termo">
+                <h2>Long</h2>
+                <p>Posição de compra em um mercado, esperando que o preço suba para obter lucro.</p>
+            </div>
+            <div class="termo">
+                <h2>Short</h2>
+                <p>Posição de venda em um mercado, esperando que o preço desça para obter lucro.</p>
+            </div>
+            <div class="termo">
+                <h2>Gap</h2>
+                <p>Intervalo de preços entre dois períodos de negociação, onde o mercado abriu com um preço significativamente diferente do fechamento do período anterior.</p>
+            </div>
+            <div class="termo">
+                <h2>Volume</h2>
+                <p>Quantidade total de negócios realizada em um determinado período de tempo.</p>
+            </div>
+            <div class="termo">
+                <h2>RSI</h2>
+                <p>Índice de Força Relativa, medida que indica a força da tendência de um ativo em um determinado período.</p>
+            </div>
+            <div class="termo">
+                <h2>MACD</h2>
+                <p>Moving Average Convergence Divergence, indicador técnico que mede a diferença entre duas médias móveis exponenciais de preços.</p>
+            </div>
+            <div class="termo">
+                <h2>Suporte</h2>
+                <p>Ponto de preço em que a demanda é forte o suficiente para impedir uma queda adicional no preço.</p>
+            </div>
+            <div class="termo">
+                <h2>Resistência</h2>
+                <p>Ponto de preço em que a oferta é forte o suficiente para impedir um aumento adicional no preço.</p>
+            </div>
+            <div class="termo">
+                <h2>Drawdown</h2>
+                <p>Perda de valor máxima de um investimento relativa ao seu valor máximo histórico.</p>
+            </div>
+            <div class="termo">
+                <h2>Equity</h2>
+                <p>Patrimônio líquido de um investidor, que é o valor total dos seus ativos menos os seus passivos.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem Livre</h2>
+                <p>Depósito disponível para novas negociações, calculado subtraindo a posição total da margem utilizada.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Limitada</h2>
+                <p>Ordem de compra ou venda que só é executada a um preço específico ou melhor.</p>
+            </div>
+            <div class="termo">
+                <h2>Pivot Point</h2>
+                <p>Ponto de suporte e resistência projetado a partir dos preços de fechamento, abertura e máxima/minimum de um período.</p>
+            </div>
+            <div class="termo">
+                <h2>Ichimoku</h2>
+                <p>Índice de Mercado de Futuros, conjunto de vários indicadores técnicos em um único gráfico.</p>
+            </div>
+            <div class="termo">
+                <h2>MACD Histogram</h2>
+                <p>Gráfico que mostra a diferença entre a média móvel rápida e a média móvel lenta do MACD.</p>
+            </div>
+            <div class="termo">
+                <h2>Stochastic Oscillator</h2>
+                <p>Índice técnico que mede a posição do preço em relação ao intervalo de preços de um período de tempo.</p>
+            </div>
+            <div class="termo">
+                <h2>Commodity</h2>
+                <p>Bem básico negociado no mercado de commodities, como metais preciosos ou grãos.</p>
+            </div>
+            <div class="termo">
+                <h2>Spread Betting</h2>
+                <p>Forma de aposta em que o lucro ou perda é determinado pela diferença entre o preço de abertura e o preço de fechamento.</p>
+            </div>
+            <div class="termo">
+                <h2>Forex</h2>
+                <p>Mercado global onde as moedas são negociadas.</p>
+            </div>
+            <div class="termo">
+                <h2>Volatilidade</h2>
+                <p>Nível de flutuação de um ativo, medida pelo desvio padrão dos retornos.</p>
+            </div>
+            <div class="termo">
+                <h2>Overbought</h2>
+                <p>Situação em que um ativo está avaliado acima do seu valor real, geralmente indicado por indicadores técnicos.</p>
+            </div>
+            <div class="termo">
+                <h2>Undersold</h2>
+                <p>Situação em que um ativo está avaliado abaixo do seu valor real, geralmente indicado por indicadores técnicos.</p>
+            </div>
+            <div class="termo">
+                <h2>Arbitragem</h2>
+                <p>Ação de aproveitar a diferença de preços entre mercados para obter lucro.</p>
+            </div>
+            <div class="termo">
+                <h2>Forex Factory</h2>
+                <p>Sítio web que fornece calendário econômico, notícias e eventos relevantes para o mercado de câmbio.</p>
+            </div>
         </div>
     </div>
-    <footer>
-        &copy; 2025 Glossário de Termos de Mercado
-    </footer>
 </body>
 </html>
