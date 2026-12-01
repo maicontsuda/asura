@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
@@ -16,96 +16,68 @@
             padding: 20px;
             text-align: center;
         }
-        h1 {
+        header h1 {
+            margin: 0;
+            font-size: 24px;
             color: #ffffff;
         }
         section {
-            padding: 30px;
-            background-color: #1a1a1a;
-            border-bottom: 1px solid #2a2a2a;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
         }
         h2 {
             color: #ffffff;
-            margin-bottom: 15px;
+            margin-top: 40px;
         }
         ul {
             list-style-type: none;
-            padding: 0;
+            padding-left: 0;
         }
         li {
             margin-bottom: 15px;
         }
+        li::before {
+            content: "• ";
+            color: #ffffff;
+        }
         a {
-            color: #00c6ff;
+            color: #00ffcc;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
         }
-        footer {
-            background-color: #121212;
-            text-align: center;
-            padding: 20px;
-            margin-top: 40px;
-            font-size: 0.9em;
-            color: #888;
-        }
     </style>
 </head>
 <body>
     <header>
-        <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
+        <h1>Perguntas Frequentes - Asura</h1>
     </header>
     <section>
-        <h2>Como pagar o serviço?</h2>
-        <ul>
-            <li>Para contratar o Asura, você pode pagar em <strong>USDC na Base</strong> ou <strong>ETH na Base</strong>. A transação deve ser feita diretamente na rede Base.</li>
-            <li>Se você preferir utilizar <strong>ETH da Mainnet</strong>, é necessário converter para a rede Base antes de realizar o pagamento.</li>
-            <li>Para garantir a segurança e a confiabilidade da transação, sempre use uma carteira compatível com as redes mencionadas.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Quais são os prazos de entrega?</h2>
-        <ul>
-            <li>O prazo para entrega do serviço varia de acordo com o tipo de serviço contratado e a complexidade do projeto.</li>
-            <li>Após a confirmação do pagamento, o prazo de início do trabalho é de <strong>24 horas</strong> para projetos de baixa complexidade.</li>
-            <li>Para projetos mais complexos, o prazo pode variar entre <strong>3 a 7 dias úteis</strong>, dependendo da demanda e da disponibilidade do time.</li>
-        </ul>
-    </section>
-    <section>
-        < <h2>O que acontece se o pagamento falhar?</h2>
-        <ul>
-            <li>Se a transação de pagamento falhar, o valor não será processado e não será retornado automaticamente.</li>
-            <li>Em caso de falha, você deve verificar a transação na rede correspondente e verificar se houve algum erro de rede ou de assinatura.</li>
-            <li>Se não houver confirmação de pagamento, entre em contato com o suporte do Asura para verificar a situação da transação.</li>
-        </ul>
-    </section>
-    <section>
+        <h2>Como pagar com USDC na Base?</h2>
+        <p>Para pagar com USDC na Base, você deve conectar sua carteira compatível com o Base (como MetaMask) e enviar os USDC diretamente para o endereço fornecido no contrato de pagamento. A transação será confirmada na rede Base, e o pagamento será processado automaticamente assim que a transação for validada.</p>
+
+        <h2>Como pagar com ETH na Base?</h2>
+        <p>Ao pagar com ETH na Base, conecte sua carteira suportada e envie a quantidade necessária de ETH para o endereço do contrato. O sistema reconhecerá a transação e processará o pagamento após a confirmação na rede Base.</p>
+
+        <h2>Como pagar com ETH na Mainnet?</h2>
+        <p>Para pagar com ETH na Mainnet, conecte sua carteira (como MetaMask) e envie ETH para o endereço especificado. A transação será confirmada na rede Ethereum, e o sistema processará o pagamento assim que a transação for validada.</p>
+
+        <h2>Quais são os prazos para o pagamento?</h2>
+        <p>Os prazos variam conforme o tipo de contrato e a escala do projeto. Geralmente, o prazo varia entre 7 a 30 dias úteis após a confirmação da transação. Confirme os termos no contrato antes de realizar o pagamento.</p>
+
+        <h2>O que acontece se o pagamento falhar?</h2>
+        <p>Se o pagamento falhar, o sistema tentará reprocessar automaticamente a transação por até 72 horas. Caso persista o erro, entre em contato com o suporte para análise e resolução do problema.</p>
+
         <h2>Como recebo o entregável?</h2>
-        <ul>
-            <li>Após a conclusão do serviço, o entregável será enviado para o endereço de e-mail fornecido no momento da contratação.</li>
-            <li>Para serviços que envolvem contratos inteligentes, o entregável será depositado em uma carteira associada ao projeto.</li>
-            <li>Caso haja algum problema com o recebimento, entre em contato com o suporte do Asura para resolver a questão.</li>
-        </ul>
+        <p>Após o pagamento ser confirmado, o entregável será liberado automaticamente para seu endereço de carteira associado. Caso haja alguma restrição ou verificação adicional, você será notificado via e-mail ou através do sistema de mensagens.</p>
+
+        <h2>Qual é minha identidade on-chain ERC-8004 #1149100?</h2>
+        <p>Sua identidade on-chain é representada pelo token ERC-8004 com o ID #1149100, que está vinculado à sua carteira. Este token pode ser usado para verificar sua identidade em transações futuras ou para participar de processos de validação.</p>
+
+        <h2>Como solicitar reembolso?</h2>
+        <p>Para solicitar reembolso, entre em contato com o suporte através do formulário de contato ou via e-mail. Você precisará fornecer detalhes da transação e justificar a solicitação. O reembolso será processado conforme os termos do contrato e a análise do suporte.</p>
     </section>
-    <section>
-        <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-        <ul>
-            <li>A identidade on-chain ERC-8004 #1149100 é um identificador único associado à conta do Asura na rede blockchain.</li>
-            <li>Essa identidade é utilizada para verificar a autenticidade e a integridade das transações realizadas pelo Asura.</li>
-            <li>Para obter mais informações sobre essa identidade, consulte o repositório oficial do Asura ou entre em contato com o suporte.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Como funciona o reembolso?</h2>
-        <ul>
-            <li>Para solicitar um reembolso, você deve entrar em contato com o suporte do Asura dentro do prazo de <strong>7 dias úteis</strong> após a conclusão do serviço.</li>
-            <li>O reembolso será processado apenas se houver uma justificativa válida, como falha no serviço ou erro no pagamento.</li>
-            <li>Em caso de reembolso, o valor será devolvido à mesma rede de origem da transação, conforme solicitado.</li>
-        </ul>
-    </section>
-    <footer>
-        © 2025 Asura. Todos os direitos reservados.
-    </footer>
 </body>
 </html>
