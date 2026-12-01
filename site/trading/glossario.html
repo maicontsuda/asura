@@ -5,146 +5,221 @@
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            background: #1a1a1a;
-            color: #ffffff;
+            background-color: #121212;
+            color: #E5E5E5;
             font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 20px;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
         .glossario {
+            width: 80%;
             max-width: 800px;
-            margin: 0 auto;
-            line-height: 1.6;
+            margin: 50px 0;
+            padding: 20px;
+            background-color: #282828;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            color: #FFD700;
         }
         .termo {
             margin-bottom: 20px;
         }
         .termo h2 {
-            color: #33cc33;
+            font-size: 1.5em;
+            color: #FF69B4;
         }
         .termo p {
+            font-size: 1em;
             margin: 5px 0;
         }
-        .termo p.example {
-            font-style: italic;
-            color: #cccccc;
+        .termo span {
+            color: #00FF00;
         }
     </style>
 </head>
 <body>
     <div class="glossario">
         <h1>Glossário de Termos de Mercado</h1>
+        
         <div class="termo">
-            <h2>pip</h2>
-            <p>Pequena unidade de medida para o preço de uma moeda, especialmente no mercado de câmbio. Por exemplo, um pip no euro-dólar é 0.0001.</p>
-            <p><strong>Exemplo:</strong> Se o preço do euro cair de 1.1000 para 1.0999, a diferença é de 1 pip.</p>
+            <h2>Pip</h2>
+            <p>É o menor movimento possível em uma cotação de uma moeda. Por exemplo, 1 pip em uma cotação de 1,2345 é 0,0001.</p>
         </div>
+        
         <div class="termo">
-            <h2>spread</h2>
-            <p>A diferença entre o preço de venda e o preço de compra de um ativo. Também conhecido como margem de comissão.</p>
-            <p><strong>Exemplo:</strong> Se o spread para o petróleo é 0.25, isso significa que o vendedor pode vender por 0.25 mais do que o comprador pode comprar.</p>
+            <h2>Spread</h2>
+            <p>A diferença entre a cotação de compra e venda de um ativo.</p>
         </div>
+        
         <div class="termo">
-            <h2>lote</h2>
-            <p>A unidade padrão de negociação em mercados financeiros. Geralmente, 1 lote equivale a 100.000 unidades da moeda base.</p>
-            <p><strong>Exemplo:</strong> Ao negociar 1 lote de euro-dólar, você está negociando 100.000 euros.</p>
+            <h2>Lote</h2>
+            <p>A quantidade padrão de uma moeda ou contrato negociada em um mercado de câmbio.</p>
         </div>
+        
         <div class="termo">
-            <h2>alavancagem</h2>
-            <p>A capacidade de amplificar suas posições, geralmente usando alavancagem, para investir mais do que o capital disponível.</p>
-            <p><strong>Exemplo:</strong> Com alavancagem 100:1, uma negociação de 1.000 euros pode controlar 100.000 euros.</p>
+            <h2>Alavancagem</h2>
+            <p>A capacidade de amplificar a exposição a um ativo financeiro com um depósito inicial menor.</p>
         </div>
+        
         <div class="termo">
-            <h2>margin</h2>
-            <p>O depósito necessário para abrir uma posição em um mercado financeiro. Também conhecido como margem de margem.</p>
-            <p><strong>Exemplo:</strong> Para abrir uma posição de 1 lote, você pode precisar de uma margem de 2.000 euros.</p>
+            <h2>Margem</h2>
+            <p>O depósito necessário para abrir uma posição em um mercado de câmbio ou alavancagem financeira.</p>
         </div>
+        
         <div class="termo">
-            <h2>stop</h2>
-            <p>Um comando para fechar uma posição quando o preço atinge um determinado nível, protegendo contra perdas excessivas.</p>
-            <p><strong>Exemplo:</strong> Um stop loss de 1.1000 para o euro-dólar protege a posição se o preço cair abaixo desse nível.</p>
+            <h2>Stop</h2>
+            <p>Um pedido de ordem que é executado quando o preço atinge um determinado nível de preço.</p>
         </div>
+        
         <div class="termo">
-            <h2>take profit</h2>
-            <p>Um comando para fechar uma posição quando o preço atinge um determinado nível, garantindo uma lucratividade desejada.</p>
-            <p><strong>Exemplo:</strong> Um take profit de 1.1050 para o euro-dólar garante que a posição seja fechada se o preço subir acima desse nível.</p>
+            <h2>Take Profit</h2>
+            <p>Um pedido de ordem que é executado quando o preço atinge um determinado nível de lucro.</p>
         </div>
+        
         <div class="termo">
-            <h2>long</h2>
-            <p>Uma posição que espera que o preço suba, comprando um ativo.</p>
-            <p><strong>Exemplo:</strong> Comprar 1 lote de euro-dólar é uma posição longa.</p>
+            <h2>Long</h2>
+            <p>Uma posição que espera um aumento no preço de um ativo.</p>
         </div>
+        
         <div class="termo">
-            <h2>short</h2>
-            <p>Uma posição que espera que o preço desça, vendendo um ativo.</p>
-            <p><strong>Exemplo:</strong> Vender 1 lote de euro-dólar é uma posição curta.</p>
+            <h2>Short</h2>
+            <p>Uma posição que espera uma queda no preço de um ativo.</p>
         </div>
+        
         <div class="termo">
-            <h2>gap</h2>
-            <p>A diferença entre o preço de fechamento e o preço de abertura de um ativo, geralmente devido a notícias importantes.</p>
-            <p><strong>Exemplo:</strong> Um gap de abertura de 0.0010 no euro-dólar pode ocorrer após uma notícia de alta importância.</p>
+            <h2>Gap</h2>
+            <p>A diferença entre o preço de fechamento de um dia e o preço de abertura do próximo dia.</p>
         </div>
+        
         <div class="termo">
-            <h2>volume</h2>
-            <p>A quantidade total de um ativo negociado em um determinado período de tempo.</p>
-            <p><strong>Exemplo:</strong> O volume de negociação do petróleo pode aumentar significativamente após a publicação de notícias de produção.</p>
+            <h2>Volume</h2>
+            <p>A quantidade total de uma moeda ou contrato negociada em um determinado período de tempo.</p>
         </div>
+        
         <div class="termo">
             <h2>RSI</h2>
-            <p>Acurada acrônimo para Índice de Força Relativa. Um indicador técnico usado para identificar sobrecompra ou sobrevenda.</p>
-            <p><strong>Exemplo:</strong> Se o RSI do petróleo estiver acima de 70, pode indicar sobrecompra.</p>
+            <p>O indicador de força relativa que mede a pressão de compra e venda no mercado.</p>
         </div>
+        
         <div class="termo">
             <h2>MACD</h2>
-            <p>Acurada acrônimo para Média Móvel Exponencial de Diferença. Um indicador técnico usado para identificar tendências e potenciais reveses.</p>
-            <p><strong>Exemplo:</strong> O MACD do euro-dólar pode cruzar de baixo para cima, indicando uma possível reversão de tendência.</p>
+            <p>O indicador de médias móveis exponenciais que mostra a diferença entre duas médias móveis.</p>
         </div>
+        
         <div class="termo">
-            <h2>suporte</h2>
-            <p>O nível de preço abaixo do qual um ativo tende a não cair, devido a compradores que compram para manter o preço acima desse nível.</p>
-            <p><strong>Exemplo:</strong> O suporte de 1.1000 no euro-dólar pode impedir que o preço caia abaixo desse nível.</p>
+            <h2>Suporte</h2>
+            <p>O nível de preço abaixo do qual o ativo provavelmente não cairá.</p>
         </div>
+        
         <div class="termo">
-            <h2>resistência</h2>
-            <p>O nível de preço acima do qual um ativo tende a não subir, devido a vendedores que vendem para manter o preço abaixo desse nível.</p>
-            <p><strong>Exemplo:</strong> A resistência de 1.1100 no euro-dólar pode impedir que o preço suba acima desse nível.</p>
+            <h2>Resistência</h2>
+            <p>O nível de preço acima do qual o ativo provavelmente não subirá.</p>
         </div>
+        
         <div class="termo">
-            <h2>drawdown</h2>
-            <p>A perda máxima relativa desde o pico anterior de um ativo. Usado para medir o risco de uma posição.</p>
-            <p><strong>Exemplo:</strong> Se o pico anterior do euro-dólar foi 1.1200 e o preço atual é 1.0900, o drawdown é 2.727%.</p>
+            <h2>Drawdown</h2>
+            <p>A perda percentual máxima de um ativo desde o seu máximo histórico.</p>
         </div>
+        
         <div class="termo">
-            <h2>equity</h2>
-            <p>O valor total de uma conta, incluindo o valor das posições abertas e o saldo disponível.</p>
-            <p><strong>Exemplo:</strong> Se a conta tiver 10.000 euros em posições abertas e 2.000 euros em saldo disponível, o equity é 12.000 euros.</p>
+            <h2>Equity</h2>
+            <p>O valor total de uma conta de negociação, incluindo a margem e a posição aberta.</p>
         </div>
+        
         <div class="termo">
-            <h2>margem livre</h2>
-            <p>A margem disponível para novas negociações, calculada como a diferença entre o equity e o valor das posições abertas.</p>
-            <p><strong>Exemplo:</strong> Se o equity é 12.000 euros e as posições abertas custam 8.000 euros, a margem livre é 4.000 euros.</p>
+            <h2>Margem Livre</h2>
+            <p>A margem disponível para novas posições, calculada subtraindo a margem utilizada de uma conta.</p>
         </div>
+        
         <div class="termo">
-            <h2>ordem limitada</h2>
-            <p>Uma ordem para comprar ou vender um ativo a um preço específico, não importa a taxa de mercado.</p>
-            <p><strong>Exemplo:</strong> Uma ordem de compra limitada de 1.1050 para o euro-dólar será executada apenas se o preço atingir 1.1050.</p>
+            <h2>Ordem Limitada</h2>
+            <p>Uma ordem de negociação que especifica o preço máximo ou mínimo que você está disposto a pagar.</p>
         </div>
+        
         <div class="termo">
-            <h2>ordem stop</h2>
-            <p>Uma ordem para comprar ou vender um ativo quando o preço atinge um determinado nível, protegendo contra perdas excessivas.</p>
-            <p><strong>Exemplo:</strong> Uma ordem stop loss de 1.0950 para o euro-dólar será executada se o preço cair abaixo desse nível.</p>
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
         </div>
+        
         <div class="termo">
-            <h2>ordem stop limitada</h2>
-            <p>Uma ordem para comprar ou vender um ativo quando o preço atinge um determinado nível, mas apenas se o preço atingir um preço específico.</p>
-            <p><strong>Exemplo:</strong> Uma ordem stop limitada de 1.0950 para 1.0940 para o euro-dólar será executada se o preço cair abaixo de 1.0950, mas apenas se o preço atingir 1.0940.</p>
+            <h2>Ordem Stop-Loss</h2>
+            <p>Uma ordem de stop que é executada quando o preço atinge um determinado nível de perda.</p>
         </div>
+        
         <div class="termo">
-            <h2>spread bid-ask</h2>
-            <p>A diferença entre o preço de compra e o preço de venda de um ativo. Também conhecido como margem de comissão.</p>
-            <p><strong>Exemplo:</strong> Se o spread bid-ask para o petróleo é 0.25, isso significa que o vendedor pode vender por 0.25 mais do que o comprador pode comprar.</p>
+            <h2>Ordem Take Profit</h2>
+            <p>Uma ordem de take profit que é executada quando o preço atinge um determinado nível de lucro.</p>
         </div>
+        
         <div class="termo">
-            <h2>backtest</h2>
-            <p>O processo de avaliar a eficácia de uma estratégia de negociação usando dados históricos.</p>
-            <p><strong>Exemplo:</strong> Um backtest pode ser usado para avaliar a eficácia de uma estratégia de negociação baseada em R
+            <h2>Ordem Stop-Limit Take Profit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada para proteger lucros.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit Loss</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada para proteger perdas.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Trailing Stop</h2>
+            <p>Uma ordem que se move na direção da tendência do mercado, protegendo lucros.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Market</h2>
+            <p>Uma ordem que é executada imediatamente no preço atual do mercado.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Limit</h2>
+            <p>Uma ordem que é executada apenas se o preço atinge um determinado nível.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+        
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem que combina um stop e uma ordem limitada.</p>
+        </div>
+    </div>
+</body>
+</html>
