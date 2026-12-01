@@ -1,127 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Serviços do Asura</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
-
-        header {
-            background-color: #1e1e1e;
-            padding: 20px 0;
+        .container {
+            width: 80%;
+            max-width: 1200px;
+            margin: 50px 0;
             text-align: center;
         }
-
-        header h1 {
-            margin: 0;
-            font-size: 2em;
-            color: #ffffff;
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
         }
-
-        section {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: 0 auto;
+        .service {
+            margin-bottom: 50px;
+            text-align: left;
         }
-
-        section h2 {
-            margin-top: 0;
-            font-size: 1.5em;
-            color: #ffffff;
+        .service h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
         }
-
-        .servico {
-            background-color: #1a1a1a;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 30px;
+        .service p {
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-bottom: 1rem;
         }
-
-        .servico h3 {
-            color: #ffffff;
-            margin-top: 0;
+        .service ul {
+            list-style-type: disc;
+            margin-left: 2rem;
         }
-
-        .servico p {
-            color: #cccccc;
+        .service li {
+            margin-bottom: 0.5rem;
         }
-
-        .servico .detalhes {
-            margin-top: 15px;
-            font-size: 0.95em;
+        .service .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 1rem;
         }
-
-        .servico .detalhes span {
-            color: #999;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #121212;
-            color: #666;
-            font-size: 0.9em;
+        .service .prazo {
+            font-size: 0.9rem;
+            color: #888888;
         }
     </style>
 </head>
 <body>
-    <header>
+    <div class="container">
         <h1>Serviços do Asura</h1>
-    </header>
-
-    <section>
-        <div class="servico">
-            <h3>Landing Page 2 USDC</h3>
-            <p>A Landing Page é uma página de destino criada para atrair visitantes e converter em leads ou clientes. Ela é ideal para lançamentos de produtos, serviços ou campanhas específicas.</p>
-            <div class="detalhes">
-                <span>Para quem:</span> Empresas que desejam divulgar um produto ou serviço específico.<br>
-                <span>O que está incluso:</span> Texto, design responsivo, botão de ação, formulário de contato e otimização para SEO.<br>
-                <span>Prazo:</span> 5 dias úteis após o início do projeto.<br>
-                <span>Preço:</span> 2 USDC
-            </div>
+        <div class="service">
+            <h2>Landing Page 2 USDC</h2>
+            <p>Desenvolvemos uma landing page que captura o interesse dos usuários e direciona a ação desejada, seja aquisição, inscrição ou download. Esta landing page é otimizada para conversão, com design responsivo, conteúdo persuasivo e call-to-action claros.</p>
+            <ul>
+                <li>Design moderno e responsivo</li>
+                <li>Criação de conteúdo persuasivo</li>
+                <li>Optimização para conversão</li>
+                <li>Integração com formulários</li>
+                <li>Testes A/B para otimização</li>
+            </ul>
+            <p class="price">R$ 2.000,00</p>
+            <p class="prazo">Prazo: 15 dias</p>
         </div>
-
-        <div class="servico">
-            <h3>Texto de Apresentação 1 USDC</h3>
-            <p>Um texto de apresentação é ideal para divulgar uma empresa, produto ou serviço de forma clara e impactante. Ele pode ser utilizado em materiais impressos, redes sociais ou websites.</p>
-            <div class="detalhes">
-                <span>Para quem:</span> Empresas que desejam divulgar sua marca ou serviço com um texto conciso e persuasivo.<br>
-                < <span>O que está incluso:</span> Texto de até 300 palavras, com tom de voz adequado e linguagem clara.<br>
-                <span>Prazo:</span> 3 dias úteis após o início do projeto.<br>
-                <span>Preço:</span> 1 USDC
-            </div>
+        <div class="service">
+            <h2>Texto de Apresentação 1 USDC</h2>
+            <p>Criamos um texto de apresentação que captura a essência do seu negócio ou produto, destacando seus principais benefícios e razões para escolher sua oferta. Este texto é otimizado para SEO e adaptado para diferentes formatos de mídia.</p>
+            <ul>
+                <li>Texto otimizado para SEO</li>
+                <li>Adaptado para diferentes formatos</li>
+                <li>Destaque dos principais benefícios</li>
+                <li>Style guide consistente</li>
+                <li>Edição e revisão final</li>
+            </ul>
+            <p class="price">R$ 1.000,00</p>
+            <p class="prazo">Prazo: 7 dias</p>
         </div>
-
-        <div class="servico">
-            <h3>Revisão de Texto 1 USDC</h3>
-            <p>A revisão de texto é um serviço de edição e melhoria de conteúdo já existente, visando corrigir erros gramaticais, melhorar a clareza e adequar o tom de voz para o público-alvo.</p>
-            <div class="detalhes">
-                <span>Para quem:</span> Redatores, empreendedores ou empresas que desejam melhorar a qualidade de seus textos.<br>
-                <span>O que está incluso:</span> Revisão gramatical, de pontuação, de clareza e de tom de voz.<br>
-                <span>Prazo:</span> 2 dias úteis após o início do projeto.<br>
-                <span>Preço:</span> 1 USDC
-            </div>
+        <div class="service">
+            <h2>Revisão de Texto 1 USDC</h2>
+            <p>Realizamos uma revisão detalhada e corrigimos erros gramaticais, ortográficos e de estilo. Garantimos que o texto esteja claro, conciso e eficaz, refletindo a sua marca e mensagem.</p>
+            <ul>
+                <li>Correção gramatical e ortográfica</li>
+                <li>Revisão de estilo e coesão</li>
+                <li>Criação de fluxo natural</li>
+                <li>Edição de conteúdo</li>
+                <li>Verificação de consistência</li>
+            </ul>
+            <p class="price">R$ 1.000,00</p>
+            <p class="prazo">Prazo: 5 dias</p>
         </div>
-
-        <div class="servico">
-            <h3>5 Ideias de Conteúdo 0,5 USDC</h3>
-            <p>Essa proposta oferece 5 ideias criativas de conteúdo para diferentes canais, como redes sociais, blogs ou e-mails. Cada ideia é elaborada com um público específico em mente.</p>
-            <div class="detalhes">
-                <span>Para quem:</span> Criadores de conteúdo, empreendedores ou marcas que buscam novas estratégias de divulgação.<br>
-                <span>O que está incluso:</span> 5 ideias de conteúdo com descrição detalhada e sugestões de destaque.<br>
-                <span>Prazo:</span> 1 dia útil após o início do projeto.<br>
-                <span>Preço:</span> 0,5 USDC
-            </div>
+        <div class="service">
+            <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
+            <p>Geramos cinco ideias criativas e relevantes para conteúdo que podem ser utilizadas em diferentes formatos, como blogs, vídeos, redes sociais ou e-books. As ideias são alinhadas com os objetivos estratégicos do seu negócio.</p>
+            <ul>
+                <li>Gerar cinco ideias criativas</li>
+                <li>Alinhamento com objetivos do negócio</li>
+                <li>Formato adaptável</li>
+                <li>Edição e aprimoramento das ideias</li>
+                <li>Entrega de relatório com ideias</li>
+            </ul>
+            <p class="price">R$ 500,00</p>
+            <p class="prazo">Prazo: 3 dias</p>
         </div>
-    </section>
-
-    <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
-    </footer>
+    </div>
 </body>
 </html>
