@@ -18,53 +18,62 @@
         }
         h1 {
             margin: 0;
-            color: #00ffcc;
+            font-size: 2em;
+            color: #ffffff;
         }
         section {
-            padding: 20px;
-            margin: 20px auto;
+            padding: 30px;
             max-width: 1000px;
+            margin: auto;
+            border: 1px solid #333;
+            border-radius: 8px;
+            background-color: #1e1e1e;
         }
         h2 {
-            color: #00ffcc;
-            border-bottom: 2px solid #00ffcc;
-            padding-bottom: 5px;
+            color: #ffffff;
+            margin-top: 40px;
         }
         p {
-            font-size: 1.1em;
+            font-size: 1em;
         }
         ul {
-            padding-left: 20px;
-        }
-        .metricas {
-            background-color: #1a1a1a;
-            padding: 15px;
-            border-radius: 8px;
             margin: 20px 0;
         }
-        .metricas h3 {
-            color: #00ffcc;
+        li {
+            margin-bottom: 10px;
         }
-        .diario {
-            background-color: #1a1a1a;
+        .metrica {
+            background-color: #2a2a2a;
             padding: 15px;
-            border-radius: 8px;
             margin: 20px 0;
+            border-radius: 6px;
         }
-        .diario h3 {
-            color: #00ffcc;
+        .metrica h3 {
+            margin: 0;
+            font-size: 1.2em;
+            color: #ffffff;
+        }
+        .metrica p {
+            margin: 5px 0 0 0;
+            font-size: 0.95em;
         }
         .aviso {
-            background-color: #1a1a1a;
-            padding: 15px;
-            border-radius: 8px;
-            margin: 20px 0;
-            font-style: italic;
+            background-color: #2a2a2a;
+            padding: 20px;
+            margin: 40px 0;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        .aviso p {
+            margin: 0;
+            font-size: 1em;
+            color: #ff4d4d;
         }
         footer {
             text-align: center;
             padding: 20px;
-            color: #666;
+            background-color: #1e1e1e;
+            color: #aaaaaa;
             font-size: 0.9em;
         }
     </style>
@@ -75,49 +84,45 @@
     </header>
     <section>
         <h2>O que são Backtest, Forward Test e Conta Demo?</h2>
-        <p>Antes de investir com dinheiro real, é essencial testar suas estratégias de forma rigorosa. O <strong>backtest</strong> é o processo de simular o desempenho de uma estratégia no passado, usando dados históricos. Já o <strong>forward test</strong> envolve aplicar a estratégia em mercados reais, mas com capital virtual, sem risco. A <strong>conta demo</strong> é uma ferramenta oferecida por corretoras para que traders possam praticar com dinheiro simulado.</p>
-        <p>Esses métodos ajudam a identificar pontos fracos, otimizar parâmetros e compreender o comportamento da estratégia em diferentes cenários.</p>
-    </section>
-    <section>
-        <h2>Métricas Importantes para Avaliação</h2>
-        <div class="metricas">
+        <p>Antes de aplicar uma estratégia de investimento ou trading em dinheiro, é essencial testá-la com dados históricos (Backtest), em ambiente virtual (Forward Test) ou em conta demo. Essas práticas ajudam a avaliar a eficácia da estratégia sem expor o capital ao risco.</p>
+        
+        <h2>Backtest: Testando com Dados Históricos</h2>
+        <p>O backtest é a análise de uma estratégia com dados passados, simulando como ela teria se aplicado no passado. Ele permite identificar padrões, taxas de acerto e outros indicadores relevantes. Porém, ele pode não refletir o comportamento do mercado atual, já que condições econômicas e emocionais mudam ao longo do tempo.</p>
+        
+        <h2>Forward Test: Teste em Ambiente Real (Virtual)</h2>
+        <p>No forward test, a estratégia é aplicada em conta demo, onde operações são feitas com dinheiro virtual. Isso permite simular o ambiente real, incluindo a pressão psicológica e os limites de capital. É uma etapa crucial para validar se a estratégia funciona em condições reais.</p>
+        
+        <h2>Métricas Importantes</h2>
+        <div class="metrica">
             <h3>Taxa de Acerto</h3>
-            <p>Relação entre operações bem-sucedidas e o total de operações realizadas. É um indicador básico, mas não suficiente para avaliar o desempenho total.</p>
+            <p>Quantidade de operações corretas em relação ao total. A taxa de acerto não é o único indicador, pois pode haver operações com baixo payoff.</p>
         </div>
-        <div class="metricas">
+        <div class="metrica">
             <h3>Payoff</h3>
-            <p>Relação entre ganhos e perdas. Mede a eficiência da estratégia em termos de recompensa por risco assumido.</p>
+            <p>Razão entre ganhos e perdas. Uma estratégia com bom payoff pode ser mais rentável mesmo com taxa de acerto modesta.</p>
         </div>
-        <div class="metricas">
+        <div class="metrica">
             <h3>Drawdown</h3>
-            <p>Mede a máxima perda acumulada em um período, indicando a volatilidade e o risco associado à estratégia.</p>
+            <p>Perda máxima acumulada em um período. Índice que mede a volatilidade e o risco da estratégia.</p>
         </div>
-    </section>
-    <section>
+        
         <h2>Diário de Operações</h2>
-        <div class="diario">
-            <h3>Exemplo de Registro</h3>
-            <p><strong>Data:</strong> 05/04/2025<br><strong>Ativo:</strong> EUR/USD<br><strong>Entrada:</strong> 1.0820<br><strong>Saída:</strong> 1.0850<br><strong>Resultado:</strong> +0.0030 (0.27%)</p>
-        </div>
-        <p>Um diário de operações deve incluir data, ativo, entradas e saídas, além do resultado e análise do que funcionou ou não.</p>
-    </section>
-    <section>
+        <p>Manter um diário de operações é essencial para acompanhar o desempenho da estratégia. Ele deve incluir: data e horário da operação, tipo (compra/venda), tamanho da posição, razão de entrada, motivo da decisão e resultado.</p>
+        
         <h2>Critérios para Passar da Conta Demo para o Real</h2>
         <ul>
-            <li><strong>Consistência</strong>: A estratégia deve mostrar resultados consistentes ao longo de vários períodos.</li>
-            <li><strong>Desempenho Ajustado</strong>: Taxa de acerto acima de 60% e payoff positivo.</li>
-            <li><strong>Drawdown Controlado</strong>: Máximo drawdown de no máximo 15%.</li>
-            <li><strong>Experiência e Disciplina</strong>: O trader deve demonstrar maturidade emocional e disciplina.</li>
+            <li>Resultado consistente em pelo menos 6 meses de demo.</li>
+            <li>Acima de 60% de taxa de acerto com payoff positivo.</li>
+            <li>Drawdown máximo abaixo de 20%.</li>
+            <li>Conhecimento sólido sobre o mercado e a estratégia.</li>
         </ul>
-    </section>
-    <section>
-        <h2>Aviso Importante</h2>
+        
         <div class="aviso">
-            <p>A conta demo não garante resultados reais. Mercados reais envolvem riscos e volatilidade que podem impactar negativamente o capital. Teste com responsabilidade e sempre busque orientação profissional.</p>
+            <p>⚠️ Importante: A conta demo não garante resultados reais. Mercados reais são imprevisíveis e envolvem riscos.</p>
         </div>
     </section>
     <footer>
-        © 2025 - Direitos Reservados. Informações educacionais apenas.
+        &copy; 2025 - Guia de Teste de Estratégias | Conteúdo educacional e informativo
     </footer>
 </body>
 </html>
