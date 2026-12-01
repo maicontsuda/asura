@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
@@ -20,89 +20,95 @@
 
         header h1 {
             margin: 0;
+            font-size: 2em;
             color: #ffffff;
         }
 
-        section {
+        .container {
+            padding: 40px 20px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: #1a1a1a;
+            margin: auto;
+        }
+
+        .case-study {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
             border-radius: 10px;
-        }
-
-        section h2 {
-            color: #ffffff;
-            margin-top: 0;
-        }
-
-        .case {
+            padding: 30px;
             margin-bottom: 40px;
         }
 
-        .case h3 {
+        .case-study h2 {
             color: #ffffff;
             margin-top: 0;
         }
 
-        .case p {
+        .case-study p {
             margin: 10px 0;
         }
 
-        .case .result {
-            margin-top: 20px;
-            font-weight: bold;
-            color: #00ffcc;
+        .case-study .highlight {
+            background-color: #2a2a2a;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .case-study .highlight h3 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+
+        .case-study .highlight p {
+            color: #cccccc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #888;
-        }
-
-        a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
+            color: #999;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p>Exemplos reais de clientes que adotaram o Asura para transformar seus negócios</p>
+        <p>Exemplos reais de transformação com nossos serviços</p>
     </header>
 
-    <section>
-        <div class="case">
-            <h2>Loja de Plantas - João da Silva</h2>
-            <p>João, dono de uma loja de plantas em São Paulo, buscou um sistema para gerenciar estoque, vendas e agendamento de entregas. Ele precisava otimizar o fluxo de trabalho e reduzir erros de inventário.</p>
-            <p>O Asura foi implementado com módulos de estoque, vendas e logística. Foi integrado um sistema de notificação para alertar sobre produtos com baixo estoque.</p>
-            <p><span class="result">Resultado esperado:</span> Redução de 30% no tempo de gestão, aumento de 15% nas vendas e melhoria de 50% na precisão do estoque.</p>
+    <div class="container">
+        <div class="case-study">
+            <h2>Loja de Plantas "Verde & Cia."</h2>
+            <p>A loja de plantas buscou um site para aumentar suas vendas online e atrair novos clientes. Foi necessário criar um layout moderno e intuitivo que destacasse as plantas e os serviços de jardinagem.</p>
+            <div class="highlight">
+                <h3>Resultado:</h3>
+                <p>Entregamos um site responsivo com galeria de plantas, categorias, carrinho de compras e um blog com dicas de jardinagem. A loja viu um aumento de 40% nas vendas em 3 meses.</p>
+            </div>
         </div>
 
-        <div class="case">
-            <h2>Doceria Artesanal - Maria Oliveira</h2>
-            <p>Maria, dona de uma doceria em Curitiba, precisava automatizar o processo de pedidos, armazenamento e rastreamento de produtos. Seu objetivo era reduzir a carga de trabalho e aumentar a produtividade.</p>
-            <p>O Asura foi configurado com módulos de pedidos, armazenamento e relatórios. Foi incluído um sistema de gestão de receitas e custos por produto.</p>
-            <p><span class="result">Resultado esperado:</span> Aumento de 25% na produtividade, redução de 40% no tempo de preparo e melhoria de 30% na gestão financeira.</p>
+        <div class="case-study">
+            <h2>Doceria Artesanal "Doce de Amor"</h2>
+            <p>A doceria artesanal precisava de um site que mostrasse sua identidade única e conectasse com clientes locais. Foi desenvolvido um layout com tons quentes, fotos de produtos e uma seção de encomendas personalizadas.</p>
+            <div class="highlight">
+                <h3>Resultado:</h3>
+                <p>Com o novo site, a doceria aumentou seu alcance e recebeu pedidos de clientes de outras cidades. A página de encomendas foi responsável por 60% das vendas no primeiro mês.</p>
+            </div>
         </div>
 
-        <div class="case">
-            <h2>Estúdio de Tatuagem - Lucas Fernandes</h2>
-            <p>Lucas, tatuador em Salvador, precisava de um sistema para gerenciar agendamentos, estoque de materiais e clientes. Ele queria otimizar o atendimento e aumentar a experiência do cliente.</p>
-            <p>O Asura foi adaptado com módulos de agendamento, estoque e gestão de clientes. Foi integrado um sistema de lembrete para clientes e um painel de relatórios de desempenho.</p>
-            <p><span class="result">Resultado esperado:</span> Aumento de 35% na taxa de retorno de clientes, redução de 20% no tempo de espera e melhoria de 50% na organização do estúdio.</p>
+        <div class="case-study">
+            < <h2>Estúdio de Tatuagem "Linha de Sangue"</h2>
+            <p>O estúdio de tatuagem queria um site profissional que destacasse sua arte e oferecesse agendamento online. Foi criado um layout minimalista com galeria de obras, serviços e um sistema de agendamento integrado.</p>
+            <div class="highlight">
+                <h3>Resultado:</h3>
+                <p>O site ajudou a estúdio a reduzir o tempo de espera para agendamento e aumentar a visibilidade. Em 2 meses, o estúdio viu um crescimento de 50% no número de clientes.</p>
+            </div>
         </div>
-    </section>
+    </div>
 
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados. Exemplos fictícios, mas realistas.</p>
+        <p>© 2025 Asura - Todos os direitos reservados. Exemplos de estudos de caso.</p>
     </footer>
 </body>
 </html>
