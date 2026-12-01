@@ -2,123 +2,138 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Avaliação de Conteúdo</title>
+    <title>Critérios para Avaliação de Conteúdo</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
-            color: #ffffff;
+            color: #00ffcc;
             margin: 0;
         }
+
         main {
             padding: 20px;
         }
-        h2 {
-            color: #ffffff;
-            margin-top: 30px;
-        }
+
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 30px;
         }
+
+        table, th, td {
+            border: 1px solid #555;
+        }
+
         th, td {
-            border: 1px solid #616161;
             padding: 12px;
             text-align: left;
         }
+
         th {
-            background-color: #2e2e2e;
-            color: #ffffff;
+            background-color: #2a2a2a;
         }
+
         tr:nth-child(even) {
-            background-color: #1e1e1e;
+            background-color: #1a1a1a;
         }
+
+        .nota {
+            font-weight: bold;
+            color: #00ffcc;
+        }
+
         .avaliacao {
             margin-top: 40px;
             padding: 20px;
-            background-color: #1e1e1e;
-            border: 1px solid #444444;
+            background-color: #2a2a2a;
+            border-radius: 8px;
         }
-        .avaliacao h3 {
-            color: #ffffff;
+
+        .avaliacao h2 {
+            color: #00ffcc;
         }
+
         .avaliacao p {
-            color: #cccccc;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888888;
-            font-size: 0.9em;
+            line-height: 1.6;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Avaliação de Conteúdo</h1>
+        <h1>Critérios para Avaliação de Conteúdo</h1>
     </header>
     <main>
-        <h2>Critérios para Avaliação</h2>
-        <p>Esta página oferece critérios objetivos para que o cliente possa avaliar um conteúdo recebido, com base em diversos fatores que impactam a qualidade e a eficácia da comunicação. A avaliação pode ser utilizada para garantir que o conteúdo atenda às expectativas definidas no briefing e que seja apresentado de forma clara, profissional e impactante.</p>
+        <p>Esta página fornece critérios objetivos que o cliente pode utilizar para avaliar a qualidade e a adequação de um conteúdo recebido. Os critérios abrangem diferentes aspectos essenciais da elaboração de conteúdo, permitindo uma avaliação clara e sistemática.</p>
 
         <h2>Critérios de Avaliação</h2>
+        <p>O conteúdo deve ser avaliado com base nos seguintes critérios, cada um com um peso e uma escala de pontuação:</p>
+
         <table>
-            <tr>
-                <th>Critério</th>
-                <th>Descrição</th>
-                <th>Nota</th>
-            </tr>
-            <tr>
-                <td>Clareza</td>
-                <td>O conteúdo é compreensível, direto e sem ambiguidades. O leitor consegue entender o propósito e as informações apresentadas sem esforço.</td>
-                <td>0 a 10</td>
-            </tr>
-            <tr>
-                <td>Aderência ao Briefing</td>
-                <td>O conteúdo está alinhado com as diretrizes e objetivos definidos no briefing. Não há desvios relevantes em relação ao público-alvo, mensagem principal ou chamada para ação.</td>
-                <td>0 a 10</td>
-            </tr>
-            <tr>
-                < <td>Tom</td>
-                <td>O tom do conteúdo é adequado ao público-alvo e ao contexto da comunicação. É profissional, respeitoso e mantém a coerência ao longo do texto.</td>
-                <td>0 a 10</td>
-            </tr>
-            <tr>
-                <td>Estrutura</td>
-                <td>O conteúdo possui uma organização lógica, com introdução, desenvolvimento e conclusão bem definidos. As seções são claras e facilitam a leitura.</td>
-                <td>0 a 10</td>
-            </tr>
-            <tr>
-                <td>Erros de Português</td>
-                <td>O conteúdo apresenta poucos ou nenhum erro gramatical, ortográfico ou de pontuação. A linguagem é correta e está em conformidade com as normas da língua.</td>
-                <td>0 a 10</td>
-            </tr>
-            <tr>
-                <td>Chamada para a Ação</td>
-                <td>O conteúdo inclui uma chamada para ação clara e direta, incentivando o leitor a agir após a leitura. A orientação é específica e compreensível.</td>
-                <td>0 a 10</td>
-            </tr>
+            <thead>
+                <tr>
+                    <th>Critério</th>
+                    <th>Descrição</th>
+                    <th>Peso</th>
+                    <th>Nota</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Clareza</td>
+                    <td>O conteúdo deve ser fácil de entender, com linguagem direta e objetiva. Evita ambiguidade e linguagem complexa desnecessária.</td>
+                    <td>20%</td>
+                    <td class="nota">0 a 20</td>
+                </tr>
+                <tr>
+                    <td>Aderência ao Briefing</td>
+                    <td>O conteúdo deve seguir rigorosamente os objetivos, público-alvo e diretrizes definidos no briefing.</td>
+                    <td>20%</td>
+                    < <td class="nota">0 a 20</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>O tom do conteúdo deve ser adequado ao público-alvo e ao propósito do conteúdo (informativo, persuasivo, etc.).</td>
+                    <td>15%</td>
+                    <td class="nota">0 a 15</td>
+                </tr>
+                <tr>
+                    <td>Estrutura</td>
+                    <td>O conteúdo deve ter uma organização lógica, com introdução, desenvolvimento e conclusão claramente definidos.</td>
+                    <td>15%</td>
+                    <td class="nota">0 a 15</td>
+                </tr>
+                <tr>
+                    <td>Erros de Português</td>
+                    <td>O conteúdo deve ser livre de erros gramaticais, ortográficos e de pontuação.</td>
+                    <td>15%</td>
+                    <td class="nota">0 a 15</td>
+                </tr>
+                <tr>
+                    <td>Chamada para a Ação</td>
+                    <td>O conteúdo deve conter uma chamada para a ação clara e direcionada ao público-alvo.</td>
+                    <td>15%</td>
+                    <td class="nota">0 a 15</td>
+                </tr>
+            </tbody>
         </table>
 
         <div class="avaliacao">
-            <h3>Nota Final</h3>
-            <p>Para calcular a nota final, somem as notas de cada critério e divida por 6. A pontuação final varia entre 0 e 10, indicando o grau de qualidade do conteúdo em relação aos critérios estabelecidos.</p>
+            <h2>Avaliação Final</h2>
+            <p>Após a pontuação de cada critério, a nota final será calculada com base nos pesos atribuídos. A pontuação total será somada e dividida por 100 para obter a média final. O conteúdo será considerado adequado se a média for acima de 70%, com notas entre 70% e 80% consideradas satisfatórias, e acima de 80% consideradas excelentes.</p>
         </div>
     </main>
-    <footer>
-        © 2025 - Avaliação de Conteúdo - Todos os direitos reservados.
-    </footer>
 </body>
 </html>
