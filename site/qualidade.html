@@ -2,114 +2,168 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Checklist de Qualidade para Serviços do Asura</title>
+    <title>Checklist de Qualidade Asura</title>
     <style>
         body {
             background-color: #121212;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
+            color: #F8F8F8;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
+            padding: 20px;
         }
         .container {
-            width: 80%;
-            max-width: 1200px;
-            padding: 20px;
-            background-color: rgba(255, 255, 255, 0.1);
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 800px;
+            margin: 0 auto;
         }
         h1 {
-            font-size: 2.5rem;
+            color: #FFD700;
+            text-align: center;
+        }
+        .service {
+            margin-bottom: 40px;
+        }
+        .service h2 {
+            color: #FF4500;
+        }
+        .service p {
+            margin-bottom: 10px;
+        }
+        .criteria, .common-errors, .review {
             margin-bottom: 20px;
         }
-        h2 {
-            font-size: 1.8rem;
-            margin-top: 30px;
-            margin-bottom: 15px;
-        }
-        p {
-            font-size: 1.2rem;
-            line-height: 1.6;
-        }
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
+        .criteria ul, .common-errors ul, .review ul {
+            padding-left: 20px;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Checklist de Qualidade para Serviços do Asura</h1>
-        <h2>Landing Page</h2>
-        <p><strong>Critérios de Aceite:</strong> A landing page deve ser atraente, fácil de navegar e direcionar claramente o usuário para o próximo passo, seja para contato ou para aprofundar o conhecimento sobre o serviço.</p>
-        <p><strong>Erros Comuns a Evitar:</strong></p>
-        <ul>
-            <li>Desenho ou design embaraçoso ou que não se encaixa na identidade visual da marca.</li>
-            <li>Navegação complicada ou confusa.</li>
-            <li>Páginas carregando lentamente.</li>
-            <li>Mensagens confusas ou irrelevantes.</li>
-        </ul>
-        <p><strong>Como Revisar Antes de Entregar:</strong></p>
-        <ul>
-            <li>Verifique a consistência visual e a identidade visual da marca.</li>
-            <li>Teste a navegação e certifique-se de que tudo funcione corretamente.</li>
-            <li>Garanta que as mensagens sejam claras e direcionem corretamente o usuário.</li>
-            <li>Teste o desempenho do site.</li>
-        </ul>
-
-        <h2>Texto de Apresentação</h2>
-        <p><strong>Critérios de Aceite:</strong> O texto de apresentação deve ser conciso, informativo e capaz de capturar a atenção do leitor, apresentando o serviço de forma clara e atraente.</p>
-        <p><strong>Erros Comuns a Evitar:</strong></p>
-        <ul>
-            <li>Texto confuso ou vago.</li>
-            <li>Informações irrelevantes ou desnecessárias.</li>
-            <li>Precisão linguística questionável.</li>
-        </ul>
-        <p><strong>Como Revisar Antes de Entregar:</strong></p>
-        <ul>
-            <li>Confirme a clareza e precisão do texto.</li>
-            <li>Verifique se todas as informações relevantes são incluídas.</li>
-            <li>Reflita sobre a relevância e a atração do conteúdo.</li>
-        </ul>
-
-        <h2>Revisão de Texto</h2>
-        <p><strong>Critérios de Aceite:</strong> O texto deve ser gramaticalmente correto, sem erros ortográficos, e devem estar presentes todas as informações necessárias para entender completamente o serviço oferecido.</p>
-        <p><strong>Erros Comuns a Evitar:</strong></p>
-        <ul>
-            <li>Eras ou erros ortográficos.</li>
-            <li>Erros gramaticais ou de pontuação.</li>
-            <li>Inconsistências na linguagem ou estilo.</li>
-        </ul>
-        <p><strong>Como Revisar Antes de Entregar:</strong></p>
-        <ul>
-            <li>Leia o texto em voz alta para detectar erros ortográficos ou gramaticais.</li>
-            <li>Revisite a estrutura da frase e a clareza das informações.</li>
-            <li>Confira a consistência do estilo e da terminologia.</li>
-        </ul>
-
-        <h2>5 Ideias de Conteúdo</h2>
-        <p><strong>Critérios de Aceite:</strong> As ideias de conteúdo devem ser relevantes, úteis e alinhadas com o propósito do serviço. Devem ser criativas e inspiradoras, sem serem confusas ou irrelevantes.</p>
-        <p><strong>Erros Comuns a Evitar:</strong></p>
-        <ul>
-            <li>Ideias irrelevantes ou desnecessárias.</li>
-            <li>Conteúdo repetitivo ou que não adiciona valor.</li>
-            <li>Falta de criatividade ou originalidade.</li>
-        </ul>
-        <p><strong>Como Revisar Antes de Entregar:</strong></p>
-        <ul>
-            <li>Verifique se as ideias são relevantes e úteis para o público-alvo.</li>
-            <li>Confirme a originalidade e a criatividade das ideias.</li>
-            <li>Garanta que o conteúdo adicione valor sem ser redundante.</li>
-        </ul>
+        <h1>Checklist de Qualidade Asura</h1>
+        <div class="service">
+            <h2>Landing Page</h2>
+            <p>Para garantir uma landing page eficaz:</p>
+            <div class="criteria">
+                <h3>Critérios de Aceite</h3>
+                <ul>
+                    <li>Design responsivo e adaptável a diferentes dispositivos</li>
+                    <li>Texto claro e conciso, que transmita o valor do serviço</li>
+                    <li>Botões chamativos e bem posicionados</li>
+                    <li>Carregamento rápido e visual agradável</li>
+                </ul>
+            </div>
+            <div class="common-errors">
+                <h3>Erros Comuns a Evitar</h3>
+                <ul>
+                    <li>Design confuso ou desorganizado</li>
+                    <li>Texto longo e complexo</li>
+                    <li>Imagens ou vídeos demorados para carregar</li>
+                    <li>Botões ocultos ou mal posicionados</li>
+                </ul>
+            </div>
+            <div class="review">
+                <h3>Como Revisar Antes de Entregar</h3>
+                <ul>
+                    <li>Teste a landing page em diferentes dispositivos e navegadores</li>
+                    <li>Verifique a legibilidade do texto e a clareza das mensagens</li>
+                    <li>Analise o tempo de carregamento da página</li>
+                    <li>Confira a funcionalidade dos botões e links</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service">
+            <h2>Texto de Apresentação</h2>
+            <p>Para um texto de apresentação impactante:</p>
+            <div class="criteria">
+                <h3>Critérios de Aceite</h3>
+                <ul>
+                    <li>Texto personalizado e relevante para o cliente</li>
+                    <li>Mensagens claras e concisas</li>
+                    <li>Informações precisas sobre o serviço oferecido</li>
+                    <li>Estilo coerente com a marca do cliente</li>
+                </ul>
+            </div>
+            <div class="common-errors">
+                <h3>Erros Comuns a Evitar</h3>
+                <ul>
+                    <li>Texto vago ou genérico</li>
+                    <li>Informações incorretas ou desatualizadas</li>
+                    <li>Estilo inconsistente com a marca</li>
+                    <li>Excesso de palavras-vazias</li>
+                </ul>
+            </div>
+            <div class="review">
+                <h3>Como Revisar Antes de Entregar</h3>
+                <ul>
+                    <li>Rever a consistência do estilo e do tom</li>
+                    <li>Verificar a precisão das informações</li>
+                    <li>Verificar a legibilidade e a clareza do texto</li>
+                    <li>Revisar a estrutura e a fluidez do texto</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service">
+            <h2>Revisão de Texto</h2>
+            <p>Para garantir que o texto esteja livre de erros:</p>
+            <div class="criteria">
+                <h3>Critérios de Aceite</h3>
+                <ul>
+                    <li>Linguagem clara e concisa</li>
+                    <li>Sintaxe e gramática corretas</li>
+                    <li>Terminologia precisa e adequada</li>
+                    <li>Erros ortográficos corrigidos</li>
+                </ul>
+            </div>
+            <div class="common-errors">
+                <h3>Erros Comuns a Evitar</h3>
+                <ul>
+                    <li>Sintaxe ou gramática incorreta</li>
+                    <li>Linguagem confusa ou ambígua</li>
+                    <li>Terminologia imprecisa ou inadequada</li>
+                    <li>Erros ortográficos</li>
+                </ul>
+            </div>
+            <div class="review">
+                <h3>Como Revisar Antes de Entregar</h3>
+                <ul>
+                    <li>Revisar a gramática e a sintaxe do texto</li>
+                    <li>Verificar a clareza e a precisão da linguagem</li>
+                    <li>Revisar a terminologia e a consistência</li>
+                    <li>Corrigir erros ortográficos</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service">
+            <h2>5 Ideias de Conteúdo</h2>
+            <p>Para criar conteúdo inovador e relevante:</p>
+            <div class="criteria">
+                <h3>Critérios de Aceite</h3>
+                <ul>
+                    <li>Conteúdo relevante e atual</li>
+                    <li>Formato atraente e fácil de consumir</li>
+                    <li>Informações precisas e úteis</li>
+                    <li>Estilo consistente com a marca</li>
+                </ul>
+            </div>
+            <div class="common-errors">
+                <h3>Erros Comuns a Evitar</h3>
+                <ul>
+                    <li>Conteúdo desatualizado ou desatualizado</li>
+                    <li>Formato confuso ou difícil de consumir</li>
+                    <li>Informações imprecisas ou irrelevantes</li>
+                    <li>Estilo inconsistente com a marca</li>
+                </ul>
+            </div>
+            <div class="review">
+                <h3>Como Revisar Antes de Entregar</h3>
+                <ul>
+                    <li>Rever a relevância e a atualidade do conteúdo</li>
+                    <li>Verificar o formato e a estrutura do conteúdo</li>
+                    <li>Revisar a precisão e a utilidade das informações</li>
+                    <li>Confirmação de estilo consistente com a marca</li>
+                </ul>
+            </div>
+        </div>
     </div>
 </body>
 </html>
