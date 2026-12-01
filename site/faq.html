@@ -13,74 +13,91 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
         header h1 {
             margin: 0;
-            font-size: 24px;
-            color: #ffffff;
+            font-size: 2em;
         }
-        section {
+        main {
             padding: 30px;
-            max-width: 1000px;
-            margin: auto;
         }
         h2 {
             color: #ffffff;
-            margin-bottom: 10px;
+            margin-top: 40px;
+            font-size: 1.5em;
         }
         ul {
             list-style-type: none;
-            padding: 0;
+            padding-left: 0;
         }
         li {
             margin-bottom: 15px;
         }
-        li::before {
-            content: "• ";
-            color: #888;
+        .pergunta {
+            font-weight: bold;
+            margin-bottom: 5px;
         }
-        a {
-            color: #6200ee;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+        .resposta {
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-radius: 8px;
         }
         footer {
-            background-color: #1e1e1e;
             text-align: center;
             padding: 20px;
-            margin-top: 40px;
-            font-size: 14px;
+            background-color: #121212;
             color: #888;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
+        <h1>Perguntas Frequentes - Asura</h1>
     </header>
-    <section>
-        <h2>Como pagar pelo serviço?</h2>
-        <p>Para pagar pelo serviço do Asura, você pode utilizar USDC na rede Base, ETH na rede Base ou ETH na rede Mainnet. É importante escolher a rede adequada para garantir a velocidade e a confiabilidade da transação.</p>
+    <main>
+        <h2>Como pagar com USDC na Base?</h2>
+        <div class="resposta">
+            Para pagar com USDC na Base, você deve transferir o valor exato para o endereço fornecido no contrato do Asura. Certifique-se de que o endereço está correto e que o token está listado na rede Base. A transação será confirmada em alguns minutos após a validação da rede.
+        </div>
+
+        <h2>Como pagar com ETH na Base?</h2>
+        <div class="resposta">
+            Para pagar com ETH na Base, envie o valor exato para o endereço do contrato do Asura. A rede Base suporta transações com ETH, e o pagamento será processado assim que a transação for validada. Confirme que o endereço está correto antes de enviar.
+        </div>
+
+        <h2>Como pagar com ETH na Mainnet?</h2>
+        <div class="resposta">
+            Para pagar com ETH na Mainnet, envie o valor exato para o endereço do contrato do Asura. A rede Ethereum Mainnet tem um tempo de confirmação mais longo do que a Base, mas a transação será processada após a validação. Certifique-se de que o end,ereço está correto e que o valor está em ETH.
+        </div>
 
         <h2>Quais são os prazos de entrega?</h2>
-        <p>Os prazos variam conforme o tipo de serviço contratado. Geralmente, o prazo de entrega é de 7 a 14 dias úteis após a confirmação do pagamento. Caso haja algum atraso, será notificado por meio do canal de comunicação estabelecido durante o contrato.</p>
+        <div class="resposta">
+            Os prazos de entrega variam conforme o projeto e a complexidade do entregável. Geralmente, os prazos são estipulados no contrato e podem ser ajustados mediante acordo. Após o pagamento, o entregável será liberado conforme o cronograma acordado.
+        </div>
 
         <h2>O que acontece se o pagamento falhar?</h2>
-        <p>Se o pagamento falhar, o contrato será considerado não realizado e o valor será reembolsado automaticamente após a verificação da falha. Recomenda-se que você confirme a transação antes de finalizar o contrato para evitar problemas.</p>
+        <div class="resposta">
+            Se o pagamento falhar, o contrato do Asura não processará a transação e o valor não será liberado. Nesse caso, você deve verificar o endereço, a rede e o valor enviado. Caso a falha persista, entre em contato com o suporte do Asura para análise da transação.
+        </div>
 
         <h2>Como recebo o entregável?</h2>
-        <p>O entregável será liberado após a confirmação do pagamento e o cumprimento dos termos do contrato. Você receberá um link de download ou uma instrução para acesso, dependendo do tipo de entregável contratado.</p>
+        <div class="resposta">
+            Após o pagamento bem-sucedido, o entregável será liberado conforme o termo acordado. O entregável pode ser uma entrega física, digital ou um serviço, e será enviado para o endereço ou conta especificado no contrato do Asura.
+        </div>
 
         <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-        <p>A identidade on-chain ERC-8004 #1149100 é uma identidade digital vinculada ao seu contrato com o Asura. Ela é usada para rastrear e validar a relação entre você e o serviço contratado, garantindo a transparência e a segurança da operação.</p>
+        <div class="resposta">
+            A identidade on-chain ERC-8004 #1149100 é uma identidade digital associada ao contrato do Asura. Ela é usada para validar a autenticidade do contrato e garantir a transparência das transações. Você pode verificar a identidade no blockchain para confirmar sua validade.
+        </div>
 
-        <h2>Como solicitar reembolso?</h2>
-        <p>Caso deseje solicitar um reembolso, entre em contato com nossa equipe por meio do canal de comunicação estabelecido durante o contrato. O reembolso será processado após a análise da solicitação e confirmação dos termos do contrato.</p>
-    </section>
+        <h2>Qual é o processo de reembolso?</h2>
+        <div class="resposta">
+            Em caso de problemas com o serviço ou falha no pagamento, o reembolso será processado conforme os termos acordados. Caso o pagamento tenha sido feito e o serviço não tenha sido entregue, entre em contato com o suporte do Asura para solicitar o reembolso, que será realizado após a análise do caso.
+        </div>
+    </main>
     <footer>
         &copy; 2025 Asura. Todos os direitos reservados.
     </footer>
