@@ -5,67 +5,96 @@
     <title>Fundamentos do Mercado Forex</title>
     <style>
         body {
-            background-color: #121212;
-            color: #e5e5e5;
+            background-color: #1e1e1e;
+            color: #d4d4d4;
             font-family: Arial, sans-serif;
-            line-height: 1.6;
             margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #0f0f0f;
             padding: 20px;
+            text-align: center;
+        }
+        main {
+            background-color: #242424;
+            width: 80%;
+            max-width: 800px;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
         }
         h1, h2, p {
-            color: #ffffff;
+            color: #d4d4d4;
         }
         h1 {
             font-size: 2.5em;
-            margin-bottom: 20px;
         }
         h2 {
-            font-size: 1.8em;
-            margin-bottom: 15px;
+            font-size: 1.5em;
         }
         p {
-            margin-bottom: 15px;
+            font-size: 1em;
+            line-height: 1.5em;
         }
         .alert {
-            background-color: #f44336;
+            background-color: #ff6b6b;
             color: #ffffff;
-            padding: 10px 20px;
-            margin-bottom: 20px;
+            padding: 10px;
+            margin: 20px 0;
             border-radius: 5px;
+            text-align: center;
         }
-        .alert span {
-            font-weight: bold;
+        footer {
+            background-color: #0f0f0f;
+            padding: 10px;
+            text-align: center;
+            color: #d4d4d4;
         }
     </style>
 </head>
 <body>
-    <div class="alert">
-        <span>AVISO:</span> Este conteúdo é educacional e não deve ser interpretado como recomendação de investimento.
-    </div>
-    <h1>Fundamentos do Mercado Forex</h1>
-    <p>O mercado de câmbio, ou forex, é o maior mercado financeiro do mundo, com transações diárias superando trilhões de dólares. Este mercado permite que os participantes comprem e vendam moedas estrangeiras, aproveitando-se das variações de cotação entre elas.</p>
-    <h2>Pares de Moedas</h2>
-    <p>No forex, as transações são feitas em pares, onde uma moeda é negociada contra outra. Os pares mais comuns são os pares principais, como o <strong>EUR/USD</strong> (Euro/Dólar Americano) e o <strong>GBP/USD</strong> (Libra Esterlina/Dólar Americano).</p>
-    <h2>Pip</h2>
-    <p>O <strong>Pip</strong> (Point in Percentage) é a unidade de medida para a variação de preço em uma moeda. Em pares principais, um pip equivale a uma variação de 0,0001 na cotação. Por exemplo, se a cotação de EUR/USD muda de 1.1234 para 1.1235, houve uma variação de 1 pip.</p>
-    <h2>Lote</h2>
-    <p>O <strong>Lote</strong> é a unidade de medida para a quantidade de moedas negociadas. Um lote padrão equivale a 100.000 unidades da moeda base. No forex, é possível negociar em lotes micro (1.000 unidades), mini (10.000 unidades) e padrão (100.000 unidades).</p>
-    <h2>Alavancagem</h2>
-    <p>A <strong>alavancagem</strong> permite que os traders negociem com mais quantidade de moedas do que o dinheiro que possuem em suas contas. Isso aumenta tanto a possibilidade de lucros quanto a de perdas. A alavancagem é expressa como uma razão, como 1:100, o que significa que com $1 em uma conta, o trader tem acesso a $100 em transações.</p>
-    <h2>Spread</h2>
-    <p>O <strong>spread</strong> é a diferença entre a cotação de compra (bid) e a cotação de venda (ask) de uma moeda. É a principal fonte de lucro para os corretores de forex. Um spread menor é mais vantajoso para os traders, pois reduz a perda potencial de capital.</p>
-    <h2>Horários de Sessão</h2>
-    <p>O mercado forex é aberto 24 horas por dia, 5 dias por semana. As principais sessões de negociação são:<br>
-    <strong>Sessão de Tóquio:</strong> 07:00 - 16:00 GMT<br>
-    <strong>Sessão de Londres:</strong> 14:00 - 23:00 GMT<br>
-    <strong>Sessão de Nova York:</strong> 21:00 - 06:00 GMT (seguinte dia)</p>
-    <p>As sessões de Tóquio e Londres são particularmente ativas, com a sessão de Londres tendo o maior volume de negociação.</p>
-    <h2>Participantes</h2>
-    <p>O mercado forex é composto por uma variedade de participantes, incluindo:<br>
-    <strong>Bancos centrais:</strong> Intervêm no mercado para influenciar a política monetária e a estabilidade econômica.<br>
-    <strong>Bancos comerciais:</strong> Negociam para cobrir suas posições de clientes e para sua própria conta.<br>
-    <strong>Corretoras:</strong> Operam como intermediários entre os traders e os bancos centrais.<br>
-    <strong>Corporações:</strong> Negociam para proteger-se contra riscos de câmbio.<br>
-    <strong>Investidores individuais:</strong> Negociam para lucrar com as variações de cotação.</p>
+    <header>
+        <h1>Fundamentos do Mercado Forex</h1>
+    </header>
+    <main>
+        <h2>O que é o Mercado Forex?</h2>
+        <p>O Mercado de Forex, também conhecido como Foreign Exchange ou Troca de Moedas, é a maior e mais líquida plataforma de negociação financeira no mundo. Ele envolve a troca de uma moeda por outra em diferentes taxas de câmbio. As transações são realizadas 24 horas por dia, de segunda a segunda, excluindo feriados.</p>
+
+        <h2>Pares de Moedas</h2>
+        <p>No Forex, as transações ocorrem em pares de moedas. Por exemplo, EUR/USD representa a taxa de câmbio entre o Euro e o Dólar Americano. O primeiro moeda é chamada de moeda base, enquanto a segunda é a moeda relativa.</p>
+
+        <h2>Pip</h2>
+        <p>O Pip é a unidade de medida para a mudança no valor de uma moeda. Em um par de moedas como EUR/USD, um pip é o quarto decimal. Por exemplo, se o valor de EUR/USD mudar de 1.1250 para 1.1251, isso é considerado um movimento de um pip.</p>
+
+        <h2>Lote</h2>
+        <p>No Forex, um lote é a unidade padrão de negociação. Um lote padrão equivale a 100.000 unidades da moeda base. Isso pode variar dependendo do corretor, mas é comum para iniciantes negociarem em lotes menores para reduzir o risco.</p>
+
+        <h2>Alavancagem</h2>
+        <p>A alavancagem permite que os traders negociem uma quantidade maior de dinheiro do que o valor de seu depósito inicial. Isso aumenta a possibilidade de ganhos, mas também amplifica a possibilidade de perdas. É importante entender os riscos antes de negociar com alavancagem.</p>
+
+        <h2>Spread</h2>
+        <p>O spread é a diferença entre a taxa de compra e a taxa de venda de uma moeda. É a maneira como as corretoras de Forex ganham dinheiro das transações. O spread é mais baixo para pares de moedas mais liquidados, como EUR/USD.</p>
+
+        <h2>Horários de Sessão</h2>
+        <p>O Forex opera em diferentes sessões, dependendo das localidades principais de negociação. As principais sessões são:</p>
+        <ul>
+            <li>Tóquio (8:00 AM - 5:00 PM, Horário Local)</li>
+            <li>Londres (3:00 PM - 12:00 AM, Horário Local)</li>
+            <li>Nova York (8:00 PM - 5:00 AM, Horário Local)</li>
+        </ul>
+        <p>As sessões se sobrepõem, o que significa que a atividade no mercado não para, aumentando a liquidez e a eficiência das transações.</p>
+
+        <h2>Quem são os Participantes?</h2>
+        <p>O mercado Forex é composto por uma variedade de participantes, incluindo bancos, instituições financeiras, corporações, fundos de investimento, comerciantes privados e mais. Cada grupo tem suas próprias estratégias e objetivos, mas todos contribuem para a liquidez e a dinâmica do mercado.</p>
+    </main>
+    <div class="alert">AVISO: Este conteúdo é educacional e não constitui uma recomendação de investimento. Consulte um profissional financeiro antes de tomar decisões de investimento.</div>
+    <footer>
+        <p>© 2023 - Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
