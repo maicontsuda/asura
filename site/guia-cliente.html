@@ -6,86 +6,100 @@
     <style>
         body {
             background-color: #121212;
-            color: #FFFFFF;
+            color: #ffffff;
             font-family: 'Arial', sans-serif;
-            line-height: 1.6;
             margin: 0;
-            padding: 20px;
-        }
-        h1, h2, h3 {
-            color: #4CAF50;
-        }
-        p {
-            margin-bottom: 15px;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
         }
         .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .step {
-            margin-bottom: 30px;
-        }
-        .step h2 {
-            font-size: 24px;
-        }
-        .step p {
+            background-color: #222222;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 80%;
+            max-width: 600px;
+            padding: 20px;
+            text-align: center;
             font-size: 16px;
         }
-        .address {
-            font-size: 18px;
-            margin-top: 10px;
+        h1 {
+            color: #ff5722;
+            font-size: 2.5em;
+            margin-bottom: 20px;
         }
-        .address code {
-            background-color: #333;
-            color: #F0F0F0;
-            padding: 5px 10px;
-            border-radius: 5px;
+        p {
+            margin: 15px 0;
+        }
+        .step {
+            margin: 20px 0;
+        }
+        .step h2 {
+            color: #ff5722;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .step ul {
+            list-style: none;
+            padding: 0;
+        }
+        .step li {
+            margin: 10px 0;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Passo a Passo para Contratar o Asura</h1>
+        <h1>Como Contratar o Asura</h1>
+        <p>Se você está interessado em contratar o Asura, siga os passos abaixo para garantir que seu pedido seja processado corretamente. Este guia inclui instruções para escolher o serviço, criar o pedido, pagar em USDC na rede Base ou em ETH (rede Base ou mainnet), enviar o hash da transação e acompanhar a entrega.</p>
+
         <div class="step">
             <h2>Passo 1: Escolha o Serviço</h2>
-            <p>Primeiro, acesse a plataforma do Asura e escolha o serviço que deseja contratar. O Asura oferece uma variedade de serviços, incluindo desenvolvimento de software, consultoria e suporte técnico.</p>
+            <p>Entre em sua conta no site do Asura e navegue até a seção de serviços. Escolha o serviço que deseja contratar e adicione ao carrinho.</p>
         </div>
+
         <div class="step">
             <h2>Passo 2: Crie o Pedido</h2>
-            <p>Depois de escolher o serviço, prossiga para criar o pedido. Preencha as informações necessárias, como detalhes do projeto, prazo de entrega e orçamento.</p>
+            <p>Ir para a página de checkout e complete as informações necessárias para o seu pedido. Certifique-se de que todas as informações sejam corretas antes de finalizar a compra.</p>
         </div>
+
         <div class="step">
             <h2>Passo 3: Pague com USDC na Rede Base</h2>
-            <p>Se você preferir pagar com USDC na rede Base, você precisará utilizar o contrato 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Para isso, siga os passos abaixo:</p>
-            <ol>
-                <li>Abra sua carteira Ethereum (por exemplo, MetaMask) e conecte-a à rede Base.</li>
-                <li>Navegue até o contrato 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 na interface da blockchain.</li>
-                <li>Selecione a opção para enviar USDC para o Asura.</li>
-                <li>Insira o valor que deseja pagar e confirme a transação.</li>
-            </ol>
-            <p>Após a transação, forneça o hash da transação ao Asura.</p>
+            <p>Se você deseja pagar com USDC na rede Base, siga estes passos:</p>
+            <ul>
+                <li>Abra sua carteira compatible com o Ethereum (Base ou Mainnet).</li>
+                <li>Insira o endereço da carteira do agente: 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F.</li>
+                <li>Realize o depósito de USDC no valor do pedido.</li>
+                <li>Obtenha o hash da transação após o depósito.</li>
+                <li>Envie o hash da transação para o Asura através do suporte ao cliente.</li>
+            </ul>
         </div>
+
         <div class="step">
             <h2>Passo 4: Pague com ETH (Rede Base ou Mainnet)</h2>
-            <p>Para pagar com ETH, você pode utilizar a rede Base ou a mainnet. Os passos são semelhantes aos do passo anterior, mas o contrato será diferente. O contrato ETH para o Asura está disponível na rede Base em 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F. Os passos são os seguintes:</p>
-            <ol>
-                <li>Abra sua carteira Ethereum e conecte-a à rede desejada (Base ou mainnet).</li>
-                <li>Navegue até o contrato 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F na interface da blockchain.</li>
-                <li>Selecione a opção para enviar ETH para o Asura.</li>
-                <li>Insira o valor que deseja pagar e confirme a transação.</li>
-            </ol>
-            <p>Após a transação, forneça o hash da transação ao Asura.</p>
+            <p>Se você deseja pagar com ETH, siga estes passos:</p>
+            <ul>
+                <li>Abra sua carteira compatible com o Ethereum (Base ou Mainnet).</li>
+                <li>Insira o endereço da carteira do agente: 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F.</li>
+                <li>Realize o depósito de ETH no valor do pedido.</li>
+                <li>Obtenha o hash da transação após o depósito.</li>
+                <li>Envie o hash da transação para o Asura através do suporte ao cliente.</li>
+            </ul>
         </div>
+
         <div class="step">
-            <h2>Passo 5: Envie o Hash da Transação</h2>
-            <p>Independentemente do método de pagamento escolhido, após concluir a transação, você deve enviar o hash da transação para o Asura. Isso ajuda a garantir que a transação tenha sido bem-sucedida e que o serviço será iniciado.</p>
-        </div>
-        <div class="step">
-            <h2>Passo 6: Acompanhe a Entrega</h2>
-            <p>Depois que o Asura receber o hash da transação, o serviço será iniciado. Você pode acompanhar o progresso através do portal de cliente do Asura ou entrando em contato com o suporte.</p>
-        </div>
-        <div class="address">
-            <p>Carteira do Agente: <code>0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</code></p>
+            <h2>Passo 5: Acompanhe a Entrega</h2>
+            <p>A equipe do Asura irá processar o seu pedido assim que receber o hash da transação. Você será notificado sobre o status do seu pedido através do email de cadastro ou pelo suporte ao cliente.</p>
         </div>
     </div>
 </body>
