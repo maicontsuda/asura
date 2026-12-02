@@ -8,39 +8,43 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
         header {
             background-color: #1e1e1e;
-            padding: 20px 40px;
+            padding: 20px 0;
             text-align: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
         }
 
         header h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
             color: #ffffff;
         }
 
-        main {
-            padding: 40px 20px;
+        section {
+            padding: 30px 20px;
             max-width: 1000px;
             margin: auto;
+            border-left: 4px solid #888;
+            border-right: 4px solid #888;
         }
 
         h2 {
             color: #ffffff;
-            margin-top: 40px;
+            margin-bottom: 15px;
         }
 
         h3 {
-            color: #e0e0e0;
+            color: #cccccc;
+            margin-top: 20px;
+            margin-bottom: 10px;
         }
 
         ul {
+            list-style-type: disc;
             padding-left: 20px;
         }
 
@@ -48,28 +52,18 @@
             margin-bottom: 10px;
         }
 
-        .section {
-            border-left: 4px solid #ff9800;
-            padding-left: 15px;
-            margin-bottom: 30px;
+        a {
+            color: #00bcd4;
+            text-decoration: none;
         }
 
-        .section h2 {
-            margin-top: 0;
-        }
-
-        .section p {
-            margin-bottom: 15px;
-        }
-
-        .section strong {
-            color: #ff9800;
+        a:hover {
+            text-decoration: underline;
         }
 
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
+            padding: 20px 0;
             color: #888;
             font-size: 0.9em;
         }
@@ -80,39 +74,83 @@
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
 
-    <main>
-        <div class="section">
-            <h2>Landing Page</h2>
-            <p><strong>Critérios de Aceite:</strong> O conteúdo deve ser claro, direto e atrativo, com foco em uma única mensagem. A estrutura deve incluir título, subtitulo, valor proposto, chamada para ação e informações de contato.</p>
-            <p><strong>Erros Comuns:</strong> Texto muito longo, falta de clareza, CTA não visível ou ambíguo, falta de informações essenciais.</p>
-            <p><strong>Como Revisar:</strong> Verifique se o layout é responsivo, a legibilidade é boa, e se o conteúdo se alinha com o objetivo do serviço.</p>
-        </div>
+    <section>
+        <h2>Landing Page</h2>
+        <h3>Critérios de Aceite</h3>
+        <ul>
+            <li>Destaque claro do produto ou serviço com chamada para ação.</li>
+            <li>Informações relevantes e bem estruturadas, sem excesso de texto.</li>
+            <li>Design visual moderno, alinhado ao branding da marca.</li>
+            <li>Funcionalidades como formulário de contato e links para redes sociais.</li>
+        </ul>
 
-        <div class="section">
-            <h2>Texto de Apresentação</h2>
-            <p><strong>Critérios de Aceite:</strong> Deve ser conciso, profissional e alinhar-se à marca. Deve apresentar o valor do serviço de forma clara e persuasiva.</p>
-            <p><3>Erros Comuns:</strong> Excesso de jargão, falta de personalização, uso inadequado de termos técnicos ou frases repetitivas.</p>
-            <p><strong>Como Revisar:</strong> Verifique a coerência do tom, a estrutura do texto e se o objetivo foi claramente transmitido.</p>
-        </div>
+        <h3>Erros Comuns</h3>
+        <ul>
+            <li>Texto confuso ou excessivamente longo.</li>
+            <li>Falta de clareza sobre o que o cliente ganha ao se cadastrar.</li>
+            <li>Elementos de design que não contribuem para a experiência do usuário.</li>
+        </ul>
 
-        <div class="section">
-            <h2>Revisão de Texto</h2>
-            <p><strong>Critérios de Aceite:</strong> O texto deve ser gramaticalmente correto, com vocabulário adequado ao público-alvo e sem erros de ortografia ou pontuação.</p>
-            <p><strong>Erros Comuns:</strong> Erros de concordância, uso incorreto de preposições, frases mal construídas ou repetições desnecessárias.</p>
-            <p><strong>Como Revisar:</strong> Leia em voz alta, verifique a coerência e a fluidez do texto, e confirme que o conteúdo está alinhado com o objetivo do serviço.</p>
-        </div>
+        <h3>Como Revisar</h3>
+        <ul>
+            <li>Verifique se o CTA (call to action) está visível e direto.</li>
+            <li>Teste a navegação e a usabilidade em diferentes dispositivos.</li>
+            <li>Confirme que todos os links e formulários estão funcionando corretamente.</li>
+        </ul>
 
-        <div class="section">
-            <h2>5 Ideias de Conteúdo</h2>
-            <ul>
-                <li><strong>Glossário de Termos Técnicos:</strong> Oferece clareza e ajuda ao público que busca entender conceitos complexos.</li>
-                <li><strong>Case Studies:</strong> Demonstra resultados reais e fortalece a credibilidade do serviço.</li>
-                <li><strong>Blog de Dicas:</strong> Atrai leitores interessados em aprender e se informar sobre o tema.</li>
-                <li><strong>Guia Prático:</strong> Oferece orientações passo a passo, ideal para público que busca soluções práticas.</li>
-                <li><strong>Comparativo de Serviços:</strong> Ajuda o público a tomar decisões informadas e aumenta a confiança na marca.</li>
-            </ul>
-        </div>
-    </main>
+        <h2>Texto de Apresentação</h2>
+        <h3>Critérios de Aceite</h3>
+        <ul>
+            <li>Clareza na transmissão da mensagem principal.</li>
+            <li>Use de linguagem simples e direta, sem jargão excessivo.</li>
+            <li>Consistência com a identidade da marca e o público-alvo.</li>
+        </ul>
+
+        <h3>Erros Comuns</h3>
+        <ul>
+            <li>Palavras repetidas ou frases sem sentido.</li>
+            <li>Falta de foco no público-alvo.</li>
+            <li>Erros gramaticais ou de pontuação.</li>
+        </ul>
+
+        <h3>Como Revisar</h3>
+        <ul>
+            <li>Leia o texto em voz alta para identificar falhas de ritmo.</li>
+            <li>Verifique a coesão e a lógica da estrutura.</li>
+            <li>Use ferramentas de revisão gramatical ou peça a um revisor externo.</li>
+        </ul>
+
+        <h2>Revisão de Texto</h2>
+        <h3>Critérios de Aceite</h3>
+        <ul>
+            <li>Texto revisado com base nos critérios de qualidade do cliente.</li>
+            <li>Erros gramaticais, ortográficos e de pontuação corrigidos.</li>
+            <li>Revisão de estilo e tom, conforme a identidade da marca.</li>
+        </ul>
+
+        <h3>Erros Comuns</h3>
+        <ul>
+            <li>Revisão incompleta ou superficial.</li>
+            <li>Ignorar o tom e o estilo solicitados.</li>
+            <li>Repetição de frases ou estruturas.</li>
+        </ul>
+
+        <h3>Como Revisar</h3>
+        <ul>
+            <li>Use ferramentas de revisão, como o Hemingway Editor ou Grammarly.</li>
+            <li>Compare o texto com o brief original para garantir consistência.</li>
+            <li>Releia o texto em múltiplas passagens para identificar erros.</li>
+        </ul>
+
+        <h2>5 Ideias de Conteúdo</h2>
+        <ul>
+            <li>Artigo informativo sobre o funcionamento do serviço do Asura.</li>
+            <li>Case de sucesso de um cliente que utilizou o serviço.</li>
+            <li>Guia prático para começar com o serviço do Asura.</li>
+            <li>Comparativo entre diferentes serviços de qualidade.</li>
+            <li>Blog sobre tendências do mercado e como o Asura se adapta.</li>
+        </ul>
+    </section>
 
     <footer>
         &copy; 2025 Asura - Todos os direitos reservados
