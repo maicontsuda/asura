@@ -2,72 +2,89 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Testando Estratégias Financeiras</title>
+    <title>Backtest, Forward Test e Conta Demo</title>
     <style>
-        body { 
-            background-color: #121212; 
-            color: #e0e0e0; 
-            font-family: 'Arial', sans-serif; 
-            margin: 0; 
-            padding: 0; 
-            display: flex; 
-            flex-direction: column; 
-            justify-content: center; 
-            align-items: center; 
-            height: 100vh; 
-            overflow: hidden; 
+        body {
+            background-color: #141414;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        h1, h2, p {
+            color: #ffffff;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        p {
+            margin-bottom: 15px;
         }
         .container {
-            width: 80%; 
-            max-width: 800px; 
-            text-align: center; 
-            padding: 20px; 
-            background-color: rgba(255, 255, 255, 0.1); 
-            border-radius: 10px; 
-            box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+            max-width: 800px;
+            margin: 0 auto;
         }
-        h1, h2, p { 
-            margin: 10px 0; 
+        .section {
+            margin-bottom: 30px;
         }
-        h1 { 
-            font-size: 36px; 
+        .highlight {
+            background-color: #282828;
+            padding: 10px;
+            margin-bottom: 15px;
         }
-        h2 { 
-            font-size: 24px; 
+        .highlight ul {
+            list-style-type: none;
+            padding: 0;
         }
-        ul { 
-            list-style-type: disc; 
-            margin-left: 20px; 
+        .highlight li {
+            margin-bottom: 5px;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Testando Estratégias Financeiras</h1>
-        <h2>Backtest, Forward Test e Conta Demo</h2>
-        <p>Antes de investir dinheiro real, é crucial testar suas estratégias financeiras. Este guia explica como usar backtest, forward test e conta demo para avaliar a viabilidade de suas estratégias.</p>
-        <h2>Backtest</h2>
-        <p>O backtest é o processo de aplicar uma estratégia histórica a um conjunto de dados passado. Isso permite avaliar a performance passada da estratégia, identificando possíveis problemas e otimizando a estratégia antes de ser aplicada em mercados reais.</p>
-        <h2>Forward Test</h2>
-        <p>O forward test é semelhante ao backtest, mas usa dados futuros para testar a estratégia. Isso ajuda a avaliar a robustez da estratégia em cenários que ainda não ocorreram, permitindo uma melhor previsão de desempenho futuro.</p>
-        <h2>Conta Demo</h2>
-        <p>A conta demo é uma ferramenta essencial para testar estratégias sem arriscar dinheiro real. Oferece uma plataforma segura para aplicar e ajustar suas estratégias, fornecendo métricas importantes como taxa de acerto, payoff, drawdown e histórico de operações.</p>
-        <h3>Métricas Importantes</h3>
-        <ul>
-            <li>Taxa de Acerto: O percentual de operações bem-sucedidas.</li>
-            <li>Payoff: A relação entre a lucratividade média das operações bem-sucedidas e a perda média das operações mal-sucedidas.</li>
-            <li>Drawdown: A diminuição máxima do valor do capital investido durante um período de tempo especificado.</li>
-        </ul>
-        <h3>Diário de Operações</h3>
-        <p>Manter um diário de operações é crucial para acompanhar o desempenho da estratégia e identificar áreas de melhoria. Ele registra todas as operações de compra e venda, bem como os motivos por trás dessas decisões.</p>
-        <h3>Critérios para Passar para a Conta Real</h3>
-        <ul>
-            <li>Tempestade de Dados: A estratégia deve demonstrar sucesso em diversos cenários de mercado.</li>
-            <li>Métricas Estáveis: As métricas devem ser consistentes e previsíveis.</li>
-            <li>Operações Realistas: As decisões devem ser tomadas com base em análises atuais, não em dados históricos.</li>
-            <li>Diário de Operações: O diário deve conter uma análise detalhada de cada operação, ajudando a identificar padrões e erros.</li>
-        </ul>
-        <p>Lembre-se, a conta demo é uma ferramenta valiosa, mas não garante resultados reais. É essencial ter uma estratégia bem definida e seguir uma disciplina rigorosa antes de passar para a conta real.</p>
+        <h1>Testando Estratégias Sem Arriscar Dinheiro</h1>
+        <p>Backtest, forward test e conta demo são ferramentas cruciais para testar e validar estratégias de investimento antes de colocá-las em prática com dinheiro real. Este guia explica esses conceitos e como utilizá-los.</p>
+        
+        <div class="section">
+            <h2>Backtest</h2>
+            <p>O <strong>backtest</strong> é uma simulação histórica de uma estratégia de investimento. Nesse processo, a estratégia é aplicada a um conjunto de dados de mercado passado para ver como ela se sairia. Isso ajuda a identificar potenciais problemas antes de a estratégia ser implementada no mercado real.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Forward Test</h2>
+            <p>O <strong>forward test</strong> é uma versão atualizada do backtest. Após o backtest, a estratégia é testada em uma base de dados mais recente para verificar se ela continua a ser rentável. Isso ajuda a validar se a estratégia é robusta e capaz de se adaptar ao mercado.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Conta Demo</h2>
+            <p>A <strong>conta demo</strong> é uma conta virtual onde você pode aplicar suas estratégias de investimento sem arriscar dinheiro real. Ela é essencial para praticar e aprimorar suas habilidades antes de investir de fato. A conta demo também permite que você avalie métricas-chave, como a <strong>taxa de acerto</strong>, <strong>payoff</strong> e <strong>drawdown</strong>.</p>
+            <p>A <strong>taxa de acerto</strong> é o percentual de decisões de compra ou venda que se provaram corretas. O <strong>payoff</strong> é a relação entre os lucros e perdas gerados pela estratégia. O <strong>drawdown</strong> é a queda máxima do valor da conta desde o ponto mais alto.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Diário de Operações</h2>
+            <p>Manter um <strong>diário de operações</strong> é uma prática recomendada. Ele registra todas as decisões de compra e venda, bem como as razões pelas quais foram tomadas. Isso ajuda a refletir sobre as decisões passadas e identificar áreas de melhoria.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Critérios para Passar da Demo para o Real</h2>
+            <p>Antes de passar da conta demo para a conta real, é importante avaliar alguns critérios. Embora a conta demo seja valiosa, ela não garante resultados reais. Alguns critérios a considerar incluem:</p>
+            <div class="highlight">
+                <ul>
+                    <li>Consistência das estratégias em diferentes períodos de mercado.</li>
+                    <li>Alinhamento da estratégia com seus objetivos de investimento.</li>
+                    <li>Capacidade de gerir o risco.</li>
+                    <li>Experiência e confiança em sua estratégia.</li>
+                </ul>
+            </div>
+        </div>
     </div>
 </body>
 </html>
