@@ -1,95 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Checklist de Qualidade para Serviços do Asura</title>
+    <title>Checklist de Qualidade Asura</title>
     <style>
         body {
+            background-color: #121212;
+            color: #f0f0f0;
+            font-family: 'Arial', sans-serif;
             margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0d0d0d;
-            color: #ffffff;
-            line-height: 1.6;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
         }
-        header {
-            background-color: #1a1a1a;
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: #282828;
             padding: 20px;
-            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
         }
         h1 {
-            margin: 0;
-            font-size: 2em;
-        }
-        section {
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-bottom: 1px solid #333;
-        }
-        h2 {
-            margin-top: 0;
-            font-size: 1.5em;
-            border-bottom: 2px solid #555;
-            padding-bottom: 5px;
-        }
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-        li {
-            padding: 10px 0;
-        }
-        .erro {
-            color: #ff4d4d;
-        }
-        .revisao {
-            color: #4caf50;
-        }
-        footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1a1a1a;
-            border-top: 1px solid #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333;
+        }
+        .info {
+            margin: 20px 0;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Checklist de Qualidade para Serviços do Asura</h1>
-    </header>
-    <section>
-        <h2>Landing Page</h2>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Clareza do objetivo, destaque do CTA, design responsivo, conteúdo relevante e otimizado para conversão.</li>
-            <li><strong>Erros Comuns:</strong> Texto confuso, CTA não destacado, falta de imagens ou vídeos, elementos que não se alinham com a marca.</li>
-            <li><strong>Como Revisar:</strong> Verificar a navegação, testar o CTA, validar a compatibilidade em diferentes dispositivos e garantir que o conteúdo esteja alinhado com o público-alvo.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Texto de Apresentação</h2>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Estrutura lógica, linguagem clara e persuasiva, tom de voz consistente e alinhado ao público.</li>
-            <li><strong>Erros Comuns:</strong> Repetição de informações, falta de clareza, uso excessivo de jargões ou linguagem técnica sem contextualização.</li>
-            <li><favorito><strong>Como Revisar:</strong> Verificar a coerência do texto, identificar partes redundantes, testar a leitura em voz alta e assegurar que o tom seja adequado ao público-alvo.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Revisão de Texto</h2>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Gramática correta, coerência, consistência de estilo e alinhamento com o propósito do conteúdo.</li>
-            <li><strong>Erros Comuns:</strong> Erros ortográficos, uso inadequado de pontuação, frases ambíguas ou mal estruturadas.</li>
-            <li><strong>Como Revisar:</strong> Ler o texto com atenção, utilizar ferramentas de gramática como o Google Docs ou o Hemingway Editor, e revisar com um segundo olhar.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>5 Ideias de Conteúdo</h2>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Relevância, originalidade, valor para o público e alinhamento com a estratégia de marketing.</li>
-            <li><strong>Erros Comuns:</strong> Conteúdo genérico, falta de foco, uso excessivo de palavras-chave sem contexto ou falta de valor agregado.</li>
-            <li><strong>Como Revisar:</strong> Verificar a originalidade, testar o conteúdo com o público-alvo, identificar a intenção do conteúdo e garantir que ele atenda às metas definidas.</li>
-        </ul>
-    </section>
-    <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
-    </footer>
+    <div class="container">
+        <h1>Checklist de Qualidade Asura</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Serviço</th>
+                    <th>Critérios de Aceite</th>
+                    <th>Erros Comuns a Evitar</th>
+                    <th>Como Revisar Antes de Entregar</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Landing Page</td>
+                    <td>Design responsivo e intuitivo; chamada de ação clara; informações relevantes e precisas; carregamento rápido.</td>
+                    <td>Layout confuso; informações irrelevantes ou redundantes; chamada de ação obscura; carregamento demorado.</td>
+                    <td>Testar em diferentes dispositivos e navegadores; verificar a usabilidade; garantir que o texto seja claro e direto; avaliar o tempo de carregamento.</td>
+                </tr>
+                <tr>
+                    <td>Texto de Apresentação</td>
+                    <td>Conexão clara entre o serviço e o valor oferecido; linguagem simples e atraente; tom consistente com a marca.</td>
+                    <td>Texto confuso ou não coerente; uso excessivo de jargões; tom inconsistente com a imagem da marca.</td>
+                    <td>Revisar cuidadosamente para garantir a coesão do texto; verificar a consistência do tom; confirmar que o texto transmite o valor do serviço de forma clara e direta.</td>
+                </tr>
+                <tr>
+                    <td>Revisão de Texto</td>
+                    <td>Sintaxe correta; gramática sem erros; estilo consistente; uso apropriado de pontuação; nenhuma redundância ou repetição desnecessária.</td>
+                    <td>Erros gramaticais; uso inadequado de pontuação; redundâncias ou repetições desnecessárias; falta de consistência no estilo.</td>
+                    <td>Rever o texto em busca de erros gramaticais e de pontuação; verificar a consistência do estilo; garantir que o texto seja fluido e fácil de ler; eliminar redundâncias.</td>
+                </tr>
+                <tr>
+                    <td>5 Ideias de Conteúdo</td>
+                    <td>Ideias originais e relevantes; alinhadas com o público-alvo; incluem insights úteis ou inovadores; formato atraente e fácil de consumir.</td>
+                    <td>Ideias repetitivas ou irrelevantes; alinhamento inadequado com o público-alvo; falta de insights úteis ou inovadores; formato confuso ou difícil de consumir.</td>
+                    <td>Verificar a originalidade e a relevância das ideias; garantir que as ideias estejam alinhadas com o público-alvo; confirmar que as ideias incluam insights úteis ou inovadores; avaliar o formato da ideia para garantir sua facilidade de consumo.</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="info">
+            <p>Este checklist foi elaborado para garantir a qualidade dos serviços oferecidos pela Asura. É importante seguir estes critérios e realizar uma revisão cuidadosa antes da entrega para garantir que os resultados sejam de alta qualidade.</p>
+        </div>
+    </div>
 </body>
 </html>
