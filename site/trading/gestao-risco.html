@@ -9,7 +9,7 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            line-height: 1.6;
+            padding: 20px;
         }
         header {
             background-color: #1e1e1e;
@@ -17,38 +17,37 @@
             text-align: center;
         }
         h1 {
+            color: #ffffff;
             margin: 0;
-            font-size: 2em;
-        }
-        main {
-            padding: 20px;
-            max-width: 1000px;
-            margin: auto;
         }
         h2 {
             color: #ffffff;
-            border-bottom: 2px solid #888;
-            padding-bottom: 5px;
+            margin-top: 40px;
         }
         p {
-            margin-bottom: 1em;
+            line-height: 1.6;
+            font-size: 16px;
         }
-        ul {
-            margin-bottom: 1em;
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            margin-top: 20px;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #444;
+            padding: 15px;
+            margin-top: 40px;
+            border-radius: 8px;
+            font-style: italic;
         }
         a {
-            color: #00bcd4;
+            color: #00ffff;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #999;
-            font-size: 0.9em;
         }
     </style>
 </head>
@@ -56,31 +55,32 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <p>A gestão de risco é uma das bases mais importantes para o sucesso em operações financeiras. Mesmo com estratégias sólidas e análise técnica, sem uma abordagem estruturada de risco, é fácil se expor a perdas irreversíveis. A principal regra é: <strong>proteger o capital</strong>.</p>
-
-        <h2>Risco por Operação (1–2% do Capital)</h2>
-        <p>Em operações com alto risco, é comum limitar o risco por operação a 1 a 2% do capital total. Isso significa que, se uma operação for perdida, o impacto no capital será mínimo. Por exemplo, com um capital de R$100.000, um risco de 2% equivale a R$2.000 por operação.</p>
-
+    <div class="section">
+        <h2>Risco por Operação</h2>
+        <p>Em trading, é fundamental limitar o risco de cada operação ao máximo de 1–2% do seu capital. Isso evita que uma única perda possa comprometer o seu capital total. A ideia é proteger o capital e manter a capacidade de operar ao longo do tempo, mesmo em sequências de perdas.</p>
+    </div>
+    <div class="section">
         <h2>Stop Loss e Take Profit</h2>
-        <p>Os <strong>stop loss</strong> e <strong>take profit</strong> são ferramentas essenciais para definir limites de entrada e saída. O stop loss protege contra perdas maiores, enquanto o take profit garante lucros em operações bem-sucedidas. Esses pontos devem ser definidos antes de abrir qualquer posição.</p>
-
+        <p>O stop loss é o ponto em que você define para encerrar uma operação em caso de perda, enquanto o take profit é o objetivo de lucro. Ambos são ferramentas essenciais para controlar o risco e maximizar ganhos. A definição adequada desses níveis depende do cenário de mercado, da volatilidade e da estratégia utilizada.</p>
+    </div>
+    <div class="section">
         <h2>Position Sizing</h2>
-        <p>O <strong>position sizing</strong> é a técnica de definir o tamanho da posição com base no risco aceitável. Isso evita que uma operação única afete significativamente o capital. Por exemplo, se o risco por operação for R$2.000, o tamanho da posição deve ser ajustado para garantir que essa perda não ultrapasse esse limite.</p>
-
+        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco por operação e no valor do stop loss. Isso garante que, mesmo em perdas, o impacto no capital seja mínimo.</p>
+    </div>
+    <div class="section">
         <h2>Risco/Retorno</h2>
-        <p>A relação risco/retorno é um indicador importante para avaliar a viabilidade de uma operação. Geralmente, um risco/retorno de 1:3 ou 1:5 é considerado aceitável. Isso significa que para cada R$1 de risco, há potencial de R$3 ou R$5 de retorno.</p>
-
+        <p>O risco/retorno é a relação entre o risco assumido e o potencial de lucro. Uma boa estratégia busca um risco/retorno de 1:2 ou maior, o que significa que, para cada unidade de risco, há potencial de ganhar duas unidades. Isso ajuda a garantir que as operações sejam lucrativas no longo prazo.</p>
+    </div>
+    <div class="section">
         <h2>Drawdown</h2>
-        <p>O <strong>drawdown</strong> é a queda percentual do capital em comparação ao seu valor máximo. Um drawdown elevado pode indicar que a estratégia não está bem alinhada com os objetivos de risco. É importante monitorar esse indicador para evitar situações de liquidação de capital.</p>
-
-        <h2>Por Que a Maioria Perde Dinheiro?</h2>
-        <p>Muitas pessoas perdem dinheiro em operações por não seguir regras de gestão de risco. A falta de disciplina, a emocionalidade e o excesso de exposição ao risco são fatores comuns. Além disso, muitas operações são feitas sem um plano claro, o que aumenta a probabilidade de perdas.</p>
-
-        <p><strong>Este conteúdo é educacional e não é uma recomendação de investimento.</strong></p>
-    </main>
-    <footer>
-        &copy; 2025 - Gestão de Risco em Operações. Todos os direitos reservados.
-    </footer>
+        <p>O drawdown é a perda máxima acumulada de capital em um período. Ele mede a volatilidade e a capacidade de recuperação de uma estratégia. Um drawdown elevado pode indicar uma gestão de risco inadequada ou exposição excessiva ao mercado.</p>
+    </div>
+    <div class="section">
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco, operar com emoções, não ter disciplina ou usar alavancagem excessiva. Além disso, a falta de educação e experiência pode levar a decisões impulsivas e ao uso de estratégias não comprovadas.</p>
+    </div>
+    <div class="aviso">
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As operações financeiras envolvem riscos e podem resultar em perdas.</p>
+    </div>
 </body>
 </html>
