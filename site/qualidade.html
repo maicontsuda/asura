@@ -7,91 +7,124 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0d0d0d;
-            color: #f0f0f0;
+            background-color: #121212;
+            color: #f5f5f5;
             line-height: 1.6;
         }
+
         header {
-            background-color: #1a1a1a;
-            padding: 20px;
+            background-color: #1e1e1e;
+            padding: 20px 0;
             text-align: center;
         }
-        h1 {
-            margin: 0;
+
+        header h1 {
             font-size: 2.5em;
-            color: #ffffff;
+            margin: 0;
         }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
         h2 {
-            color: #ffffff;
-            margin-top: 40px;
+            color: #ff9800;
+            border-bottom: 2px solid #ff9800;
+            padding-bottom: 5px;
         }
-        .section {
-            padding: 30px;
-            background-color: #1a1a1a;
-        }
-        .section h3 {
-            color: #ffffff;
-            margin-bottom: 10px;
-        }
-        .section ul {
+
+        ul {
             list-style-type: none;
             padding-left: 0;
         }
-        .section li {
+
+        li {
+            margin-bottom: 15px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            color: #ffeb3b;
+        }
+
+        .section p {
+            font-size: 1.1em;
+        }
+
+        .section ul {
+            padding-left: 20px;
+        }
+
+        .section ul li {
             margin-bottom: 10px;
         }
-        .section p {
-            margin-bottom: 20px;
-        }
+
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1a1a1a;
-            color: #888;
+            padding: 20px 0;
             font-size: 0.9em;
+            color: #aaaaaa;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
+        <p>Guia completo para garantir a entrega de alta qualidade em cada serviço</p>
     </header>
-    <div class="section">
-        <h2>Landing Page</h2>
-        <p>Para garantir que sua landing page atenda aos critérios de qualidade, é essencial seguir os seguintes pontos.</p>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Clareza do objetivo, chamada para ação visível, design responsivo, tempo de carregamento rápido e conteúdo relevante.</li>
-            <li><strong>Erros Comuns:</strong> Texto confuso, falta de CTA, elementos que não se alinham com a proposta, imagens de baixa qualidade e layout desordenado.</li>
-            <li><de><strong>Como Revisar:</strong> Teste a usabilidade, verifique a velocidade de carregamento, revise o conteúdo para garantir que esteja alinhado ao público-alvo e faça uma revisão visual em dispositivos móveis e desktop.</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Texto de Apresentação</h2>
-        <p>O texto de apresentação deve ser claro, objetivo e transmitir confiança para o público.</p>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Estrutura clara, linguagem direta, tom profissional e alinhamento com a identidade da marca.</li>
-            <li><strong>Erros Comuns:</strong> Redundâncias, linguagem ambígua, falta de foco e uso excessivo de jargões técnicos sem explicação.</li>
-            <li><strong>Como Revisar:</strong> Faça uma leitura de voz alta, elimine repetições, verifique a coerência e confirme que o texto responde às expectativas do público.</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Revisão de Texto</h2>
-        <p>A revisão de texto é um processo de garantia de qualidade, que envolve a correção de erros gramaticais, ortográficos e de estilo.</p>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Texto sem erros gramaticais, coerência, clareza e alinhamento com o tom da marca.</li>
-            <li><strong>Erros Comuns:</strong> Erros de concordância, uso incorreto de pontuação, repetição e falta de coesão.</li>
-            <li><strong>Como Revisar:</strong> Utilize ferramentas de correção, faça leituras críticas e verifique a fluidez do texto em diferentes contextos.</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>5 Ideias de Conteúdo</h2>
-        <p>Para garantir que cada conteúdo entregue atenda aos critérios de qualidade, é essencial seguir uma checklist detalhada.</p>
-        <ul>
-            <li><strong>Critérios de Aceite:</strong> Conteúdo relevante, estrutura clara, linguagem apropriada para o público e alinhamento com a estratégia de comunicação.</li>
-            <li><strong>Erros Comuns:</strong> Foco desviado, falta de informações essenciais, linguagem ambígua e conteúdo desatualizado.</li>
-            <li><strong>Como Revisar:</strong> Faça uma revisão de conteúdo, confirme a consistência, verifique a precisão das informações e garantir que o conteúdo atenda aos objetivos definidos.</li>
-        </ul>
-    </div>
+
+    <main>
+        <section class="section">
+            <h2>Landing Page</h2>
+            <p>As landing pages devem ser diretas, objetivas e alinhadas ao objetivo do cliente. Confira os seguintes critérios:</p>
+            <ul>
+                <li><strong>Critérios de aceite:</strong> Texto claro, botões chamativos, CTA bem definido, design responsivo, formulário de contato ou link de download.</li>
+                <li><strong>Erros comuns:</strong> Texto confuso, falta de CTA, design não responsivo, elementos duplicados ou irrelevantes.</li>
+                <li><strong>Como revisar:</strong> Teste em diferentes dispositivos, verifique a coerência do conteúdo com o objetivo da página e o fluxo de navegação.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Texto de Apresentação</h2>
+            <p>Textos de apresentação devem ser persuasivos, informativos e alinhados ao público-alvo. Confira:</p>
+            <ul>
+                <li><strong>Critérios de aceite:</strong> Clareza, tom adequado, estrutura lógica, uso de dados e benefícios claros.</li>
+                <li><strong>Erros comuns:</strong> Texto muito longo, falta de foco, linguagem ambígua ou excessiva jargão.</li>
+                <li><strong>Como revisar:</strong> Verifique a coesão do texto, o tom adequado para o público e a presença de erros gramaticais.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Revisão de Texto</h2>
+            <p>Revisar um texto é garantir que ele esteja em conformidade com as expectativas do cliente, com clareza e qualidade linguística. Confira:</p>
+            <ul>
+                <li><strong>Critérios de aceite:</strong> Coerência, clareza, gramática correta, uso de termos técnicos adequados.</li>
+                <li><strong>Erros comuns:</strong> Erros de ortografia, concordância, estrutura frasal e falta de consistência.</li>
+                <li><strong>Como revisar:</strong> Leia o texto em voz alta, use ferramentas de verificação gramatical e compare com o brief do cliente.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>5 Ideias de Conteúdo</h2>
+            <p>Para garantir que as ideias de conteúdo sejam eficazes e relevantes, siga estes critérios:</p>
+            <ul>
+                <li><strong>Critérios de aceite:</strong> Ideias inovadoras, alinhadas ao público-alvo, com potencial de engajamento e ROI.</li>
+                <li><strong>Erros comuns:</strong> Ideias genéricas, falta de diferenciação, não atendem ao público-alvo ou não são viáveis.</li>
+                <li><strong>Como revisar:</strong> Valide as ideias com base em dados, pesquisas e feedback do cliente.</li>
+            </ul>
+        </section>
+    </main>
+
     <footer>
         &copy; 2025 Asura - Todos os direitos reservados
     </footer>
