@@ -14,42 +14,59 @@
 
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
 
         h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2em;
+            color: #ffffff;
         }
 
         section {
-            padding: 30px 20px;
-            max-width: 1000px;
-            margin: 0 auto;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 900px;
+            background-color: #1e1e1e;
             border-left: 4px solid #ff6b6b;
             border-right: 4px solid #ff6b6b;
         }
 
         h2 {
-            margin-top: 0;
-            font-size: 1.8em;
-            color: #ff6b6b;
+            color: #ffffff;
+            margin-bottom: 15px;
         }
 
         ul {
-            padding-left: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
 
         li {
             margin-bottom: 10px;
         }
 
+        .comparison {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .comparison h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .comparison p {
+            color: #cccccc;
+        }
+
         footer {
             text-align: center;
-            padding: 20px 0;
+            padding: 20px;
             background-color: #121212;
-            color: #757575;
+            color: #888888;
             font-size: 0.9em;
         }
     </style>
@@ -60,43 +77,79 @@
     </header>
 
     <section>
-        <h2>Asura</h2>
-        <p>O Asura é uma plataforma que conecta empresas a profissionais especializados, oferecendo uma experiência semelhante à de um freelancer, mas com um modelo de assinatura. O custo é mensal e fixo, o que permite planejamento financeiro mais previsível.</p>
-        <ul>
-            <li><strong>Preço:</strong> Custo mensal fixo, geralmente mais caro que um freelancer, mas com custos previsíveis.</li>
-            <li><strong>Prazo:</strong> Prazos flexíveis, mas com possíveis limitações em projetos de longo prazo.</li>
-            <li><de><strong>Processo:</strong> Contratação simplificada, com suporte de atendimento ao cliente e gestão de projetos.</li>
-            <li><strong>Vantagens:</strong> Suporte contínuo, gestão de projetos e escalabilidade.</li>
-            <li><strong>Limitações:</strong> Menos flexibilidade em termos de horários e possíveis custos ocultos.</li>
-        </ul>
+        <h2>Preço Relativo</h2>
+        <div class="comparison">
+            <div>
+                <h3>Asura</h3>
+                <p>Asura oferece preços competitivos, com planos fixos que incluem suporte de longo prazo. A valorização é baseada em projetos e não em horas trabalhadas.</p>
+            </div>
+            <div>
+                <h3>Freelancer</h3>
+                <p>Freelancers cobram por hora ou por tarefa, o que pode gerar custos mais altos em projetos de longo prazo. É necessário negociar valores e prazos com antecedência.</p>
+            </div>
+            <div>
+                < <h3>Agência</h3>
+                <p>Agências cobram com base em um orçamento global, que inclui planejamento, design, desenvolvimento e divulgação. Geralmente mais cara, mas oferece uma abordagem holística.</p>
+            </div>
+        </div>
     </section>
 
     <section>
-        <h2>Freelancer</h2>
-        <p>Contratar um freelancer é uma opção popular para projetos específicos, com custos variáveis e maior liberdade de escolha. A comunicação e o gerenciamento do projeto cabem à empresa.</p>
-        <ul>
-            <li><strong>Preço:</strong> Custo variável, baseado no projeto e no profissional, podendo ser mais barato em projetos simples.</li>
-            <li><strong>Prazo:</strong> Prazos flexíveis, mas com risco de atrasos se não houver gerenciamento adequado.</li>
-            <li><strong>Processo:</strong> Requer negociação de contratos, comunicação constante e supervisão.</li>
-            <li><strong>Vantagens:</strong> Maior flexibilidade, custo potencialmente mais baixo e personalização do serviço.</li>
-            <li><strong>Limitações:</strong> Risco de inconsistência, falta de suporte técnico e tempo de adaptação.</li>
-        </ul>
+        <h2>Prazo</h2>
+        <div class="comparison">
+            <div>
+                <h3>Asura</h3>
+                <p>Oferece prazos flexíveis e planejamento estruturado. É ideal para projetos com cronogramas bem definidos e que exigem envolvimento contínuo.</p>
+            </div>
+            <div>
+                <h3>Freelancer</h3>
+                <p>Prazos são negociados diretamente com o profissional. Pode haver variações devido à disponibilidade e prioridades do freelancer.</p>
+            </div>
+            <div>
+                <h3>Agência</h3>
+                <p>Agências normalmente têm prazos mais longos, pois envolvem múltiplos profissionais e etapas de revisão. A entrega é geralmente mais planejada e detalhada.</p>
+            </div>
+        </div>
     </section>
 
     <section>
-        <h2>Agência</h2>
-        <p>Contratar uma agência é a opção mais cara, mas oferece uma equipe especializada e uma abordagem integrada. Ideal para projetos complexos que exigem expertise múltipla.</p>
-        <ul>
-            <li><strong>Preço:</strong> Custo elevado, com valores que variam conforme a complexidade e o porte da empresa.</li>
-            <li><strong>Prazo:</strong> Prazos mais estruturados e previsíveis, com planejamento detalhado.</li>
-            <li><strong>Processo:</strong> Gerenciamento de projeto completo, com comunicação em equipe e relatórios regulares.</li>
-            <li><strong>Vantagens:</strong> Experiência técnica, suporte completo e qualidade garantida.</li>
-            <li><strong>Limitações:</strong> Alto custo, menos flexibilidade e maior tempo de adaptação.</li>
-        </ul>
+        <h2>Processo</h2>
+        <div class="comparison">
+            <div>
+                <h3>Asura</h3>
+                <p>O processo com Asura é ágil e baseado em contratos claros. Oferece suporte contínuo e atualizações regulares sobre o progresso do projeto.</p>
+            </div>
+            <div>
+                <h3>Freelancer</h3>
+                <p>O processo é mais informal e depende da comunicação direta. Exige maior envolvimento do cliente para garantir que o resultado atenda às expectativas.</p>
+            </div>
+            <div>
+                <h3>Agência</h3>
+                <p>O processo é mais formal e estruturado, com etapas de briefing, revisão e entrega. A comunicação é centralizada e geralmente mais transparente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Vantagens e Limitações</h2>
+        <div class="comparison">
+            <div>
+                <h3>Asura</h3>
+                <p><strong>Vantagens:</strong> Preço fixo, suporte contínuo, escalabilidade. <strong>Limitações:</strong> Menor flexibilidade em termos de personalização.</p>
+            </div>
+            <div>
+                <h3>Freelancer</h3>
+                <p><strong>Vantagens:</strong> Flexibilidade e personalização. <strong>Limitações:</strong> Menor consistência e risco de desalinhamento com as expectativas.</p>
+            </div>
+            <div>
+                <h3>Agência</h3>
+                <p><strong>Vantagens:</strong> Solução abrangente e profissional. <strong>Limitações:</strong> Alto custo e menor flexibilidade em termos de prazos.</p>
+            </div>
+        </div>
     </section>
 
     <footer>
-        © 2025 Comparação entre Asura, Freelancer e Agência. Todos os direitos reservados.
+        © 2025 Comparação de Soluções de Desenvolvimento
     </footer>
 </body>
 </html>
