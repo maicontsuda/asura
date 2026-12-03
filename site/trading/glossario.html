@@ -1,196 +1,133 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            background-color: #121212;
-            color: #FFFFFF;
-            font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
         }
-        .glossario {
-            width: 80%;
-            max-width: 800px;
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
-            background-color: #282828;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
         }
         h1 {
-            text-align: center;
+            margin: 0;
+            font-size: 2em;
+        }
+        .glossario {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
         }
         .termo {
             margin-bottom: 20px;
-            border-bottom: 1px solid #444;
-            padding-bottom: 10px;
         }
         .termo h2 {
+            font-size: 1.5em;
             margin-bottom: 5px;
         }
         .termo p {
-            margin: 0;
+            font-size: 1em;
+            line-height: 1.6;
         }
-        .exemplo {
-            margin-top: 10px;
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
+            color: #aaa;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
-    <div class="glossario">
+    <header>
         <h1>Glossário de Termos de Mercado</h1>
-        
+    </header>
+    <div class="glossario">
         <div class="termo">
-            <h2>pip</h2>
-            <p>Pequena unidade de variação de um preço, usado principalmente em moedas, equivalente a 0,0001 do valor nominal.</p>
-            <p><strong>Exemplo:</strong> Um movimento de 100 pips em uma cotação de 1.10000 é equivalente a 100 * 0,0001 = 0,010.</p>
+            <h2>Pip</h2>
+            <p>Unidade de medida de variação de preços em forex. Por exemplo, se o EUR/USD sobe de 1.2000 para 1.2001, houve um movimento de 1 pip.</p>
         </div>
-        
         <div class="termo">
-            <h2>spread</h2>
-            <p>Diferença entre o preço de compra (bid) e o preço de venda (ask) de um ativo.</p>
-            <p><strong>Exemplo:</strong> Se o bid é 1.10000 e o ask é 1.10005, o spread é 0,00005.</p>
+            <h2>Spread</h2>
+            <p>Diferença entre o preço de compra e venda de um ativo. Exemplo: se o EUR/USD tem spread de 1.5 pips, o comprador paga 1.5 pips a mais que o vendedor.</p>
         </div>
-        
         <div class="termo">
-            <h2>lote</h2>
-            <p>Unidade padrão de negociação em um mercado, geralmente 100.000 unidades para moedas.</p>
-            <p><strong>Exemplo:</strong> Uma posição de 1 lote em EUR/USD equivale a 100.000 euros.</p>
+            <h2>Lote</h2>
+            <p>Unidade de negociação padrão em forex. Um lote corresponde a 100.000 unidades da moeda base.</p>
         </div>
-        
         <div class="termo">
-            <h2>alavancagem</h2>
-            <p>Relação entre o dinheiro que o trader possui e o dinheiro que o corretor lhe empresta para aumentar a exposição.</p>
-            <p><strong>Exemplo:</strong> Com alavancagem 1:100, um investimento de 1000 dólares pode controlar 100.000 dólares.</p>
+            <h2>Alavancagem</h2>
+            <p>Facilita a entrada em operações com pequenos investimentos, ampliando o potencial de ganho, mas também o risco.</p>
         </div>
-        
         <div class="termo">
-            <h2>margin</h2>
-            <p>Depósito inicial necessário para abrir uma posição em um mercado financeiro.</p>
-            <p><strong>Exemplo:</strong> Para abrir uma posição de 1 lote em EUR/USD, com uma margem de 2%, é necessário 2.000 dólares.</p>
+            <h2>Margem</h2>
+            <p>Quantia de dinheiro que o trader deve manter em sua conta para garantir as operações abertas.</p>
         </div>
-        
         <div class="termo">
-            <h2>stop</h2>
-            <p>Ponto de saída automático para uma posição aberta, definido pelo trader para limitar perdas.</p>
-            <p><strong>Exemplo:</strong> Um stop loss de 100 pips abaixo do preço atual.</p>
+            <h2>Stop</h2>
+            <p>Ordem que limita a perda em uma operação, encerrando a posição se o preço atingir um determinado nível.</p>
         </div>
-        
         <div class="termo">
-            <h2>take profit</h2>
-            <p>Ponto de saída automático para uma posição aberta, definido pelo trader para garantir ganhos.</p>
-            <p><strong>Exemplo:</strong> Um take profit de 150 pips acima do preço atual.</p>
+            <h2>Take Profit</h2>
+            <p>Ordem que limita o ganho em uma operação, encerrando a posição se o preço atingir um determinado nível.</p>
         </div>
-        
         <div class="termo">
-            <h2>long</h2>
-            <p>Ação de comprar uma posição em um mercado esperando que o valor suba.</p>
-            <p><strong>Exemplo:</strong> Comprar 1 lote em EUR/USD esperando que o preço suba.</p>
+            <h2>Long</h2>
+            <p>Operação de compra com a expectativa de que o preço subirá.</p>
         </div>
-        
         <div class="termo">
-            <h2>short</h2>
-            <p>Ação de vender uma posição em um mercado esperando que o valor desça.</p>
-            <p><strong>Exemplo:</strong> Vender 1 lote em EUR/USD esperando que o preço desça.</p>
+            <h2>Short</h2>
+            <p>Operação de venda com a expectativa de que o preço cairá.</p>
         </div>
-        
         <div class="termo">
-            <h2>gap</h2>
-            <p>Diferença de preço entre duas sessões de negociação, geralmente causada por eventos inesperados.</p>
-            <p><strong>Exemplo:</strong> Um gap positivo ou negativo ocorre no dia após um feriado importante.</p>
+            <h2>Gap</h2>
+            <p>Quebra de preço que ocorre em uma abertura de mercado, geralmente devido a eventos noturnos ou notícias.</p>
         </div>
-        
         <div class="termo">
-            <h2>volume</h2>
-            <p>Quantidade total de um ativo negociado em um período de tempo específico.</p>
-            <p><strong>Exemplo:</strong> O volume de um dia em uma bolsa de valores pode ser de 10 milhões de ações.</p>
+            <h2>Volume</h2>
+            <p>Quantidade de negócios realizados em um determinado período, indicando a liquidez do ativo.</p>
         </div>
-        
         <div class="termo">
             <h2>RSI</h2>
-            <p>Indicador técnico usado para determinar se um ativo está sobrevendido ou sobrecomprado.</p>
-            <p><strong>Exemplo:</strong> Um RSI de 30 sugere que o ativo pode estar sobrevendido, enquanto um de 70 sugere sobrecompra.</p>
+            <p>Índice de Força Relativa que mede a velocidade e o volume de mudanças de preços, indicando sobrecompra ou sobreaviso.</p>
         </div>
-        
         <div class="termo">
             <h2>MACD</h2>
-            <p>Indicador técnico que combina médias móveis para identificar tendências e mudanças de direção.</p>
-            <p><strong>Exemplo:</strong> O MACD cruzando acima da linha de sinal pode indicar a entrada em uma nova tendência de alta.</p>
+            <p>Indicador que compara a média móvel exponencial de curto e longo prazo, ajudando a identificar tendências.</p>
         </div>
-        
         <div class="termo">
-            <h2>suporte</h2>
-            <p>Nível de preço abaixo do qual o ativo não caiu em um certo período de tempo, indicando uma zona de compra.</p>
-            <p><strong>Exemplo:</strong> Um suporte de 1.10000 em EUR/USD.</p>
+            <h2>Suporte</h2>
+            <p>Nível de preço onde o ativo tende a encontrar demanda e evitar quedas.</p>
         </div>
-        
         <div class="termo">
-            <h2>resistência</h2>
-            <p>Nível de preço acima do qual o ativo não subiu em um certo período de tempo, indicando uma zona de venda.</p>
-            <p><strong>Exemplo:</strong> Uma resistência de 1.15000 em EUR/USD.</p>
+            <h2>Resistência</h2>
+            <p>Nível de preço onde o ativo tende a encontrar oferta e evitar subidas.</p>
         </div>
-        
         <div class="termo">
-            <h2>drawdown</h2>
-            <p>Perda máxima relativa de um ativo em relação ao seu máximo histórico.</p>
-            <p><strong>Exemplo:</strong> Um drawdown de 20% em um investimento que chegou a 100.000 euros.</p>
+            <h2>Drawdown</h2>
+            <p>Perda acumulada de capital em uma estratégia, geralmente medida em relação ao valor máximo atingido.</p>
         </div>
-        
         <div class="termo">
-            <h2>equity</h2>
-            <p>Patrimônio líquido do investidor, incluindo margem e lucros ou perdas acumulados.</p>
-            <p><strong>Exemplo:</strong> Se o investidor tem 10.000 euros em margem e um lucro acumulado de 5.000 euros, o equity é 15.000 euros.</p>
+            <h2>Equity</h2>
+            <p>Valor total da conta, incluindo ganhos e perdas acumulados.</p>
         </div>
-        
         <div class="termo">
-            <h2>margem livre</h2>
-            <p>Depósito disponível para novas negociações, calculado como a diferença entre o equity e a margem total.</p>
-            <p><strong>Exemplo:</strong> Se o equity é 15.000 euros e a margem total é 10.000 euros, a margem livre é 5.000 euros.</p>
+            <h2>Margem Livre</h2>
+            <p>Quantia de dinheiro disponível para operar, após deduzir a margem necessária para as posições abertas.</p>
         </div>
-        
         <div class="termo">
-            <h2>ordem limitada</h2>
-            <p>Ordem de negociação que estabelece um preço específico para entrar ou sair de uma posição.</p>
-            <p><strong>Exemplo:</strong> Uma ordem limitada de compra a 1.10000 em EUR/USD.</p>
+            <h2>Ordem Limitada</h2>
+            <p>Ordem que é executada apenas se o preço atingir um nível específico, acima ou abaixo do preço atual.</p>
         </div>
-        
-        <div class="termo">
-            <h2>ordem de stop limitada</h2>
-            <p>Combina a funcionalidade de um stop loss ou take profit com um preço de execução específico.</p>
-            <p><strong>Exemplo:</strong> Um stop limit de 100 pips abaixo do preço atual, mas que será executado apenas a 1.10000.</p>
-        </div>
-        
-        <div class="termo">
-            <h2>ordem de stop market</h2>
-            <p>Ordem que se executa imediatamente quando o preço atinge o preço de stop.</p>
-            <p><strong>Exemplo:</strong> Um stop market de 100 pips abaixo do preço atual.</p>
-        </div>
-        
-        <div class="termo">
-            <h2>ordem de take profit limit</h2>
-            <p>Ordem que se executa imediatamente quando o preço atinge o preço de take profit.</p>
-            <p><strong>Exemplo:</strong> Um take profit limit de 150 pips acima do preço atual.</p>
-        </div>
-        
-        <div class="termo">
-            <h2>ordem de take profit market</h2>
-            <p>Ordem que se executa imediatamente quando o preço atinge o preço de take profit.</p>
-            <p><strong>Exemplo:</strong> Um take profit market de 150 pips acima do preço atual.</p>
-        </div>
-        
-        <div class="termo">
-            <h2>ordem de stop limit market</h2>
-            <p>Ordem que se executa imediatamente quando o preço atinge o preço de stop, mas com um limite de preço.</p>
-            <p><strong>Exemplo:</strong> Um stop limit market de 100 pips abaixo do preço atual, mas com um limite de preço de 1.10000.</p>
-        </div>
-        
-        <div class="termo">
-            <h2>ordem de market</h2>
-            <p>Ordem que se executa imediatamente no melhor preço disponível.</p>
-            <p><strong>Exemplo:</strong> Uma ordem market de compra ou venda no mercado.</p
+    </div>
+    <footer>
+        © 2025 Glossário de Termos de Mercado
+    </footer>
+</body>
+</html>
