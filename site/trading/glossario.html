@@ -5,51 +5,43 @@
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            background-color: #121212;
-            color: #f5f5f5;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
-            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
         }
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 24px;
         }
         main {
             padding: 20px;
         }
-        .glossario {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 20px;
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 20px;
         }
         .termo {
-            background-color: #1e1e1e;
-            border: 1px solid #444;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 5px;
         }
-        .termo h2 {
-            margin: 0 0 10px 0;
-            font-size: 1.2em;
-            color: #00ffcc;
-        }
-        .termo p {
-            font-size: 0.95em;
-            line-height: 1.5;
+        .definicao {
+            font-size: 16px;
+            line-height: 1.6;
         }
         footer {
-            background-color: #1e1e1e;
             text-align: center;
-            padding: 15px;
-            margin-top: 30px;
-            font-size: 0.9em;
+            padding: 20px;
+            background-color: #1e1e1e;
             color: #888;
         }
     </style>
@@ -59,87 +51,87 @@
         <h1>Glossário de Termos de Mercado</h1>
     </header>
     <main>
-        <div class="glossario">
-            <div class="termo">
-                <h2>Pip</h2>
-                <p>Unidade de medida da variação de preços em mercados financeiros. Ex: EUR/USD cai de 1.1200 para 1.1195 = 5 pips.</p>
-            </div>
-            <div class="termo">
-                <h2>Spread</h2>
-                <p>Diferença entre o preço de compra e venda de um ativo. Ex: EUR/USD com spread de 1.5 pips.</p>
-            </div>
-            <div class="termo">
-                <h2>Lote</h2>
-                <p>Unidade de negociação padrão, geralmente 10.000 unidades da moeda base. Ex: 1 lote de EUR/USD = 10.000 EUR.</p>
-            </div>
-            <div class="termo">
-                <h2>Alavancagem</h2>
-                <p>Capacidade de negociar com capital menor que o valor do ativo. Ex: 1:100 de alavancagem.</p>
-            </div>
-            <div class="termo">
-                <h2>Margem</h2>
-                <p>Valor mínimo de capital exigido para abrir uma posição. Ex: margem de 10.000 USD para um lote de EUR/USD.</p>
-            </div>
-            <div class="termo">
-                <h2>Stop</h2>
-                <p>Ordem que limita as perdas ao fechar uma posição. Ex: stop em 1.1150 para uma posição comprada.</p>
-            </div>
-            <div class="termo">
-                <h2>Take Profit</h2>
-                <p>Ordem que limita os ganhos ao fechar uma posição. Ex: take profit em 1.1250 para uma posição comprada.</p>
-            </div>
-            <div class="termo">
-                <h2>Long</h2>
-                <p>Posição comprada, esperando que o preço suba. Ex: comprar EUR/USD com expectativa de alta.</p>
-            </div>
-            <div class="termo">
-                <h2>Short</h2>
-                <p>Posição vendida, esperando que o preço caia. Ex: vender EUR/USD com expectativa de queda.</p>
-            </div>
-            <div class="termo">
-                <h2>Gap</h2>
-                <p>Variação brusca de preços entre o fechamento e o início da sessão. Ex: abertura em 1.1200 após fechar em 1.1150.</p>
-            </div>
-            <div class="termo">
-                <h2>Volume</h2>
-                <p>Quantidade de negócios realizados em um ativo. Ex: volume elevado em EUR/USD indica alta liquidez.</p>
-            </div>
-            <div class="termo">
-                <h2>RSI</h2>
-                <p>Índice de Força Relativa que mede a sobrecompra ou sobreavaliação de um ativo. Ex: RSI acima de 70 indica sobrecompra.</p>
-            </div>
-            <div class="termo">
-                <h2>MACD</h2>
-                <p>Indicador que compara as médias móveis de diferentes períodos para identificar tendências. Ex: MACD positivo indica tendência de alta.</p>
-            </div>
-            <div class="termo">
-                <h2>Suporte</h2>
-                <p>Nível de preços onde o ativo tende a encontrar resistência à queda. Ex: suporte em 1.1150.</p>
-            </div>
-            <div class="termo">
-                <h2>Resistência</h2>
-                <p>Nível de preços onde o ativo tende a encontrar resistência à subida. Ex: resistência em 1.1250.</p>
-            </div>
-            <div class="termo">
-                <h2>Drawdown</h2>
-                <p>Perda acumulada de capital em uma estratégia ou conta. Ex: drawdown de 20% em 3 meses.</p>
-            </div>
-            <div class="termo">
-                <h2>Equity</h2>
-                <p>Valor total da conta, incluindo lucros e perdas. Ex: equity de 10.000 USD após operações.</p>
-            </div>
-            <div class="termo">
-                <h2>Margem Livre</h2>
-                <p>Valor disponível para abrir novas posições. Ex: margem livre de 8.000 USD.</p>
-            </div>
-            <div class="termo">
-                <h2>Ordem Limitada</h2>
-                <p>Ordem que é executada apenas em um preço específico. Ex: comprar EUR/USD a 1.1200.</p>
-            </div>
-        </div>
+        <ul>
+            <li>
+                <div class="termo">Pip</div>
+                <div class="definicao">Unidade de medida de movimento de preços em pares de moedas. Exemplo: EUR/USD movendo de 1.1200 para 1.1201 representa 1 pip.</div>
+            </li>
+            <li>
+                <div class="termo">Spread</div>
+                <div class="definicao">Diferença entre o preço de compra e venda de um ativo. Exemplo: Spread de EUR/USD de 1.5 pips.</div>
+            </li>
+            <li>
+                <div class="termo">Lote</div>
+                <div class="definicao">Unidade de negociação padrão, geralmente 10.000 unidades da moeda base. Exemplo: 1 lote de EUR/USD = 10.000 EUR.</div>
+            </li>
+            <li>
+                <div class="termo">Alavancagem</div>
+                <div class="definicao">Multiplicador que permite investir com capital menor. Exemplo: Alavancagem de 1:100 permite operar com 100x o capital.</div>
+            </li>
+            <li>
+                <div class="termo">Margem</div>
+                <div class="definicao">Quantia de dinheiro garantida pelo broker para operar com alavancagem. Exemplo: Margem de 10.000 USD para operar com 1 lote.</div>
+            </li>
+            <li>
+                <div class="termo">Stop</div>
+                <div class="definicao">Ordem que limita perdas ao fechar uma posição. Exemplo: Stop em 1.1100 para uma compra em 1.1200.</div>
+            </li>
+            <li>
+                <div class="termo">Take Profit</div>
+                <div class="definicao">Ordem que limita ganhos ao fechar uma posição. Exemplo: Take Profit em 1.1300 para uma compra em 1.1200.</div>
+            </li>
+            <li>
+                <div class="termo">Long</div>
+                <div class="definicao">Posição comprada com expectativa de aumento do preço. Exemplo: Comprar EUR/USD com expectativa de subida.</div>
+            </li>
+            <li>
+                <div class="termo">Short</div>
+                <div class="definicao">Posição vendida com expectativa de queda do preço. Exemplo: Vender EUR/USD com expectativa de queda.</div>
+            </li>
+            <li>
+                <div class="termo">Gap</div>
+                <div class="definicao">Diferença abrupta entre o preço de fechamento e o de abertura. Exemplo: Gap negativo após notícias negativas.</div>
+            </li>
+            <li>
+                <div class="termo">Volume</div>
+                <div class="definicao">Quantidade de negócios realizados em um período. Exemplo: Volume elevado em EUR/USD indica alta liquidez.</div>
+            </li>
+            <li>
+                <div class="termo">RSI</div>
+                <div class="definicao">Índice de Força Relativa que mede a força de um ativo. Exemplo: RSI acima de 70 indica sobrecompra.</div>
+            </li>
+            <li>
+                <div class="termo">MACD</div>
+                <div class="definicao">Indicador que compara médias móveis para identificar tendências. Exemplo: MACD cruzando a linha zero indica mudança de tendência.</div>
+            </li>
+            <li>
+                <div class="termo">Suporte</div>
+                <div class="definicao">Nível de preço onde o ativo tende a encontrar demanda. Exemplo: Suporte em 1.1200 após queda.</div>
+            </li>
+            <li>
+                <div class="termo">Resistência</div>
+                <div class="definicao">Nível de preço onde o ativo tende a encontrar oferta. Exemplo: Resistência em 1.1300 após subida.</div>
+            </li>
+            <li>
+                <div class="termo">Drawdown</div>
+                <div class="definicao">Perda acumulada de capital em uma estratégia. Exemplo: Drawdown de 20% em um período de 3 meses.</div>
+            </li>
+            <li>
+                <div class="termo">Equity</div>
+                <div class="definicao">Valor do patrimônio líquido em uma conta. Exemplo: Equity de 50.000 USD após ganhos e perdas.</div>
+            </li>
+            <li>
+                <div class="termo">Margem Livre</div>
+                <div class="definicao">Quantia disponível para operar. Exemplo: Margem livre de 50.000 USD após uso da margem.</div>
+            </li>
+            <li>
+                <div class="termo">Ordem Limitada</div>
+                <div class="definicao">Ordem que é executada apenas a um preço específico. Exemplo: Comprar EUR/USD a 1.1200.</div>
+            </li>
+        </ul>
     </main>
     <footer>
-        &copy; 2025 Glossário de Mercado - Todos os direitos reservados.
+        &copy; 2025 Glossário de Termos de Mercado
     </footer>
 </body>
 </html>
