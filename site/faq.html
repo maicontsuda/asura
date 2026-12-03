@@ -7,12 +7,12 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
+            background-color: #0f0f0f;
             color: #e0e0e0;
             line-height: 1.6;
         }
         header {
-            background-color: #1e1e1e;
+            background-color: #1a1a1a;
             padding: 20px 0;
             text-align: center;
         }
@@ -23,66 +23,65 @@
         }
         main {
             padding: 20px;
-            max-width: 800px;
-            margin: auto;
+            max-width: 900px;
+            margin: 0 auto;
         }
-        .faq {
-            margin-bottom: 30px;
+        h2 {
+            color: #ffffff;
+            margin-top: 40px;
         }
-        .faq h2 {
-            border-bottom: 2px solid #4a90e2;
-            padding-bottom: 5px;
-            margin-bottom: 10px;
-        }
-        .faq p {
+        ul {
             margin: 10px 0;
         }
+        li {
+            margin-bottom: 10px;
+        }
         a {
-            color: #4a90e2;
+            color: #00c8ff;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
         }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 12px;
+        }
     </style>
 </head>
 <body>
     <header>
-        <h1>Perguntas Frequentes - Asura</h1>
+        <h1>Perguntas Frequentes sobre o Asura</h1>
     </header>
     <main>
-        <div class="faq">
-            <h2>Como pagar com USDC na Base?</h2>
-            <p>Para pagar com USDC na rede Base, você deve utilizar uma carteira compatível com a rede Base, como a MetaMask configurada para a rede Base. Após conectar a carteira, acesse o contrato do Asura e envie os USDC diretamente para o endereço especificado. A transação será confirmada na rede Base.</p>
-        </div>
-        <div class="faq">
-            <h2>Como pagar com ETH na Base?</h2>
-            <p>Para pagar com ETH na rede Base, certifique-se de que sua carteira está configurada para a rede Base. Após conectar, acesse o contrato do Asura e envie os ETH diretamente para o endereço fornecido. A transação será processada na rede Base.</p>
-        </div>
-        <div class="faq">
-            < <h2>Como pagar com ETH na Mainnet?</h2>
-            <p>Para pagar com ETH na rede Ethereum Mainnet, configure sua carteira (como MetaMask) para a rede Ethereum. Acesse o contrato do Asura e envie os ETH para o endereço indicado. A transação será confirmada na rede Ethereum.</p>
-        </div>
-        <div class="faq">
-            <h2>Quais são os prazos de entrega?</h2>
-            <p>Os prazos de entrega variam conforme o tipo de serviço contratado. Após a confirmação do pagamento, o entregável será liberado em até 7 dias úteis. Caso haja atraso, você será notificado por e-mail ou via carteira inteligente.</p>
-        </div>
-        <div class="faq">
-            <h2>O que acontece se o pagamento falhar?</h2>
-            <p>Se o pagamento falhar, o contrato inteligente do Asura não liberará o entregável. Você será notificado sobre o status da transação e poderá reenviar o pagamento ou solicitar um reembolso, caso a transação tenha sido rejeitada.</p>
-        </div>
-        <div class="faq">
-            <h2>Como recebo o entregável?</h2>
-            <p>O entregável será liberado automaticamente para sua carteira inteligente após a confirmação do pagamento. Caso o entregável não seja recebido, verifique o status da transação ou entre em contato com o suporte do Asura.</p>
-        </div>
-        <div class="faq">
-            <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-            <p>A identidade on-chain ERC-8004 #1149100 é um identificador único associado à sua conta no Asura. É utilizado para rastrear transações e garantir a autenticidade das operações. Você pode verificar seu status na rede Ethereum usando uma ferramenta de exploração.</p>
-        </div>
-        <div class="faq">
-            <h2>Como solicitar um reembolso?</h2>
-            <p>Para solicitar um reembolso, entre em contato com o suporte do Asura por meio do canal de comunicação indicado. Forneça detalhes da transação, incluindo o hash e o endereço da carteira. O reembolso será processado conforme as políticas de cancelamento do serviço.</p>
-        </div>
+        <h2>Como pagar com USDC na Base?</h2>
+        <p>Para pagar com USDC na Base, você deve transferir o valor total para o endereço do contrato do Asura no network Base. Certifique-se de que o endereço de destino está correto e que o valor está em USDC. Após a transferência, aguarde alguns minutos para que a transação seja confirmada.</p>
+
+        <h2>Como pagar com ETH na Base?</h2>
+        <p>Para pagar com ETH na Base, envie o valor total para o endereço do contrato do Asura no network Base. É importante que o endereço esteja correto e que a transação seja feita com ETH. Após a transferência, aguarde a confirmação das blocos.</p>
+
+        <h2>Como pagar com ETH na Mainnet?</h2>
+        <p>Para pagar com ETH na Mainnet, utilize o endereço do contrato do Asura na rede Ethereum. Envie o valor total em ETH, garantindo que o endereço esteja correto e que a transação seja confirmada. A confirmação pode levar alguns minutos.</p>
+
+        <h2>Quais são os prazos?</h2>
+        <p>Os prazos variam conforme o tipo de projeto e a complexidade do entregável. Geralmente, o prazo começa a contar a partir da confirmação do pagamento e pode variar de 7 a 30 dias úteis. Caso haja atrasos, será informado por meio do contrato inteligente ou por meio do suporte.</p>
+
+        <h2>O que acontece se o pagamento falhar?</h2>
+        <p>Se o pagamento falhar, o valor não será creditado ao contrato do Asura e será devolvido ao remetente. Verifique o endereço de destino e o tipo de moeda antes da transferência. Em caso de erros, entre em contato com o suporte para solicitar o reembolso.</p>
+
+        <h2>Como recebo o entregável?</h2>
+        <p>O entregável será liberado conforme definido no contrato inteligente ou no termo de serviço. Após a confirmação do pagamento e a conclusão do projeto, o entregável será enviado para o endereço especificado no contrato ou via upload em uma plataforma de armazenamento.</p>
+
+        <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
+        <p>A identidade on-chain ERC-8004 #1149100 é um identificador único atribuído ao contrato do Asura na rede Ethereum. Ele permite a verificação e a rastreabilidade da identidade do contrato no blockchain, garantindo transparência e segurança.</p>
+
+        <h2>Como solicitar reembolso?</h2>
+        <p>Para solicitar reembolso, entre em contato com o suporte do Asura por meio do canal oficial. Forneça detalhes da transação, o endereço de origem e o motivo da solicitação. O reembolso será processado conforme as políticas estabelecidas.</p>
     </main>
+    <footer>
+        © 2025 Asura - Todos os direitos reservados
+    </footer>
 </body>
 </html>
