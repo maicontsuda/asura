@@ -5,155 +5,158 @@
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            background-color: #121212;
+            background-color: #1a1a1a;
             color: #ffffff;
             font-family: 'Arial', sans-serif;
+            line-height: 1.6;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .glossario {
-            width: 80%;
-            max-width: 800px;
-            margin: 50px 0;
             padding: 20px;
-            border-radius: 10px;
-            background-color: #282828;
-            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
         }
         h1 {
             text-align: center;
+            color: #ffffff;
             margin-bottom: 20px;
+        }
+        .glossario {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #242424;
         }
         .termo {
             margin-bottom: 20px;
-            display: flex;
-            align-items: center;
+            border-bottom: 1px solid #4a4a4a;
         }
-        .termo span {
-            font-weight: bold;
-            margin-right: 10px;
+        .termo:last-child {
+            border: none;
         }
         .definicao {
-            flex: 1;
+            margin-top: 10px;
         }
         .exemplo {
-            color: #cccccc;
+            color: #a5a5a5;
+            margin-top: 10px;
         }
     </style>
 </head>
 <body>
+    <h1>Glossário de Termos de Mercado</h1>
     <div class="glossario">
-        <h1>Glossário de Termos de Mercado</h1>
         <div class="termo">
-            <span>Pip</span>
-            <div class="definicao">Pequena unidade de medida de preços em negociações de câmbio e futuros de moedas. Por exemplo, 1 pip em uma moeda com 4 casas decimais equivale a 0,0001.</div>
-            <div class="exemplo">Se a taxa de câmbio de USD/JPY cai de 110,0000 para 109,9999, ela caiu 1 pip.</div>
+            <strong>Pip</strong><br>
+            <span class="definicao">Pequena unidade de variação em um preço de moeda. Por exemplo, 0.0001 em EUR/USD.</span><br>
+            <span class="exemplo">Exemplo: Um pip em EUR/USD é 0.0001.</span>
         </div>
         <div class="termo">
-            <span>Spread</span>
-            <div class="definicao">Diferença entre o preço de compra e venda de um ativo. Também pode ser a diferença entre as taxas de juros de dois títulos.</div>
-            <div class="exemplo">No mercado de ações, o spread pode ser a diferença entre o melhor preço de compra e venda do corretor.</div>
+            <strong>Spread</strong><br>
+            <span class="definicao">A diferença entre o preço de compra e venda de um ativo.</span><br>
+            <span class="exemplo">Exemplo: Se o preço de compra é 1.2000 e o de venda 1.2005, o spread é 5 pips.</span>
         </div>
         <div class="termo">
-            <span>Lote</span>
-            <div class="definicao">Unidade padrão de tamanho de negociação para um determinado ativo, como 100.000 unidades de uma moeda ou 1.000 barras de ouro.</div>
-            <div class="exemplo">Negociar 1 lote de EUR/USD equivale a uma posição de 100.000 euros.</div>
+            <strong>Lote</strong><br>
+            <span class="definicao">Unidade padrão de negociação em um mercado de futuros ou de ações.</span><br>
+            <span class="exemplo">Exemplo: Um lote padrão em forex é 100.000 unidades de moeda.</span>
         </div>
         <div class="termo">
-            <span>Alavancagem</span>
-            <div class="definicao">Permite que os traders controlem uma maior quantidade de ativos com um depósito inicial menor. Por exemplo, 1:100 significa que você pode controlar 100 vezes mais do que o valor depositado.</div>
-            <div class="exemplo">Com alavancagem 1:100, um investimento de R$100 pode controlar uma posição de R$10.000.</div>
+            <strong>Alavancagem</strong><br>
+            <span class="definicao">Relação entre o valor do investimento e o valor do empréstimo do corretor.</span><br>
+            <span class="exemplo">Exemplo: 1:100 alavancagem significa que você pode negociar 100 vezes o valor do seu depósito.</span>
         </div>
         <div class="termo">
-            <span>Margem</span>
-            <div class="definicao">Depósito inicial necessário para abrir uma posição. Serve como garantia do trader.</div>
-            <div class="exemplo">Se você abre uma posição de R$10.000 com alavancagem 1:100, a margem necessária é R$100.</div>
+            <strong>Margem</strong><br>
+            <span class="definicao">Depósito necessário para abrir uma posição.</span><br>
+            <span class="exemplo">Exemplo: Para abrir uma posição de 1 lote em EUR/USD, a margem requerida pode ser de 1000 EUR.</span>
         </div>
         <div class="termo">
-            <span>Stop</span>
-            <div class="definicao">Ordem de negociação que é executada quando um ativo atinge um determinado preço de entrada. Serve para limitar perdas.</div>
-            <div class="exemplo">Um stop loss de R$10.000 protege a posição de perder mais de R$10.000.</div>
+            <strong>Stop</strong><br>
+            <span class="definicao">Ordem de venda ou compra que é executada quando o preço atinge um determinado nível.</span><br>
+            <span class="exemplo">Exemplo: Um stop loss de 1.2000 venderá a posição quando o preço atinge 1.2000.</span>
         </div>
         <div class="termo">
-            <span>Take Profit</span>
-            <div class="definicao">Ordem de negociação que é executada quando um ativo atinge um determinado preço de lucro.</div>
-            <div class="exemplo">Um take profit de R$10.000 garante que a posição seja fechada se o ativo atingir R$10.000 acima do preço de abertura.</div>
+            <strong>Take Profit</strong><br>
+            <span class="definicao">Ordem de venda ou compra que é executada quando o preço atinge um determinado nível, garantindo lucros.</span><br>
+            <span class="exemplo">Exemplo: Um take profit de 1.2100 venderá a posição quando o preço atinge 1.2100.</span>
         </div>
         <div class="termo">
-            <span>Long</span>
-            <div class="definicao">Posição de compra de um ativo, esperando que o preço suba.</div>
-            <div class="exemplo">Comprar 1 lote de EUR/USD é uma posição longa.</div>
+            <strong>Long</strong><br>
+            <span class="definicao">Posição de compra em uma moeda ou ativo.</span><br>
+            <span class="exemplo">Exemplo: Uma posição longa em EUR/USD significa que você espera que o preço suba.</span>
         </div>
         <div class="termo">
-            <span>Short</span>
-            <div class="definicao">Posição de venda de um ativo, esperando que o preço desça.</div>
-            <div class="exemplo">Vender 1 lote de EUR/USD é uma posição short.</div>
+            <strong>Short</strong><br>
+            <span class="definicao">Posição de venda em uma moeda ou ativo.</span><br>
+            <span class="exemplo">Exemplo: Uma posição short em EUR/USD significa que você espera que o preço desça.</span>
         </div>
         <div class="termo">
-            <span>Gap</span>
-            <div class="definicao">Diferença entre o preço de fechamento e abertura de um ativo em um determinado período de tempo, geralmente devido a eventos excepcionais.</div>
-            <div class="exemplo">Um gap pode ocorrer durante feriados bancários ou crises financeiras.</div>
+            <strong>Gap</strong><br>
+            <span class="definicao">Diferença entre o preço final de um ativo no fim do dia e o preço inicial no início do dia seguinte.</span><br>
+            <span class="exemplo">Exemplo: Um gap pode ocorrer durante feriados ou fins de semana.</span>
         </div>
         <div class="termo">
-            <span>Volume</span>
-            <div class="definicao">Quantidade total de um ativo negociado durante um determinado período de tempo.</div>
-            <div class="exemplo">Um volume alto pode indicar alta liquidez e confiança no mercado.</div>
+            <strong>Volume</strong><br>
+            <span class="definicao">Quantidade de um ativo negociado em um determinado período de tempo.</span><br>
+            <span class="exemplo">Exemplo: O volume de negociação do EUR/USD pode ser alto durante o horário de mercado.</span>
         </div>
         <div class="termo">
-            <span>RSI</span>
-            <div class="definicao">Índice de Força Relativa (RSI) é um indicador de oscilação usado para determinar se um ativo está sobrecomprado ou sobrevendido.</div>
-            <div class="exemplo">Se o RSI de um ativo estiver acima de 70, pode indicar sobrecompra.</div>
+            <strong>RSI</strong><br>
+            <span class="definicao">Índice de Força Relativa que mede a força do movimento de preços.</span><br>
+            <span class="exemplo">Exemplo: Um RSI acima de 70 indica que o ativo está sobrecomprado.</span>
         </div>
         <div class="termo">
-            <span>MACD</span>
-            <div class="definicao">Índice de Diferença de Médias Móveis (MACD) é um indicador técnico usado para identificar mudanças na tendência de um ativo.</div>
-            <div class="exemplo">O cruzamento das linhas MACD pode indicar mudanças na tendência de um ativo.</div>
+            <strong>MACD</strong><br>
+            <span class="definicao">Índice de Médias Móveis Complementar que consiste em duas médias móveis exponenciais.</span><br>
+            <span class="exemplo">Exemplo: O MACD pode ser usado para identificar reversões de tendência.</span>
         </div>
         <div class="termo">
-            <span>Suporte</span>
-            <div class="definicao">Preço abaixo do qual o ativo não caiu em um período de tempo específico, sugerindo que essa área é um nível de resistência.</div>
-            <div class="exemplo">Se o preço de um ativo se mantém acima de R$10.00, R$10.00 pode ser um nível de suporte.</div>
+            <strong>Suporte</strong><br>
+            <span class="definicao">Nível de preço a partir do qual a ação de compra é forte o suficiente para impedir que o preço caia abaixo de um determinado nível.</span><br>
+            <span class="exemplo">Exemplo: O suporte de 1.2000 em EUR/USD pode impedir que o preço caia abaixo desse nível.</span>
         </div>
         <div class="termo">
-            <span>Resistência</span>
-            <div class="definicao">Preço acima do qual o ativo não subiu em um período de tempo específico, sugerindo que essa área é um nível de resistência.</div>
-            <div class="exemplo">Se o preço de um ativo se mantém abaixo de R$10.00, R$10.00 pode ser um nível de resistência.</div>
+            <strong>Resistência</strong><br>
+            <span class="definicao">Nível de preço a partir do qual a ação de venda é forte o suficiente para impedir que o preço suba acima de um determinado nível.</span><br>
+            <span class="exemplo">Exemplo: A resistência de 1.2100 em EUR/USD pode impedir que o preço suba acima desse nível.</span>
         </div>
         <div class="termo">
-            <span>Drawdown</span>
-            <div class="definicao">Perda relativa máxima de valor de uma posição ou conta de negociação desde o pico anterior.</div>
-            <div class="exemplo">Se a conta de um trader caiu de R$10.000 para R$8.000, o drawdown é de 20%.</div>
+            <strong>Drawdown</strong><br>
+            <span class="definicao">Perda máxima relativa de um ativo desde um pico até a próxima nova alta.</span><br>
+            <span class="exemplo">Exemplo: Um drawdown de 10% indica que o ativo caiu 10% desde seu pico.</span>
         </div>
         <div class="termo">
-            <span>Equity</span>
-            <div class="definicao">Valor total de uma conta de negociação, incluindo capital inicial, lucros e perdas.</div>
-            <div class="exemplo">Se uma conta de negociação tem R$10.000 de capital inicial e lucros de R$2.000, a equity é de R$12.000.</div>
+            <strong>Equity</strong><br>
+            <span class="definicao">Valor total do saldo da conta, incluindo posições abertas, margem usada e lucros ou perdas.</span><br>
+            <span class="exemplo">Exemplo: Se a conta tiver 10.000 EUR e uma posição de 1.000 EUR está em perdas, o equity será de 9.000 EUR.</span>
         </div>
         <div class="termo">
-            <span>Margem Livre</span>
-            <div class="definicao">Quantia de dinheiro disponível em uma conta para abertura de novas posições.</div>
-            <div class="exemplo">Se a conta tem R$12.000 de equity e R$1.000 de margem usada, a margem livre é de R$11.000.</div>
+            <strong>Margem Livre</strong><br>
+            <span class="definicao">Margem disponível para novas posições, calculada como a diferença entre o equity e a margem usada.</span><br>
+            <span class="exemplo">Exemplo: Se o equity é de 10.000 EUR e a margem usada é 2.000 EUR, a margem livre é de 8.000 EUR.</span>
         </div>
         <div class="termo">
-            <span>Ordem Limitada</span>
-            <div class="definicao">Ordem de negociação que é executada apenas quando o preço atinge um determinado nível.</div>
-            <div class="exemplo">Um stop limit de venda de R$10.000 é executado apenas se o preço atingir R$10.000.</div>
+            <strong>Ordem Limitada</strong><br>
+            <span class="definicao">Ordem de compra ou venda que é executada apenas quando o preço atinge um determinado nível.</span><br>
+            <span class="exemplo">Exemplo: Uma ordem limitada de venda a 1.2000 venderá a posição quando o preço atinge 1.2000.</span>
         </div>
         <div class="termo">
-            <span>Ordem Stop-Limit</span>
-            <div class="definicao">Ordem de negociação que é executada apenas se o preço atingir um determinado nível e permanecer por um período de tempo.</div>
-            <div class="exemplo">Um stop limit de venda de R$10.000 com um tempo de espera de 10 minutos é executado apenas se o preço atingir R$10.000 e permanecer por 10 minutos.</div>
+            <strong>Ordem Stop-Limit</strong><br>
+            <span class="definicao">Ordem de compra ou venda que é executada quando o preço atinge um determinado nível e uma ordem limitada é colocada.</span><br>
+            <span class="exemplo">Exemplo: Um stop-limit de venda a 1.2000 com um limite de 1.1995 venderá a posição quando o preço atinge 1.2000 e a ordem será executada a 1.1995.</span>
         </div>
         <div class="termo">
-            <span>Ordem Stop-Loss</span>
-            <div class="definicao">Ordem de negociação que é executada quando o preço atinge um determinado nível de perda.</div>
-            <div class="exemplo">Um stop loss de R$10.000 protege a posição de perder mais de R$10.000.</div>
+            <strong>Ordem Stop-Loss</strong><br>
+            <span class="definicao">Ordem de venda que é executada quando o preço atinge um determinado nível, limitando as perdas.</span><br>
+            <span class="exemplo">Exemplo: Um stop loss de 1.2000 venderá a posição quando o preço atinge 1.2000.</span>
         </div>
         <div class="termo">
-            <span>Ordem Take-Profit</span>
-            <div class="definicao">Ordem de negociação que é executada quando o preço atinge um determinado nível de lucro.</div>
-            <div class="exemplo">Um take profit de R$10.000 garante que a posição seja fechada se o ativo atingir R$10.000 acima do preço de abertura.</div>
+            <strong>Ordem Take-Profit</strong><br>
+            <span class="definicao">Ordem de venda que é executada quando o preço atinge um determinado nível, garantindo lucros.</span><br>
+            <span class="exemplo">Exemplo: Um take profit de 1.2100 venderá a posição quando o preço atinge 1.2100.</span>
         </div>
+        <div class="termo">
+            <strong>Horário de Mercado</strong><br>
+            <span class="definicao">Período durante o qual as negociações são realizadas no mercado de câmbio.</span><br>
+            <span class="exemplo">Exemplo: O horário de mercado de Londres é das 07:00 às 15:00 GMT.</span>
+        </div>
+        <div class="termo">
+            <strong>Horário de Noturno</strong><br>
+            <span class="definicao">Período durante o
