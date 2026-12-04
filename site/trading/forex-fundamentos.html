@@ -1,25 +1,61 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Fundamentos do Mercado Forex</title>
     <style>
         body {
-            background: #1e1e1e;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
             line-height: 1.6;
         }
-        h1, h2, p {
+        header {
+            background-color: #1e1e1e;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
             color: #ffffff;
         }
-        .highlight {
-            background-color: #333;
-            padding: 10px;
+        .aviso {
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            padding: 15px;
             margin: 20px 0;
+            font-style: italic;
         }
-        .highlight strong {
-            color: #ffcc00;
+        section {
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 900px;
+        }
+        h2 {
+            color: #ffffff;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            margin: 10px 0;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .horarios {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #4caf50;
+        }
+        .horarios h3 {
+            color: #ffffff;
+        }
+        .horarios p {
+            color: #ccc;
         }
     </style>
 </head>
@@ -27,42 +63,26 @@
     <header>
         <h1>Fundamentos do Mercado Forex</h1>
     </header>
-    <main>
-        <section>
-            <h2>O que é o Mercado Forex?</h2>
-            <p>O mercado forex, ou mercado de câmbio, é um mercado global onde moedas são compradas e vendidas. É o maior mercado financeiro do mundo, com uma liquidez impressionante e transações ocorrendo 24 horas por dia, 5 dias por semana.</p>
-        </section>
-        <section>
-            <h2>Pares de Moedas</h2>
-            <p>O forex utiliza pares de moedas para negociação. Por exemplo, o par EUR/USD representa a relação entre o euro e o dólar americano. O primeiro nome sempre é a moeda base, e o segundo é a moeda relativa. As principais moedas negociadas incluem o dólar americano (USD), o euro (EUR), o iene japonês (JPY) e o yen australiano (AUD).</p>
-        </section>
-        <section>
-            <h2>Pip</h2>
-            <p>O pip é a unidade de medida para o movimento de uma moeda. Para moedas principais, um pip equivale a 0,0001 na maioria dos pares. Por exemplo, um movimento de 0,0001 de um par de moedas é um movimento de 1 pip. Pips são importantes para calcular lucros e perdas.</p>
-        </section>
-        <section>
-            <h2>Lote</h2>
-            <p>Um lote padrão no forex é uma unidade de negociação que equivale a 100.000 unidades da moeda base em um par de moedas. Negociar em lotes permite que os investidores controlem grandes volumes de moedas com menos capital inicial.</p>
-        </section>
-        <section>
-            <h2>Alavancagem</h2>
-            <p>A alavancagem é a prática de negociar com um montante de dinheiro maior do que o capital disponível na conta. Isso permite que os investidores controlem grandes volumes de moedas com menos capital inicial. No entanto, ela também amplifica os riscos, pois qualquer movimento negativo em um lote pode resultar em perdas significativas.</p>
-        </section>
-        <section>
-            <h2>Spread</h2>
-            <p>O spread é a diferença entre o preço de compra (bid) e o preço de venda (ask) de uma moeda. É o custo que o negociador paga para abrir uma posição. O spread varia entre as moedas e pode ser influenciado por vários fatores, como a liquidez do mercado e a volatilidade.</p>
-        </section>
-        <section>
-            <h2>Horários de Sessão</h2>
-            <p>O forex tem três principais sessões de negociação: Tóquio (7h-15h UTC), Londres (13h-21h UTC) e Nova York (19h-3h UTC do dia seguinte). As sessões se sobrepõem parcialmente, o que resulta em um fluxo contínuo de negociações.</p>
-        </section>
-        <section>
-            <h2>Quem são os Participantes?</h2>
-            <p>Os participantes do mercado forex variam desde grandes bancos e instituições financeiras até corretoras de varejo e investidores privados. As grandes corporações também negociam para fins de hedge cambial.</p>
-        </section>
-        <section class="highlight">
-            <p><strong>AVISO:</strong> Este conteúdo é meramente educacional e não deve ser considerado como recomendação de investimento. Investir em forex envolve riscos consideráveis e você deve sempre considerar suas próprias capacidades financeiras e de risco antes de participar.</p>
-        </section>
-    </main>
+    <section>
+        <p>O mercado forex, ou mercado cambial, é um dos maiores e mais líquidos mercados financeiros do mundo. Ele envolve a compra e venda de moedas, sendo o principal instrumento para a gestão de riscos e obtenção de rendimento. O forex é caracterizado pela sua operação 24 horas por dia, 5 dias por semana, permitindo que traders possam operar em diferentes horários e zonas horárias.</p>
+        
+        <div class="aviso">
+            Este conteúdo é educacional e não constitui recomendação de investimento.
+        </div>
+        
+        <h2>O que é um par de moedas?</h2>
+        <p>Um par de moedas é a combinação de duas moedas que são negociadas simultaneamente. O primeiro componente do par é chamado de "moeda base", e o segundo é a "moeda contra". Exemplos comuns incluem USD/JPY (dólar americano contra iene japonês) e EUR/USD (euro contra dólar americano).</p>
+        
+        <h2>Pip, Lote e Alavancagem</h2>
+        <p>O <strong>pip</strong> é a unidade de movimento mais pequena de um par de moedas, geralmente representando 0,0001 da cotação. O <strong>lote</strong> é a quantidade de moedas negociada, com um lote padrão sendo 100.000 unidades da moeda base. A <strong>alavancagem</strong> permite que os traders operem com capital menor, ampliando os ganhos e os riscos.</p>
+        
+        <h2>Spread e Participantes do Mercado</h2>
+        <p>O <strong>spread</strong> é a diferença entre o preço de compra e venda de uma moeda, representando o custo de transação. Os participantes do mercado forex incluem banqueiros, corretores, investidores institucionais, traders individuais e centrais de resgate, que atuam como grandes compradores e vendedores de moedas.</p>
+        
+        <div class="horarios">
+            <h3>Horários de Sessão do Mercado Forex</h3>
+            <p>As sessões do mercado forex ocorrem em três zonas horárias principais: <strong>Tóquio</strong>, <strong>Londres</strong> e <strong>Nova York</strong>. A sessão de Tóquio começa às 19h (horário de Brasília) e termina às 23h, seguida pela sessão de Londres, que vai das 23h às 4h do dia seguinte, e finalmente a sessão de Nova York, que vai das 4h às 16h.</p>
+        </div>
+    </section>
 </body>
 </html>
