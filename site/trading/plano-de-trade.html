@@ -1,150 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo de Estratégia</title>
+    <title>Plano de Trade - Educação Financeira</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f0f0f0;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
-        header {
-            background-color: #2a2a2a;
+        .container {
+            background-color: #282828;
             padding: 20px;
-            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            width: 80%;
+            max-width: 800px;
         }
         h1 {
-            margin: 0;
-            font-size: 24px;
-        }
-        section {
-            background-color: #1e1e1e;
-            padding: 20px;
-            margin: 20px 0;
-            border-left: 4px solid #00ffcc;
-        }
-        h2 {
-            margin-top: 0;
-            font-size: 18px;
-            border-bottom: 2px solid #00ffcc;
-            padding-bottom: 5px;
+            text-align: center;
         }
         p {
             line-height: 1.6;
         }
-        ul {
-            padding-left: 20px;
+        .section {
+            margin-bottom: 20px;
         }
-        .checklist {
-            list-style-type: none;
-            padding-left: 0;
+        .section h2 {
+            color: #828282;
         }
-        .checklist li {
-            padding: 5px 0;
-            background-color: #2a2a2a;
-            border-left: 4px solid #00ffcc;
-            margin: 5px 0;
+        .checklist, .template {
+            margin-left: 20px;
         }
-        .checklist li::before {
-            content: "✅";
-            color: #00ffcc;
-            margin-right: 10px;
-        }
-        .registro {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border: 1px solid #00ffcc;
-            margin-top: 20px;
-        }
-        .registro h3 {
-            margin: 0 0 10px 0;
-        }
-        .registro table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        .registro th, .registro td {
-            border: 1px solid #00ffcc;
-            padding: 8px;
-            text-align: center;
-        }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            margin-top: 30px;
-            border: 1px solid #00ffcc;
-        }
-        .aviso p {
-            font-style: italic;
+        .checklist ul, .template ul {
+            list-style-type: disc;
+            margin-left: 20px;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Plano de Trade - Modelo de Estratégia</h1>
-    </header>
-    <section>
-        <h2>Objetivos</h2>
-        <p>Objetivo principal: Gerar rendimento mensal de 5% com risco controlado e disciplina. Priorizar a preservação do capital e a consistência nas operações.</p>
-    </section>
-    <section>
-        <h2>Mercados</h2>
-        <p>Operações serão realizadas no mercado de ações brasileiro (B3) e no mercado de futuros da BM&FBOVESPA. Priorizamos ativos com liquidez e volatilidade moderada.</p>
-    </section>
-    <section>
-        <<h2>Horários</h2>
-        <p>Operações serão feitas entre as 09:00 e 15:30 (horário de Brasília). Não serão realizadas operações após o fechamento da bolsa ou em horários de alta volatilidade.</p>
-    </section>
-    <section>
-        <h2>Regras de Entrada e Saída</h2>
-        <ul>
-            <li>Entrada: Apenas após a confirmação de um padrão técnico ou ruptura de nível de suporte/resistência.</li>
-            <li>Saída: Quando o preço atinge o objetivo de lucro (10-15%) ou o stop-loss (5-8%).</li>
-            <li>Regra de 2%: Nenhuma operação deve exceder 2% do capital disponível.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Limite de perdas diária de 1% do capital. Caso ultrapassado, a operação é encerrada imediatamente e o trade é analisado para evitar repetição.</p>
-    </section>
-    <section>
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <ul class="checklist">
-            <li>Verificar se o nível de risco está dentro da margem permitida.</li>
-            <li>Confirmar a presença de um sinal técnico válido.</li>
-            <li>Verificar se o stop-loss está alinhado com o plano de trade.</li>
-            <li>Assegurar que o mercado está em uma tendência clara.</li>
-            <li>Revisar a análise de risco/benefício.</li>
-        </ul>
-    </section>
-    <section class="registro">
-        <h3>Template de Registro</h3>
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Ativo</th>
-                <th>Entrada</th>
-                <th>Stop-Loss</th>
-                <th>Take-Profit</th>
-                <th>Resultado</th>
-                <th>Comentário</th>
-            </tr>
-            <tr>
-                <td>15/10/2025</td>
-                <td>BOVA11</td>
-                <td>R$ 125,00</td>
-                <td>R$ 120,00</td>
-                <td>R$ 130,00</td>
-                <td>+4%</td>
-                <td>Confirmação de tendência de alta.</td>
-            </tr>
-        </table>
-    </section>
-    <section class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações em mercados financeiros envolvem risco de perda de capital. Consulte um profissional antes de investir.</p>
-    </section>
+    <div class="container">
+        <h1>Plano de Trade - Educação Financeira</h1>
+        <p>Este plano de trade é um guia educacional para ajudar você a entender melhor o processo de trade. Lembre-se, o conteúdo aqui apresentado não constitui recomendações de trade, mas sim um instrumento para aprimorar suas habilidades e conhecimentos.</p>
+        
+        <div class="section">
+            <h2>Objetivos</h2>
+            <p>Os objetivos deste plano de trade são:</p>
+            <ul>
+                <li>Compreender os elementos básicos do trade</li>
+                <li>Desenvolver estratégias eficazes</li>
+                <li>Manter uma gestão de riscos eficiente</li>
+                <li>Tomar decisões informadas</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Mercados</h2>
+            <p>Os mercados são a base do trade. Este plano considera mercados como ações, moedas, commodities e índices. Cada mercado tem suas particularidades e estratégias únicas.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Horários</h2>
+            <p>Horários de trade variam conforme o mercado. Por exemplo, a bolsa de valores abriu às 9:30 AM e fecha às 3:00 PM no horário local. Atenção especial deve ser dada a horários de alta liquidez.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Regras de Entrada/Saída</h2>
+            <p>Regras claras para entrar e sair de operações são fundamentais. Exemplos incluem:</p>
+            <ul>
+                <li>Entrar quando a linha de suporte é quebrada</li>
+                <li>Sair quando a linha de resistência é quebrada</li>
+                <li>Usar indicadores técnicos para sinais de entrada/saída</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Limite de Perdas Diárias</h2>
+            <p>Definir um limite de perdas diárias é crucial para evitar maiores perdas. Por exemplo, se a perda diária ultrapassar 2%, o trade deve ser encerrado.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Checklist Antes de Abrir Operação</h2>
+            <p>Um checklist pode ajudar a garantir que nada seja esquecido antes de abrir uma operação. Exemplos incluem:</p>
+            <ul class="checklist">
+                <li>Verificar o horário do mercado</li>
+                <li>Revisar a estratégia atual</li>
+                <li>Verificar a saúde financeira geral</li>
+                <li>Examinar as notícias relevantes</li>
+                <li>Verificar a disponibilidade de fundos</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Template de Registro</h2>
+            <p>Manter um registro detalhado de suas operações é essencial para aprendizado e melhoria. Um template de registro pode incluir:</p>
+            <ul class="template">
+                <li>Data e horário da operação</li>
+                <li>Tipo de operação (compra/venda)</li>
+                <li>Preço de entrada/saída</li>
+                <li>Quantidade de ações/moedas</li>
+                <li>Resultado financeiro</li>
+                <li>Observações</li>
+            </ul>
+        </div>
+    </div>
 </body>
 </html>
