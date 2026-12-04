@@ -7,109 +7,111 @@
         body {
             background-color: #121212;
             color: #ffffff;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
+            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 20px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
         .container {
-            max-width: 800px;
-            margin: auto;
-        }
-        h1 {
-            color: #ff6f69;
+            background-color: #212121;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px 2px rgba(0, 0, 0, 0.5);
+            width: 80%;
+            max-width: 600px;
             text-align: center;
         }
-        h2 {
-            color: #ffcc66;
-            margin-top: 30px;
-        }
-        p {
-            margin: 10px 0;
-        }
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-        }
-        .checklist {
-            margin-top: 20px;
-        }
-        .checklist h2 {
-            color: #ffcc66;
-        }
-        .checklist ul {
+        h1 {
+            font-size: 2.5em;
             margin-bottom: 20px;
+        }
+        .service-checklist {
+            list-style-type: none;
+            padding: 0;
+        }
+        .service-checklist li {
+            margin: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .service-checklist .criteria {
+            width: 60%;
+        }
+        .service-checklist .common-errors {
+            width: 20%;
+            text-align: right;
+        }
+        .service-checklist .review-guide {
+            width: 20%;
+            text-align: right;
+        }
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            color: #888888;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
-        <p>Este checklist foi criado para garantir que todos os serviços do Asura sejam entregues de forma de alta qualidade. Use-o como um guia para revisar seu trabalho antes de finalizar e entregar.</p>
-        <h2>Landing Page</h2>
-        <p><strong>Critérios de Aceite:</strong> A landing page deve ser atraente, intuitiva e informativa. Deve conter informações claras sobre o serviço, chamar a atenção do usuário e ter um design responsivo.</p>
-        <p><strong>Erros Comuns a Evitar:</strong>
-            <ul>
-                <li>Design inconsistente ou fora de moda</li>
-                <li>Textos confusos ou difíceis de entender</li>
-                <li>Carregamento lento ou problemas técnicos</li>
-            </ul>
-        </p>
-        <p><strong>Como Revisar:</strong>
-            <ul>
-                <li>Teste em diferentes dispositivos e navegadores</li>
-                <li>Verifique se a navegação é intuitiva</li>
-                <li>Confira a legibilidade do texto e as cores usadas</li>
-            </ul>
-        </p>
-        <h2>Texto de Apresentação</h2>
-        <p><strong>Critérios de Aceite:</strong> O texto deve ser conciso, informativo e capaz de capturar a atenção do leitor. Deve ser claro e direto, sem excessos ou informações desnecessárias.</p>
-        <p><strong>Erros Comuns a Evitar:</strong>
-            <ul>
-                <li>Textos longos e complexos</li>
-                <li>Erros gramaticais ou de ortografia</li>
-                <li>Informações irrelevantes ou redundantes</li>
-            </ul>
-        </p>
-        <p><strong>Como Revisar:</strong>
-            <ul>
-                <li>Lê-lo em voz alta para verificar a fluidez</li>
-                <li>Verifique a gramática e a ortografia</li>
-                <li>Elimine informações desnecessárias</li>
-            </ul>
-        </p>
-        <h2>Revisão de Texto</h2>
-        <p><strong>Critérios de Aceite:</strong> O texto revisado deve estar livre de erros gramaticais, ortográficos e de pontuação. Deve ser claro, conciso e coeso.</p>
-        <p><strong>Erros Comuns a Evitar:</strong>
-            <ul>
-                <li>Erros gramaticais ou ortográficos</li>
-                <li>Pontuação inadequada</li>
-                <li>Conflitos de ideias ou incoerências</li>
-            </ul>
-        </p>
-        <p><strong>Como Revisar:</strong>
-            <ul>
-                <li>Revisar cuidadosamente o texto</li>
-                <li>Verificar a gramática e a pontuação</li>
-                <li>Revisar para garantir a coesão e a clareza</li>
-            </ul>
-        </p>
-        <h2>5 Ideias de Conteúdo</h2>
-        <p><strong>Critérios de Aceite:</strong> Os conteúdos devem ser relevantes, atraentes e informativos. Deve haver uma combinação de textos, imagens e vídeos para garantir que o conteúdo seja engajador.</p>
-        <p><strong>Erros Comuns a Evitar:</strong>
-            <ul>
-                <li>Conteúdo repetitivo ou irrelevante</li>
-                <li>Falta de engajamento com o público-alvo</li>
-                <li>Imagens ou vídeos de baixa qualidade</li>
-            </ul>
-        </p>
-        <p><strong>Como Revisar:</strong>
-            <ul>
-                <li>Verificar se o conteúdo é relevante e engajador</li>
-                <li>Verificar a qualidade das imagens e vídeos</li>
-                <li>Confirmar que há uma boa combinação de diferentes tipos de conteúdo</li>
-            </ul>
-        </p>
+        <ul class="service-checklist">
+            <li>
+                <div class="criteria">
+                    <h2>Landing Page</h2>
+                    <p>É essencial que a landing page seja atraente, clara e direta ao ponto. O design deve ser moderno e visualmente atraente. O conteúdo deve ser conciso e informativo, destacando os principais benefícios do serviço.</p>
+                </div>
+                <div class="common-errors">
+                    <p>Comumente, as landing pages podem estar com problemas de navegação ou ter conteúdo excessivamente longo, tornando-a menos atraente.</p>
+                </div>
+                <div class="review-guide">
+                    <p>Antes de entregar, verifique se a página é responsiva, se os links funcionam corretamente e se a informação é fácil de ser encontrada.</p>
+                </div>
+            </li>
+            <li>
+                <div class="criteria">
+                    <h2>Texto de Apresentação</h2>
+                    <p>Os textos devem ser bem estruturados, com uma introdução clara, desenvolvimento detalhado e conclusão sólida. O conteúdo deve ser atraente e informativo, destacando os benefícios do serviço e como ele pode ajudar o cliente.</p>
+                </div>
+                <div class="common-errors">
+                    <p>Erros comuns incluem textos confusos, falta de clareza ou informação redundante.</p>
+                </div>
+                <div class="review-guide">
+                    <p>Revise o texto para garantir que a estrutura seja adequada, que a gramática esteja correta e que a mensagem seja clara e concisa.</p>
+                </div>
+            </li>
+            <li>
+                <div class="criteria">
+                    <h2>Revisão de Texto</h2>
+                    <p>A revisão de texto é crucial para garantir que o conteúdo esteja livre de erros gramaticais, ortográficos e de estilo. O texto deve ser claro, preciso e de fácil leitura.</p>
+                </div>
+                <div class="common-errors">
+                    <p>Erros comuns incluem gramática incorreta, uso inapropriado de pontuação e vocabulário descontextualizado.</p>
+                </div>
+                <div class="review-guide">
+                    <p>Antes de entregar, verifique se o texto está livre de erros, se a estrutura é adequada e se a mensagem é clara.</p>
+                </div>
+            </li>
+            <li>
+                <div class="criteria">
+                    <h2>5 Ideias de Conteúdo</h2>
+                    <p>Os cinco ideias de conteúdo devem ser criativas, relevantes e alinhadas com os objetivos do serviço. Eles devem abordar diferentes aspectos do serviço e serem capazes de atrair e engajar o público-alvo.</p>
+                </div>
+                <div class="common-errors">
+                    <p>Erros comuns incluem ideias pouco originais ou descontextualizadas, falta de relevância para o público-alvo ou falta de diversidade de tópicos.</p>
+                </div>
+                <div class="review-guide">
+                    <p>Revise as ideias para garantir que elas sejam criativas, relevantes e engajadoras. Verifique se cada ideia aborda um aspecto diferente do serviço e se elas são alinhadas com o público-alvo.</p>
+                </div>
+            </li>
+        </ul>
     </div>
+    <footer>
+        <p>&copy; 2023 Asura. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
