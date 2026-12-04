@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -7,40 +7,43 @@
         body {
             background-color: #121212;
             color: #ffffff;
-            font-family: Arial, sans-serif;
+            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
         header {
-            text-align: center;
-            padding: 1rem;
-            background-color: #212121;
-        }
-        h1 {
-            margin: 0;
+            padding: 20px;
+            background-color: #222;
             color: #ffffff;
+            text-align: center;
         }
         main {
-            padding: 2rem;
+            width: 80%;
+            max-width: 1200px;
+            padding: 20px;
+            background-color: #282828;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
         }
-        section {
-            margin-bottom: 2rem;
+        article {
+            flex: 1;
+            background-color: #333;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+            min-width: 300px;
         }
         h2 {
-            color: #ffffff;
+            color: #ff6f69;
         }
         p {
             line-height: 1.6;
-        }
-        .content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .error {
-            color: #ff4d4d;
-        }
-        .suggestion {
-            color: #3498db;
         }
     </style>
 </head>
@@ -48,39 +51,38 @@
     <header>
         <h1>Nichos de Pequenos Negócios - Conteúdo e Pacotes</h1>
     </header>
-    <main class="content">
-        <section>
+    <main>
+        <article>
             <h2>Cafeterias</h2>
-            <p>Para cafeterias, o conteúdo deve focar em receitas de café, informações sobre os tipos de café, dicas de decoração e experiências de clientes. Erros comuns incluem falta de conteúdo sobre novas tendências em café. Sugestão de pacote: 10 receitas exclusivas, 5 tutoriais de decoração e 20 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Para cafeterias, o conteúdo deve focar na qualidade dos ingredientes, processos de preparo, e experiências de degustação. Erros comuns incluem falta de conteúdo sobre a origem dos ingredientes e história da empresa. Um pacote completo incluiria tutoriais de preparo, histórias sobre ingredientes e fornecedores, e experiências de degustação.</p>
+        </article>
+        <article>
             <h2>Docerias</h2>
-            <p>Docerias precisam de conteúdo sobre novos sabores, dicas de como manter a doceria limpa e saudável, e experiências de clientes. Erros comuns são falta de conteúdo sobre a história dos doces. Sugestão de pacote: 15 novos sabores, 5 dicas de higiene e 10 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Docerias devem focar em receitas inovadoras, histórias por trás dos doces, e a qualidade do atendimento. Erros comuns são a falta de detalhes sobre as receitas e a história dos doces. Um pacote completo poderia incluir tutoriais de preparo, histórias sobre os doces e seus ingredientes, e descrições detalhadas do atendimento ao cliente.</p>
+        </article>
+        <article>
             <h2>Floriculturas</h2>
-            <p>Floriculturas devem focar em tutoriais de arranjos florais, dicas de cuidados com plantas e histórias de clientes. Erros comuns incluem falta de conteúdo sobre a escolha de flores adequadas para diferentes ocasiões. Sugestão de pacote: 10 tutoriais de arranjos, 5 dicas de cuidados e 15 histórias de clientes.</p>
-        </section>
-        <section>
-            <h2>Estúdios de Tatuagem</h2>
-            <p>Estúdios de tatuagem devem ter conteúdo sobre as técnicas de tatuagem, dicas para cuidar da pele após a tatuagem e histórias de clientes. Erros comuns são falta de conteúdo sobre a importância de escolher o estúdio certo. Sugestão de pacote: 5 tutoriais, 10 dicas de cuidados e 10 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Floriculturas devem focar na qualidade das flores, cuidados com elas, e histórias por trás de cada espécie. Erros comuns incluem falta de conteúdo sobre os cuidados com as plantas. Um pacote completo incluiria tutoriais de cuidados, histórias sobre as espécies, e detalhes sobre a qualidade das flores.</p>
+        </article>
+        <article>
+            <h2>Estúdios de Tatuagem</higiene, segurança e história do estúdio. Erros comuns são falta de conteúdo sobre a experiência do cliente. Um pacote completo incluiria tutoriais sobre a tatuagem, histórias de clientes satisfeitos, e detalhes sobre a segurança e higiene do estúdio.</p>
+        </article>
+        <article>
             <h2>Barbearias</h2>
-            <p>Barbearias precisam de conteúdo sobre cortes de cabelo e barba, dicas de cuidados com o cabelo e histórias de clientes. Erros comuns incluem falta de conteúdo sobre a importância de escolher o barbeiro certo. Sugestão de pacote: 10 cortes de cabelo, 5 dicas de cuidados e 15 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Barbearias devem focar em técnicas de barba, cuidados com a barba, e histórias por trás do serviço. Erros comuns incluem falta de conteúdo sobre a técnica de barba. Um pacote completo incluiria tutoriais de barba, histórias de clientes satisfeitos, e detalhes sobre a qualidade do serviço.</p>
+        </article>
+        <article>
             <h2>Petshops</h2>
-            <p>Petshops devem focar em tutoriais de cuidados com animais de estimação, dicas de alimentação e histórias de clientes. Erros comuns são falta de conteúdo sobre a importância de escolher um petshop confiável. Sugestão de pacote: 10 tutoriais de cuidados, 5 dicas de alimentação e 10 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Petshops devem focar em cuidados com animais, produtos de cuidado, e histórias por trás dos produtos. Erros comuns são falta de conteúdo sobre os cuidados com os animais. Um pacote completo incluiria tutoriais de cuidados, histórias sobre os produtos, e detalhes sobre a qualidade dos produtos.</p>
+        </article>
+        <article>
             <h2>Personal Trainers</h2>
-            <p>Personal trainers devem ter conteúdo sobre exercícios, dicas de alimentação saudável e histórias de clientes. Erros comuns incluem falta de conteúdo sobre a importância de um treinador certificado. Sugestão de pacote: 10 exercícios, 5 dicas de alimentação e 15 histórias de clientes.</p>
-        </section>
-        <section>
+            <p>Personal Trainers devem focar em técnicas de treinamento, história do treinador, e benefícios do treinamento. Erros comuns incluem falta de conteúdo sobre as técnicas de treinamento. Um pacote completo incluiria tutoriais de treinamento, histórias do treinador, e detalhes sobre os benefícios do treinamento.</p>
+        </article>
+        <article>
             <h2>Lojas Vintage</h2>
-            <p>Lojas vintage precisam de conteúdo sobre a história dos itens vintage, dicas de como cuidar de peças antigas e histórias de clientes. Erros comuns são falta de conteúdo sobre a importância de comprar de vendedores confiáveis. Sugestão de pacote: 10 itens vintage, 5 dicas de cuidados e 10 histórias de clientes.</p>
-        </section>
+            <p>Lojas Vintage devem focar em história dos objetos, cuidados com os itens, e experiência de compra. Erros comuns são falta de conteúdo sobre a história dos objetos. Um pacote completo incluiria tutoriais de cuidados, histórias dos objetos, e detalhes sobre a experiência de compra.</p>
+        </article>
     </main>
 </body>
 </html>
