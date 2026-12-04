@@ -1,143 +1,100 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Asura - Serviços de Conteúdo e Web</title>
+    <title>Serviços do Asura</title>
     <style>
         body {
-            background-color: #1a1a1a;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #ffffff;
         }
         .container {
-            max-width: 800px;
-            width: 100%;
-            margin: 50px auto;
-            padding: 20px;
-            background-color: #222222;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 20px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
         }
         .service {
+            background-color: #1e1e1e;
+            border-left: 4px solid #ff6b6b;
+            padding: 25px;
             margin-bottom: 40px;
+            border-radius: 8px;
         }
         .service h2 {
             margin-top: 0;
+            color: #ffffff;
         }
         .service p {
             margin: 10px 0;
         }
-        .service ul {
-            list-style: none;
-            padding: 0;
+        .service .price {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 10px;
         }
-        .service li {
-            margin: 5px 0;
+        .service .description {
+            font-size: 1rem;
         }
-        .service footer {
-            margin-top: 20px;
-            text-align: center;
+        .service .target {
+            color: #ff6b6b;
+        }
+        .service .included {
+            color: #4caf50;
+        }
+        .service .deadline {
+            color: #2196f3;
         }
     </style>
 </head>
 <body>
+    <header>
+        <h1>Serviços do Asura</h1>
+    </header>
     <div class="container">
-        <div class="header">
-            <h1>Asura - Serviços de Conteúdo e Web</h1>
-            <p>Transformando ideias em soluções digitais de alta qualidade.</p>
-        </div>
         <div class="service">
             <h2>Landing Page 2 USDC</h2>
-            <p>Nossa landing page é projetada para capturar a atenção do seu público-alvo e convertê-lo em clientes. Oferecemos design moderno, otimização para SEO, integração com formulários de contato e testes de A/B.</p>
-            <p>Para quem serve:</p>
-            <ul>
-                <li>Empreendedores e pequenas empresas</li>
-                <li>Profissionais de marketing digital</li>
-                <li>Blogueiros e influenciadores</li>
-            </ul>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Design responsivo</li>
-                <li>SEO otimizado</li>
-                <li>Formulário de contato personalizado</li>
-                <li>Testes de A/B</li>
-                <li>Atualizações gratuitas durante 30 dias</li>
-            </ul>
-            <p>Prazo: 14 dias</p>
-            <p>Preço: 2 USDC</p>
-            <footer>
-                <p>Entre em contato para mais informações ou para agendar seu projeto.</p>
-            </footer>
+            <p>Uma landing page é uma página web específica com o objetivo de converter visitantes em leads ou clientes. Nossa landing page é otimizada para gerar conversões com um design moderno e focado na experiência do usuário.</p>
+            <p><strong>Para quem serve:</strong> Empresas que desejam promover um produto, serviço ou campanha específica.</p>
+            <p><strong>O que está incluso:</strong> Design responsivo, chamada para ação clara, formulário de contato, integração com CRM e otimização para SEO.</p>
+            <p><strong>Prazo:</strong> 10 dias úteis.</p>
+            <p class="price">Preço: 2 USDC</p>
         </div>
         <div class="service">
             <h2>Texto de Apresentação 1 USDC</h2>
-            <p>Um texto de apresentação é crucial para apresentar seus produtos ou serviços de forma clara e concisa. Nosso texto de apresentação é feito sob medida, adaptando-se às suas necessidades e objetivos de marketing.</p>
-            <p>Para quem serve:</p>
-            <ul>
-                <li>Empreendedores de pequenas e médias empresas</li>
-                <li>Profissionais de marketing</li>
-                <li>Blogueiros e influenciadores</li>
-            </ul>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Investigação de mercado</li>
-                <li>Revisão e ajustes</li>
-                <li>Entrega em formato de texto pronto para uso</li>
-            </ul>
-            <p>Prazo: 7 dias</p>
-            <p>Preço: 1 USDC</p>
-            <footer>
-                <p>Entre em contato para mais informações ou para agendar seu projeto.</p>
-            </footer>
+            <p>Um texto de apresentação é uma forma de comunicar a sua marca, valor ou proposta de forma clara e impactante. Ele pode ser usado em materiais de marketing, apresentações ou divulgação de produtos.</p>
+            <p><strong>Para quem serve:</strong> Profissionais, empreendedores e empresas que desejam destacar sua proposta de valor.</p>
+            <p><strong>O que está incluso:</strong> Redação de texto de até 500 palavras, revisão de clareza e tom, e ajustes conforme necessidade.</p>
+            <p><deadline class="deadline">Prazo: 5 dias úteis.</deadline></p>
+            <p class="price">Preço: 1 USDC</p>
         </div>
         <div class="service">
             <h2>Revisão de Texto 1 USDC</h2>
-            <p>Nossa revisão de texto oferece a oportunidade de aprimorar a qualidade do seu conteúdo. Nosso time de revisores profissionais garante que seu texto esteja livre de erros gramaticais, ortográficos e de pontuação.</p>
-            <p>Para quem serve:</p>
-            <ul>
-                <li>Empreendedores de pequenas e médias empresas</li>
-                <li>Profissionais de marketing</li>
-                <li>Blogueiros e influenciadores</li>
-            </ul>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>Revisão de gramática e ortografia</li>
-                <li>Correção de pontuação</li>
-                <li>Revisão de estilo e consistência</li>
-            </ul>
-            <p>Prazo: 5 dias</p>
-            <p>Preço: 1 USDC</p>
-            <footer>
-                <p>Entre em contato para mais informações ou para agendar seu projeto.</p>
-            </footer>
+            <p>A revisão de texto é um serviço que ajuda a garantir que seu conteúdo esteja claro, coerente e livre de erros gramaticais e ortográficos. É ideal para textos que serão publicados em sites, e-mails, artigos ou materiais de marketing.</p>
+            <p><strong>Para quem serve:</strong> Profissionais que desejam revisar textos antes de publicar, empresas que querem garantir a qualidade de seus materiais.</p>
+            <p><strong>O que está incluso:</strong> Revisão gramatical, ortográfica e de clareza; sugestões de melhorias de tom e estrutura; correção de erros de pontuação.</p>
+            <p><strong>Prazo:</strong> 3 dias úteis.</p>
+            <p class="price">Preço: 1 USDC</p>
         </div>
         <div class="service">
             <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Gerar conteúdo de alta qualidade pode ser um desafio. Nossas ideias de conteúdo são criadas para ajudar a estimular a criatividade e a fornecer um ponto de partida para a produção de conteúdo. Oferecemos cinco ideias distintas e únicas para cada projeto.</p>
-            <p>Para quem serve:</p>
-            <ul>
-                <li>Empreendedores de pequenas e médias empresas</li>
-                <li>Profissionais de marketing</li>
-                <li>Blogueiros e influenciadores</li>
-            </ul>
-            <p>O que está incluso:</p>
-            <ul>
-                <li>5 ideias criativas e únicas</li>
-                <li>Entrega em formato de texto pronto para uso</li>
-            </ul>
-            <p>Prazo: 3 dias</p>
-            <p>Preço: 0,5 USDC</p>
-            <footer>
-                <p>Entre em contato para mais informações ou para agendar seu projeto.</p>
-            </footer>
+            <p>Gerar ideias de conteúdo é essencial para manter sua presença digital relevante e engajadora. Nossas ideias são criadas com base em sua área de atuação e objetivos, ajudando a atrair o público certo.</p>
+            <p><strong>Para quem serve:</strong> Blogueiros, empreendedores e marcas que buscam novas estratégias de conteúdo para seus canais.</p>
+            <p><strong>O que está incluso:</strong> 5 ideias de conteúdo, com sugestões de formatos (artigo, vídeo, infográfico, etc.), público-alvo e objetivos claros.</p>
+            <p><strong>Prazo:</strong> 2 dias úteis.</p>
+            <p class="price">Preço: 0,5 USDC</p>
         </div>
     </div>
 </body>
