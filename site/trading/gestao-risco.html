@@ -8,83 +8,92 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px 0;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
             font-size: 2.5em;
+            color: #ffffff;
         }
-        header p {
-            margin: 5px 0 0;
-            font-size: 1em;
-            color: #888;
-        }
-        main {
-            padding: 20px;
-            max-width: 900px;
-            margin: auto;
-        }
+
         section {
-            margin-bottom: 30px;
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+            border-left: 4px solid #6200ea;
+            border-right: 4px solid #6200ea;
         }
+
         h2 {
-            color: #ff9800;
-            margin-top: 30px;
+            color: #ffffff;
+            margin-top: 40px;
         }
+
         p {
-            font-size: 1.1em;
+            font-size: 1em;
         }
-        ul {
-            margin: 10px 0;
-            padding-left: 20px;
+
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #6200ea;
+            padding: 15px;
+            margin: 30px 0;
+            border-radius: 8px;
         }
+
+        .aviso p {
+            font-weight: bold;
+            color: #ff4081;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #aaa;
+            background-color: #121212;
+            color: #888;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Gestão de Risco em Operações</h1>
-        <p>Conteúdo educacional, não é recomendação</p>
     </header>
-    <main>
-        <section>
-            <h2>Risco por Operação</h2>
-            <p>Em operações de mercado, é fundamental limitar o risco por operação a um pequeno percentual do seu capital, geralmente entre 1% e 2%. Isso significa que, em caso de perda, o impacto no seu patrimônio será mínimo e você poderá manter a capacidade de operar com segurança.</p>
-        </section>
-        <section>
-            <h2>Stop Loss e Take Profit</h2>
-            <p>O stop loss é uma ordem de venda que limita as perdas ao definir um nível de preço acima do qual você não deseja ir. Já o take profit é uma ordem de venda que limita os lucros, garantindo que você saia da operação antes que o mercado volte a se mover contra você.</p>
-        </section>
-        <section>
-            <h2>Position Sizing</h2>
-            <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco que você está disposto a assumir, garantindo que você não tenha exposição excessiva em nenhuma única operação.</p>
-        </section>
-        <section>
-            <h2>Risco/Retorno</h2>
-            <p>O risco/retorno é a relação entre o risco assumido e o potencial retorno da operação. É importante que essa relação seja favorável, ou seja, que o retorno potencial seja significativamente maior que o risco assumido.</p>
-        </section>
-        <section>
-            <h2>Drawdown</h2>
-            <p>O drawdown é a perda acumulada de capital em um período de tempo. É um indicador de risco que mostra o quanto você pode perder em uma sequência de operações negativas. A gestão de risco visa minimizar esse impacto.</p>
-        </section>
-        <section>
-            <h2>Por Que a Maioria Perde Dinheiro</h2>
-            <p>Muitos traders perdem dinheiro devido a falta de disciplina, gestão de risco inadequada e emocionalidade. Operar sem um plano, ignorar os limites de risco e não ter uma estratégia clara são fatores comuns que levam ao fracasso.</p>
-        </section>
-    </main>
+
+    <section>
+        <h2>Risco por Operação</h2>
+        <p>Em operações de trading, é fundamental limitar o risco de cada operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso garante que mesmo em operações que resultem em perdas, o impacto sobre o capital não será crítico. A ideia é proteger o capital e manter a capacidade de operar no longo prazo.</p>
+
+        <h2>Stop Loss e Take Profit</h2>
+        <p>O stop loss é uma ordem que limita as perdas, enquanto o take profit define o ponto em que a operação será encerrada com lucro. Ambos são ferramentas essenciais para manter disciplina e evitar emoções que podem levar a decisões irracionais.</p>
+
+        <h2>Position Sizing</h2>
+        <p>O position sizing refere-se ao tamanho da posição que será aberta em cada operação. Ele deve ser calculado com base no risco aceitável, garantindo que, mesmo em perdas, o capital não fique exposto a riscos excessivos.</p>
+
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno (risk/reward) é a relação entre a perda potencial e o lucro esperado. Uma boa estratégia busca um risco/retorno de no mínimo 1:2, ou seja, para cada unidade de risco, o potencial de lucro é de duas unidades.</p>
+
+        <h2>Drawdown</h2>
+        <p>O drawdown é a queda percentual do capital em relação ao valor máximo atingido. É uma métrica que ajuda a medir a volatilidade e a capacidade de recuperação de uma estratégia.</p>
+
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Apesar da existência de estratégias eficazes, a maioria dos traders perde dinheiro por falta de disciplina, gestão de risco inadequada e falta de conhecimento. Muitos entram no mercado sem um plano claro, reagindo às emoções em vez de seguir uma estratégia estruturada.</p>
+
+        <div class="aviso">
+            <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As operações com mercados financeiros envolvem riscos e podem resultar em perdas.</p>
+        </div>
+    </section>
+
     <footer>
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. Sempre consulte um profissional antes de investir.</p>
+        &copy; 2025 - Educação em Trading e Gestão de Risco
     </footer>
 </body>
 </html>
