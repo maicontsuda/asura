@@ -5,54 +5,84 @@
     <title>Comparação entre contratar o Asura, um freelancer e uma agência</title>
     <style>
         body {
-            background-color: #1a1a1a;
+            background-color: #121212;
             color: #f0f0f0;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
+            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 20px;
-        }
-        h1 {
-            color: #3498db;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
         .container {
-            max-width: 800px;
-            margin: 0 auto;
+            width: 80%;
+            max-width: 1200px;
             padding: 20px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
         }
-        .section {
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        section {
             margin-bottom: 40px;
         }
-        .section h2 {
-            color: #34495e;
+        section:last-child {
+            margin-bottom: 0;
         }
-        .section ul {
-            list-style-type: disc;
-            margin-left: 20px;
+        .comparison {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .option {
+            width: 30%;
+            margin: 10px;
+            background-color: #212121;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+        }
+        .option h2 {
+            margin-top: 0;
+        }
+        .option p {
+            line-height: 1.6;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Comparação entre contratar o Asura, um freelancer e uma agência</h1>
-        <div class="section">
-            <h2>Contratar o Asura</h2>
-            <p>O Asura é uma plataforma especializada em contratar freelancers de alta qualidade. A vantagem principal é a economia, pois o preço é significativamente mais baixo em comparação com contratar uma agência. No entanto, a qualidade do trabalho pode variar, dependendo do freelancer escolhido. O processo é simples e rápido, mas pode levar mais tempo para que as necessidades específicas do projeto sejam atendidas, pois os freelancers podem ter outros projetos em andamento.</p>
-            <p><strong>Vantagens:</strong> Preço competitivo, facilidade de contratação, diversidade de talentos disponíveis.</p>
-            <p><strong>Limitações:</strong> Qualidade do trabalho pode variar, prazo pode ser mais longo.</p>
-        </div>
-        <div class="section">
-            <h2>Contratar um Freelancer</h2>
-            <p>Contratar um freelancer individual pode ser uma opção mais personalizada e direta. O preço pode variar amplamente, dependendo da experiência e do portfólio do freelancer. O processo de contratação pode ser mais demorado, pois é necessário negociar o contrato, definir as expectativas e garantir que o trabalho seja concluído conforme planejado. No entanto, a qualidade do trabalho tende a ser mais consistente, já que você pode escolher alguém com experiência específica em seu campo.</p>
-            <p><strong>Vantagens:</strong> Qualidade do trabalho consistente, possibilidade de contratação de especialistas.</p>
-            <p><strong>Limitações:</strong> Pode ser mais caro, processo demorado, risco de não atender às expectativas.</p>
-        </div>
-        <div class="section">
-            <h2>Contratar uma Agência</h2>
-            <p>Contratar uma agência de freelancers pode ser a melhor opção para projetos complexos que requerem uma equipe diversificada de profissionais. O preço geralmente é mais elevado em comparação com contratar freelancers individuais ou plataformas como o Asura. No entanto, as agências oferecem um processo mais eficiente, pois eles gerenciam a equipe e garantem que o trabalho seja concluído dentro do prazo e com a qualidade desejada. Além disso, a agência pode oferecer suporte adicional, como planejamento estratégico e gestão de projetos.</p>
-            <p><strong>Vantagens:</strong> Qualidade do trabalho mais consistente, suporte adicional, prazo mais controlado.</p>
-            <p><strong>Limitações:</strong> Preço mais alto, processo mais complexo, pode haver menos flexibilidade.</p>
-        </div>
+        <section>
+            <div class="comparison">
+                <div class="option">
+                    <h2>Contratar o Asura</h2>
+                    <p><strong>Preço:</strong> O Asura oferece planos personalizados, mas em geral, o custo é mais baixo comparado a uma agência, mas pode ser mais caro do que um freelancer.</p>
+                    <p><strong>Prazo:</strong> O Asura tem equipes especializadas e pode oferecer prazos mais curtos para projetos complexos.</p>
+                    <p><strong>Processo:</strong> O processo é mais ágil, com comunicação direta entre o cliente e a equipe do Asura.</p>
+                    <p><strong>Vantagens:</strong> Qualidade de trabalho, suporte técnico e manutenção contínuas.</p>
+                    <p><strong>Limitações:</strong> Pode não ser a melhor opção para projetos muito específicos ou necessidades únicas.</p>
+                </div>
+                <div class="option">
+                    <h2>Freelancer</h2>
+                    <p><strong>Preço:</strong> Os freelancers costumam cobrar menos do que as agências, mas podem variar muito dependendo da experiência do profissional.</p>
+                    <p><strong>Prazo:</strong> O prazo pode variar muito, dependendo da disponibilidade do freelancer e do volume de trabalho.</p>
+                    <p><strong>Processo:</strong> O processo é mais flexível, mas pode ser desafiador garantir a qualidade do trabalho sem supervisão constante.</p>
+                    <p><strong>Vantagens:</strong> Flexibilidade, custo-benefício e possibilidade de contratar profissionais especializados.</p>
+                    <p><strong>Limitações:</strong> Risco de qualidade variável, falta de suporte técnico e manutenção.</p>
+                </div>
+                <div class="option">
+                    <h2>Agência</h2>
+                    <p><strong>Preço:</strong> As agências geralmente cobram mais, mas oferecem um serviço completo e uma equipe especializada.</p>
+                    <p><strong>Prazo:</strong> Os prazos podem ser mais longos, mas a agência pode garantir a execução do projeto dentro do planejado.</p>
+                    <p><strong>Processo:</strong> O processo é mais estruturado, com múltiplos pontos de contato e supervisão.</p>
+                    <p><strong>Vantagens:</strong> Serviço completo, suporte técnico e manutenção, e garantia de qualidade.</p>
+                    <p><strong>Limitações:</strong> Pode ser mais caro, processos mais burocráticos e pode haver um deslocamento de responsabilidades.</p>
+                </div>
+            </div>
+        </section>
     </div>
 </body>
 </html>
