@@ -5,78 +5,109 @@
     <title>Perguntas Frequentes sobre Contratar o Asura</title>
     <style>
         body {
-            background-color: #121212;
-            color: #f8f8f8;
+            background: #121212;
+            color: #FFFFFF;
             font-family: 'Arial', sans-serif;
-            margin: 0;
-            padding: 0;
+            line-height: 1.6;
         }
-        .container {
+        h1 {
+            text-align: center;
+            color: #33CC33;
+        }
+        .faq-container {
             max-width: 800px;
             margin: 0 auto;
             padding: 20px;
         }
-        h1 {
-            color: #f7d633;
-            text-align: center;
+        .faq-item {
+            margin-bottom: 20px;
         }
-        .faq {
-            margin-bottom: 30px;
+        .faq-question {
+            font-size: 1.2em;
+            cursor: pointer;
+            padding: 10px;
+            background: #222222;
+            color: #FFFFFF;
         }
-        .faq h2 {
-            color: #f7d633;
-            margin-bottom: 10px;
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background: #333333;
+            color: #FFFFFF;
         }
-        .faq p {
-            margin: 5px 0;
+        .faq-answer p {
+            margin: 0;
         }
-        a {
-            color: #f7d633;
-            text-decoration: none;
+        .faq-item.active .faq-question {
+            background: #444444;
         }
-        a:hover {
-            text-decoration: underline;
+        .faq-item.active .faq-answer {
+            display: block;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <div class="faq-container">
         <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
-        <div class="faq">
-            <h2>Como posso pagar o Asura?</h2>
-            <p>Para pagamento, você pode optar por USDC na Base, ETH na Base ou ETH mainnet. Por favor, verifique as instruções de pagamento em nossa plataforma.</p>
+        <div class="faq-item">
+            <div class="faq-question">Como posso pagar o Asura?</div>
+            <div class="faq-answer">
+                <p>O Asura aceita pagamentos em USDC na Base, ETH na Base e ETH mainnet. Escolha a forma de pagamento mais conveniente para você.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Quais são os prazos para a contratação do Asura?</h2>
-            <p>Nossos prazos variam conforme o projeto. Normalmente, entregamos dentro de 7 a 14 dias úteis após o pagamento. Para projetos maiores, os prazos podem ser estendidos. </p>
+        <div class="faq-item">
+            <div class="faq-question">Quais são os prazos de pagamento?</div>
+            <div class="faq-answer">
+                <p>Os prazos de pagamento variam dependendo do método de pagamento escolhido. Normalmente, pagamentos em USDC na Base são processados em alguns minutos, enquanto pagamentos em ETH na Base e mainnet podem levar até 10 minutos.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>O que acontece se o pagamento falhar?</h2>
-            <p>Se o pagamento falhar, o seu pedido será automaticamente cancelado e você receberá um reembolso imediato. Por favor, verifique sua conexão bancária ou criptográfica antes de prosseguir.</p>
+        <div class="faq-item">
+            <div class="faq-question">O que acontece se o pagamento falhar?</div>
+            <div class="faq-answer">
+                <p>Se o pagamento falhar, você será notificado imediatamente. Por favor, verifique suas informações de pagamento e tente novamente. Se o problema persistir, entre em contato com o suporte.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Como recebo o entregável do Asura?</h2>
-            <p>Seu entregável será enviado diretamente para a sua carteira ERC-8004 #1149100. Por favor, verifique a disponibilidade e o status da transação.</p>
+        <div class="faq-item">
+            <div class="faq-question">Como recebo o entregável após o pagamento?</div>
+            <div class="faq-answer">
+                <p>O entregável será disponibilizado imediatamente após a confirmação do pagamento. Verifique seu endereço de carteira para garantir que o pagamento tenha sido efetuado corretamente.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Qual é o processo de identidade on-chain ERC-8004?</h2>
-            <p>A identidade on-chain ERC-8004 é um sistema de verificação de identidade baseado em blockchain. Ao entrar em contato conosco, você precisará fornecer sua identidade on-chain para validação.</p>
+        <div class="faq-item">
+            <div class="faq-question">Qual é a identidade on-chain do Asura?</div>
+            <div class="faq-answer">
+                <p>A identidade on-chain do Asura é ERC-8004 #1149100. Você pode verificar essa identidade em qualquer explorador de blockchain.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Como faço para obter suporte ao reembolso?</h2>
-            <p>Para solicitar reembolso, entre em contato conosco através do suporte@asura.com. Por favor, forneça os detalhes necessários para processar a sua solicitação.</p>
+        <div class="faq-item">
+            <div class="faq-question">Como posso solicitar um reembolso?</div>
+            <div class="faq-answer">
+                <p>Para solicitar um reembolso, entre em contato com o suporte do Asura. Inclua detalhes do seu pedido e do pagamento original. O processo de reembolso pode levar até 7 dias úteis.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Qual é a garantia do Asura?</h2>
-            <p>Nosso serviço oferece uma garantia de 30 dias. Se você não estiver satisfeito com o serviço, entre em contato conosco para mais informações sobre a garantia.</p>
+        <div class="faq-item">
+            <div class="faq-question">Qual é o prazo de validade do contrato?</div>
+            <div class="faq-answer">
+                <p>O contrato é válido por 30 dias a partir da data de pagamento. Após esse período, o contrato será automaticamente encerrado.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>Posso dividir o pagamento em parcelas?</h2>
-            <p>Sim, podemos dividir o pagamento em até 3 parcelas. Por favor, verifique a opção de pagamento na nossa plataforma.</p>
+        <div class="faq-item">
+            <div class="faq-question">Posso cancelar o contrato a qualquer momento?</div>
+            <div class="faq-answer">
+                <p>Sim, você pode cancelar o contrato a qualquer momento, mas não será elegível para reembolso. Confirme com o suporte do Asura para cancelar o contrato.</p>
+            </div>
         </div>
-        <div class="faq">
-            <h2>O Asura oferece descontos para pagamentos antecipados?</h2>
-            <p>Sim, pagamentos antecipados oferecem descontos de até 10%. Por favor, verifique a nossa página de descontos para mais detalhes.</p>
+        <div class="faq-item">
+            <div class="faq-question">Qual é o método de contato para o suporte do Asura?</div>
+            <div class="faq-answer">
+                <p>Você pode entrar em contato com o suporte do Asura através do e-mail suporte@asura.com ou pelo chat ao vivo disponível no site.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Qual é a garantia oferecida pelo Asura?</div>
+            <div class="faq-answer">
+                <p>O Asura oferece uma garantia de 30 dias. Se você não estiver satisfeito com o serviço, entre em contato com o suporte para solicitar um reembolso.</p>
+            </div>
         </div>
     </div>
 </body>
