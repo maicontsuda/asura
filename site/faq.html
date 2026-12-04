@@ -5,44 +5,36 @@
     <title>Perguntas Frequentes sobre Contratar o Asura</title>
     <style>
         body {
-            background: #121212;
-            color: #FFFFFF;
+            background-color: #0e1117;
+            color: #ffffff;
             font-family: 'Arial', sans-serif;
-            line-height: 1.6;
-        }
-        h1 {
+            margin: 0;
+            padding: 0;
             text-align: center;
-            color: #33CC33;
         }
         .faq-container {
             max-width: 800px;
-            margin: 0 auto;
+            margin: 50px auto;
             padding: 20px;
+            background-color: #1e2124;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #ffffff;
+            font-size: 2.5em;
+            margin-bottom: 20px;
         }
         .faq-item {
             margin-bottom: 20px;
+            line-height: 1.5;
         }
-        .faq-question {
+        .faq-item h2 {
+            color: #4a4a4a;
             font-size: 1.2em;
-            cursor: pointer;
-            padding: 10px;
-            background: #222222;
-            color: #FFFFFF;
+            margin-bottom: 10px;
         }
-        .faq-answer {
-            display: none;
-            padding: 10px;
-            background: #333333;
-            color: #FFFFFF;
-        }
-        .faq-answer p {
-            margin: 0;
-        }
-        .faq-item.active .faq-question {
-            background: #444444;
-        }
-        .faq-item.active .faq-answer {
-            display: block;
+        .faq-item p {
+            color: #ffffff;
         }
     </style>
 </head>
@@ -50,64 +42,44 @@
     <div class="faq-container">
         <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
         <div class="faq-item">
-            <div class="faq-question">Como posso pagar o Asura?</div>
-            <div class="faq-answer">
-                <p>O Asura aceita pagamentos em USDC na Base, ETH na Base e ETH mainnet. Escolha a forma de pagamento mais conveniente para você.</p>
-            </div>
+            <h2>Como pagar?</h2>
+            <p>Para pagar, você pode optar por USDC na Base ou ETH na Base. Para pagamentos em ETH mainnet, utilize a identidade on-chain ERC-8004 #1149100.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Quais são os prazos de pagamento?</div>
-            <div class="faq-answer">
-                <p>Os prazos de pagamento variam dependendo do método de pagamento escolhido. Normalmente, pagamentos em USDC na Base são processados em alguns minutos, enquanto pagamentos em ETH na Base e mainnet podem levar até 10 minutos.</p>
-            </div>
+            <h2>Quais são os prazos de pagamento?</h2>
+            <p>O prazo para pagamento é de 3 dias úteis após a confirmação do pagamento. Se o pagamento for feito fora desse prazo, consulte nosso suporte.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">O que acontece se o pagamento falhar?</div>
-            <div class="faq-answer">
-                <p>Se o pagamento falhar, você será notificado imediatamente. Por favor, verifique suas informações de pagamento e tente novamente. Se o problema persistir, entre em contato com o suporte.</p>
-            </div>
+            <h2>O que acontece se o pagamento falhar?</h2>
+            <p>Se o pagamento falhar, você será notificado via e-mail. Por favor, verifique sua conta bancária ou carteira Ethereum para garantir que os detalhes estejam corretos.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Como recebo o entregável após o pagamento?</div>
-            <div class="faq-answer">
-                <p>O entregável será disponibilizado imediatamente após a confirmação do pagamento. Verifique seu endereço de carteira para garantir que o pagamento tenha sido efetuado corretamente.</p>
-            </div>
+            <h2>Como recebo o entregável?</h2>
+            <p>O entregável será disponibilizado via metadados na transação ERC-8004. Certifique-se de que sua carteira Ethereum esteja conectada para receber.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Qual é a identidade on-chain do Asura?</div>
-            <div class="faq-answer">
-                <p>A identidade on-chain do Asura é ERC-8004 #1149100. Você pode verificar essa identidade em qualquer explorador de blockchain.</p>
-            </div>
+            <h2>Qual identidade on-chain ERC-8004 #1149100?</h2>
+            <p>A identidade on-chain ERC-8004 #1149100 é a identificação oficial do Asura na blockchain Ethereum. Use-a para garantir a integridade do pagamento.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Como posso solicitar um reembolso?</div>
-            <div class="faq-answer">
-                <p>Para solicitar um reembolso, entre em contato com o suporte do Asura. Inclua detalhes do seu pedido e do pagamento original. O processo de reembolso pode levar até 7 dias úteis.</p>
-            </div>
+            <h2>Posso fazer reembolso?</h2>
+            <p>Reembolsos só serão permitidos se o contrato for cancelado antes da finalização. Entre em contato com nosso suporte para mais informações.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Qual é o prazo de validade do contrato?</div>
-            <div class="faq-answer">
-                <p>O contrato é válido por 30 dias a partir da data de pagamento. Após esse período, o contrato será automaticamente encerrado.</p>
-            </div>
+            <h2>Qual é a forma de pagamento para USDC na Base?</h2>
+            <p>Para pagamentos em USDC na Base, envie os fundos para a conta USDC: usdc-base.asura.com. A confirmação do pagamento será enviada automaticamente.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Posso cancelar o contrato a qualquer momento?</div>
-            <div class="faq-answer">
-                <p>Sim, você pode cancelar o contrato a qualquer momento, mas não será elegível para reembolso. Confirme com o suporte do Asura para cancelar o contrato.</p>
-            </div>
+            <h2>Posso pagar em ETH na Mainnet?</h2>
+            <p>Sim, você pode pagar em ETH na Mainnet. Certifique-se de usar a identidade on-chain ERC-8004 #1149100 para garantir a integridade do pagamento.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Qual é o método de contato para o suporte do Asura?</div>
-            <div class="faq-answer">
-                <p>Você pode entrar em contato com o suporte do Asura através do e-mail suporte@asura.com ou pelo chat ao vivo disponível no site.</p>
-            </div>
+            <h2>Qual é o processo para cancelamento do contrato?</h2>
+            <p>Para cancelar o contrato, entre em contato com nosso suporte. O cancelamento só será efetivo após a confirmação do suporte e da equipe de contrato.</p>
         </div>
         <div class="faq-item">
-            <div class="faq-question">Qual é a garantia oferecida pelo Asura?</div>
-            <div class="faq-answer">
-                <p>O Asura oferece uma garantia de 30 dias. Se você não estiver satisfeito com o serviço, entre em contato com o suporte para solicitar um reembolso.</p>
-            </div>
+            <h2>Como posso entrar em contato com suporte?</h2>
+            <p>Entre em contato com nosso suporte através do e-mail suporte@asura.com ou pelo chat no site. Nossa equipe estará à disposição para ajudar.</p>
         </div>
     </div>
 </body>
