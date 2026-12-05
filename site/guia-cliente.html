@@ -1,57 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Como Contratar o Asura</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
         }
         header {
-            background-color: #1e1e1e;
             padding: 20px;
+            background-color: #222;
             text-align: center;
-        }
-        h1 {
-            color: #00ffcc;
         }
         main {
             padding: 20px;
-            max-width: 1000px;
-            margin: auto;
+            background-color: #1c1c1c;
+            color: #ffffff;
         }
-        h2 {
-            color: #00ffcc;
-            margin-top: 40px;
-        }
-        p {
-            line-height: 1.6;
-        }
-        ul {
-            margin-top: 15px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .step {
-            background-color: #1a1a1a;
-            padding: 15px;
-            border-left: 5px solid #00ffcc;
+        h1 {
+            font-size: 2.5em;
             margin-bottom: 20px;
         }
-        .highlight {
-            color: #00ffcc;
-            font-weight: bold;
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin-bottom: 15px;
         }
-        footer {
-            text-align: center;
+        .steps {
+            list-style: none;
+            padding: 0;
+        }
+        .steps li {
+            margin-bottom: 20px;
+        }
+        .steps li span {
+            font-size: 1.2em;
+            margin-right: 10px;
+        }
+        .step-title {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .step-content {
+            font-size: 1em;
+            line-height: 1.5;
+        }
+        .footer {
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
-            font-size: 0.9em;
+            background-color: #222;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .footer p {
+            color: #888;
         }
     </style>
 </head>
@@ -60,42 +65,50 @@
         <h1>Como Contratar o Asura</h1>
     </header>
     <main>
-        <p>Para contratar o Asura, siga os passos abaixo com atenção. O processo é simples e seguro, garantindo que você tenha um serviço de alta qualidade e confiável.</p>
+        <div class="step-title">Passo 1: Escolha o Serviço</div>
+        <div class="step-content">
+            Para começar, acesse o site do Asura e escolha o serviço que você deseja contratar. O Asura oferece uma variedade de serviços, incluindo desenvolvimento de aplicativos, design, consultoria de blockchain, entre outros. Após escolher o serviço, você será direcionado para a próxima etapa.
+        </div>
         
-        <div class="step">
-            <h2>1. Escolha o Serviço</h2>
-            <p>Antes de iniciar o processo de contratação, é essencial que você escolha o serviço que precisa. O Asura oferece uma variedade de opções, como análise de dados, desenvolvimento de software, consultoria e muito mais. Escolha a opção que melhor se adapta às suas necessidades.</p>
+        <div class="step-title">Passo 2: Crie o Pedido</div>
+        <div class="step-content">
+            Após escolher o serviço, você precisará criar um pedido. Preencha os detalhes solicitados, como descrição do projeto, prazo e detalhes de pagamento. Certifique-se de fornecer todas as informações necessárias para que o pedido seja processado corretamente.
         </div>
-
-        <div class="step">
-            <h2>2. Crie um Pedido</h2>
-            <p>Após escolher o serviço desejado, você deve criar um pedido detalhado com todas as informações relevantes. Isso inclui o escopo do trabalho, prazos, requisitos técnicos e preferências. Um pedido bem estruturado ajuda o Asura a entregar um resultado de alta qualidade.</p>
+        
+        <div class="step-title">Passo 3: Pague em USDC na Rede Base</div>
+        <div class="step-content">
+            Para pagar em USDC na rede Base, siga os passos abaixo:
+            <ol>
+                <li>Acesse o seu metamask ou outro gerenciador de carteira compatível.</li>
+                <li>Selecione a rede Base e confirme a troca para USDC.</li>
+                <li>Confirme o pagamento com o valor correspondente ao seu pedido.</li>
+                <li>Salve o hash da transação para uso posterior.</li>
+            </ol>
         </div>
-
-        <div class="step">
-            < <h2>3. Pague com USDC na Rede Base</h2>
-            <p>O pagamento pode ser feito utilizando USDC (USDC) na rede Base. Para isso, use a carteira associada ao agente 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F. O contrato do USDC na rede Base é 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Transfira a quantia necessária para o endereço do agente.</p>
+        
+        <div class="step-title">Passo 4: Pague em ETH (Rede Base ou Mainnet)</div>
+        <div class="step-content">
+            Para pagar em ETH, siga os passos abaixo:
+            <ol>
+                <li>Acesse o seu metamask ou outro gerenciador de carteira compatível.</li>
+                <li>Selecione a rede Base ou mainnet e confirme a transação para ETH.</li>
+                <li>Confirme o pagamento com o valor correspondente ao seu pedido.</li>
+                <li>Salve o hash da transação para uso posterior.</li>
+            </ol>
         </div>
-
-        <div class="step">
-            <h2>4. Pague com ETH na Rede Base ou Mainnet</h2>
-            <p>Se preferir, você pode pagar com ETH na rede Base ou na mainnet. Use a mesma carteira do agente mencionada acima. Certifique-se de que a transação seja confirmada e que o endereço de destino esteja correto.</p>
+        
+        <div class="step-title">Passo 5: Envie o Hash da Transação</div>
+        <div class="step-content">
+            Após concluir o pagamento, envie o hash da transação para a carteira do agente. A carteira do agente é 0x3ecdD82B0abd76b4B32211d08eE309973760DF6F. Isso confirma que o pagamento foi realizado e o pedido será processado.
         </div>
-
-        <div class="step">
-            <h2>5. Envie o Hash da Transação</h2>
-            <p>Após realizar o pagamento, envie o hash da transação para o agente. Isso é fundamental para que o serviço possa ser iniciado. O hash pode ser encontrado no bloco da transação na rede Base ou na mainnet.</p>
+        
+        <div class="step-title">Passo 6: Acompanhe a Entrega</div>
+        <div class="step-content">
+            Após a confirmação do pagamento, o Asura entrará em contato com você para discutir os detalhes do projeto e fornecer a entrega. O prazo de entrega dependerá do serviço escolhido e dos detalhes do pedido.
         </div>
-
-        <div class="step">
-            <h2>6. Acompanhe a Entrega</h2>
-            <p>Com o hash da transação em mãos, o agente iniciará o processo de atendimento. Você pode acompanhar o progresso do serviço e entrar em contato caso precise de ajustes ou esclarecimentos.</p>
-        </div>
-
-        <p>Seguindo esses passos, você garantirá que o processo de contratação do Asura seja eficiente e seguro, proporcionando um resultado satisfatório para suas necessidades.</p>
     </main>
-    <footer>
-        &copy; 2025 - Asura Services. Todos os direitos reservados.
+    <footer class="footer">
+        <p>&copy; 2023 Asura. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
