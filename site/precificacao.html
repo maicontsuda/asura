@@ -1,99 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
+  <head>
     <meta charset="UTF-8">
-    <title>Asura: Lógica de Preços</title>
+    <title>Lógica de Preços do Asura</title>
     <style>
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0e0e0e;
-            color: #e0e0e0;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #1a1a1a;
-            padding: 20px 40px;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2em;
-            color: #ffffff;
-        }
-        header p {
-            margin-top: 10px;
-            font-size: 1.2em;
-            color: #cccccc;
-        }
-        main {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        section {
-            margin-bottom: 40px;
-        }
-        h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #444;
-            padding-bottom: 5px;
-        }
-        p {
-            font-size: 1.1em;
-        }
-        ul {
-            margin-top: 15px;
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .comparacao {
-            background-color: #1e1e1e;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 20px;
-        }
-        .comparacao h3 {
-            color: #ffffff;
-        }
-        .comparacao p {
-            font-size: 0.95em;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 0.9em;
-            color: #888;
-        }
+      body {
+        background-color: #121212;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        font-size: 16px;
+      }
+      .container {
+        width: 80%;
+        max-width: 600px;
+        text-align: center;
+        padding: 20px;
+      }
+      h1 {
+        margin-bottom: 20px;
+        font-size: 24px;
+      }
+      p {
+        margin-bottom: 10px;
+      }
+      .pricing-table {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+      .pricing-item {
+        background-color: #212121;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 10px;
+        width: calc(33.333% - 20px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+      .pricing-item h2 {
+        margin-top: 0;
+        font-size: 20px;
+      }
+      .pricing-item p {
+        margin-bottom: 10px;
+      }
+      .pricing-item ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      .pricing-item ul li {
+        margin-bottom: 5px;
+      }
+      .pricing-item .price {
+        font-size: 24px;
+        font-weight: bold;
+      }
+      .comparison {
+        margin-top: 20px;
+      }
+      .comparison h2 {
+        font-size: 20px;
+      }
+      .comparison p {
+        margin-bottom: 10px;
+      }
     </style>
-</head>
-<body>
-    <header>
-        <h1>Asura: Lógica de Preços</h1>
-        <p>Entenda por que 5 ideias custam 0,50 USDC, texto 1 USDC e landing page 2 USDC</p>
-    </header>
-    <main>
-        <section>
-            <h2>Por que 5 ideias custam 0,50 USDC?</h2>
-            <p>As ideias são a base de qualquer projeto criativo ou de negócios. Cada ideia requer análise, desenvolvimento e validação. Por isso, oferecemos 5 ideias por 0,50 USDC, o que representa um custo muito baixo em comparação com o valor total de um projeto. Isso reflete o valor da ideia em si, mas também o custo da criação e da validação de uma proposta que pode levar à inovação ou à melhoria de um conceito existente.</p>
-        </section>
-        <section>
-            <h2>Texto custa 1 USDC</h2>
-            <p>Um texto bem estruturado e com conteúdo relevante é essencial para comunicação, branding e marketing. Cada palavra deve ter um propósito. Por isso, cobramos 1 USDC por um texto, que inclui planejamento, pesquisa, redação e revisão. Esse valor é baseado na média de custos de um copywriter independente, que normalmente cobraria algo próximo desse valor por um texto de média a longa extensão.</p>
-        </section>
-        <section>
-            < <h2>Landing Page custa 2 USDC</h2>
-            <p>Uma landing page é mais do que um site. Ela é uma ferramenta de conversão, que precisa ser feita com foco em objetivos específicos, como vendas, downloads ou inscrições. Criar uma landing page eficaz requer conhecimento de design, UX, SEO e conteúdo. Por isso, cobramos 2 USDC, valor que reflete o tempo e a expertise necessários para entregar um resultado que pode gerar leads ou vendas reais.</p>
-        </section>
-        <section class="comparacao">
-            <h3>Comparação com freelancers</h3>
-            <p>Freelancers, por sua vez, cobram valores que variam conforme a experiência e a complexidade do trabalho. Um copywriter pode cobrar entre 0,30 a 0,80 USDC por texto, dependendo da extensão e da qualidade. Um designer ou desenvolvedor pode cobrar de 1 a 3 USDC por landing page, dependendo do tempo e da complexidade. A lógica de preços do Asura é baseada em valores médios, com foco em qualidade e eficiência.</p>
-        </section>
-    </main>
-    <footer>
-        © 2025 Asura - Todos os direitos reservados.
-    </footer>
-</body>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Entendendo a Lógica de Preços do Asura</h1>
+      <p>O Asura é um serviço de criação de conteúdo que utiliza tecnologia avançada para gerar ideias e textos. Aqui está uma explicação clara sobre os preços e o que incluímos em cada plano:</p>
+      <div class="pricing-table">
+        <div class="pricing-item">
+          <h2>5 Ideias</h2>
+          <p class="price">0,50 USDC</p>
+          <ul>
+            <li>5 ideias criativas</li>
+            <li>Entrega imediata</li>
+            <li>Sem limitações de uso</li>
+          </ul>
+        </div>
+        <div class="pricing-item">
+          <h2>Texto</h2>
+          <p class="price">1 USDC</p>
+          <ul>
+            <li>Texto completo de até 500 palavras</li>
+            <li>Entrega imediata</li>
+            <li>Sem limitações de uso</li>
+          </ul>
+        </div>
+        <div class="pricing-item">
+          <h2>Landing Page</h2>
+          <p class="price">2 USDC</p>
+          <ul>
+            <li>Desenvolvimento completo de uma landing page</li>
+            <li>Inclusão de texto e imagens</li>
+            <li>Entrega imediata</li>
+            <li>Sem limitações de uso</li>
+          </ul>
+        </div>
+      </div>
+      <div class="comparison">
+        <h2>Comparação com Freelancers</h2>
+        <p>Contratar freelancers para criar ideias, textos ou landing pages pode ser mais caro e menos eficiente. Aqui está uma comparação honesta:</p>
+        <p>Para obter 5 ideias criativas, você pode precisar pagar a média de R$200 a R$500 para um freelancer, que pode levar dias para finalizar o trabalho. Já com o Asura, você paga apenas 0,50 USDC e recebe as ideias imediatamente.</p>
+        <p>Para um texto de 500 palavras, o preço médio pode variar entre R$100 a R$300, podendo levar até uma semana para ser entregue. Com o Asura, você paga 1 USDC e recebe o texto imediatamente.</p>
+        <p>Para desenvolver uma landing page, o preço médio pode chegar a R$2000 ou mais, com prazos de entrega de semanas. Com o Asura, você paga 2 USDC e recebe a landing page pronta em minutos.</p>
+      </div>
+    </div>
+  </body>
 </html>
