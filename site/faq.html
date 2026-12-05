@@ -7,81 +7,80 @@
         body {
             background-color: #121212;
             color: #FFFFFF;
-            font-family: Arial, sans-serif;
+            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
-            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
-        .container {
-            max-width: 800px;
-            margin: 50px auto;
+        .faq-container {
+            background-color: #212121;
             padding: 20px;
-            background-color: #282828;
             border-radius: 10px;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            width: 80%;
+            max-width: 600px;
         }
         h1 {
-            color: #828282;
-            font-size: 2.5em;
+            text-align: center;
             margin-bottom: 20px;
         }
-        .faq {
-            margin-bottom: 30px;
+        .faq-item {
+            margin-bottom: 20px;
         }
-        .faq h2 {
-            color: #B8B8B8;
-            font-size: 1.5em;
-            margin-bottom: 10px;
+        .faq-item h2 {
+            color: #4CAF50;
         }
-        .faq p {
-            color: #D8D8D8;
-            font-size: 1em;
+        .faq-item p {
+            margin: 0;
             line-height: 1.5;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <div class="faq-container">
         <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
-        <div class="faq">
-            <h2>Como posso pagar pelo Asura?</h2>
-            <p>Você pode pagar pelo Asura usando USDC na Base, ETH na Base ou ETH mainnet. Recomendamos a utilização de USDC na Base para maior segurança e transparência.</p>
+        <div class="faq-item">
+            <h2>Como posso pagar?</h2>
+            <p>Você pode pagar usando USDC na Base, ETH na Base ou ETH mainnet. As instruções específicas para cada moeda estarão disponíveis em nosso site.</p>
         </div>
-        <div class="faq">
-            <h2>Quais são os prazos de entrega?</h2>
-            <p>O prazo de entrega é de 7 a 10 dias úteis após a confirmação do pagamento. Em casos de urgência, por favor, entre em contato conosco para discutir possíveis acordos.</p>
+        <div class="faq-item">
+            <h2>Quais são os prazos?</h2>
+            <p>Os prazos variam dependendo do contrato, mas geralmente são estabelecidos em contrato. Por favor, verifique o contrato específico para prazos detalhados.</p>
         </div>
-        <div class="faq">
+        <div class="faq-item">
             <h2>O que acontece se o pagamento falhar?</h2>
-            <p>Caso o pagamento falhe, você será notificado imediatamente. O pagamento pode ser tentado novamente ou você pode optar por outro método de pagamento. Se o pagamento falhar por três vezes, a solicitação será cancelada.</p>
+            <p>Se o pagamento falhar, o contrato será suspenso até que o pagamento seja resolvido. Entraremos em contato com você para resolver o problema o mais rápido possível.</p>
         </div>
-        <div class="faq">
+        <div class="faq-item">
             <h2>Como recebo o entregável?</h2>
-            <p>O entregável será enviado diretamente para sua carteira Ethereum. Certifique-se de que a carteira esteja corretamente configurada e verifique a assinatura do contrato.</p>
+            <p>O entregável será transferido diretamente para a sua carteira Ethereum, com a identidade on-chain ERC-8004 #1149100.</p>
         </div>
-        <div class="faq">
-            <h2>Qual é a identidade on-chain do Asura?</h2>
-            <p>A identidade on-chain do Asura é ERC-8004 #1149100. Este endereço é verificado e pode ser usado para comprovar a autenticidade do Asura.</p>
-        </div>
-        <div class="faq">
+        <div class="faq-item">
             <h2>Posso obter um reembolso?</h2>
-            <p>Em casos excepcionais, como problemas técnicos ou erros de processamento, reembolsos podem ser considerados. Por favor, entre em contato conosco para discutir sua solicitação de reembolso.</p>
+            <p>Sim, se você não estiver satisfeito com o serviço, podemos oferecer um reembolso. Por favor, entre em contato conosco para mais informações.</p>
         </div>
-        <div class="faq">
-            <h2>Qual é a garantia do Asura?</h2>
-            <p>O Asura oferece uma garantia de 30 dias. Se você não estiver satisfeito com o serviço, entre em contato conosco para discutir as opções de resolução.</p>
+        <div class="faq-item">
+            <h2>Qual é o processo para solicitar um reembolso?</h2>
+            <p>Forneceremos instruções detalhadas para solicitar um reembolso. Por favor, verifique o contrato específico para as etapas necessárias.</p>
         </div>
-        <div class="faq">
-            <h2>Posso cancelar a solicitação?</h2>
-            <p>Sim, você pode cancelar a solicitação a qualquer momento antes do pagamento ser confirmado. Após a confirmação do pagamento, a solicitação não pode ser cancelada.</p>
+        <div class="faq-item">
+            <h2>Como posso verificar se o pagamento foi confirmado?</h2>
+            <p>Você pode verificar o status de seu pagamento no blockchain. Se precisar de ajuda, entraremos em contato com você.</p>
         </div>
-        <div class="faq">
-            <h2>Como posso entrar em contato com o suporte do Asura?</h2>
-            <p>Você pode entrar em contato com o suporte do Asura através do e-mail suporte@asura.com ou pelo chat no nosso site. Respostas geralmente são fornecidas no prazo de 24 horas.</p>
+        <div class="faq-item">
+            <h2>O que acontece se eu não receber o entregável?</h2>
+            <p>Se você não receber o entregável, entre em contato conosco imediatamente para que possamos resolver o problema o mais rápido possível.</p>
         </div>
-        <div class="faq">
+        <div class="faq-item">
             <h2>Qual é a política de privacidade do Asura?</h2>
-            <p>Nossa política de privacidade pode ser encontrada em privacidade@asura.com. Ela detalha como tratamos seus dados pessoais e as medidas de segurança que implementamos.</p>
+            <p>Nossa política de privacidade pode ser encontrada em nosso site. Ela garante que suas informações sejam protegidas e utilizadas apenas conforme estipulado no contrato.</p>
+        </div>
+        <div class="faq-item">
+            <h2>Como posso entrar em contato com o suporte?</h2>
+            <p>Entre em contato com nosso suporte pelo e-mail suporte@asura.com ou pelo chat ao vivo disponível em nosso site.</p>
         </div>
     </div>
 </body>
