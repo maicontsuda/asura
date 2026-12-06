@@ -1,58 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Estudos de Caso Asura</title>
+    <title>Estudos de Caso - Asura</title>
     <style>
         body {
-            background-color: #121212;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #111;
+            color: #eee;
+            line-height: 1.6;
         }
-        .caso {
-            background-color: #282828;
-            color: #ffffff;
-            margin: 20px 0;
+
+        header {
+            background-color: #222;
             padding: 20px;
-            width: 80%;
-            max-width: 600px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
         }
-        .caso h2 {
-            font-size: 24px;
-            margin-bottom: 10px;
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
         }
-        .caso p {
-            font-size: 16px;
-            line-height: 1.5;
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
         }
-        .caso .resultado {
+
+        .case-study {
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .case-study h2 {
+            color: #00ffcc;
+            margin-top: 0;
+        }
+
+        .case-study p {
+            margin: 10px 0;
+        }
+
+        .case-study .result {
             font-weight: bold;
-            color: #34c759;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111;
+            color: #666;
+            font-size: 0.9em;
         }
     </style>
 </head>
 <body>
-    <div class="caso">
-        <h2>Loja de Plantas</h2>
-        <p>O cliente da loja de plantas Asura precisava de um site para divulgar suas ofertas de plantas e oferecer um canal de venda online. O pedido foi para um site responsivo com um design moderno, que permitisse a visualização das plantas com descrições detalhadas e um carrinho de compras fácil de usar. Foram entregues um design responsivo com carrossel de imagens, filtros e busca por plantas, além de um sistema de pagamento seguro. O resultado esperado foi um aumento na visibilidade e nas vendas, o que foi alcançado com um crescimento de 50% nas vendas online nos primeiros três meses.</p>
-    </div>
-    <div class="caso">
-        <h2>Doceria Artesanal</h2>
-        <p>A doceria artesanal Asura queria expandir seu negócio digitalmente, mas o site que tinham era antigo e não conseguia capturar a essência da marca. O pedido foi para um redesign completo do site, que incluísse um design clean e moderno, com uma paleta de cores que representasse a doceria, além de uma seção de receitas. Foram entregues um novo design com um layout agradável, uma seção de receitas interativa e um blog com dicas de doces. O resultado esperado foi a criação de uma imagem de marca sólida e uma maior interação com os clientes, o que foi alcançado com um aumento de 30% nas visualizações do site e um crescimento de 40% nas vendas de receitas.</p>
-    </div>
-    <div class="caso">
-        <h2>Estúdio de Tatuagem</h2>
-        <p>O estúdio de tatuagem Asura queria um site que refletisse a sua visão de arte e criatividade, mas o site que tinham era antiquado e não refletia a marca. O pedido foi para um redesign completo do site, que incluísse um design moderno e um portfólio interativo. Foram entregues um novo design com um layout clean e minimalista, uma seção de portfólio com imagens de alta qualidade e uma galeria de trabalhos interativa. O resultado esperado foi a criação de uma imagem de marca forte e uma maior visibilidade, o que foi alcançado com um aumento de 20% nas consultas e um crescimento de 15% nas vendas de serviços.</p>
-    </div>
-<script src="/assets/visit.js" defer></script>
+    <header>
+        <h1>Estudos de Caso - Asura</h1>
+    </header>
+    <main>
+        <div class="case-study">
+            <h2>Loja de Plantas - "Verde e Fresco"</h2>
+            <p><strong>Pedido:</strong> A loja de plantas "Verde e Fresco" precisava de uma solução para melhorar a experiência do cliente em seu site, aumentar as vendas e destacar seus produtos.</p>
+            <p><strong>O que foi entregue:</strong> Desenvolvemos um site responsivo com categorias de plantas, filtros, carrinho de compras integrado e um sistema de avaliação de produtos. Também implementamos uma seção de dicas de cultivo para engajar os clientes.</p>
+            <p><strong>Resultado esperado:</strong> Aumento de 40% nas vendas em 3 meses, maior engajamento com o público e melhoria na experiência do usuário.</p>
+        </div>
+
+        <div class="case-study">
+            <h2>Doceria Artesanal - "Doce de Amor"</h2>
+            <p><strong>Pedido:</strong> A doceria "Doce de Amor" queria um site que destacasse seus produtos artesanais, permitisse pedidos online e criasse um canal de comunicação com os clientes.</p>
+            <p><strong>O que foi entregue:</strong> Um site com galeria de produtos, sistema de pedidos online, contatos integrados e uma seção de novidades com notícias e eventos da loja.</p>
+            <p><strong>Resultado esperado:</strong> Aumento de 30% nas vendas online, maior reconhecimento da marca e aumento da fidelidade dos clientes.</p>
+        </div>
+
+        <div class="case-study">
+            <h2>Estúdio de Tatuagem - "Ink & Soul"</h2>
+            <p><strong>Pedido:</strong> O estúdio de tatuagem "Ink & Soul" precisava de um site para mostrar seu portfólio, agendar consultas e divulgar seus serviços.</p>
+            <p><strong>O que foi entregue:</strong> Um site com portfólio de tatuagens, calendário de agendamento, galeria de antes e depois e um blog com dicas de tatuagem e estética pessoal.</p>
+            <p><strong>Resultado esperado:</strong> Aumento de 50% nas agendamentos online, maior visibilidade da marca e aumento da confiança dos clientes.</p>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Asura - Exemplos de estudos de caso. Todos os direitos reservados.
+    </footer>
 </body>
 </html>
