@@ -8,93 +8,517 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2em;
+            color: #ffffff;
         }
+
         section {
             padding: 40px 20px;
             max-width: 1000px;
-            margin: auto;
+            margin: 0 auto;
         }
+
+        section h2 {
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
         .service {
             background-color: #1e1e1e;
-            border-left: 4px solid #ff4081;
+            border-left: 5px solid #00ffcc;
             padding: 20px;
             margin-bottom: 30px;
         }
-        .service h2 {
-            margin-top: 0;
-            color: #ff4081;
+
+        .service h3 {
+            color: #00ffcc;
+            margin-bottom: 10px;
         }
+
         .service p {
-            margin: 10px 0;
+            margin: 5px 0;
         }
-        .service ul {
-            list-style-type: disc;
-            margin-left: 20px;
-            margin-top: 10px;
+
+        .service .price {
+            font-weight: bold;
+            color: #00ffcc;
+            margin-top: 15px;
         }
+
         footer {
             background-color: #121212;
             text-align: center;
-            padding: 20px 0;
-            margin-top: 40px;
-        }
-        footer p {
-            margin: 0;
+            padding: 20px;
             font-size: 0.9em;
+            color: #666;
         }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Serviços do Asura</h1>
-    </header>
-    <section>
-        <div class="service">
-            <h2>Landing Page 2 USDC</h2>
-            <p>A landing page é uma página web específica para capturar leads ou promover um produto/serviço. Nossa versão é criada com foco em conversão, otimizada para engajamento e clareza. Ideal para empresas que desejam aumentar suas vendas ou divulgar um novo produto.</p>
-            <p><strong>Para quem serve:</strong> Empresas e freelancers que buscam capturar leads ou divulgar um novo produto.</p>
-            <p><strong>O que está incluso:</strong> Design moderno e responsivo, elementos de conversão (CTA, formulário de contato), otimização para SEO e mobile, e integração com ferramentas como Google Analytics.</p>
-            <p><strong>Prazo:</strong> 5 dias úteis após o início do projeto.</p>
-            <p><strong>Preço:</strong> 2 USDC</p>
-        </div>
-        <div class="service">
-            <h2>Texto de Apresentação 1 USDC</h2>
-            <p>Um texto de apresentação é uma peça curta e impactante que apresenta o negócio, missão, visão ou proposta de valor de uma empresa. É ideal para uso em apresentações, materiais de marketing ou redes sociais.</p>
-            <p><strong>Para quem serve:</strong> Empresas, startups e profissionais que desejam divulgar sua marca de forma clara e persuasiva.</p>
-            <p>< nad> O que está incluso:</strong> Texto de até 200 palavras, com tom profissional e alinhado ao público-alvo, revisão de gramática e estilo.</p>
-            <p><strong>Prazo:</strong> 2 dias úteis após o início do projeto.</p>
-            <p><strong>Preço:</strong> 1 USDC</p>
-        </div>
-        <div class="service">
-            <h2>Revisão de Texto 1 USDC</h2>
-            <p>A revisão de texto é um serviço de correção e melhoria de conteúdo, garantindo clareza, consistência e qualidade de linguagem. Ideal para textos comerciais, artigos, e-mails ou materiais institucionais.</p>
-            <p><strong>Para quem serve:</strong> Profissionais que desejam melhorar a qualidade de seus textos, startups e empresas que buscam otimizar sua comunicação.</p>
-            <p><strong>O que está incluso:</strong> Revisão gramatical, de estilo e de clareza, sugestões de melhorias e correção de erros ortográficos.</p>
-            <p><strong>Prazo:</strong> 2 dias úteis após o início do projeto.</p>
-            <p><strong>Preço:</strong> 1 USDC</p>
-        </div>
-        <div class="service">
-            <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Gerar ideias de conteúdo é essencial para o planejamento de campanhas e estratégias de marketing digital. Oferecemos 5 ideias criativas e relevantes para diferentes plataformas, como Instagram, LinkedIn, YouTube e blogs.</p>
-            <p><strong>Para quem serve:</strong> Empresas, influenciadores e criadores de conteúdo que buscam novas formas de se conectar com seu público.</p>
-            <p><strong>O que está incluso:</strong> 5 ideias de conteúdo, com sugestão de formato, público-alvo e possível engajamento.</p>
-            <p><strong>Prazo:</strong> 1 dia útil após o início do projeto.</p>
-            <p><strong>Preço:</strong> 0,5 USDC</p>
-        </div>
-    </section>
-    <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
-    </footer>
-</body>
-</html>
+
+        .service .description {
+            color: #cccccc;
+        }
+
+        .service .target {
+            color: #ffcc00;
+        }
+
+        .service .included {
+            color: #99ccff;
+        }
+
+        .service .deadline {
+            color: #ff99cc;
+        }
+
+        .service .price {
+            color: #00ffcc;
+        }
+
+        .service .price::before {
+            content: "USDC ";
+        }
+
+        .service .price::after {
+            content: " (inclui taxa de transação)";
+        }
+
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .service .separator {
+            border-top: 1px solid #333;
+            margin: 20px 0;
+        }
+
+        .service .section-title {
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .service .section-content {
+            color: #cccccc;
+        }
+
+        .service .section-description {
+            color: #cccccc;
+        }
+
+        .service .section-benefits {
+            color: #cccccc;
+        }
+
+        .service .section-features {
+            color: #cccccc;
+        }
+
+        .service .section-features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features li {
+            color: #ffffff;
+        }
+
+        .service .section-features li::before {
+            content: "✓ ";
+        }
+
+        .service .section-features li::before {
+            color: #00ffcc;
+        }
+
+        .service .section-features li::after {
+            content: " ";
+        }
+
+        .service .section-features li {
+            font-size: 0.95em;
+        }
+
+        .service .section-features li {
+            margin-bottom: 10px;
+        }
+
+        .service .section-features
