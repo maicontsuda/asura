@@ -1,97 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Testando Estratégias Financeiras</title>
+    <title>Como Testar Estratégias de Investimento Sem Arriscar Dinheiro</title>
     <style>
         body {
-            background-color: #121212;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
-            line-height: 1.6;
             margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        main {
             padding: 20px;
-            max-width: 800px;
+            max-width: 1000px;
             margin: auto;
-            overflow: hidden;
         }
-        h1, h2, p {
-            color: #ffffff;
-        }
-        h1 {
-            font-size: 2.5em;
-            margin-bottom: 20px;
-        }
-        h2 {
-            font-size: 1.8em;
-            margin-bottom: 15px;
-        }
-        p {
-            margin-bottom: 15px;
-        }
-        .content {
-            padding: 20px;
-            background-color: rgba(34, 34, 34, 0.8);
-            border-radius: 8px;
-        }
-        .section {
+        section {
             margin-bottom: 40px;
         }
-        .section:last-child {
-            margin-bottom: 0;
+        h2 {
+            color: #ffffff;
+            border-bottom: 2px solid #60a3bc;
+            padding-bottom: 5px;
+        }
+        p {
+            font-size: 1em;
+        }
+        ul {
+            margin-left: 20px;
         }
         .metricas {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 20px;
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #60a3bc;
         }
         .metricas p {
-            flex: 1;
+            margin: 5px 0;
         }
-        .metricas p:last-child {
-            text-align: right;
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #ff4d4d;
+            margin-top: 30px;
         }
-        .footer {
+        .aviso p {
+            font-weight: bold;
+        }
+        footer {
             text-align: center;
-            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #999;
         }
-        .footer a {
-            color: #007bff;
-            text-decoration: none;
-        }
-        .footer a:hover {
-            text-decoration: underline;
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="content">
-        <h1>Testando Estratégias Financeiras</h1>
-        <p>Avaliar uma estratégia financeira antes de colocá-la em prática é crucial. Existem três métodos comuns: backtest, forward test e uso de conta demo. Cada um tem suas vantagens e desvantagens, mas todos visam garantir que a estratégia seja robusta antes de ser aplicada em um ambiente real.</p>
-
-        <div class="section">
-            <h2>Backtest</h2>
-            <p>O backtest envolve a simulação de uma estratégia no passado, utilizando dados históricos. É uma ferramenta poderosa para analisar a viabilidade de uma estratégia sem o risco financeiro.</p>
-            <p>É importante avaliar métricas como a <strong>taxa de acerto</strong>, <strong>payoff</strong> e <strong>drawdown</strong> para entender o desempenho potencial da estratégia.</p>
-        </div>
-
-        <div class="section">
-            <h2>Forward Test</h2>
-            <p>O forward test é uma versão mais recente do backtest, onde a estratégia é testada em um período mais atual, com dados que ainda não foram usados na criação da estratégia. Isso ajuda a verificar se a estratégia continuará a funcionar no futuro.</p>
-            <p>Métricas como a <strong>taxa de acerto</strong> e o <strong>payoff</strong> são novamente cruciais, mas o <strong>drawdown</strong> é especialmente relevante aqui, pois mede o pior cenário possível.</p>
-        </div>
-
-        <div class="section">
-            <h2>Conta Demo</h2>
-            <p>A conta demo é uma excelente ferramenta para testar uma estratégia em um ambiente controlado. Permite que você pratique operações sem o risco financeiro, mantendo um <strong>diário de operações</strong> para documentar cada passo.</p>
-            <p>Para passar da conta demo para o ambiente real, é fundamental avaliar se a estratégia passou por todas as verificações de desempenho necessárias. A <strong>taxa de acerto</strong>, <strong>payoff</strong> e <strong>drawdown</strong> devem estar dentro dos padrões desejados.</p>
-            <p>É importante notar que, apesar da conta demo, o desempenho futuro não é garantido. O ambiente real pode apresentar desafios diferentes.</p>
-        </div>
-
-        <div class="footer">
-            <p>Para mais informações, visite nosso site <a href="https://www.seusite.com">www.seusite.com</a></p>
-        </div>
-    </div>
-<script src="/assets/visit.js" defer></script>
+    <header>
+        <h1>Como Testar Estratégias de Investimento Sem Arriscar Dinheiro</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Backtest: Teste de Estratégia no Passado</h2>
+            <p>O <strong>backtest</strong> é o processo de testar uma estratégia de investimento com dados históricos para verificar se ela seria rentável se aplicada no passado. Isso ajuda a identificar padrões, desempenho e possíveis falhas antes de usar a estratégia em contas reais.</p>
+            <p>Para realizar um backtest, você precisa de um <strong>historial de preços</strong> e aplicar a estratégia manualmente ou com ferramentas automatizadas. A análise deve incluir métricas como <strong>taxa de acerto</strong>, <strong>payoff</strong> e <strong>drawdown</strong>.</p>
+        </section>
+        <section>
+            <h2>Forward Test: Teste na Prática</h2>
+            <p>O <strong>forward test</strong> é o teste da estratégia em um período recente, mas ainda não usado para desenvolvimento. Ele simula como a estratégia funcionaria em condições reais, mas sem arriscar dinheiro real.</p>
+            <p>Esse tipo de teste é útil para validar a robustez da estratégia em cenários reais, como volatilidade, tendências e eventos inesperados. É importante aplicar uma <strong>regra de entrada e saída</strong> para manter a consistência.</p>
+        </section>
+        <section>
+            <h2>Conta Demo: Aprenda Sem Arriscar</h2>
+            <p>Uma <strong>conta demo</strong> é uma conta virtual que simula o mercado com dinheiro fictício. Ela permite que você execute operações e testar estratégias sem comprometer seu capital real.</p>
+            <div class="metricas">
+                <p><strong>Taxa de acerto:</strong> % de operações que resultaram em ganho.</p>
+                <p><strong>Payoff:</strong> Relação entre ganhos e perdas médias.</p>
+                <p><strong>Drawdown:</strong> Perda máxima acumulada em um período.</p>
+            </div>
+            <p>Com uma conta demo, você pode manter um <strong>diário de operações</strong>, analisar decisões e ajustar a estratégia com base nos resultados.</p>
+        </section>
+        <section>
+            <h2>Como Passar da Conta Demo para o Real</h2>
+            <p>Para passar da conta demo para o mercado real, é essencial atingir critérios específicos, como:</p>
+            <ul>
+                <li>Consistência em pelo menos 60% das operações.</li>
+                <li>Payoff acima de 1:1.</li>
+                <li>Drawdown máximo menor que 20%.</li>
+                <li>Resultado positivo em pelo menos 3 meses consecutivos.</li>
+            </ul>
+            <p>Apesar de tudo, é importante lembrar que <strong>não há garantia de sucesso</strong> com uma conta demo. O mercado é imprevisível, e o comportamento humano pode mudar drasticamente em condições reais.</p>
+        </section>
+        <section class="aviso">
+            <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado financeiro envolve riscos e pode resultar em perdas.</p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 - Guia de Teste de Estratégias de Investimento
+    </footer>
+    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
