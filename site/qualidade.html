@@ -1,31 +1,34 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Checklist de Qualidade Asura</title>
+    <title>Checklist de Qualidade para Serviços do Asura</title>
     <style>
         body {
             background-color: #121212;
             color: #ffffff;
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
         }
-        .container {
-            background-color: rgba(30, 30, 30, 0.9);
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-            width: 80%;
-            max-width: 800px;
-        }
-        h1 {
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 40px;
             text-align: center;
-            margin-bottom: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        section {
+            padding: 30px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #f5f5f5;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 10px;
         }
         ul {
             list-style-type: none;
@@ -33,132 +36,62 @@
         }
         li {
             margin-bottom: 15px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
         }
-        .criteria {
-            flex: 1;
+        .section-title {
+            font-weight: bold;
+            color: #f5f5f5;
         }
-        .common-issues {
-            flex: 1;
+        .section-content {
+            color: #cccccc;
         }
-        .review-guide {
-            flex: 1;
+        .section-error {
+            color: #ff4d4d;
+        }
+        .section-check {
+            color: #4caf50;
+        }
+        footer {
+            background-color: #1e1e1e;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #888;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Checklist de Qualidade Asura</h1>
+    <header>
+        <h1>Checklist de Qualidade para Serviços do Asura</h1>
+    </header>
+    <section>
         <h2>Landing Page</h2>
         <ul>
-            <li>
-                <div class="criteria">
-                    <strong>Critérios de Aceite:</strong>
-                    <ul>
-                        <li>Design responsivo e atraente</li>
-                        <li>Informações claras e concisas</li>
-                        <li>Chamada a ação clara</li>
-                    </ul>
-                </div>
-                <div class="common-issues">
-                    <strong>Erros Comuns a Evitar:</strong>
-                    <ul>
-                        <li>Design confuso ou desorganizado</li>
-                        <li>Muitas informações desnecessárias</li>
-                        <li>Chamadas a ação difíceis de perceber</li>
-                    </ul>
-                </div>
-                <div class="review-guide">
-                    <strong>Como Revisar Antes de Entregar:</strong>
-                    <ul>
-                        <li>Teste a landing page em diferentes dispositivos</li>
-                        <li>Verifique a legibilidade do texto em diferentes navegadores</li>
-                        <li>Confira se o chamado a ação está bem destacado e direciona corretamente os usuários</li>
-                    </ul>
-                </div>
-            </li>
-            <li>
-                <div class="criteria">
-                    <strong>Critérios de Aceite:</strong>
-                    <ul>
-                        <li>Texto de apresentação claro e conciso</li>
-                        <li>Informações relevantes</li>
-                        <li>Formato de leitura agradável</li>
-                    </ul>
-                </div>
-                <div class="common-issues">
-                    <strong>Erros Comuns a Evitar:</strong>
-                    <ul>
-                        <li>Texto confuso ou difícil de entender</li>
-                        <li>Informações irrelevantes ou desnecessárias</li>
-                        <li>Formato de leitura desagradável (excesso de espaçamento, fonte pequena)</li>
-                    </ul>
-                </div>
-                <div class="review-guide">
-                    <strong>Como Revisar Antes de Entregar:</strong>
-                    <ul>
-                        <li>Leia o texto de apresentação em voz alta para verificar a fluidez</li>
-                        <li>Verifique se todas as informações relevantes foram incluídas</li>
-                        <li>Teste a leitura do texto em diferentes dispositivos e navegadores</li>
-                    </ul>
-                </div>
-            </li>
-            <li>
-                <div class="criteria">
-                    <strong>Critérios de Aceite:</strong>
-                    <ul>
-                        <li>Texto revisado e livre de erros gramaticais</li>
-                        <li>Estilo de escrita consistente</li>
-                        <li>Conteúdo relevante e apropriado</li>
-                    </ul>
-                </div>
-                <div class="common-issues">
-                    <strong>Erros Comuns a Evitar:</strong>
-                    <ul>
-                        <li>Erros gramaticais ou ortográficos</li>
-                        <li>Estilo de escrita inconsistente</li>
-                        <li>Conteúdo relevante ou apropriado</li>
-                    </ul>
-                </div>
-                <div class="review-guide">
-                    <strong>Como Revisar Antes de Entregar:</strong>
-                    <ul>
-                        <li>Revisite o texto várias vezes para corrigir erros gramaticais</li>
-                        <li>Verifique a consistência do estilo de escrita</li>
-                        <li>Confira se o conteúdo está apropriado e relevante para o público-alvo</li>
-                    </ul>
-                </div>
-            </li>
-            <li>
-                <div class="criteria">
-                    <strong>Critérios de Aceite:</strong>
-                    <ul>
-                        <li>Idéias criativas e relevantes</li>
-                        <li>Formato de conteúdo agradável</li>
-                        <li>Informações detalhadas e úteis</li>
-                    </ul>
-                </div>
-                <div class="common-issues">
-                    <strong>Erros Comuns a Evitar:</strong>
-                    <ul>
-                        <li>Idéias repetitivas ou irrelevantes</li>
-                        <li>Formato de conteúdo desagradável (excesso de espaçamento, fonte pequena)</li>
-                        <li>Informações superficiais ou sem detalhes</li>
-                    </ul>
-                </div>
-                <div class="review-guide">
-                    <strong>Como Revisar Antes de Entregar:</strong>
-                    <ul>
-                        <li>Verifique se as idéias são criativas e relevantes</li>
-                        <li>Teste o formato do conteúdo para garantir que seja agradável de ler</li>
-                        <li>Confira se as informações são detalhadas e úteis</li>
-                    </ul>
-                </div>
-            </li>
+            <li><span class="section-title">Critérios de Aceite:</span> <span class="section-content">Clareza do objetivo, chamada para ação eficaz, design responsivo, compatibilidade com dispositivos móveis e desktop, elementos visuais atraentes.</span></li>
+            <li><span class="section-title">Erros Comuns:</span> <span class="section-content">Falta de CTA, conteúdo confuso, elementos mal posicionados, textos muito longos sem formatação.</span></li>
+            <li><span class="section-title">Como Revisar:</span> <span class="section-content">Verificar se o CTA é visível, testar em diferentes dispositivos, verificar a legibilidade do texto e a coerência do layout.</span></li>
         </ul>
-    </div>
-<script src="/assets/visit.js" defer></script>
+        <h2>Texto de Apresentação</h2>
+        <ul>
+            <li><span class="section-title">Critérios de Aceite:</span> <span class="section-content">Clareza, objetividade, linguagem natural e profissional, estrutura lógica com introdução, desenvolvimento e conclusão.</span></li>
+            <li><span class="section-title">Erros Comuns:</span> <span class="section-content">Falta de foco, repetição de ideias, linguagem excessivamente técnica ou muito simples, erros de gramática e ortografia.</span></li>
+            <li><span class="section-title">Como Revisar:</span> <span class="section-content">Revisar a coerência do texto, verificar a clareza de cada parágrafo e corrigir erros gramaticais com ferramentas ou revisão humana.</span></li>
+        </ul>
+        <h2>Revisão de Texto</h2>
+        <ul>
+            <li><span class="section-title">Critérios de Aceite:</span> <span class="section-content">Texto revisado com base em critérios de linguagem, clareza, coerência e estilo adequado ao público-alvo.</span></li>
+            <li><span class="section-title">Erros Comuns:</span> <span class="section-content">Falta de consistência de estilo, erros de pontuação, uso inadequado de termos técnicos ou linguagem informal.</span></li>
+            <li><span class="section-title">Como Revisar:</span> <span class="section-content">Fazer uma leitura cuidadosa, identificar inconsistências e corrigir erros de forma clara e concisa.</span></li>
+        </ul>
+        <h2>5 Ideias de Conteúdo</h2>
+        <ul>
+            <li><span class="section-title">Critérios de Aceite:</span> <span class="section-content">Conteúdo relevante, bem estruturado, com informações úteis e valor para o leitor, com tom de voz adequado ao público.</span></li>
+            <li><span class="section-title">Erros Comuns:</span> <span class="section-content">Falta de foco, conteúdo repetitivo, falta de dados ou exemplos, linguagem confusa.</span></li>
+            <li><span class="section-title">Como Revisar:</span> <span class="section-content">Verificar a relevância do conteúdo, a clareza das ideias e a consistência do tom.</span></li>
+        </ul>
+    </section>
+    <footer>
+        &copy; 2025 Asura. Todos os direitos reservados.
+    </footer>
 </body>
 </html>
