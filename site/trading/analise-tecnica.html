@@ -1,88 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Análise Técnica - Ferramentas de Leitura de Mercado</title>
+    <title>Análise Técnica em Investimentos - Ferramentas e Conceitos</title>
     <style>
         body {
             background-color: #121212;
             color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
-        }
-        header {
-            background-color: #1e1e1e;
-            padding: 20px;
-            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
         }
         h1 {
-            margin: 0;
-            font-size: 2em;
-        }
-        main {
-            padding: 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #60a3bc;
-            padding-bottom: 5px;
-            margin-bottom: 15px;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
         }
         p {
-            line-height: 1.6;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            margin-bottom: 1rem;
         }
-        ul {
-            margin-left: 20px;
-        }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #60a3bc;
-            margin-top: 30px;
-        }
-        .aviso p {
-            font-weight: bold;
-        }
-        footer {
+        .container {
+            max-width: 800px;
+            width: 100%;
             text-align: center;
-            padding: 20px;
-            font-size: 0.9em;
-            color: #aaaaaa;
+        }
+        .section {
+            margin-bottom: 2rem;
+        }
+        .section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .section p {
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+        .section ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+        }
+        .section ul li {
+            margin-bottom: 0.5rem;
+        }
+        .footer {
+            margin-top: 2rem;
+            color: #757575;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        .footer a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Análise Técnica: Ferramentas de Leitura de Mercado</h1>
-    </header>
-    <main>
-        <p>A análise técnica é uma abordagem utilizada por traders e investidores para avaliar o comportamento de ativos financeiros com base em gráficos e indicadores. Ela busca identificar padrões e tendências para tomar decisões sobre a entrada ou saída de posições. É importante destacar que essas ferramentas são <strong>ferramentas de leitura</strong>, não previsões garantidas.</p>
+    <div class="container">
+        <h1>Introdução à Análise Técnica</h1>
+        <p>A análise técnica é uma ferramenta essencial para quem investe em bolsa de valores, criptomoedas ou outros mercados financeiros. Ela se baseia na análise de gráficos e padrões históricos de preços para fazer previsões sobre o futuro do mercado. No entanto, é importante lembrar que nenhum método de análise técnica pode garantir resultados certos.</p>
 
-        <h2>Tendência</h2>
-        <p>A tendência é a direção predominante do preço em um determinado período. Ela pode ser ascendente (suporte), descendente (resistência) ou lateral (sem direção clara). Identificar a tendência ajuda a definir estratégias de compra ou venda.</p>
-
-        <h2>Apoio e Resistência</h2>
-        <p>Os níveis de apoio são pontos onde o preço tende a encontrar suporte e evitar quedas, enquanto os níveis de resistência são áreas onde o preço se estanca por pressão de venda. Esses níveis são importantes para prever possíveis reversões.</p>
-
-        <h2>Candlestick</h2>
-        <p>Os gráficos candlestick são uma forma de representar as mudanças de preço ao longo do tempo, mostrando abertura, fechamento, máxima e mínima. Eles ajudam a identificar sentimentos do mercado, como comprador ou vendedor.</p>
-
-        <h2>Médias Móveis</h2>
-        <p>As médias móveis são indicadores que mostram a média do preço ao longo de um período. Elas ajudam a identificar tendências e confirmar reversões.</p>
-
-        <h2>RSI e Volume</h2>
-        <p>O RSI (Índice de Força Relativa) mede a força relativa do preço e ajuda a identificar possíveis supercompras ou supervendas. O volume, por sua vez, revela o interesse dos participantes no mercado.</p>
-
-        <h2>Padrões Comuns</h2>
-        <p>Padrões como "cabeça e ombros", "duplo fundo" e "duplo pico" são formas de prever possíveis reversões. No entanto, eles devem ser analisados com outros indicadores para maior confiabilidade.</p>
-
-        <div class="aviso">
-            <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As ferramentas de análise técnica não garantem resultados, e o mercado financeiro envolve riscos.</p>
+        <div class="section">
+            <h2>Tendências</h2>
+            <p>A tendência é a direção em que o mercado está se movendo a curto, médio e longo prazo. Ela pode ser identificada através de linhas de tendência e indicadores como a média móvel. A presença de uma tendência pode ajudar a definir a direção geral do mercado, mas não é garantia de preços futuros.</p>
         </div>
-    </main>
+
+        <div class="section">
+            <h2>Suporte e Resistência</h2>
+            <p>Os níveis de suporte e resistência são pontos nos gráficos onde o preço tende a parar de cair ou subir, respectivamente. Eles são usados para identificar zonas onde o mercado pode encontrar equilíbrio. No entanto, esses níveis não são previsões certas, apenas pontos de referência.</p>
+        </div>
+
+        <div class="section">
+            <h2>Candlestick</h2>
+            <p>O candlestick é uma forma de representar os preços de abertura, fechamento, máximo e mínimo de um período de tempo. Cada “candelabro” contém essas informações e pode fornecer insights sobre o sentimento do mercado. Apesar de ser uma ferramenta valiosa, o candlestick não garante resultados.</p>
+        </div>
+
+        <div class="section">
+            <h2>Médias Móveis</h2>
+            <p>A média móvel é usada para suavizar os movimentos do preço ao longo do tempo. Elas são calculadas movendo-se ao longo do tempo e mostram a tendência geral do mercado. No entanto, elas também não garantem previsões certas.</p>
+        </div>
+
+        <div class="section">
+            <h2>RSI (Índice de Força Relativa)</h2>
+            <p>O RSI é um indicador que mede a força do movimento de preço. Um valor alto indica que o mercado pode estar sobrecomprado, enquanto um valor baixo pode indicar sobrevenda. No entanto, o RSI não é uma garantia de resultados.</p>
+        </div>
+
+        <div class="section">
+            <h2>Volume</h2>
+            <p>O volume é uma medida do volume total de negociações em um determinado período. Ele pode indicar a força do movimento de preços e a confiança do mercado, mas não é garantia de resultados.</p>
+        </div>
+
+        <div class="section">
+            <h2>Padrões Comuns</h2>
+            <p>Padrões comuns em análise técnica incluem as formas de vela, como o Vela Engolida, a Vela de Hama e a Vela de Engenheiro. Eles são usados para identificar padrões de comportamento do mercado. No entanto, esses padrões não são garantia de resultados.</p>
+        </div>
+    </div>
+    <div class="footer">
+        <p>Este conteúdo é de caráter educacional e não constitui recomendação para ações. Investimentos envolvem riscos e você deve sempre realizar sua própria pesquisa antes de tomar decisões financeiras.</p>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
