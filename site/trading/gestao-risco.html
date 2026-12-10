@@ -8,55 +8,56 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
             font-size: 2em;
         }
-        .container {
-            max-width: 1000px;
-            margin: 30px auto;
+        main {
             padding: 20px;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        section {
+            margin-bottom: 40px;
         }
         h2 {
-            color: #00ffcc;
-            margin-top: 40px;
+            color: #ffffff;
+            margin-top: 30px;
         }
         p {
             font-size: 1em;
         }
         ul {
-            margin: 20px 0;
+            margin: 15px 0;
             padding-left: 20px;
         }
-        .aviso {
-            margin-top: 40px;
-            background-color: #1e1e1e;
-            padding: 20px;
-            border-radius: 8px;
-            font-style: italic;
-        }
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            font-size: 0.9em;
-            color: #bbbbbb;
-        }
         a {
-            color: #00ffcc;
+            color: #00bcd4;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9em;
+            border-top: 1px solid #222;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #00bcd4;
         }
     </style>
 </head>
@@ -64,29 +65,39 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <div class="container">
-        <h2>Risco por Operação (1–2% do Capital)</h2>
-        <p>Em operações de mercado, é fundamental limitar o risco por operação a entre 1% e 2% do capital total. Isso garante que mesmo em perdas consecutivas, o capital não seja comprometido de forma irreversível. A regra é simples: não arriscar mais do que você está disposto a perder.</p>
-
-        <h2>Stop Loss e Take Profit</h2>
-        <p>Um stop loss é um limite de perda definido antes da entrada em uma operação, enquanto o take profit é o ponto onde você decide encerrar a operação com lucro. Esses limites ajudam a manter a disciplina e evitam decisões emocionais.</p>
-
-        <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco por operação e no stop loss. Por exemplo, se você tem um capital de R$100.000 e um stop loss de 2%, você só deve investir R$2.000 por operação.</p>
-
-        <h2>Risco/Retorno</h2>
-        <p>O risco/retorno é a relação entre o potencial de perda e o potencial de ganho. Para operações serem viáveis, o retorno deve ser significativamente maior que o risco. Por exemplo, se o risco é de 1% e o retorno pode ser de 5%, a relação é 1:5, o que é considerado bom.</p>
-
-        <h2>Drawdown</h2>
-        <p>O drawdown é a perda acumulada de capital em um período, em relação ao pico máximo. É importante monitorar o drawdown para entender o impacto de perdas consecutivas e ajustar a estratégia conforme necessário.</p>
-
-        <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por falta de disciplina, emocionalidade, falta de gestão de risco e falta de planejamento. É comum ver traders que entram em operações sem definir stop loss ou que aumentam o tamanho da posição sem analisar o risco.</p>
-
+    <main>
+        <section>
+            <h2>Introdução</h2>
+            <p>A gestão de risco é uma das bases mais importantes para o sucesso em operações financeiras. Muitos traders perdem dinheiro não por falta de habilidade, mas por não aplicarem estratégias de risco de forma consistente e objetiva. Compreender os conceitos fundamentais da gestão de risco pode transformar o perfil de um trader.</p>
+        </section>
+        <section>
+            <h2>Risco por Operação</h2>
+            <p>É comum que traders definam um risco máximo por operação, geralmente entre 1% e 2% do capital total. Isso limita o impacto de uma perda em uma única operação e ajuda a preservar o capital.</p>
+        </section>
+        <section>
+            <h2>Stop Loss e Take Profit</h2>
+            <p>Esses limites são ferramentas essenciais para controlar perdas e garantir lucros. O stop loss define o ponto em que a operação é encerrada caso a previsão não se confirme. O take profit é o ponto de venda para garantir lucros.</p>
+        </section>
+        <section>
+            <h2>Position Sizing</h2>
+            <p>O position sizing refere-se ao tamanho da posição que um trader decide abrir. Ele deve ser calculado com base no risco por operação, garantindo que a perda máxima esteja dentro dos limites estabelecidos.</p>
+        </section>
+        <section>
+            <h2>Risco/Retorno</h2>
+            <p>A relação entre risco e retorno é crucial. Operações com risco/retorno equilibrado tendem a gerar resultados mais estáveis ao longo do tempo.</p>
+        </section>
+        <section>
+            <h2>Drawdown</h2>
+            <p>O drawdown é a perda acumulada em relação ao valor máximo atingido em um período. É importante monitorá-lo para evitar situações de estresse financeiro.</p>
+        </section>
+        <section>
+            <h2>Por que a Maioria Perde Dinheiro</h2>
+            <p>Muitos traders perdem dinheiro por não seguir regras de risco, por emocionalismo, por falta de planejamento ou por não ter um plano de operações consistente. A disciplina é o maior aliado do trader.</p>
+        </section>
         <div class="aviso">
-            Este conteúdo é educacional e não é uma recomendação de investimento. As operações de mercado envolvem riscos e podem resultar em perdas.
+            <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. O trading envolve riscos e pode resultar em perdas. Faça sua própria pesquisa e consulte um profissional antes de investir.</p>
         </div>
-    </div>
+    </main>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
