@@ -1,126 +1,154 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelos e Estratégias</title>
+    <title>Plano de Trade - Modelo para Operações</title>
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
+            color: #e0e0e0;
             margin: 0;
             padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
         }
-        .container {
-            max-width: 800px;
-            width: 100%;
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
-            box-sizing: border-box;
-            background-color: #242424;
+            text-align: center;
         }
-        h1, h2, h3, h4, h5, h6 {
+        h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+        }
+        h2 {
             color: #ffffff;
+            margin-top: 0;
         }
         p {
-            color: #ffffff;
             line-height: 1.6;
         }
-        .section {
-            margin-bottom: 20px;
-        }
-        .section h2 {
-            margin-bottom: 10px;
+        ul {
+            padding-left: 20px;
         }
         .checklist {
-            list-style: none;
+            list-style-type: none;
             padding: 0;
         }
         .checklist li {
-            margin-bottom: 5px;
-            color: #828282;
+            margin: 10px 0;
         }
-        .template {
-            background-color: #373737;
+        .checklist li::before {
+            content: "✓";
+            color: #4caf50;
+            margin-right: 10px;
+        }
+        .aviso {
+            background-color: #2e2e2e;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #ff9800;
+        }
+        .aviso p {
+            font-style: italic;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .table th, .table td {
+            border: 1px solid #333;
             padding: 10px;
-            width: 100%;
-            max-width: 600px;
-            box-sizing: border-box;
-            color: #ffffff;
+            text-align: left;
         }
-        .template input {
-            width: 100%;
-            padding: 5px;
-            margin-bottom: 5px;
-            box-sizing: border-box;
-        }
-        .template textarea {
-            width: 100%;
-            padding: 5px;
-            box-sizing: border-box;
-        }
-        .template button {
-            background-color: #545454;
-            color: #ffffff;
-            border: none;
-            padding: 5px 10px;
-            cursor: pointer;
-        }
-        .template button:hover {
-            background-color: #747474;
+        .table th {
+            background-color: #2e2e2e;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Plano de Trade - Modelos e Estratégias</h1>
-        <p>O plano de trade é uma ferramenta essencial para traders e investidores. Ele serve como um guia detalhado que ajuda a manter a disciplina e a consistência nas operações financeiras. Aqui está um exemplo de um plano de trade completo, feito para fins educacionais apenas:</p>
-        <div class="section">
-            <h2>Objetivos</h2>
-            <p>Definir claramente seus objetivos de trade é o primeiro passo. Isso pode incluir metas financeiras, prazos, e estratégias específicas. Por exemplo, você pode ter como objetivo ganhar 10% no mês ou investir em mercados específicos.</p>
-        </div>
-        <div class="section">
-            <h2>Mercados</h2>
-            <p>Identifique quais mercados você deseja operar. Isso pode incluir ações, commodities, moedas, índices, etc. Escolher o mercado certo é fundamental para a eficácia do seu plano de trade.</p>
-        </div>
-        <div class="section">
-            <h2>Horários</h2>
-            <p>Defina os horários de trade. Isso pode variar dependendo do mercado e do seu estilo de vida. Por exemplo, você pode decidir operar apenas durante a sessão asiática ou durante a sessão europeia.</p>
-        </div>
-        <div class="section">
-            <h2>Regras de Entrada/Saída</h2>
-            <p>Estabeleça regras claras para entrar e sair das posições. Isso pode incluir pontos de entrada, pontos de saída, stop-loss, take-profit, etc.</p>
-        </div>
-        <div class="section">
-            <h2>Limite de Perdas Diárias</h2>
-            <p>Especifique um valor máximo que você está disposto a perder em um dia. Isso ajuda a manter a disciplina e a evitar quedas emocionais.</p>
-        </div>
-        <div class="section">
-            <h2>Checklist Antes de Abrir Operação</h2>
-            <ul class="checklist">
-                <li>Verifique o horário de trade.</li>
-                <li>Confira os indicadores e sinais técnicos.</li>
-                <li>Verifique o histórico de preços.</li>
-                <li>Analise o noticiário econômico.</li>
-                <li>Confira o nível de liquidez do mercado.</li>
-                <li>Verifique seu nível de confiança na decisão.</li>
-            </ul>
-        </div>
-        <div class="section">
-            <h2>Template de Registro</h2>
-            <div class="template">
-                <input type="text" placeholder="Data e Hora">
-                <textarea placeholder="Descrição da Operação"></textarea>
-                <input type="text" placeholder="Valor Inicial">
-                <input type="text" placeholder="Stop-Loss">
-                <input type="text" placeholder="Take-Profit">
-                <input type="text" placeholder="Resultado">
-                <button>Cadastrar Operação</button>
-            </div>
-        </div>
+    <header>
+        <h1>Plano de Trade - Modelo para Operações</h1>
+    </header>
+
+    <section>
+        <h2>Objetivos</h2>
+        <p>Defina claramente os objetivos do plano de trade, como: retornos anuais esperados, risco máximo tolerável e horizonte de tempo. Exemplo: "Alcançar um retorno médio de 10% ao ano com risco máximo de 5% por mês."</p>
+    </section>
+
+    <section>
+        <h2>Mercados</h2>
+        <p>Selecione os mercados em que você planeja operar. Exemplo: "Operar apenas em ações de alta liquidez no mercado brasileiro (B3) e em pares de moedas no mercado forex (XAU/USD, EUR/USD).</p>
+    </section>
+
+    <section>
+        <h2>Horários</h2>
+        <p>Defina os horários de operação. Exemplo: "Operar de segunda a sexta-feira, das 9h às 16h, com pausas para almoço e intervalos.</p>
+    </section>
+
+    <section>
+        <h2>Regras de Entrada e Saída</h2>
+        <p>Estabeleça critérios claros para entrar e sair de operações. Exemplo: "Entrar apenas em níveis de suporte com volume acima da média móvel de 20 dias e sair com um stop loss de 2%.</p>
+    </section>
+
+    <section>
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Defina o limite máximo de perdas que você está disposto a aceitar diariamente. Exemplo: "Nunca investir mais do que 2% do capital total em uma única operação e não ultrapassar 5% de perdas diárias.</p>
+    </section>
+
+    <section>
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <ul class="checklist">
+            <li>Verificar se o mercado está em tendência</li>
+            <li>Confirmar níveis de suporte/resistência</li>
+            <li>Analizar volume e confirmação de movimento</li>
+            <li>Verificar se o stop loss está alinhado com o plano</li>
+            <li>Confirmar que o capital está dentro do limite diário</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Template de Registro</h2>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Operação</th>
+                    <th>Entrada</th>
+                    <th>Saída</th>
+                    <th>Resultado</th>
+                    <th>Comentários</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>15/05/2025</td>
+                    <td>Compra de PETR4</td>
+                    <td>R$ 35,00</td>
+                    <td>R$ 37,50</td>
+                    <td>+2,50%</td>
+                    <td>Confirmação de suporte com volume acima da média</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <div class="aviso">
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As operações financeiras envolvem riscos e você deve buscar orientação profissional antes de investir.</p>
     </div>
-<script src="/assets/visit.js" defer></script>
+
+    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
