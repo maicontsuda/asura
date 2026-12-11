@@ -2,137 +2,82 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo Completo</title>
     <style>
         body {
-            background-color: #1e1e1e;
+            background-color: #121212;
             color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
         }
-        header {
-            background-color: #2a2a2a;
+        .container {
+            background-color: #282828;
             padding: 20px;
-            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            width: 80%;
+            max-width: 600px;
         }
         h1 {
-            margin: 0;
-            font-size: 24px;
-        }
-        main {
-            padding: 20px;
-        }
-        section {
-            margin-bottom: 40px;
-        }
-        h2 {
-            color: #00ffcc;
-            margin-bottom: 10px;
+            font-size: 2.5em;
+            margin-bottom: 20px;
         }
         p {
+            font-size: 1.1em;
             line-height: 1.6;
+            margin-bottom: 15px;
         }
         ul {
-            padding-left: 20px;
+            list-style-type: none;
+            padding: 0;
         }
-        .checklist {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 4px solid #00ffcc;
-        }
-        .checklist li {
-            margin-bottom: 8px;
-        }
-        .checklist li::before {
-            content: "✔";
-            color: #00ffcc;
-            margin-right: 8px;
-        }
-        .registro {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 4px solid #00ffcc;
-        }
-        .registro h3 {
-            color: #00ffcc;
+        li {
             margin-bottom: 10px;
         }
-        footer {
-            background-color: #2a2a2a;
-            text-align: center;
-            padding: 15px;
-            margin-top: 40px;
-        }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            margin-top: 20px;
-            border-left: 4px solid #00ffcc;
-        }
-        .aviso p {
-            font-style: italic;
+        .alert {
+            color: #ff4d4d;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Objetivos</h2>
-            <p>Defina claramente quais são os objetivos da sua operação. Exemplo: Alcance de 5% de lucro em 30 dias, proteção contra perdas de 2%.</p>
-        </section>
-        <section>
-            <h2>Mercados</h2>
-            <p>Escolha os mercados em que você deseja operar. Exemplo: Forex (EUR/USD), Ações (B3, NYSE), Criptomoedas (BTC/USDT).</p>
-        </section>
-        <section>
-            <h2>Horários de Operação</h2>
-            <p>Defina os horários em que você realizará suas operações. Exemplo: Segunda a sexta-feira, das 08:00 às 17:00 (Horário de Brasília).</p>
-        </section>
-        <section>
-            <h2>Regras de Entrada e Saída</h2>
-            <ul>
-                <li>Entrada: Apenas quando a tendência está clara e há confirmação técnica (ex: breakout, candle de confirmação).</li>
-                <li>Saída: Encerrar operação ao atingir o objetivo ou ao ultrapassar o limite de perda.</li>
-                <li>Stop Loss: 1% do capital em operações longas e 2% em operações curtas.</li>
-                <li>Take Profit: 5% do capital em operações longas e 8% em operações curtas.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Limite de Perdas Diárias</h2>
-            <p>Defina um limite máximo de perdas diárias para proteger seu capital. Exemplo: 1% do capital total por dia.</p>
-        </section>
-        <section class="checklist">
-            <h2>Checklist Antes de Abrir Operação</h2>
-            <ul>
-                <li>Verifique se o mercado está em tendência clara.</li>
-                <li>Confirme os níveis de suporte/resistência.</li>
-                <li>Verifique a volatilidade atual.</li>
-                <li>Verifique se a estratégia está alinhada com o plano de trade.</li>
-                <li>Confirme que o stop loss e take profit estão ajustados.</li>
-            </ul>
-        </section>
-        <section class="registro">
-            <h2>Template de Registro</h2>
-            <ul>
-                <li>Data e Hora da Operação</li>
-                <li>Par de Moedas ou Ativo</li>
-                <li>Entrada</li>
-                <li>Stop Loss</li>
-                <li>Take Profit</li>
-                <li>Resultado (Lucro ou Perda)</li>
-                <li>Observações</li>
-            </ul>
-        </section>
-    </main>
-    <footer>
-        <p>© 2025 Plano de Trade - Todos os direitos reservados.</p>
-    </footer>
-    <div class="aviso">
-        <p>Este conteúdo é educacional e não é uma recomendação de investimento. Faça sua própria pesquisa e consulte um profissional financeiro antes de investir.</p>
+    <div class="container">
+        <h1>Plano de Trade - Modelo Completo</h1>
+        <p><strong>Aviso:</strong> O conteúdo a seguir é de natureza educacional e não constitui recomendação de investimento. Utilize este plano de trade como ferramenta de aprendizado e desenvolvimento pessoal.</p>
+        <h2>Objetivos</h2>
+        <p>Definir metas claras e mensuráveis para o seu trading. Por exemplo, aumentar a rentabilidade mensal de 5% para 10%, reduzir a volatilidade do seu portfolio, etc.</p>
+        <h2>Mercados</h2>
+        <p>Identificar quais mercados serão foco do seu trading, como ações, forex, criptomoedas, etc. Escolha mercados com o qual você se sente confortável e que atendem aos seus objetivos.</p>
+        <h2>Horários</h2>
+        <p>Especificar os horários de operação. Alguns traders preferem operar durante o horário de negociação local, enquanto outros optam por horários globais. Defina um horário que seja consistente com suas responsabilidades pessoais e profissionais.</p>
+        <h2>Regras de Entrada/Saída</h2>
+        <p>Definir as regras para entrar e sair das posições. Por exemplo, entrar quando o preço atinge um nível de suporte ou resistência, sair quando o preço atinge um determinado nível de lucro.</p>
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Estabelecer um valor máximo que você está disposto a perder em uma única sessão. Isso ajuda a gerir o risco e a manter a disciplina no trading.</p>
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <ul>
+            <li>Verificar se o mercado está em tendência ou se há um padrão de reversão</li>
+            <li>Verificar os indicadores técnicos</li>
+            <li>Verificar as notícias relevantes</li>
+            <li>Verificar o horário de negociação atual</li>
+            <li>Verificar a posição atual do mercado</li>
+            <li>Verificar se o mercado está em um nível de suporte ou resistência</li>
+        </ul>
+        <h2>Template de Registro</h2>
+        <p>Manter um registro detalhado de suas operações. Este pode incluir:</p>
+        <ul>
+            <li>Data e hora da operação</li>
+            <li>Preço de entrada e saída</li>
+            <li>Volume negociado</li>
+            <li>Resultado financeiro da operação</li>
+            <li>Observações sobre o desempenho do mercado</li>
+        </ul>
     </div>
     <script src="/assets/visit.js" defer></script>
 </body>
