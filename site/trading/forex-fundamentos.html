@@ -1,72 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Fundamentos do Mercado Forex</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #e0e0e0;
+            background-color: #141414;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
         }
-        header {
-            background-color: #1e1e1e;
-            padding: 20px 0;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5em;
-            color: #ffffff;
-        }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #ff4d4d;
-            margin: 20px auto;
+        .container {
             max-width: 800px;
-            text-align: center;
-            font-style: italic;
+            width: 100%;
+            padding: 20px;
+            background-color: #282828;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
         }
-        section {
-            padding: 30px 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        section h2 {
-            color: #ffffff;
-            margin-top: 40px;
-        }
-        section p {
-            line-height: 1.6;
-        }
-        .horarios {
-            margin-top: 20px;
-        }
-        .horarios h3 {
-            color: #ffffff;
-        }
-        .horarios ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        .horarios li {
+        h1, h2, p, ul {
             margin: 10px 0;
         }
-        .horarios li span {
-            font-weight: bold;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
-            font-size: 0.9em;
-        }
         a {
-            color: #00bcd4;
+            color: #00d1b2;
             text-decoration: none;
         }
         a:hover {
@@ -75,35 +37,37 @@
     </style>
 </head>
 <body>
-    <header>
+    <div class="container">
         <h1>Fundamentos do Mercado Forex</h1>
-    </header>
-    <section>
-        <p>O mercado forex, ou mercado cambial, é o maior mercado financeiro do mundo em termos de volume de negociações diárias. Nele, as moedas são trocadas entre os participantes, como investidores, bancos, instituições financeiras e corretores. A operação ocorre 24 horas por dia, 5 dias por semana, com sessões em diferentes zonas horárias.</p>
-        
-        <p><strong>Pares de Moedas</strong>: O mercado forex é composto por pares de moedas, como USD/JPY (dólar americano contra iene japonês), EUR/USD (euro contra dólar americano) e GBP/USD (libra esterlina contra dólar americano). Cada par representa a taxa de troca entre duas moedas.</p>
-
-        <p><strong>Pip</strong>: O <strong>pip</strong> é a unidade de medida de pequenas mudanças de valor em pares de moedas. Por exemplo, se o USD/JPY sobe de 110,50 para 110,51, o movimento foi de 1 pip. Em alguns casos, o pip pode ser 0,01, como no EUR/USD.</p>
-
-        <p><strong>Lote</strong>: Um <strong>lote</strong> é a unidade de negociação padrão no mercado forex. Um lote padrão equivale a 100.000 unidades da moeda base. Existem também lotes menores, como mini-lotes (10.000 unidades) e micro-lotes (1.000 unidades).</p>
-
-        <p><strong>Alavancagem</strong>: A <strong>alavancagem</strong> permite que os investidores abram posições com capital menor do que o valor total da operação. Por exemplo, com uma alavancagem de 1:100, um investidor pode controlar um lote de 100.000 unidades com apenas 1.000 reais.</p>
-
-        <p><strong>Spread</strong>: O <strong>spread</strong> é a diferença entre o preço de compra e venda de uma moeda. Ele representa o custo de negociação e é geralmente expresso em pips.</p>
-
-        <div class="horarios">
-            <h3>Horários de Sessão</h3>
-            <ul>
-                <li><span>Tóquio:</span> 22:00 (horário de Brasília) até 09:00 (horário de Brasília)</li>
-                <li><span>Londres:</span> 00:00 (horário de Brasília) até 13:00 (horário de Brasília)</li>
-                <li><span>Nova York:</span> 13:00 (horário de Brasília) até 22:00 (horário de Brasília)</li>
-            </ul>
-        </div>
-
-        <p><strong>Participantes do Mercado Forex</strong>: O mercado forex é composto por um grande número de participantes, incluindo investidores particulares, bancos centrais, instituições financeiras, corretores e grandes corporações. Cada um desses participantes tem um papel específico no funcionamento do mercado.</p>
-    </section>
-    <div class="aviso">
-        <p>Este conteúdo é educacional e não é uma recomendação de investimento.</p>
+        <p>O <strong>forex</strong> (Foreign Exchange), também conhecido como mercado cambial ou câmbio, é o mercado onde moedas de diferentes países são compradas e vendidas. É o maior mercado financeiro do mundo, com volume diário superior a $6 trilhões.</p>
+        <h2>Pares de Moedas</h2>
+        <p>O mercado forex trabalha com pares de moedas. Cada par consiste em uma moeda base e uma moeda de referência. O <strong>EUR/USD</strong>, por exemplo, representa a taxa de câmbio entre o euro e o dólar americano. Alguns dos pares mais negociados incluem EUR/USD, USD/JPY, GBP/USD e USD/CAD.</p>
+        <h2>Pip</h2>
+        <p>O <strong>Pip</strong> (Point in Percentage) é uma unidade de medida para a mudança no valor de um par de moedas. Um pip geralmente representa a quarta casa decimal, exceto para algumas moedas como o iene japonês, que utiliza a quinta casa decimal.</p>
+        <h2>Lote</h2>
+        <p>O <strong>Lote</strong> é a unidade de medida padrão para a quantidade de moedas negociadas em um único contrato. Um lote padrão equivale a 100.000 unidades da moeda base. Existem também mini-lotes (10.000) e micro-lotes (1.000).</p>
+        <h2>Alavancagem</h2>
+        <p>A <strong>alavancagem</strong> é um instrumento de negociação que permite que os traders controlem posições muito maiores do que o dinheiro disponível em sua conta. Isso pode amplificar os ganhos, mas também as perdas.</p>
+        <h2>Spread</h2>
+        <p>O <strong>spread</strong> é a diferença entre o preço de compra e o preço de venda de uma moeda. É a principal fonte de lucro para os corretores de forex.</p>
+        <h2>Horários de Sessão</h2>
+        <p>O mercado forex é global e abrange diferentes sessões de negociação em diferentes fusos horários:</p>
+        <ul>
+            <li><strong>Sessão de Tóquio</strong>: 07:00 - 16:00 (horário local)</li>
+            <li><strong>Sessão de Londres</strong>: 13:00 - 22:00 (horário local)</li>
+            <li><strong>Sessão de Nova York</strong>: 19:00 - 04:00 (horário local)</li>
+        </ul>
+        <p>As sessões se sobrepõem, resultando em uma negociação contínua 24 horas por dia, 5 dias por semana.</p>
+        <h2>Quem são os participantes?</h2>
+        <p>O mercado forex é composto por uma variedade de participantes, incluindo:</p>
+        <ul>
+            <li>Corretores de forex</li>
+            <li>Corporações e empresas multinacionais</li>
+            <li>Corretores de seguros</li>
+            <li>Corretores de ações e outros mercados financeiros</li>
+            <li>Investidores individuais</li>
+        </ul>
+        <p>É importante lembrar que este conteúdo é <strong>educacional</strong> e não deve ser considerado uma recomendação de investimento. A negociação de forex envolve riscos significativos e você deve sempre fazer sua própria pesquisa antes de tomar decisões de investimento.</p>
     </div>
     <script src="/assets/visit.js" defer></script>
 </body>
