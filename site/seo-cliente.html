@@ -7,7 +7,7 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #ffffff;
             margin: 0;
             padding: 0;
         }
@@ -15,41 +15,49 @@
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
+            border-bottom: 1px solid #333;
         }
         h1 {
-            color: #ffffff;
             margin: 0;
+            font-size: 2em;
+        }
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
         }
         section {
-            padding: 30px;
-            margin: 20px 0;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            margin-bottom: 40px;
         }
         h2 {
-            color: #ffffff;
-            margin-bottom: 15px;
+            color: #ffcc00;
+            margin-bottom: 10px;
         }
         ul {
-            list-style-type: disc;
-            padding-left: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
         li {
+            background-color: #1a1a1a;
+            padding: 10px;
             margin-bottom: 10px;
+            border-left: 4px solid #ffcc00;
+        }
+        .alert {
+            background-color: #2a2a2a;
+            padding: 10px;
+            border-left: 4px solid #ff4444;
+            margin-bottom: 20px;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
+            border-top: 1px solid #333;
             font-size: 0.9em;
+            color: #aaa;
         }
-        a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -57,44 +65,40 @@
     <header>
         <h1>Checklist de SEO Básico para Landing Page</h1>
     </header>
-    <section>
-        <h2>1. Title Tag</h2>
-        <p>O título da página é o primeiro elemento que os motores de busca exibem. Ele deve ser conciso, relevante e atrair o clique. Use até 60 caracteres, incluindo espaços, e inclua palavras-chave principais.</p>
-        <p>Exemplo: "Como criar uma landing page eficaz – Guia completo"</p>
-    </section>
-    <section>
-        <h2>2. Meta Description</h2>
-        <p>A meta description é o resumo da página que aparece nos resultados de busca. Ela deve ser única, atrativa e incluir palavras-chave. Mantenha entre 155 e 160 caracteres para garantir que apareça completa.</p>
-        <p>Exemplo: "Descubra como criar uma landing page eficaz com dicas práticas e um checklist de SEO básico para aumentar o engajamento e conversões."</p>
-    </section>
-    <section>
-        <h2>3. Headings</h2>
-        <p>Use as tags <strong>H1</strong>, <strong>H2</strong> e <strong>H3</strong> para estruturar o conteúdo. O H1 deve ser único e incluir a palavra-chave principal. Os H2 e H3 ajudam a organizar o texto e melhoram a navegação para os motores de busca.</p>
-    </section>
-    <section>
-        <h2>4. Texto Alternativo (Alt Text)</h2>
-        <p>Todo imagem deve ter um texto alternativo descritivo e relevante. Isso ajuda os motores de busca a entender o conteúdo da imagem e também beneficia os usuários que utilizam leitores de tela.</p>
-    </section>
-    <section>
-        <h2>5. Velocidade da Página</h2>
-        <p>A velocidade de carregamento da página é um fator importante para o SEO e a experiência do usuário. Otimize imagens, minimize o uso de scripts e evite o excesso de elementos que podem atrasar o carregamento.</p>
-    </section>
-    <section>
-        <h2>6. Links Internos</h2>
-        <p>Os links internos ajudam a distribuir a autoridade da página e melhoram a navegação. Conecte as páginas relevantes com links claros e descreva o conteúdo que o leitor encontrará.</p>
-    </section>
-    <section>
-        <h2>7. O Que NÃO Fazer</h2>
-        <ul>
-            <li>Não use palavras-chave de forma excessiva (keyword stuffing).</li>
-            <li>Não copie conteúdo de outros sites (plágio).</li>
-            <li>Não ignore a experiência do usuário (UX).</li>
-            <li>Não use meta tags duplicadas ou irrelevantes.</li>
-            <li>Não deixe a página carregar demais, especialmente em dispositivos móveis.</li>
-        </ul>
-    </section>
+    <div class="container">
+        <section>
+            <h2>1. Title Tag</h2>
+            <p>O título da página (title tag) é a primeira informação que aparece nos resultados de busca. Deve ser curto, descritivo e incluir palavras-chave relevantes. Exemplo: “Curso de Marketing Digital – Aprenda Agora”.</p>
+        </section>
+        <section>
+            <h2>2. Meta Description</h2>
+            <p>A meta description é um resumo da página que aparece nos resultados de busca. Deve ter entre 155 e 160 caracteres, ser atrativa e conter palavras-chave. Exemplo: “Descubra como dominar o marketing digital em 30 dias com nosso curso completo e prático.”</p>
+        </section>
+        <section>
+            <h2>3. Headings (H1, H2, H3)</h2>
+            <p>Use headings para estruturar o conteúdo. O H1 deve ser único e representar o tema principal da página. Os H2 e H3 ajudam a organizar informações e melhoram a legibilidade.</p>
+        </section>
+        <section>
+            <h2>4. Texto Alternativo (Alt Text)</h2>
+            <p>Todo imagem deve ter um texto alternativo descritivo e relevante. Isso não apenas melhora a acessibilidade, mas também ajuda nos resultados de busca. Exemplo: “Gráfico com os resultados do curso de marketing digital.”</p>
+        </section>
+        <section>
+            <h2>5. Velocidade de Carregamento</h2>
+            <p>Um site lento afeta a experiência do usuário e o ranking no Google. Use imagens otimizadas, evite scripts desnecessários e utilize ferramentas como Google PageSpeed Insights para melhorar a velocidade.</p>
+        </section>
+        <section>
+            <h2>6. Links Internos</h2>
+            <p>Links internos ajudam a navegação do usuário e fortalecem a estrutura do site. Conecte páginas relevantes, como “Como funciona o curso” ou “Depoimentos de alunos”.</p>
+        </section>
+        <section>
+            <h2>7. O Que NÃO Fazer</h2>
+            <div class="alert">
+                <p><strong>Evite:</strong> Títulos e descrições longos, palavras-chave forçadas, imagens sem texto alternativo, conteúdo duplicado e páginas sem conteúdo relevante.</p>
+            </div>
+        </section>
+    </div>
     <footer>
-        <p>&copy; 2025 – Checklist SEO Básico</p>
+        &copy; 2025 - Checklist de SEO Básico para Landing Page
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
