@@ -11,105 +11,97 @@
             color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-        header h1 {
+
+        h1 {
             margin: 0;
             font-size: 2em;
         }
+
         section {
-            padding: 30px 20px;
-            max-width: 1000px;
-            margin: 0 auto;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 900px;
+            background-color: #1e1e1e;
+            border-left: 4px solid #ff4081;
+            border-right: 4px solid #ff4081;
         }
+
         h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #4caf50;
-            padding-bottom: 5px;
+            margin-top: 0;
+            font-size: 1.5em;
+            color: #ff4081;
         }
-        .option {
-            margin-bottom: 40px;
+
+        ul {
+            list-style-type: none;
+            padding: 0;
         }
-        .option h3 {
-            color: #ffffff;
-            margin-top: 20px;
+
+        li {
+            padding: 10px 0;
         }
-        .option p {
-            margin: 10px 0;
-        }
-        .option ul {
-            list-style-type: disc;
-            padding-left: 20px;
-        }
+
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #999;
+            background-color: #121212;
+            margin-top: 40px;
+            border-top: 1px solid #333;
         }
-        .comparison {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
+
+        .section-title {
+            margin-bottom: 10px;
         }
-        .option-box {
-            background-color: #1e1e1e;
-            padding: 20px;
-            border-radius: 8px;
-            width: 30%;
-            margin: 10px;
+
+        .section-content {
+            margin-bottom: 20px;
         }
-        .option-box h3 {
-            margin-top: 0;
+
+        .section-content p {
+            margin: 0 0 10px 0;
         }
-        .option-box ul {
+
+        .section-content ul {
             padding-left: 20px;
         }
-        .option-box p {
-            margin: 10px 0;
+
+        .section-content li {
+            margin-bottom: 8px;
         }
-        .option-box .highlight {
-            font-weight: bold;
-            color: #4caf50;
+
+        .section-content strong {
+            color: #ff4081;
         }
-        .option-box .limitation {
-            color: #f44336;
+
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
         }
-        .option-box .advantage {
-            color: #4caf50;
+
+        .compare-table th,
+        .compare-table td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: left;
         }
-        .option-box .process {
-            color: #2196f3;
+
+        .compare-table th {
+            background-color: #2a2a2a;
         }
-        .option-box .deadline {
-            color: #ff9800;
+
+        .compare-table tr:nth-child(even) {
+            background-color: #1e1e1e;
         }
-        .option-box .price {
-            color: #9c27b0;
-        }
-        .option-box .price::before {
-            content: "R$";
-        }
-        .option-box .price::after {
-            content: " por mês";
-        }
-        .option-box .price {
-            font-size: 1.2em;
-        }
-        .option-box .price {
-            display: inline-block;
-        }
-        .option-box .price {
-            margin: 10px 0;
-        }
-        .option-box .price {
-            font-weight: bold;
-        }
-        .option-box .price {
-            color: #ff9800;
+
+        .compare-table tr:hover {
+            background-color: #2a2a2a;
         }
     </style>
 </head>
@@ -118,42 +110,47 @@
         <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
     <section>
-        <div class="comparison">
-            <div class="option-box">
-                <h3>Asura</h3>
-                <p class="price">5.000</p>
-                <ul>
-                    <li><span class="process">Processo</span>: Contratação direta com suporte técnico e treinamento.</li>
-                    <li><span class="deadline">Prazo</span>: Flexível, adapta-se ao seu ritmo.</li>
-                    <li><span class="advantage">Vantagens</span>: Suporte 24/7, integração com ferramentas, atualizações constantes.</li>
-                    <li><span class="limitation">Limitações</span>: Custos mais altos, menos flexibilidade em metas específicas.</li>
-                </ul>
-            </div>
-            <div class="option-box">
-                <h3>Freelancer</h3>
-                <p class="price">3.000</p>
-                <ul>
-                    <li><span class="process">Processo</span>: Contrato direto, com liberdade de negociação.</li>
-                    <li><span class="deadline">Prazo</span>: Definido conforme acordado com o profissional.</li>
-                    <li><span class="advantage">Vantagens</span>: Flexibilidade, possibilidade de personalização.</li>
-                    <li><span class="limitation">Limitações</span>: Risco de inconsistência, falta de suporte contínuo.</li>
-                </ul>
-            </div>
-            <div class="option-box">
-                <h3>Agência</h3>
-                <p class="price">10.000</p>
-                <ul>
-                    <li><span class="process">Processo</span>: Contratação com equipe especializada.</li>
-                    <li><span class="deadline">Prazo</span>: Definido conforme escopo do projeto.</li>
-                    <li><span class="advantage">Vantagens</span>: Resultados mensuráveis, suporte de equipe multidisciplinar.</li>
-                    <li><span class="limitation">Limitações</span>: Custos elevados, menor flexibilidade.</li>
-                </ul>
-            </div>
+        <h2>Preço Relativo</h2>
+        <div class="section-content">
+            <p>O custo é um dos fatores mais importantes ao decidir por uma opção de desenvolvimento. O Asura oferece um modelo de assinatura mensal, com custos previsíveis e escaláveis. Freelancers geralmente cobram por hora ou por projeto, o que pode variar conforme a experiência e a complexidade do trabalho. Agências, por sua vez, cobram por projeto com valores mais altos, devido ao custo de operação e ao número de profissionais envolvidos.</p>
         </div>
-        <p>Escolher entre Asura, freelancer ou agência depende do seu orçamento, necessidades e expectativas. Se busca eficiência e suporte contínuo, o Asura pode ser a melhor opção. Se prefere flexibilidade e custo reduzido, um freelancer pode ser a escolha. Já se busca resultados robustos e com suporte de equipe, uma agência pode ser mais apropriada. Avalie suas prioridades e escolha a opção que se alinha melhor com seus objetivos.</p>
+    </section>
+    <section>
+        <h2>Prazo</h2>
+        <div class="section-content">
+            <p>O prazo de entrega varia conforme a opção escolhida. O Asura pode entregar resultados em menos de uma semana, com suporte contínuo. Freelancers podem entregar em prazos variáveis, dependendo da disponibilidade e da complexidade. Agências geralmente levam mais tempo, pois envolvem múltiplos profissionais e processos de aprovação interna.</p>
+        </div>
+    </section>
+    <section>
+        < <h2>Processo</h2>
+        <div class="section-content">
+            <p>O processo com o Asura é mais ágil e direto, com menos etapas intermediárias. Freelancers podem exigir uma comunicação mais intensa e constante, enquanto agências possuem processos mais formais e estruturados, com reuniões, revisões e relatórios.</p>
+        </div>
+    </section>
+    <section>
+        <h2>Vantagens</h2>
+        <div class="section-content">
+            <p><strong>Asura:</strong> Preço fixo, suporte contínuo, entrega rápida e menor burocracia.<br>
+            <strong>Freelancer:</strong> Flexibilidade, personalização e custo variável conforme a demanda.<br>
+            <strong>Agência:</strong> Soluções completas, suporte em equipe e maior escala de recursos.</p>
+        </div>
+    </section>
+    <section>
+        <h2>Limitações</h2>
+        <div class="section-content">
+            <p><strong>Asura:</strong> Menor flexibilidade em termos de customização e dependência de um único modelo.<br>
+            <strong>Freelancer:</strong> Risco de inconsistência, custos imprevisíveis e menor suporte pós-entrega.<br>
+            <strong>Agência:</strong> Custos elevados, prazos mais longos e maior burocracia.</p>
+        </div>
+    </section>
+    <section>
+        <h2>Conclusão</h2>
+        <div class="section-content">
+            <p>Cada opção tem suas vantagens e limitações. O Asura é ideal para quem busca agilidade e custos previsíveis. Freelancers são mais flexíveis e personalizados, enquanto agências oferecem soluções completas, mas com custos mais altos. A escolha depende do orçamento, do prazo e da complexidade do projeto.</p>
+        </div>
     </section>
     <footer>
-        <p>© 2025 Comparativo de Serviços. Todos os direitos reservados.</p>
+        <p>© 2025 Comparação de Serviços de Desenvolvimento</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
