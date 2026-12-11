@@ -1,86 +1,92 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
+<head>
     <meta charset="UTF-8">
-    <title>Backtest, Forward Test e Conta Demo - Testando Estratégias Financeiras</title>
+    <title>Backtest, Forward Test e Conta Demo - Testando Estratégias Sem Arriscar Dinheiro</title>
     <style>
-      body {
-        background-color: #121212;
-        color: #ffffff;
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 0;
-      }
-      .container {
-        max-width: 800px;
-        margin: 0 auto;
-        padding: 20px;
-      }
-      h1, h2, p {
-        color: #ffffff;
-      }
-      h1 {
-        font-size: 2.5em;
-        text-align: center;
-        margin-bottom: 20px;
-      }
-      h2 {
-        font-size: 1.5em;
-        margin-bottom: 10px;
-      }
-      p {
-        font-size: 1em;
-        line-height: 1.5;
-        margin-bottom: 15px;
-      }
-      .section {
-        margin-bottom: 30px;
-      }
-      .footer {
-        text-align: center;
-        margin-top: 30px;
-      }
-      .footer a {
-        color: #007acc;
-        text-decoration: none;
-      }
+        body {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 1em;
+        }
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin-bottom: 1em;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+        .section {
+            margin-bottom: 2em;
+        }
+        .section h2 {
+            font-size: 1.5em;
+            margin-bottom: 1em;
+        }
+        .section p {
+            font-size: 1em;
+            line-height: 1.5;
+        }
+        .section ol, .section ul {
+            margin-left: 2em;
+            margin-bottom: 1em;
+        }
+        .footer {
+            margin-top: 2em;
+            font-size: 0.8em;
+            color: #aaaaaa;
+        }
+        .footer a {
+            color: #cccccc;
+            text-decoration: none;
+        }
     </style>
-  </head>
-  <body>
+</head>
+<body>
     <div class="container">
-      <h1>Backtest, Forward Test e Conta Demo: Testando Estratégias Financeiras</h1>
-      <div class="section">
-        <h2>Backtest</h2>
-        <p>O backtest é um processo de simulação em que uma estratégia é aplicada a um conjunto de dados históricos. Isso permite aos traders avaliar a performance e eficácia de uma estratégia sem arriscar dinheiro real. As métricas comuns incluem taxa de acerto, payoff e drawdown.</p>
-      </div>
-      <div class="section">
-        <h2>Forward Test</h2>
-        <p>O forward test é semelhante ao backtest, mas usa dados futuros após o período de teste inicial. Isso permite aos traders avaliar a robustez e consistência da estratégia em diferentes condições de mercado. O forward test também fornece métricas de desempenho, como a taxa de acerto e o drawdown.</p>
-      </div>
-      <div class="section">
-        <h2>Conta Demo</h2>
-        <p>Uma conta demo é uma ferramenta valiosa para testar estratégias sem arriscar dinheiro real. Ela oferece uma visão realista do processo de negociação, permitindo que os traders pratiquem e ajustem suas estratégias. As métricas de desempenho obtidas nesta conta podem ser usadas para avaliar a viabilidade da estratégia antes de ser aplicada em uma conta real.</p>
-        <p>As métricas importantes incluem a taxa de acerto, que mede a porcentagem de decisões de negociação corretas; o payoff, que reflete a relação entre o lucro e as perdas; e o drawdown, que mede o impacto máximo da perda de valor em um período específico.</p>
-      </div>
-      <div class="section">
-        <h2>Diário de Operações</h2>
-        <p>Manter um diário de operações é crucial para monitorar e avaliar a performance de uma estratégia. Isso inclui registrar todas as decisões de negociação, os resultados e as razões para essas decisões. O diário de operações ajuda a identificar padrões e áreas de melhoria, permitindo ajustes mais precisos na estratégia.</p>
-      </div>
-      <div class="section">
-        <h2>Critérios para Passar da Demo para o Real</h2>
-        <p>Antes de passar de uma conta demo para uma conta real, é importante avaliar se a estratégia atende a vários critérios. Alguns critérios comuns incluem:</p>
-        <ul>
-          <li>Consistência de desempenho nos dados históricos e futuros.</li>
-          <li>Taxa de acerto superior a 60%.</li>
-          <li>Payoff positivo e significativo.</li>
-          <li>Drawdown controlado.</li>
-        </ul>
-        <p>É importante notar que a conta demo não garante resultados reais, pois as condições do mercado podem variar significativamente. É fundamental realizar uma avaliação cuidadosa antes de aplicar a estratégia em uma conta real.</p>
-      </div>
+        <h1>Testando Estratégias Sem Arriscar Dinheiro</h1>
+        <div class="section">
+            <h2>Backtest</h2>
+            <p>O backtest é um processo de simulação da aplicação de uma estratégia em um conjunto de dados históricos. É uma ferramenta essencial para avaliar a viabilidade de uma estratégia antes de aplicá-la em um ambiente real. O backtest permite analisar métricas como a taxa de acerto, payoff, drawdown e outros indicadores, sem arriscar dinheiro real.</p>
+            <p>É importante notar que o backtest não garante o mesmo desempenho no futuro, pois as condições do mercado podem mudar. No entanto, ele oferece uma visão valiosa sobre o potencial da estratégia.</p>
+        </div>
+        <div class="section">
+            <h2>Forward Test</h2>
+            <p>O forward test é uma etapa adicional após o backtest. Aqui, a estratégia é testada em um período posterior aos dados usados no backtest. Isso permite avaliar a reação da estratégia a novas condições de mercado. O forward test ajuda a identificar se a estratégia se mantém viável em diferentes cenários de mercado.</p>
+            <p>Como no backtest, métricas como a taxa de acerto, payoff e drawdown são analisadas, mas agora em um período real, embora não seja uma transação real.</p>
+        </div>
+        <div class="section">
+            <h2>Conta Demo</h2>
+            <p>A conta demo é uma conta virtual onde você pode testar estratégias sem arriscar dinheiro real. É uma excelente ferramenta para praticar e ajustar estratégias. Na conta demo, você pode monitorar métricas como a taxa de acerto, payoff, drawdown e gerenciar um diário de operações.</p>
+            <p>O diário de operações é uma ferramenta crucial que registra todas as operações realizadas, permitindo uma análise detalhada dos erros e sucessos. Isso ajuda a identificar pontos de melhoria na estratégia.</p>
+        </div>
+        <div class="section">
+            <h2>Critérios para Passar da Demo para o Real</h2>
+            <p>Passar da conta demo para o ambiente real envolve alguns critérios que devem ser atendidos. Alguns desses critérios incluem:</p>
+            <ol>
+                <li>Taxa de acerto superior a 60%</li>
+                <li>Payoff positivo e consistente</li>
+                <li>Drawdown controlado</li>
+                <li>Operações bem documentadas no diário de operações</li>
+                <li>Conhecimento completo da estratégia e dos riscos envolvidos</li>
+            </ol>
+            <p>É importante lembrar que a conta demo não garante resultados reais. As condições do mercado podem variar significativamente, e é essencial continuar monitorando e ajustando a estratégia após o passo para o ambiente real.</p>
+        </div>
     </div>
-    <div class="footer">
-      <p>&copy; 2023 Sua Empresa. Todos os direitos reservados.</p>
-      <script src="/assets/visit.js" defer></script>
-    </div>
-  </body>
+    <script src="/assets/visit.js" defer></script>
+</body>
 </html>
