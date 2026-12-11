@@ -6,63 +6,121 @@
     <style>
         body {
             background-color: #121212;
-            color: #f0f0f0;
+            color: #ffffff;
             font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
         .container {
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 20px;
             background-color: #282828;
-            box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
-            border-radius: 10px;
-        }
-        h1, h2, p {
-            margin: 10px 0;
+            border-radius: 8px;
+            padding: 2rem;
+            width: 80%;
+            max-width: 700px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
         h1 {
-            font-size: 36px;
-        }
-        h2 {
-            font-size: 24px;
+            color: #007acc;
         }
         p {
-            font-size: 18px;
+            line-height: 1.6;
+        }
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .card {
+            background-color: #444444;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .card h2 {
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            margin: 0;
+        }
+        .card strong {
+            color: #007acc;
+        }
+        .features {
+            list-style: none;
+            padding: 1rem 0;
+            margin: 1rem 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+        }
+        .features li {
+            margin: 0.5rem 0;
         }
         .comparison {
-            margin-top: 20px;
+            margin-top: 2rem;
         }
-        .comparison ul {
-            list-style: none;
-            padding: 0;
+        .comparison h2 {
+            color: #007acc;
         }
-        .comparison li {
-            margin-bottom: 10px;
+        .comparison p {
+            margin: 0.5rem 0;
+        }
+        .comparison .freelancer {
+            background-color: #333;
+            border-radius: 4px;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem;
+            color: #ffffff;
+            font-size: 0.9rem;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Preços do Asura</h1>
-        <p>No Asura, entendemos que cada projeto é único e merece uma abordagem personalizada. Por isso, nossos preços são projetados para oferecer flexibilidade e valor real para nossos clientes. Vamos explicar o porquê dos preços 0,50 USDC para 5 ideias, 1 USDC para texto e 2 USDC para landing page.</p>
-        <h2>5 Ideias por 0,50 USDC</h2>
-        <p>Nossa proposta para 5 ideias é ideal para clientes que estão começando um projeto ou precisam explorar várias ideias de produto ou serviço. Cada ideia é cuidadosamente elaborada e apresentada, incluindo uma descrição concisa e um esboço de design. Nosso objetivo é fornecer uma base sólida para avaliar e escolher a ideia ideal para o seu projeto.</p>
-        <h2>Texto por 1 USDC</h2>
-        <p>Para aqueles que já têm uma ideia clara e precisam apenas desenvolver o texto, nossa proposta de 1 USDC oferece um texto de alta qualidade, bem estruturado e adaptado às suas necessidades. Isso inclui redação, revisão e ajustes finos para garantir que o texto seja claro, persuasivo e alinhado com a sua mensagem.</p>
-        <h2>Landing Page por 2 USDC</h2>
-        <p>Nossa proposta para landing page de 2 USDC inclui um design responsivo, bem estruturado e otimizado para conversão. Isso significa que o site será fácil de navegar, visualmente atraente e eficaz em converter visitantes em clientes. Além disso, inclui a implementação de um formulário de contato e a otimização para SEO, garantindo que seu site seja encontrado facilmente pelos motores de busca.</p>
-        <h2>Comparação Honestamente com Freelancers</h2>
-        <div class="comparison">
-            <p>Comparado a freelancers individuais, nossos preços são competitivos e oferecem um valor adicional. Nossas propostas incluem um acompanhamento pós-projeto e suporte técnico, garantindo que você obtenha o máximo de seu investimento. Além disso, nossa equipe é formada por profissionais altamente qualificados com experiência em diversos setores, o que garante um trabalho de alta qualidade.</p>
-            <ul>
-                <li>Nosso processo de trabalho é transparente e abrangente, incluindo várias etapas de revisão e feedback.</li>
-                <li>Nossos prazos são estipulados com antecedência, garantindo que seu projeto seja concluído no tempo estipulado.</li>
-                <li>Nossa proposta inclui várias etapas de revisão e feedback, garantindo que o resultado final atenda às suas expectativas.</li>
-            </ul>
+        <h1>Lógica de Preços do Asura</h1>
+        <p>O Asura oferece serviços de conteúdo de alta qualidade, com preços justos e transparentes. Aqui está a lógica por trás dos preços de nossos pacotes:</p>
+        <div class="pricing">
+            <div class="card">
+                <h2>5 Ideias</h2>
+                <p><strong>Preço:</strong> 0,50 USDC</p>
+                <ul class="features">
+                    <li>5 ideias criativas</li>
+                    <li>Entrega rápida</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Texto</h2>
+                <p><strong>Preço:</strong> 1 USDC</p>
+                <ul class="features">
+                    <li>Artigos de 500 a 1000 palavras</li>
+                    <li>SEO otimizado</li>
+                    <li>Entrega rápida</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Landing Page</h2>
+                <p><strong>Preço:</strong> 2 USDC</p>
+                <ul class="features">
+                    <li>Página inicial otimizada</li>
+                    <li>Design responsivo</li>
+                    <li>SEO básico</li>
+                    <li>Entrega rápida</li>
+                </ul>
+            </div>
         </div>
+        <div class="comparison">
+            <h2>Comparação Honesta com Freelancers</h2>
+            <p>O Asura oferece preços mais acessíveis e serviços de qualidade superior em comparação com freelancers. Aqui estão algumas comparações:</p>
+            <p><strong>Ideias:</strong> Uma ideia criativa de um freelancer pode custar entre 0,10 a 0,50 USDC. No Asura, você paga 0,50 USDC por 5 ideias.</p>
+            <p><strong>Texto:</strong> Um artigo de 500 palavras pode custar entre 0,50 a 2 USDC. No Asura, você paga 1 USDC por um artigo de 500 a 1000 palavras SEO otimizado.</p>
+            <p><strong>Landing Page:</strong> Uma landing page básica pode custar entre 30 a 100 USDC. No Asura, você paga 2 USDC por uma landing page otimizada e rápida.</p>
+            <p>Investir em nosso pacotes garante a qualidade e a eficiência dos serviços, além de oferecer suporte contínuo e atualizações.</p>
+        </div>
+        <script src="/assets/visit.js" defer></script>
     </div>
-    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
