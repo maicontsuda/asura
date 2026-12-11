@@ -2,143 +2,140 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Glossário de Mercado</title>
+    <title>Glossário de Mercado - Termos Essenciais</title>
     <style>
         body {
-            background-color: #121212;
+            background-color: #1a1a1a;
             color: #ffffff;
-            font-family: 'Arial', sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-        .container {
-            max-width: 800px;
-            width: 100%;
             padding: 20px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
-            background-color: #1e1e1e;
+            text-align: center;
         }
         h1 {
-            text-align: center;
-            margin-bottom: 20px;
+            color: #00ff00;
         }
-        .glossary-item {
-            margin-bottom: 20px;
+        .glossary {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background-color: #222222;
+            border-radius: 10px;
         }
         .term {
-            font-weight: bold;
+            margin: 10px 0;
+            font-size: 1.2em;
         }
-        .definition {
-            margin-left: 20px;
+        .term-definition {
+            font-size: 1em;
+            color: #999999;
+        }
+        .example {
+            font-size: 0.9em;
+            color: #666666;
+        }
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Glossário de Mercado</h1>
-        <div class="glossary-item">
-            <span class="term">Pip</span>
-            <div class="definition">Pequena unidade de valorização ou de deteriorização de uma moeda. Exemplo: em uma taxa de câmbio de 1.10000, um pip equivale a 0.00010.</div>
+    <div class="glossary">
+        <h1>Glossário de Termos de Mercado</h1>
+        <div class="term">
+            <strong>Pip</strong> - Pequena unidade de mudança no preço de uma moeda. Exemplo: 0,0001 para o Euro.
         </div>
-        <div class="glossary-item">
-            <span class="term">Spread</span>
-            <div class="definition">Diferença entre a taxa de compra e a taxa de venda de uma moeda. Exemplo: se a taxa de compra é 1.10000 e a taxa de venda é 1.10010, o spread é 10 pips.</div>
+        <div class="term">
+            <strong>Spread</strong> - Diferença entre a taxa de venda e a taxa de compra de uma moeda.
         </div>
-        <div class="glossary-item">
-            <span class="term">Lote</span>
-            <div class="definition">Quantidade padrão de uma moeda ou de uma ação negociada no mercado. Exemplo: um lote padrão em forex é 100.000 unidades de moeda.</div>
+        <div class="term">
+            <strong>Lote</strong> - Unidade de medida da quantidade de moeda negociada em uma transação. Exemplo: 1 lote = 100.000 unidades.
         </div>
-        <div class="glossary-item">
-            <span class="term">Alavancagem</span>
-            <div class="definition">Razão entre a quantidade de dinheiro emprestado para negociação e o capital próprio do negociador. Exemplo: uma alavancagem de 100:1 significa que o negociador pode comprar 100 vezes mais do que o seu capital inicial.</div>
+        <div class="term">
+            <strong>Alavancagem</strong> - Fator que aumenta a quantidade de dinheiro disponível para negociação, permitindo transações maiores.
         </div>
-        <div class="glossary-item">
-            <span class="term">Margem</span>
-            <div class="definition">Depósito necessário para abrir uma posição no mercado. Exemplo: para abrir uma posição de 100.000 USD com uma alavancagem de 100:1, o negociador precisa de 1.000 USD de margem.</div>
+        <div class="term">
+            <strong>Margem</strong> - Depósito inicial necessário para abrir uma posição em um mercado.
         </div>
-        <div class="glossary-item">
-            <span class="term">Stop</span>
-            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        <div class="term">
+            <strong>Stop</strong> - Ordem que define o preço de fechamento de uma posição para evitar maiores perdas.
         </div>
-        <div class="glossary-item">
-            <span class="term">Take Profit</span>
-            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando o lucro potencial. Exemplo: um take profit de 1.10100 é ativado se o preço atingir 1.10100 ou acima.</div>
+        <div class="term">
+            <strong>Take Profit</strong> - Ordem que define o preço de fechamento de uma posição para garantir lucros.
         </div>
-        <div class="glossary-item">
-            <span class="term">Long</span>
-            <div class="definition">Posição de compra em uma moeda ou ação. Exemplo: um negociador longo espera que o preço suba e abre uma posição comprando moeda ou ação.</div>
+        <div class="term">
+            <strong>Long</strong> - Posição aberta quando se espera um aumento no preço de uma moeda.
         </div>
-        <div class="glossary-item">
-            <span class="term">Short</span>
-            <div class="definition">Posição de venda em uma moeda ou ação. Exemplo: um negociador short espera que o preço desça e abre uma posição vendendo moeda ou ação.</div>
+        <div class="term">
+            <strong>Short</strong> - Posição aberta quando se espera uma diminuição no preço de uma moeda.
         </div>
-        <div class="glossary-item">
-            <span class="term">Gap</span>
-            <div class="definition">Diferença abrupta entre o preço de fechamento e de abertura de uma ação ou moeda. Exemplo: um gap positivo ocorre quando o preço abre acima do preço de fechamento anterior.</div>
+        <div class="term">
+            <strong>Gap</strong> - Diferença no preço entre negociações de períodos contínuos.
         </div>
-        <div class="glossary-item">
-            <span class="term">Volume</span>
-            <div class="definition">Quantidade total de uma moeda ou ação negociada no mercado. Exemplo: um volume alto sugere alta liquidez e confiança no mercado.</div>
+        <div class="term">
+            <strong>Volume</strong> - Quantidade de moeda negociada em um período de tempo.
         </div>
-        <div class="glossary-item">
-            <span class="term">RSI</span>
-            <div class="definition">Índice de Força Relativa, indicador técnico que mede a força relativa do preço de fechamento. Exemplo: um RSI de 70 sugere overbought, enquanto 30 sugere oversold.</div>
+        <div class="term">
+            <strong>RSI</strong> - Índice de Força Relativa, indicador técnico usado para medir a pressão de compra e venda.
         </div>
-        <div class="glossary-item">
-            <span class="term">MACD</span>
-            <div class="definition">Índice de Diferença Móvel, indicador técnico usado para identificar tendências e possíveis mudanças de direção. Exemplo: quando o MACD cruza acima da linha de sinal, pode indicar uma tendência de alta.</div>
+        <div class="term">
+            <strong>MACD</strong> - Média Móvel Convergência Divergência, indicador técnico usado para identificar tendências.
         </div>
-        <div class="glossary-item">
-            <span class="term">Suporte</span>
-            <div class="definition">Nível de preço abaixo do qual a moeda ou ação não cai. Exemplo: um suporte de 1.10000 é um nível de preço que o preço de fechamento não cai abaixo.</div>
+        <div class="term">
+            <strong>Suporte</strong> - Nível de preço onde a moeda tende a encontrar resistência ao cair.
         </div>
-        <div class="glossary-item">
-            <span class="term">Resistência</span>
-            <div class="definition">Nível de preço acima do qual a moeda ou ação não sobe. Exemplo: uma resistência de 1.11000 é um nível de preço que o preço de fechamento não sobe acima.</div>
+        <div class="term">
+            <strong>Resistência</strong> - Nível de preço onde a moeda tende a encontrar resistência ao subir.
         </div>
-        <div class="glossary-item">
-            <span class="term">Drawdown</span>
-            <div class="definition">Perda máxima desde o pico anterior de uma ação ou moeda. Exemplo: se o preço de uma ação cai de 100 para 80, o drawdown é 20.</div>
+        <div class="term">
+            <strong>Drawdown</strong> - Perda máxima relativa desde o ponto mais alto alcançado.
         </div>
-        <div class="glossary-item">
-            <span class="term">Equity</span>
-            <div class="definition">Patrimônio líquido do negociador, incluindo saldo de margem e lucros/perdas. Exemplo: se um negociador tem 1.000 USD e uma posição de 1.000 USD em lucro, o equity é 2.000 USD.</div>
+        <div class="term">
+            <strong>Equity</strong> - Valor total de uma conta comercial, incluindo depósitos, ganhos e perdas.
         </div>
-        <div class="glossary-item">
-            <span class="term">Margem Livre</span>
-            <div class="definition">Margem disponível para novas operações após a realização de lucros ou perdas. Exemplo: se um negociador tem 1.000 USD de margem livre e realiza um lucro de 500 USD, o novo valor de margem livre é 1.500 USD.</div>
+        <div class="term">
+            <strong>Margem Livre</strong> - Depósito disponível para novas transações após a aplicação de perdas.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Limitada</span>
-            <div class="definition">Ordem que estabelece um preço específico para a entrada ou saída de uma posição. Exemplo: uma ordem limitada de compra de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo.</div>
+        <div class="term">
+            <strong>Ordem Limitada</strong> - Ordem que especifica o preço exato ou melhor para a execução.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Stop-Limit</span>
-            <div class="definition">Ordem que combina um stop com uma limitada, estabelecendo um preço específico para a entrada ou saída de uma posição após o atingimento de um preço de stop. Exemplo: um stop-limit de venda de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo e o preço de saída é 1.09950.</div>
+        <div class="term">
+            <strong>Ordem Stop-Limit</strong> - Ordem que combina Stop e Limit, executando a ordem de venda ou compra apenas se atingir um preço específico.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Stop-Loss</span>
-            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        <div class="term">
+            <strong>Ordem Stop-Loss</strong> - Ordem que define o preço de fechamento de uma posição para limitar perdas.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Take-Profit</span>
-            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando o lucro potencial. Exemplo: um take profit de 1.10100 é ativado se o preço atingir 1.10100 ou acima.</div>
+        <div class="term">
+            <strong>Ordem Take-Profit</strong> - Ordem que define o preço de fechamento de uma posição para garantir lucros.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Limitada de Entrada</span>
-            <div class="definition">Ordem que estabelece um preço específico para a entrada de uma posição. Exemplo: uma ordem de compra limitada de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo.</div>
+        <div class="term">
+            <strong>Spread Betting</strong> - Forma de aposta onde as perdas e ganhos são baseados na diferença entre os preços de compra e venda.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Stop-Limit de Entrada</span>
-            <div class="definition">Ordem que combina um stop com uma limitada, estabelecendo um preço específico para a entrada de uma posição após o atingimento de um preço de stop. Exemplo: um stop-limit de compra de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo e o preço de entrada é 1.09950.</div>
+        <div class="term">
+            <strong>Forex</strong> - Mercado de câmbio, onde moedas são negociadas.
         </div>
-        <div class="glossary-item">
-            <span class="term">Ordem Stop-Loss de Entrada</span>
-            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de compra de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        <div class="term">
+            <strong>Cross Rate</strong> - Taxa de câmbio entre duas moedas que não inclui a moeda principal.
         </div>
-        <div class="glossary-item">
-            <span class="term">
+        <div class="term">
+            <strong>Spread Betting</strong> - Forma de aposta onde as perdas e ganhos são baseados na diferença entre os preços de compra e venda.
+        </div>
+        <div class="term">
+            <strong>Bullish</strong> - Termo usado para descrever uma tendência de alta no mercado.
+        </div>
+        <div class="term">
+            <strong>Bearish</strong> - Termo usado para descrever uma tendência de baixa no mercado.
+        </div>
+        <div class="term">
+            <strong>MACD</strong> - Média Móvel Convergência Divergência, indicador técnico usado para identificar tendências.
+        </div>
+        <div class="term">
+            <strong>ADX</strong> - Índice de Direção, indicador técnico usado para medir a força de uma tendência.
+        </div>
+        <div class="term">
+            <strong>Paridade de Mercado</strong> - Preço de câmbio no qual uma moeda é negociada livremente no mercado.
+        </div>
+    </div>
+    <script src="/assets/visit.js" defer></script>
+</body>
+</html>
