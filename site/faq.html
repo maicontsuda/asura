@@ -1,128 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Perguntas Frequentes - Asura</title>
+    <title>Perguntas Frequentes sobre Contratar o Asura</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #e0e0e0;
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: #1e1e1e;
-            padding: 20px;
-            text-align: center;
-        }
-
-        h1 {
-            margin: 0;
-            color: #ffffff;
-        }
-
-        section {
-            padding: 30px;
             background-color: #1a1a1a;
-            border-bottom: 1px solid #333;
+            color: #d5d5d5;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
-
-        h2 {
-            color: #ffffff;
-            margin-bottom: 15px;
-        }
-
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-
-        li {
-            margin-bottom: 15px;
-        }
-
-        a {
-            color: #00bcd4;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
+        .faq-container {
+            max-width: 800px;
+            width: 100%;
+            background-color: #282828;
             padding: 20px;
-            background-color: #121212;
-            color: #999;
-            font-size: 0.9em;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
         }
-
-        .container {
-            max-width: 1000px;
-            margin: auto;
+        h1 {
+            text-align: center;
+            color: #61dafb;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-question {
+            font-size: 18px;
+            color: #d5d5d5;
+            cursor: pointer;
+        }
+        .faq-answer {
+            font-size: 16px;
+            color: #d5d5d5;
+            display: none;
+        }
+        .faq-answer.active {
+            display: block;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Perguntas Frequentes - Asura</h1>
-    </header>
-    <div class="container">
-        <section>
-            <h2>Como pagar?</h2>
-            <ul>
-                <li>Para pagar com USDC na Base, utilize o contrato de pagamento do Asura e envie USDC para o endereço especificado.</li>
-                <li>Se preferir ETH na Base, envie ETH ao endereço do contrato de pagamento, garantindo que a transação seja realizada na rede Base.</li>
-                <li>Para pagar com ETH da Mainnet, confirme que o endereço da carteira está compatível com o contrato de pagamento e envie ETH para o endereço fornecido.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Prazos</h2>
-            <ul>
-                <li>O prazo para realizar o pagamento é de 7 dias após a confirmação do contrato de trabalho.</li>
-                <li>O prazo para entrega do entregável é de 30 dias após o recebimento do pagamento.</li>
-                <li>Caso o prazo seja ultrapassado, o cliente deve entrar em contato com o Asura para resolver a situação.</li>
-            </ul>
-        </section>
-        <section>
-            < <h2>O que acontece se o pagamento falhar?</h2>
-            <ul>
-                <li>Se o pagamento falhar, o Asura notificará o cliente e solicitará uma nova tentativa dentro de 7 dias.</li>
-                <li>Caso o pagamento não seja realizado após 7 dias, o contrato será cancelado e o cliente será reembolsado integralmente.</li>
-                <li>O cliente deve garantir que o endereço de pagamento esteja correto e a carteira esteja com fundos suficientes.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Como recebo o entregável?</h2>
-            <ul>
-                <li>O entregável será liberado após a confirmação do pagamento e o cumprimento dos prazos estabelecidos.</li>
-                <li>O entregável será disponibilizado em uma carteira vinculada ao contrato de trabalho.</li>
-                <li>O cliente deve verificar o endereço de recebimento e confirmar a recepção do entregável.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Identidade on-chain ERC-8004 #1149100</h2>
-            <ul>
-                <li>A identidade on-chain do Asura está registrada no ERC-8004 com o número #1149100.</li>
-                <li>Para verificar a identidade, consulte o contrato no blockchain da Base ou use um explorador de blocos.</li>
-                <li>A identidade é uma garantia de autenticidade e transparência do serviço.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Reembolso</h2>
-            <ul>
-                <li>Em caso de cancelamento ou falha no pagamento, o cliente será reembolsado integralmente.</li>
-                <li>O reembolso será realizado na mesma moeda utilizada para o pagamento.</li>
-                <li>Para solicitar o reembolso, o cliente deve entrar em contato com o Asura através do suporte oficial.</li>
-            </ul>
-        </section>
+    <div class="faq-container">
+        <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('payment')">Como posso pagar pelo Asura?</div>
+            <div class="faq-answer" id="payment">Você pode pagar pelo Asura usando USDC na Base, ETH na Base ou ETH mainnet. Para USDC e ETH na Base, você pode usar um exchange ou wallet compatível. Para ETH mainnet, você precisará de uma wallet Ethereum com fundos suficientes. Certifique-se de que sua carteira esteja conectada e que você tenha a quantia necessária antes de realizar o pagamento.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('timings')">Qual é o prazo de pagamento para contratar o Asura?</div>
+            <div class="faq-answer" id="timings">O prazo de pagamento pode variar dependendo do método de pagamento escolhido. Para USDC e ETH na Base, o pagamento é geralmente confirmado em minutos. Para ETH mainnet, pode levar de 15 a 30 minutos, dependendo do congestionamento da rede. No entanto, recomendamos que você verifique a disponibilidade do Asura e confirme o pagamento com antecedência para evitar atrasos.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('failure')">O que acontece se o pagamento falhar?</div>
+            <div class="faq-answer" id="failure">Se o pagamento falhar, você receberá uma notificação informando o motivo. Normalmente, isso pode ser devido a problemas de rede, fundos insuficientes ou erros na transação. Verifique a transação e os fundos disponíveis na sua carteira. Se o problema persistir, entre em contato com o suporte do Asura para assistência adicional.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('delivery')">Como recebo o entregável após o pagamento?</div>
+            <div class="faq-answer" id="delivery">Após o pagamento ser confirmado, você receberá o entregável via identidade on-chain ERC-8004 #1149100. O entregável será disponibilizado em sua carteira Ethereum ou em um endereço designado no contrato inteligente do Asura. Certifique-se de que sua carteira esteja conectada e verifique a sua identidade on-chain para confirmar a recepção.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('identity')">Qual é a identidade on-chain ERC-8004 #1149100?</div>
+            <div class="faq-answer" id="identity">A identidade on-chain ERC-8004 #1149100 é um identificador único associado ao seu contrato inteligente no Ethereum. Este identificador é usado para vincular suas transações e entregáveis ao seu endereço Ethereum. Ele garante a integridade e a autenticidade do seu contrato e entregáveis.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('reimbursement')">Existe algum reembolso disponível se eu não estiver satisfeito com o serviço?</div>
+            <div class="faq-answer" id="reimbursement">Sim, o Asura oferece um reembolso de 72 horas para serviços não satisfeitos. Se você não estiver satisfeito com o serviço fornecido, entre em contato com o suporte do Asura no prazo de 72 horas após a entrega do serviço. O reembolso será processado após a avaliação do suporte do Asura e a confirmação de que o serviço não atendeu às suas expectativas.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('security')">Qual é a segurança do pagamento usando USDC na Base?</div>
+            <div class="faq-answer" id="security">A segurança do pagamento usando USDC na Base é fornecida pela rede Algorand, que é altamente segura e confiável. USDC é uma stablecoin respaldada por dólar americano, o que garante uma cotação estável. Além disso, a rede Algorand é projetada para ser altamente seguro, com recursos como validação múltipla e blockchain descentralizada.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('support')">Qual é o suporte oferecido pelo Asura?</div>
+            <div class="faq-answer" id="support">O Asura oferece suporte 24/7 através de chat ao vivo, e-mail e fóruns de comunidade. Se você tiver quaisquer dúvidas ou problemas durante o processo de pagamento ou recebimento do entregável, entre em contato com o suporte do Asura. O suporte está disponível em português e inglês.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleAnswer('privacy')">Qual é a política de privacidade do Asura?</div>
+            <div class="faq-answer" id="privacy">A política de privacidade do Asura garante que seus dados pessoais sejam tratados de forma confidencial. Nós não compartilharemos suas informações pessoais com terceiros sem o seu consentimento, exceto quando necessário para a execução do contrato ou conforme exigido por lei. Para mais detalhes, consulte a política de privacidade completa no site do Asura.</div>
+        </div>
     </div>
-    <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
-    </footer>
-    <script src="/assets/visit.js" defer></script>
+    <script>
+        function toggleAnswer(id) {
+            const answer = document.getElementById(id);
+            answer.classList.toggle('active');
+        }
+    </script>
 </body>
 </html>
