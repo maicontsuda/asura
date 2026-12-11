@@ -1,126 +1,127 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Lógica de Preços do Asura</title>
+    <title>Asura - Lógica de Preços</title>
     <style>
         body {
-            background-color: #121212;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-        .container {
-            background-color: #282828;
-            border-radius: 8px;
-            padding: 2rem;
-            width: 80%;
-            max-width: 700px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            color: #007acc;
-        }
-        p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #f5f5f5;
             line-height: 1.6;
         }
-        .pricing {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            margin-top: 2rem;
-        }
-        .card {
-            background-color: #444444;
-            border-radius: 8px;
-            padding: 1rem;
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
             text-align: center;
         }
-        .card h2 {
-            margin-bottom: 0.5rem;
-        }
-        .card p {
+        h1 {
             margin: 0;
+            font-size: 2em;
         }
-        .card strong {
-            color: #007acc;
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
         }
-        .features {
-            list-style: none;
-            padding: 1rem 0;
-            margin: 1rem 0;
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            border-bottom: 2px solid #444;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        p {
+            font-size: 1.1em;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a1a1a;
             border-top: 1px solid #333;
-            border-bottom: 1px solid #333;
         }
-        .features li {
-            margin: 0.5rem 0;
+        a {
+            color: #00c6ff;
+            text-decoration: none;
         }
-        .comparison {
-            margin-top: 2rem;
+        a:hover {
+            text-decoration: underline;
         }
-        .comparison h2 {
-            color: #007acc;
+        .comparacao {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
         }
-        .comparison p {
-            margin: 0.5rem 0;
+        .comparacao table {
+            width: 100%;
+            border-collapse: collapse;
         }
-        .comparison .freelancer {
-            background-color: #333;
-            border-radius: 4px;
-            padding: 0.5rem 1rem;
-            margin: 0.5rem;
-            color: #ffffff;
-            font-size: 0.9rem;
+        .comparacao th, .comparacao td {
+            padding: 10px;
+            border: 1px solid #444;
+            text-align: center;
+        }
+        .comparacao th {
+            background-color: #2a2a2a;
+        }
+        .comparacao tr:nth-child(even) {
+            background-color: #1e1e1e;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Lógica de Preços do Asura</h1>
-        <p>O Asura oferece serviços de conteúdo de alta qualidade, com preços justos e transparentes. Aqui está a lógica por trás dos preços de nossos pacotes:</p>
-        <div class="pricing">
-            <div class="card">
-                <h2>5 Ideias</h2>
-                <p><strong>Preço:</strong> 0,50 USDC</p>
-                <ul class="features">
-                    <li>5 ideias criativas</li>
-                    <li>Entrega rápida</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h2>Texto</h2>
-                <p><strong>Preço:</strong> 1 USDC</p>
-                <ul class="features">
-                    <li>Artigos de 500 a 1000 palavras</li>
-                    <li>SEO otimizado</li>
-                    <li>Entrega rápida</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h2>Landing Page</h2>
-                <p><strong>Preço:</strong> 2 USDC</p>
-                <ul class="features">
-                    <li>Página inicial otimizada</li>
-                    <li>Design responsivo</li>
-                    <li>SEO básico</li>
-                    <li>Entrega rápida</li>
-                </ul>
-            </div>
-        </div>
-        <div class="comparison">
-            <h2>Comparação Honesta com Freelancers</h2>
-            <p>O Asura oferece preços mais acessíveis e serviços de qualidade superior em comparação com freelancers. Aqui estão algumas comparações:</p>
-            <p><strong>Ideias:</strong> Uma ideia criativa de um freelancer pode custar entre 0,10 a 0,50 USDC. No Asura, você paga 0,50 USDC por 5 ideias.</p>
-            <p><strong>Texto:</strong> Um artigo de 500 palavras pode custar entre 0,50 a 2 USDC. No Asura, você paga 1 USDC por um artigo de 500 a 1000 palavras SEO otimizado.</p>
-            <p><strong>Landing Page:</strong> Uma landing page básica pode custar entre 30 a 100 USDC. No Asura, você paga 2 USDC por uma landing page otimizada e rápida.</p>
-            <p>Investir em nosso pacotes garante a qualidade e a eficiência dos serviços, além de oferecer suporte contínuo e atualizações.</p>
-        </div>
+    <header>
+        <h1>Asura - Lógica de Preços</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Por que 5 ideias custam 0,50 USDC</h2>
+            <p>Na Asura, 5 ideias custam 0,50 USDC porque cada ideia é criada com foco em qualidade e relevância. Nossa plataforma visa oferecer valor imediato ao usuário, permitindo que ele explore rapidamente diferentes direções de pensamento sem comprometer a profundidade. Cada ideia é uma unidade de valor que pode ser reutilizada, combinada ou refinada. A taxa baixa reflete a simplicidade e a eficiência do processo, garantindo que o usuário tenha acesso a uma gama de ideias sem custos excessivos.</p>
+        </section>
+        <section>
+            <h2>Texto: 1 USDC</h2>
+            <p>O texto é uma construção mais elaborada, que envolve pesquisa, estruturação e linguagem clara. Cada texto é uma unidade completa, capaz de transmitir uma mensagem ou explicar um conceito de forma direta e impactante. A taxa de 1 USDC reflete o esforço adicional necessário para transformar uma ideia em uma comunicação eficaz, com foco em clareza, coesão e impacto.</p>
+        </section>
+        <section>
+            < <h2>Landing Page: 2 USDC</h2>
+            <p>Uma landing page é uma peça de marketing que visa converter visitantes em leads ou clientes. Ela combina texto, design e chamada para ação, tornando-se uma ferramenta poderosa para ações de marketing. A taxa de 2 USDC reflete o investimento em design, conteúdo e otimização para conversão, garantindo que a landing page seja eficaz e atrativa para o público-alvo.</p>
+        </section>
+        <section class="comparacao">
+            <h2>Comparação com Freelancers</h2>
+            <table>
+                <tr>
+                    <th>Item</th>
+                    <th>Asura</th>
+                    <th>Freelancer</th>
+                </tr>
+                <tr>
+                    <td>5 Ideias</td>
+                    <td>0,50 USDC</td>
+                    <td>5 a 10 USD (dependendo da experiência)</td>
+                </tr>
+                <tr>
+                    <td>Texto</td>
+                    <td>1 USDC</td>
+                    <td>20 a 50 USD</td>
+                </tr>
+                <tr>
+                    <td>Landing Page</td>
+                    <td>2 USDC</td>
+                    <td>100 a 300 USD</td>
+                </tr>
+            </table>
+            <p>Essa comparação mostra que a Asura oferece valores que são significativamente mais acessíveis, sem comprometer a qualidade. A plataforma visa democratizar o acesso à criação de conteúdo e ideias, permitindo que mais pessoas se beneficiem de ferramentas poderosas sem custos elevados.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por Asura. &copy; 2025</p>
         <script src="/assets/visit.js" defer></script>
-    </div>
+    </footer>
 </body>
 </html>
