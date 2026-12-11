@@ -8,71 +8,63 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 40px;
             text-align: center;
         }
 
         header h1 {
-            margin: 0;
-            font-size: 2rem;
             color: #ffffff;
-        }
-
-        header p {
-            margin-top: 10px;
-            font-size: 0.9rem;
-            color: #aaa;
+            font-size: 2.5em;
         }
 
         main {
-            padding: 20px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
         }
 
-        section {
+        .case {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 30px 25px;
             margin-bottom: 40px;
         }
 
-        section h2 {
+        .case h2 {
             color: #ffffff;
-            margin-bottom: 10px;
-        }
-
-        section p {
             margin-bottom: 15px;
         }
 
-        .cliente {
+        .case p {
+            margin-bottom: 10px;
+        }
+
+        .case .result {
             font-weight: bold;
-            color: #ff9800;
-        }
-
-        .destaque {
-            color: #ffeb3b;
-        }
-
-        .resultado {
-            margin-top: 20px;
-            padding: 10px;
-            background-color: #2e2e2e;
-            border-left: 5px solid #ffeb3b;
+            color: #00ffcc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #aaa;
+            color: #888;
+            font-size: 0.9em;
         }
 
-        footer p {
-            margin: 0;
-            font-size: 0.9rem;
+        .case::after {
+            content: "Este é um exemplo fictício.";
+            display: block;
+            margin-top: 20px;
+            color: #666;
+            font-size: 0.9em;
         }
 
         script {
@@ -83,51 +75,27 @@
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p><strong>Exemplos fictícios de clientes que contrataram o Asura</strong></p>
     </header>
-
     <main>
-        <section>
-            <h2>Estúdio de Tatuagem - Tatuagem Artística</h2>
-            <p><strong class="cliente">Cliente:</strong> Estúdio de Tatuagem "Pincel e Lâmina"<br>
-            <strong class="destaque">Pedido:</strong> Um sistema de agendamento e gestão de clientes com integração de estoque de tintas e materiais.<br>
-            <strong class="destaque">Entregue:</strong> Plataforma web com login de usuários, agendamento online, estoque de produtos e relatórios de vendas.<br>
-            <strong class="destaque">Resultado Esperado:</strong> Redução de 50% no tempo de agendamento e aumento de 30% nas vendas em 3 meses.</p>
-
-            <div class="resultado">
-                <p><strong>Resultado:</strong> O estúdio passou a oferecer agendamento online, aumentando sua capacidade de atendimento e satisfação dos clientes.</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Loja de Plantas - Crescimento Sustentável</h2>
-            <p><strong class="cliente">Cliente:</strong> Loja de Plantas "Verde e Vida"<br>
-            <strong class="destaque">Pedido:</strong> Um site com e-commerce, catálogo de plantas, informações de cultivo e integração com WhatsApp.<br>
-            <strong class="destaque">Entregue:</strong> Plataforma com sistema de checkout, informações de cuidados e chat integrado via WhatsApp.<br>
-            <strong class="destaque">Resultado Esperado:</strong> Aumento de 40% nas vendas e maior engajamento com os clientes.</p>
-
-            <div class="resultado">
-                <p><strong>Resultado:</strong> A loja passou a atender um público maior e reduziu a taxa de cancelamento de pedidos.</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Doceria Artesanal - Doces com Personalidade</h2>
-            <p><strong class="cliente">Cliente:</strong> Doceria "Doce de Amor"<br>
-            <strong class="destaque">Pedido:</strong> Sistema de pedidos online, gestão de estoque e divulgação de novos produtos.<br>
-            <strong class="destaque">Entregue:</strong> Plataforma com formulário de pedido, estoque de ingredientes e divulgação de novos sabores.<br>
-            <strong class="destaque">Resultado Esperado:</strong> Aumento de 25% nas vendas e maior visibilidade da marca.</p>
-
-            <div class="resultado">
-                <p><strong>Resultado:</strong> A doceria passou a atender clientes de outras cidades e aumentou seu alcance com o uso de redes sociais.</p>
-            </div>
-        </section>
+        <div class="case">
+            <h2>Loja de Plantas</h2>
+            <p>O cliente, dono de uma loja de plantas em São Paulo, buscou um site para expor seus produtos e facilitar o atendimento online. Ele precisava de uma interface intuitiva e uma seção de contato para vendas. O site foi desenvolvido com um layout limpo e responsivo, integrando um formulário de contato e uma galeria de plantas com descrições. O resultado esperado era aumentar as vendas online e melhorar a experiência do cliente.</p>
+            <p class="result">O site foi lançado com sucesso, resultando em um aumento de 40% nas vendas em três meses.</p>
+        </div>
+        <div class="case">
+            <h2>Doceria Artesanal</h2>
+            <p>A doceria busca divulgar seus produtos artesanais com um site que transmitisse a qualidade e o sabor único de suas doces. Foi necessário criar uma seção de produtos com imagens e descrições, além de um menu de pedidos online. O site foi feito com um design moderno e escuro, destacando as cores das doces e o entusiasmo da marca. O objetivo era atrair clientes e facilitar a compra online.</p>
+            <p class="result">O site atraiu mais de 2.000 visitas mensais e gerou pedidos de 30% dos clientes que fizeram contato.</p>
+        </div>
+        <div class="case">
+            < <h2>Estúdio de Tatuagem</h2>
+            <p>O estúdio de tatuagem precisava de um site que exibisse seu portfólio de obras, informações sobre o profissional e um contato direto com os clientes. Foi desenvolvido um site com galeria de tatuagens, descrições detalhadas e um formulário de agendamento. O projeto buscou transmitir confiança, qualidade e profissionalismo, alinhando-se ao estilo do estúdio.</p>
+            <p class="result">O site aumentou o agendamento de clientes em 50% e elevou o reconhecimento da marca no bairro.</p>
+        </div>
     </main>
-
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados. Casos apresentados são fictícios.</p>
+        &copy; 2025 Asura - Todos os direitos reservados
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
