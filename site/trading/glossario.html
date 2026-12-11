@@ -2,191 +2,143 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Glossário de Termos de Mercado</title>
+    <title>Glossário de Mercado</title>
     <style>
         body {
-            background: #1e1e1e;
+            background-color: #121212;
             color: #ffffff;
-            font-family: Arial, sans-serif;
+            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
             display: flex;
-            flex-direction: column;
+            justify-content: center;
             align-items: center;
+            height: 100vh;
         }
         .container {
             max-width: 800px;
             width: 100%;
-            margin: 50px auto;
             padding: 20px;
-            background: #222222;
-            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+            background-color: #1e1e1e;
         }
         h1 {
             text-align: center;
             margin-bottom: 20px;
         }
-        .termos {
-            list-style: none;
-            padding: 0;
+        .glossary-item {
+            margin-bottom: 20px;
         }
-        .termos li {
-            margin: 10px 0;
-            background: #333;
-            padding: 10px;
-            border-radius: 5px;
-        }
-        .termos li span {
+        .term {
             font-weight: bold;
-            margin-right: 10px;
         }
-        .termos li p {
-            margin: 0;
+        .definition {
+            margin-left: 20px;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Glossário de Termos de Mercado</h1>
-        <ul class="termos">
-            <li>
-                <span>Pip</span>
-                <p>A menor unidade de cotação de um par de moedas no mercado de câmbio.</p>
-            </li>
-            <li>
-                <span>Spread</span>
-                <p>A diferença entre a oferta e a demanda de uma moeda.</p>
-            </li>
-            <li>
-                <span>Lote</span>
-                <p>A quantidade mínima de moedas negociada em uma transação.</p>
-            </li>
-            <li>
-                <span>Alavancagem</span>
-                <p>A capacidade de amplificar a posição de negociação com um depósito inicial.</p>
-            </li>
-            <li>
-                <span>Margem</span>
-                <p>O depósito necessário para manter uma posição aberta.</p>
-            </li>
-            <li>
-                <span>Stop</span>
-                <p>Um pedido para fechar uma posição em caso de perda excessiva.</p>
-            </li>
-            <li>
-                <span>Take Profit</span>
-                <p>Um pedido para fechar uma posição em caso de lucro desejado.</p>
-            </li>
-            <li>
-                <span>Long</span>
-                <p>Uma posição de compra em um ativo.</p>
-            </li>
-            <li>
-                <span>Short</span>
-                <p>Uma posição de venda em um ativo.</p>
-            </li>
-            <li>
-                <span>Gap</span>
-                <p>A diferença entre os preços de abertura e fechamento de um período.</p>
-            </li>
-            <li>
-                <span>Volume</span>
-                <p>A quantidade total de uma moeda negociada em um período.</p>
-            </li>
-            <li>
-                <span>RSI</span>
-                <p>O Índice de Força Relativa, usado para identificar o supercompra e supervenda.</p>
-            </li>
-            <li>
-                <span>MACD</span>
-                <p>O Índice de Diferença de Médias Móveis, usado para identificar tendências e cruzamentos.</p>
-            </li>
-            <li>
-                <span>Suporte</span>
-                <p>O nível de preço em que a demanda é forte, impedindo o preço de cair.</p>
-            </li>
-            <li>
-                <span>Resistência</span>
-                <p>O nível de preço em que a oferta é forte, impedindo o preço de subir.</p>
-            </li>
-            <li>
-                <span>Drawdown</span>
-                <p>A perda máxima relativa de um ativo desde um pico anterior.</p>
-            </li>
-            <li>
-                <span>Equity</span>
-                <p>O valor total das posições abertas em uma conta de negociação.</p>
-            </li>
-            <li>
-                <span>Margem Livre</span>
-                <p>A margem disponível para novas posições.</p>
-            </li>
-            <li>
-                <span>Ordem Limitada</span>
-                <p>Um pedido para entrar ou sair de uma posição a um preço específico.</p>
-            </li>
-            <li>
-                <span>Ordem Stop</span>
-                <p>Um pedido para entrar ou sair de uma posição quando o preço atinge um determinado nível.</p>
-            </li>
-            <li>
-                <span>Ordem Stop-Limit</span>
-                <p>Um pedido que combina uma ordem de stop com uma ordem limitada.</p>
-            </li>
-            <li>
-                <span>Ordem Stop-Loss</span>
-                <p>Um pedido para fechar uma posição quando o preço atinge um determinado nível.</p>
-            </li>
-            <li>
-                <span>Ordem Take Profit</span>
-                <p>Um pedido para fechar uma posição quando o preço atinge um determinado nível.</p>
-            </li>
-            <li>
-                <span>Ordem Trailing Stop</span>
-                <p>Um pedido que se move conforme o preço atinge novos níveis.</p>
-            </li>
-            <li>
-                <span>Ordem Market</span>
-                <p>Um pedido para entrar ou sair de uma posição no preço de mercado atual.</p>
-            </li>
-            <li>
-                <span>Ordem Limitado</span>
-                <p>Um pedido para entrar ou sair de uma posição a um preço específico.</p>
-            </li>
-            <li>
-                <span>Ordem Day</span>
-                <p>Um pedido que vence no final do dia de negociação.</p>
-            </li>
-            <li>
-                <span>Ordem GTC</span>
-                <p>Um pedido que vence somente se for cumprido.</p>
-            </li>
-            <li>
-                <span>Ordem ICE</span>
-                <p>Um pedido para entrar ou sair de uma posição a um preço específico, com uma data de vencimento.</p>
-            </li>
-            <li>
-                <span>Ordem OCO</span>
-                <p>Um pedido que se transforma em outra ordem se não for cumprido.</p>
-            </li>
-            <li>
-                <span>Ordem One Cancels Other</span>
-                <p>Dois pedidos que se anulam se um for cumprido.</p>
-            </li>
-            <li>
-                <span>Ordem One Cancels All</span>
-                <p>Muitos pedidos que se anulam se um deles for cumprido.</p>
-            </li>
-            <li>
-                <span>Ordem Iceberg</span>
-                <p>Uma ordem que exibe apenas uma parte do tamanho total.</p>
-            </li>
-            <li>
-                <span>Ordem Hidden</span>
-                <p>Uma ordem que não é exibida no mercado.</p>
-            </li>
-        </ul>
-    </div>
-    <script src="/assets/visit.js" defer></script>
-</body>
-</html>
+        <h1>Glossário de Mercado</h1>
+        <div class="glossary-item">
+            <span class="term">Pip</span>
+            <div class="definition">Pequena unidade de valorização ou de deteriorização de uma moeda. Exemplo: em uma taxa de câmbio de 1.10000, um pip equivale a 0.00010.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Spread</span>
+            <div class="definition">Diferença entre a taxa de compra e a taxa de venda de uma moeda. Exemplo: se a taxa de compra é 1.10000 e a taxa de venda é 1.10010, o spread é 10 pips.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Lote</span>
+            <div class="definition">Quantidade padrão de uma moeda ou de uma ação negociada no mercado. Exemplo: um lote padrão em forex é 100.000 unidades de moeda.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Alavancagem</span>
+            <div class="definition">Razão entre a quantidade de dinheiro emprestado para negociação e o capital próprio do negociador. Exemplo: uma alavancagem de 100:1 significa que o negociador pode comprar 100 vezes mais do que o seu capital inicial.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Margem</span>
+            <div class="definition">Depósito necessário para abrir uma posição no mercado. Exemplo: para abrir uma posição de 100.000 USD com uma alavancagem de 100:1, o negociador precisa de 1.000 USD de margem.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Stop</span>
+            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Take Profit</span>
+            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando o lucro potencial. Exemplo: um take profit de 1.10100 é ativado se o preço atingir 1.10100 ou acima.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Long</span>
+            <div class="definition">Posição de compra em uma moeda ou ação. Exemplo: um negociador longo espera que o preço suba e abre uma posição comprando moeda ou ação.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Short</span>
+            <div class="definition">Posição de venda em uma moeda ou ação. Exemplo: um negociador short espera que o preço desça e abre uma posição vendendo moeda ou ação.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Gap</span>
+            <div class="definition">Diferença abrupta entre o preço de fechamento e de abertura de uma ação ou moeda. Exemplo: um gap positivo ocorre quando o preço abre acima do preço de fechamento anterior.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Volume</span>
+            <div class="definition">Quantidade total de uma moeda ou ação negociada no mercado. Exemplo: um volume alto sugere alta liquidez e confiança no mercado.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">RSI</span>
+            <div class="definition">Índice de Força Relativa, indicador técnico que mede a força relativa do preço de fechamento. Exemplo: um RSI de 70 sugere overbought, enquanto 30 sugere oversold.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">MACD</span>
+            <div class="definition">Índice de Diferença Móvel, indicador técnico usado para identificar tendências e possíveis mudanças de direção. Exemplo: quando o MACD cruza acima da linha de sinal, pode indicar uma tendência de alta.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Suporte</span>
+            <div class="definition">Nível de preço abaixo do qual a moeda ou ação não cai. Exemplo: um suporte de 1.10000 é um nível de preço que o preço de fechamento não cai abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Resistência</span>
+            <div class="definition">Nível de preço acima do qual a moeda ou ação não sobe. Exemplo: uma resistência de 1.11000 é um nível de preço que o preço de fechamento não sobe acima.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Drawdown</span>
+            <div class="definition">Perda máxima desde o pico anterior de uma ação ou moeda. Exemplo: se o preço de uma ação cai de 100 para 80, o drawdown é 20.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Equity</span>
+            <div class="definition">Patrimônio líquido do negociador, incluindo saldo de margem e lucros/perdas. Exemplo: se um negociador tem 1.000 USD e uma posição de 1.000 USD em lucro, o equity é 2.000 USD.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Margem Livre</span>
+            <div class="definition">Margem disponível para novas operações após a realização de lucros ou perdas. Exemplo: se um negociador tem 1.000 USD de margem livre e realiza um lucro de 500 USD, o novo valor de margem livre é 1.500 USD.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Limitada</span>
+            <div class="definition">Ordem que estabelece um preço específico para a entrada ou saída de uma posição. Exemplo: uma ordem limitada de compra de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Stop-Limit</span>
+            <div class="definition">Ordem que combina um stop com uma limitada, estabelecendo um preço específico para a entrada ou saída de uma posição após o atingimento de um preço de stop. Exemplo: um stop-limit de venda de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo e o preço de saída é 1.09950.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Stop-Loss</span>
+            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Take-Profit</span>
+            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando o lucro potencial. Exemplo: um take profit de 1.10100 é ativado se o preço atingir 1.10100 ou acima.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Limitada de Entrada</span>
+            <div class="definition">Ordem que estabelece um preço específico para a entrada de uma posição. Exemplo: uma ordem de compra limitada de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Stop-Limit de Entrada</span>
+            <div class="definition">Ordem que combina um stop com uma limitada, estabelecendo um preço específico para a entrada de uma posição após o atingimento de um preço de stop. Exemplo: um stop-limit de compra de 1.10000 entra no mercado se o preço atingir 1.10000 ou abaixo e o preço de entrada é 1.09950.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">Ordem Stop-Loss de Entrada</span>
+            <div class="definition">Ordem que estabelece um preço de saída de uma posição, limitando a perda potencial. Exemplo: um stop-loss de compra de 1.10000 é ativado se o preço atingir 1.10000 ou abaixo.</div>
+        </div>
+        <div class="glossary-item">
+            <span class="term">
