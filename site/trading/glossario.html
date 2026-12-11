@@ -1,141 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
+            background: #1e1e1e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
             margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
-        header {
-            background-color: #1e1e1e;
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 50px auto;
             padding: 20px;
-            text-align: center;
+            background: #222222;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
         }
         h1 {
-            margin: 0;
-            font-size: 2em;
-        }
-        main {
-            padding: 20px;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li {
+            text-align: center;
             margin-bottom: 20px;
         }
-        .termo {
+        .termos {
+            list-style: none;
+            padding: 0;
+        }
+        .termos li {
+            margin: 10px 0;
+            background: #333;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .termos li span {
             font-weight: bold;
-            font-size: 1.2em;
-            margin-bottom: 5px;
+            margin-right: 10px;
         }
-        .definicao {
-            font-size: 1em;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #aaa;
-        }
-        script {
-            display: none;
+        .termos li p {
+            margin: 0;
         }
     </style>
 </head>
 <body>
-    <header>
+    <div class="container">
         <h1>Glossário de Termos de Mercado</h1>
-    </header>
-    <main>
-        <ul>
+        <ul class="termos">
             <li>
-                <div class="termo">Pip</div>
-                <div class="definicao">Unidade de medida de movimento de preços em forex. Exemplo: 1 pip no EUR/USD é 0,0001.</div>
+                <span>Pip</span>
+                <p>A menor unidade de cotação de um par de moedas no mercado de câmbio.</p>
             </li>
             <li>
-                <div class="termo">Spread</div>
-                <div class="definicao">Diferença entre a cotação de compra e venda de uma moeda. Exemplo: spread de 1,5 pips no EUR/USD.</div>
+                <span>Spread</span>
+                <p>A diferença entre a oferta e a demanda de uma moeda.</p>
             </li>
             <li>
-                <div class="termo">Lote</div>
-                <div class="definicao">Unidade de transação padrão no mercado. Exemplo: 1 lote = 100.000 unidades da moeda base.</div>
+                <span>Lote</span>
+                <p>A quantidade mínima de moedas negociada em uma transação.</p>
             </li>
             <li>
-                <div class="termo">Alavancagem</div>
-                <div class="definicao">Multiplicador que amplia o potencial de ganho e perda. Exemplo: alavancagem de 1:100.</div>
+                <span>Alavancagem</span>
+                <p>A capacidade de amplificar a posição de negociação com um depósito inicial.</p>
             </li>
             <li>
-                <div class="termo">Margem</div>
-                <div class="definicao">Quantia de dinheiro que o trader deve ter em conta para garantir operações. Exemplo: margem de US$ 5.000.</div>
+                <span>Margem</span>
+                <p>O depósito necessário para manter uma posição aberta.</p>
             </li>
             <li>
-                <div class="termo">Stop</div>
-                <div class="definicao">Ordem que limita perdas ao encerrar uma posição. Exemplo: stop em US$ 100.</div>
+                <span>Stop</span>
+                <p>Um pedido para fechar uma posição em caso de perda excessiva.</p>
             </li>
             <li>
-                <div class="termo">Take Profit</div>
-                <div class="definicao">Ordem que fixa o lucro em uma determinada taxa. Exemplo: take profit em US$ 200.</div>
+                <span>Take Profit</span>
+                <p>Um pedido para fechar uma posição em caso de lucro desejado.</p>
             </li>
             <li>
-                <div class="termo">Long</div>
-                <div class="definicao">Compra de ativo com expectativa de subida no preço. Exemplo: long na AAPL.</div>
+                <span>Long</span>
+                <p>Uma posição de compra em um ativo.</p>
             </li>
             <li>
-                <div class="termo">Short</div>
-                <div class="definicao">Venda de ativo com expectativa de queda no preço. Exemplo: short no BTC/USD.</div>
+                <span>Short</span>
+                <p>Uma posição de venda em um ativo.</p>
             </li>
             <li>
-                <div class="termo">Gap</div>
-                <div class="definicao">Diferença abrupta entre preços de abertura e fechamento. Exemplo: gap negativo após notícias negativas.</div>
+                <span>Gap</span>
+                <p>A diferença entre os preços de abertura e fechamento de um período.</p>
             </li>
             <li>
-                <div class="termo">Volume</div>
-                <div class="definicao">Quantidade de negócios realizados em um período. Exemplo: volume alto indica alta liquidez.</div>
+                <span>Volume</span>
+                <p>A quantidade total de uma moeda negociada em um período.</p>
             </li>
             <li>
-                <div class="termo">RSI</div>
-                <div class="definicao">Índice de Força Relativa que mede a sobrecompra ou sobreavaliação. Exemplo: RSI acima de 70 indica sobrecompra.</div>
+                <span>RSI</span>
+                <p>O Índice de Força Relativa, usado para identificar o supercompra e supervenda.</p>
             </li>
             <li>
-                <div class="termo">MACD</div>
-                <div class="definicao">Indicador que compara médias móveis para identificar tendências. Exemplo: MACD positivo indica tendência de alta.</div>
+                <span>MACD</span>
+                <p>O Índice de Diferença de Médias Móveis, usado para identificar tendências e cruzamentos.</p>
             </li>
             <li>
-                <div class="termo">Suporte</div>
-                <div class="definicao">Nível de preço onde o ativo tende a encontrar demanda. Exemplo: suporte em US$ 50.</div>
+                <span>Suporte</span>
+                <p>O nível de preço em que a demanda é forte, impedindo o preço de cair.</p>
             </li>
             <li>
-                <div class="termo">Resistência</div>
-                <div class="definicao">Nível de preço onde o ativo tende a encontrar oferta. Exemplo: resistência em US$ 60.</div>
+                <span>Resistência</span>
+                <p>O nível de preço em que a oferta é forte, impedindo o preço de subir.</p>
             </li>
             <li>
-                <div class="termo">Drawdown</div>
-                <div class="definicao">Perda acumulada em relação ao valor máximo atingido. Exemplo: drawdown de 20% em um ano.</div>
+                <span>Drawdown</span>
+                <p>A perda máxima relativa de um ativo desde um pico anterior.</p>
             </li>
             <li>
-                <div class="termo">Equity</div>
-                <div class="definicao">Valor total da conta após considerar ganhos e perdas. Exemplo: equity de US$ 10.000.</div>
+                <span>Equity</span>
+                <p>O valor total das posições abertas em uma conta de negociação.</p>
             </li>
             <li>
-                <div class="termo">Margem Livre</div>
-                <div class="definicao">Quantia disponível para operações após resgatar a margem. Exemplo: margem livre de US$ 5.000.</div>
+                <span>Margem Livre</span>
+                <p>A margem disponível para novas posições.</p>
             </li>
             <li>
-                <div class="termo">Ordem Limitada</div>
-                <div class="definicao">Ordem que é executada apenas em um preço específico. Exemplo: compra a US$ 55.</div>
+                <span>Ordem Limitada</span>
+                <p>Um pedido para entrar ou sair de uma posição a um preço específico.</p>
+            </li>
+            <li>
+                <span>Ordem Stop</span>
+                <p>Um pedido para entrar ou sair de uma posição quando o preço atinge um determinado nível.</p>
+            </li>
+            <li>
+                <span>Ordem Stop-Limit</span>
+                <p>Um pedido que combina uma ordem de stop com uma ordem limitada.</p>
+            </li>
+            <li>
+                <span>Ordem Stop-Loss</span>
+                <p>Um pedido para fechar uma posição quando o preço atinge um determinado nível.</p>
+            </li>
+            <li>
+                <span>Ordem Take Profit</span>
+                <p>Um pedido para fechar uma posição quando o preço atinge um determinado nível.</p>
+            </li>
+            <li>
+                <span>Ordem Trailing Stop</span>
+                <p>Um pedido que se move conforme o preço atinge novos níveis.</p>
+            </li>
+            <li>
+                <span>Ordem Market</span>
+                <p>Um pedido para entrar ou sair de uma posição no preço de mercado atual.</p>
+            </li>
+            <li>
+                <span>Ordem Limitado</span>
+                <p>Um pedido para entrar ou sair de uma posição a um preço específico.</p>
+            </li>
+            <li>
+                <span>Ordem Day</span>
+                <p>Um pedido que vence no final do dia de negociação.</p>
+            </li>
+            <li>
+                <span>Ordem GTC</span>
+                <p>Um pedido que vence somente se for cumprido.</p>
+            </li>
+            <li>
+                <span>Ordem ICE</span>
+                <p>Um pedido para entrar ou sair de uma posição a um preço específico, com uma data de vencimento.</p>
+            </li>
+            <li>
+                <span>Ordem OCO</span>
+                <p>Um pedido que se transforma em outra ordem se não for cumprido.</p>
+            </li>
+            <li>
+                <span>Ordem One Cancels Other</span>
+                <p>Dois pedidos que se anulam se um for cumprido.</p>
+            </li>
+            <li>
+                <span>Ordem One Cancels All</span>
+                <p>Muitos pedidos que se anulam se um deles for cumprido.</p>
+            </li>
+            <li>
+                <span>Ordem Iceberg</span>
+                <p>Uma ordem que exibe apenas uma parte do tamanho total.</p>
+            </li>
+            <li>
+                <span>Ordem Hidden</span>
+                <p>Uma ordem que não é exibida no mercado.</p>
             </li>
         </ul>
-    </main>
-    <footer>
-        © 2025 Glossário de Termos de Mercado
-    </footer>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
