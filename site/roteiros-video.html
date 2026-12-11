@@ -7,50 +7,49 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
+            background-color: #0a0a0a;
             color: #ffffff;
             padding: 20px;
         }
         h1 {
-            font-size: 24px;
-            margin-bottom: 30px;
+            font-size: 2em;
+            margin-bottom: 20px;
         }
         .roteiro {
-            background-color: #1e1e1e;
-            border: 1px solid #333;
+            background-color: #1a1a1a;
+            border: 1px solid #2a2a2a;
             border-radius: 8px;
             padding: 20px;
             margin-bottom: 30px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
         }
         .roteiro h2 {
-            margin-top: 0;
-            font-size: 20px;
+            font-size: 1.5em;
             margin-bottom: 10px;
         }
-        .roteiro p {
-            font-size: 14px;
-            line-height: 1.5;
-            margin: 5px 0;
-        }
-        .texto-tela {
-            font-size: 16px;
+        .roteiro .cena {
             font-weight: bold;
-            margin-top: 10px;
-            color: #ff9800;
+            margin-bottom: 5px;
         }
-        .fala {
+        .roteiro .fala {
+            margin-bottom: 10px;
+        }
+        .roteiro .texto {
             font-style: italic;
-            margin-top: 10px;
+            color: #cccccc;
         }
-        .cena {
+        .roteiro .duracao {
+            font-size: 0.9em;
+            color: #888;
             margin-top: 10px;
-            font-weight: bold;
         }
         footer {
             margin-top: 40px;
-            font-size: 12px;
-            color: #999;
+            font-size: 0.9em;
+            color: #666;
+        }
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -58,42 +57,47 @@
     <h1>Roteiros para Vídeos de Pequenos Negócios</h1>
     
     <div class="roteiro">
-        <h2>Roteiro 1: Loja de Doces</h2>
-        <p><strong>Cena:</strong> Uma loja de doces colorida com balanças e prateleiras cheias de produtos.</p>
-        <p><strong>Fala:</strong> "Olá! Aqui na Doces da Clara, temos os melhores sabores da cidade. Venha provar nossa delícia em forma de chocolate, bolo e sorvete!"</p>
-        <p class="texto-tela">"Doces da Clara – Sabor que faz bem."</p>
+        <h2>Roteiro 1: Loja de Doces Caseiros</h2>
+        <div class="cena">Cena: Loja de doces em um bairro residencial</div>
+        <div class="fala">Olá, sou a Dona Clara, dona da Doces Clara. Aqui, fazemos doces caseiros com ingredientes naturais e carinho.</div>
+        <div class="texto">Aqui no nosso quiosque, você encontra tudo que é doce e especial. Venha conhecer!</div>
+        <div class="duracao">Duração: 20 segundos</div>
     </div>
 
     <div class="roteiro">
-        <h2>Roteiro 2: Lavanderia de Roupas</h2>
-        <p><strong>Cena:</strong> Um ambiente limpo e organizado com roupas penduradas e máquinas de lavar.</p>
-        <p><strong>Fala:</strong> "A Lavanderia do Paulo oferece serviços de qualidade para sua roupa. Seja para casa ou trabalho, temos o que você precisa."</p>
-        <p class="texto-tela">"Lavanderia do Paulo – Roupas limpas, com amor."</p>
+        <h2>Roteiro 2: Serviço de Limpeza Residencial</h2>
+        <div class="cena">Cena: Homem de 40 anos em uma sala de estar com móveis limpos</div>
+        <div class="fala">Olá, sou o João, responsável pelo serviço de limpeza residencial. Limpeza sem esforço, com profissionalismo.</div>
+        <div class="texto">Faço limpeza completa, organização e higienização de sua casa. Agende já!</div>
+        <div class="duracao">Duração: 25 segundos</div>
     </div>
 
     <div class="roteiro">
-        <h2>Roteiro 3: Loja de Livros</h2>
-        <p><strong>Cena:</strong> Uma livraria com estantes cheias de livros, alguns com capas coloridas e outros com capas brancas.</p>
-        <p><strong>Fala:</strong> "Encontre livros para todos os gostos aqui na Loja do Júlio. De romance a ficção científica, temos algo para você."</p>
-        <p class="texto-tela">"Loja do Júlio – Sua biblioteca em casa."</p>
+        < <h2>Roteiro 3: Atelier de Costura Personalizada</h2>
+        <div class="cena">Cena: Mulher com uma máquina de costura e tecidos em cima de uma mesa</div>
+        <div class="fala">Olá, sou a Juliana, costureira especializada em peças personalizadas. Faço roupas, acessórios e até mantas.</div>
+        <div class="texto">Seja qual for o seu estilo, posso adaptar a peça para você. Agende sua medida!</div>
+        <div class="duracao">Duração: 20 segundos</div>
     </div>
 
     <div class="roteiro">
-        <h2>Roteiro 4: Barbearia</h2>
-        <p><strong>Cena:</strong> Um ambiente aconchegante com cadeiras de barbearia, espelhos e produtos de higiene.</p>
-        <p><strong>Fala:</strong> "Na Barbearia do Luís, cuidamos da sua aparência com profissionalismo e cuidado. Venha se sentir bem."</p>
-        <p class="texto-tela">"Barbearia do Luís – Corte perfeito, confiança total."</p>
+        <h2>Roteiro 4: Lavanderia em Casa</h2>
+        <div class="cena">Cena: Mulher em uma sala com roupas em uma lavadora</div>
+        <div class="fala">Olá, sou a Maria, responsável por lavanderia em casa. Faço lavagem, passar e arrumar roupas com cuidado.</div>
+        <div class="texto">Entregamos as roupas limpas e organizadas em sua porta. Conheça nossa qualidade!</div>
+        <div class="duracao">Duração: 25 segundos</div>
     </div>
 
     <div class="roteiro">
-        <h2>Roteiro 5: Oficina de Reparos</h2>
-        <p><strong>Cena:</strong> Uma oficina com ferramentas, peças de automóvel e um mecânico em ação.</p>
-        <p><strong>Fala:</strong> "A Oficina do Carlos é o seu ponto de apoio para todos os reparos. De motor a suspensão, temos a solução."</p>
-        <p class="texto-tela">"Oficina do Carlos – Peça o que precisar."</p>
+        <h2>Roteiro 5: Loja de Livros Antigos</h2>
+        <div class="cena">Cena: Loja com livros em prateleiras e um cliente escolhendo um livro</div>
+        <div class="fala">Olá, sou o Pedro, dono da Loja dos Livros Antigos. Aqui, você encontra livros raros e histórias que não se esquecem.</div>
+        <div class="texto">Venha descobrir histórias de outro tempo. Temos livros de todos os tempos!</div>
+        <div class="duracao">Duração: 20 segundos</div>
     </div>
 
     <footer>
-        &copy; 2025 - Roteiros de Vídeo para Pequenos Negócios
+        &copy; 2025 Roteiros para Vídeos de Pequenos Negócios
     </footer>
 
     <script src="/assets/visit.js" defer></script>
