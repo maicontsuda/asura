@@ -7,56 +7,61 @@
         body {
             background-color: #1a1a1a;
             color: #ffffff;
-            font-family: 'Arial', sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
+        header {
             padding: 20px;
-        }
-        h1 {
+            background-color: #222222;
             text-align: center;
-            margin-bottom: 20px;
         }
-        p {
+        main {
+            width: 80%;
+            max-width: 800px;
+            margin-top: 20px;
+            text-align: justify;
             line-height: 1.6;
         }
-        .section {
-            margin-bottom: 40px;
+        footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #222222;
+            color: #ffffff;
+            text-align: center;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <header>
         <h1>Gestão de Risco em Operações</h1>
-        <p>A gestão de risco é fundamental para qualquer operação financeira. É recomendado manter o risco por operação entre 1% e 2% do capital total disponível. Isso significa que se você tiver R$ 100.000,00, o risco máximo por operação deve ser de R$ 2.000,00.</p>
-        <div class="section">
-            <h2>Stop Loss</h2>
-            <p>O stop loss é uma ordem de venda que impõe um limite máximo de perda em uma operação. Por exemplo, se você compra um ativo e estabelece um stop loss de R$ 10,00, a ordem será automaticamente vendida se o preço atingir R$ 10,00, protegendo o seu capital.</p>
-        </div>
-        <div class="section">
-            <h2>Take Profit</h2>
-            <p>O take profit é o lucro alvo que você estabelece para uma operação. Assim como o stop loss, é uma ordem de venda que é automaticamente executada quando o preço atinge o valor previsto. Isso ajuda a garantir que você realize lucros de forma previsível.</p>
-        </div>
-        <div class="section">
-            <h2>Position Sizing</h2>
-            <p>A position sizing, ou tamanho da posição, é a quantidade de ativo que você compra ou vende em uma operação. É uma estratégia importante para controlar o risco total de uma carteira, garantindo que nenhuma operação seja muito grande em relação ao seu capital total.</p>
-        </div>
-        <div class="section">
-            <h2>Risco/Retorno</h2>
-            <p>A relação entre risco e retorno é um conceito crucial na gestão de operações financeiras. O risco/retorno é a medida do retorno esperado por unidade de risco tomado. Uma operação com alto retorno e baixo risco é preferível a uma operação com baixo retorno e alto risco.</p>
-        </div>
-        <div class="section">
-            <h2>Drawdown</h2>
-            <p>O drawdown é a perda máxima relativa de um ativo ou carteira de investimentos desde um máximo histórico. É uma métrica importante para avaliar a volatilidade e a gestão do risco a longo prazo.</p>
-        </div>
-        <div class="section">
-            <h2>Motivos para a Maioria Perder Dinheiro</h2>
-            <p>A maioria dos investidores perde dinheiro por vários motivos, incluindo a falta de planejamento, a tomada de decisões emocionais, a sobreposição de operações e a falta de diversificação. A gestão de risco é uma ferramenta poderosa para mitigar esses riscos e melhorar a performance a longo prazo.</p>
-        </div>
-    </div>
+    </header>
+    <main>
+        <p>A gestão de risco é crucial para quem opera no mercado financeiro. Um dos princípios fundamentais é manter o risco por operação dentro de um limite controlável, geralmente recomenda-se que não ultrapasse 1-2% do seu capital total. Isso significa que se você tem R$10.000,00, você deve estar disposto a perder no máximo R$200,00 em uma única operação. Esse limite serve para proteger o capital total, evitando grandes perdas em uma única operação.</p>
+
+        <p>Um dos principais instrumentos para controlar o risco é o stop loss, que é um preço de venda predeterminado que limita o prejuízo em uma operação. Se o preço atinge o stop loss, a posição é automaticamente vendida, limitando a perda. O take profit, por outro lado, é um preço de venda predeterminado que permite a liquidação de uma posição se o preço atingir essa marca, maximizando os ganhos.</p>
+
+        <p>A position sizing, ou tamanho da posição, é a estratégia de determinar o tamanho da operação com base no risco tolerado. Isso é feito através de uma fórmula que leva em conta o valor do risco por operação, o valor da posição e o valor do pip (unitário de preço). A posição adequada garante que o risco em cada operação esteja alinhado com os objetivos financeiros do trader.</p>
+
+        <p>O risco/retorno é uma relação fundamental na análise de uma operação. Um bom risco/retorno pode ser definido como uma relação de pelo menos 2:1, ou seja, para cada real que você perde, você espera ganhar pelo menos dois reais. Isso ajuda a garantir que as operações sejam lucrativas no longo prazo.</p>
+
+        <p>O drawdown é a perda máxima do valor de uma conta de operações financeiras, medida desde o pico anterior até o ponto mais baixo subsequente. Gerir o drawdown é fundamental para manter a confiança e a disciplina no trading. O objetivo é minimizar as perdas e maximizar o tempo de lucro.</p>
+
+        <p>Por que a maioria perde dinheiro? Principais razões incluem falta de gestão de risco, emocionalidade no trading, operações sem plano e não respeitar o stop loss. A gestão de risco é uma disciplina, e é fundamental para o sucesso a longo prazo.</p>
+    </main>
+    <footer>
+        <p>Conteúdo educacional, não é recomendação. <a href="/assets/visit.js" target="_blank">Visite nosso site</a></p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
