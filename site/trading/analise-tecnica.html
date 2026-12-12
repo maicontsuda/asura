@@ -1,78 +1,127 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Análise Técnica em Mercado Financeiro</title>
+    <title>Análise Técnica: Tendência, Suporte e Resistência</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .container {
-            max-width: 800px;
-            width: 100%;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        h1 {
-            color: #ffcc00;
-        }
-        p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
             line-height: 1.6;
         }
-        .section {
-            margin-bottom: 20px;
+        header {
+            background-color: #1e1e1e;
+            padding: 20px;
+            text-align: center;
         }
-        .section h2 {
-            color: #ff6f00;
+        h1 {
+            margin: 0;
+            font-size: 2em;
         }
-        .section p {
-            margin-bottom: 10px;
+        nav {
+            background-color: #2a2a2a;
+            padding: 10px;
+            text-align: center;
         }
-        .section p small {
-            color: #ffcc00;
+        nav a {
+            color: #f5f5f5;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #ff9800;
+        }
+        p {
+            font-size: 1.1em;
+        }
+        footer {
+            background-color: #1e1e1e;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            border-top: 1px solid #333;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #555;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .aviso p {
+            font-size: 0.95em;
+            margin: 0;
+        }
+        .aviso strong {
+            color: #ff9800;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Análise Técnica em Mercado Financeiro</h1>
-        <p>A análise técnica é uma ferramenta utilizada pelos investidores para analisar o mercado financeiro, focando na leitura de gráficos e padrões históricos de preços. É importante lembrar que, apesar de ser uma ferramenta valiosa, ela não garante previsões certeiras. Este conteúdo é meramente educacional e não constitui recomendações de investimento.</p>
-        <div class="section">
+    <header>
+        <h1>Análise Técnica: Ferramentas para Leitura do Mercado</h1>
+    </header>
+    <nav>
+        <a href="#tendencia">Tendência</a>
+        <a href="#suporte-resistencia">Suporte e Resistência</a>
+        <a href="#candlestick">Candlestick</a>
+        <a href="#medias-movel">Médias Móveis</a>
+        <a href="#rsi">RSI</a>
+        <a href="#volume">Volume</a>
+        <a href="#padroes">Padrões Comuns</a>
+    </nav>
+    <main>
+        <section id="tendencia">
             <h2>Tendência</h2>
-            <p>A tendência identifica a direção geral do mercado. Ela pode ser ascendente (preços em alta), descendente (preços em baixa) ou lateral (movimento de consolidamento). A identificação de tendências é crucial para tomar decisões de compra e venda.</p>
-        </div>
-        <div class="section">
+            <p>A tendência é a direção geral do mercado, que pode ser ascendente, descendente ou lateral. Identificar a tendência é essencial para decidir se o mercado está em alta, em baixa ou em equilíbrio. A tendência é determinada por uma série de altas e baixas que seguem um padrão consistente.</p>
+        </section>
+        <section id="suporte-resistencia">
             <h2>Suporte e Resistência</h2>
-            <p>Os níveis de suporte são pontos onde a tendência de queda tende a se estabilizar, enquanto os níveis de resistência são pontos onde a tendência de alta tende a se estabilizar. Estes níveis são fundamentais para identificar pontos potenciais de entrada e saída.</p>
-        </div>
-        <div class="section">
+            <p>Os níveis de suporte são pontos de preço onde o mercado tende a encontrar compradores, enquanto os níveis de resistência são pontos onde o mercado tende a encontrar vendedores. Esses níveis ajudam a identificar possíveis reversões ou continuação da tendência.</p>
+        </section>
+        <section id="candlestick">
             <h2>Candlestick</h2>
-            <p>O gráfico de candlestick apresenta as informações de abertura, fechamento, alta e baixa de um ativo de um período específico. Através deles, é possível identificar padrões e tendências de mercado.</p>
-        </div>
-        <div class="section">
+            <p>O candlestick é um gráfico que mostra a abertura, fechamento, máxima e mínima de uma determinada janela de tempo. Ele é uma ferramenta visual poderosa para entender o comportamento dos traders e a psicologia de mercado.</p>
+        </section>
+        <section id="medias-movel">
             <h2>Médias Móveis</h2>
-            <p>As médias móveis são linhas que representam a média dos preços de fechamento de um período de tempo específico. Elas são usadas para identificar a tendência geral do mercado e para detectar divergências.</p>
-        </div>
-        <div class="section">
+            <p>As médias móveis são cálculos que suavizam as flutuações de preços, ajudando a identificar tendências e possíveis reversões. As mais comuns são as médias simples e as exponenciais.</p>
+        </section>
+        <section id="rsi">
             <h2>RSI (Índice de Força Relativa)</h2>
-            <p>O RSI é um indicador que mede o overbought (comprado demais) ou oversold (vendido demais) do mercado. Ele varia entre 0 e 100, e leituras acima de 70 indicam overbought, enquanto leituras abaixo de 30 indicam oversold.</p>
-        </div>
-        <div class="section">
+            <p>O RSI mede a força relativa de um ativo em um determinado período. Ele varia de 0 a 100, sendo que valores acima de 70 indicam sobrecompra e abaixo de 30 indicam sobre venda.</p>
+        </section>
+        <section id="volume">
             <h2>Volume</h2>
-            <p>O volume é um indicador de liquidez e pode ser usado para validar sinais de compra e venda. Um aumento no volume geralmente confirma a força de uma tendência.</p>
-        </div>
-        <div class="section">
+            <p>O volume é a quantidade de ativos negociados em um período. Ele ajuda a confirmar a força de uma tendência ou a validade de uma reversão.</p>
+        </section>
+        <section id="padroes">
             <h2>Padrões Comuns</h2>
-            <p>Padrões comuns em análise técnica, como o padrão de cabeça e ombros, o padrão de flag e a formação de vela do dragão, são indicadores de reversão de tendência. Eles são reconhecidos através do comportamento do mercado e podem fornecer sinais de entrada e saída.</p>
-        </div>
+            <p>Padrões como o "head and shoulders", "double top" e "triple bottom" são formas de preços que podem indicar reversões ou continuação de tendências. Eles são úteis para identificar possíveis mudanças de direção.</p>
+        </section>
+    </main>
+    <div class="aviso">
+        <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As ferramentas apresentadas são para leitura do mercado, não garantem previsões de resultados.</p>
     </div>
+    <footer>
+        <p>© 2025 - Análise Técnica - Conteúdo Educacional</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
