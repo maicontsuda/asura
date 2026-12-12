@@ -1,225 +1,101 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Comparação entre contratar o Asura, um freelancer e uma agência</title>
+    <title>Comparação: Asura, Freelancer e Agência</title>
     <style>
         body {
-            background-color: #121212;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-size: 16px;
-        }
-        .container {
-            width: 80%;
-            max-width: 1000px;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        h1 {
-            color: #4CAF50;
-            text-align: center;
-        }
-        section {
-            margin-bottom: 20px;
-        }
-        h2 {
-            color: #e74c3c;
-            margin-top: 40px;
-        }
-        p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
             line-height: 1.6;
         }
-        .comparison {
-            display: flex;
-            justify-content: space-around;
-            margin-top: 20px;
-        }
-        .option {
-            width: 30%;
-            background-color: #212121;
-            color: #ffffff;
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        section {
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #1a1a1a;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
-        .option h3 {
+        h2 {
             margin-top: 0;
-        }
-        .option p {
-            margin: 10px 0;
-        }
-        .option ul {
-            list-style: none;
-            padding: 0;
-        }
-        .option ul li {
+            font-size: 1.5em;
             margin-bottom: 10px;
         }
-        @media (max-width: 768px) {
-            .option {
-                width: 45%;
-            }
+        ul {
+            list-style-type: none;
+            padding: 0;
         }
-        @media (max-width: 480px) {
-            .option {
-                width: 100%;
-                margin-bottom: 20px;
-            }
+        li {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
+            margin-top: 40px;
+        }
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Comparação entre contratar o Asura, um freelancer e uma agência</h1>
-        <section>
-            <h2>Preço</h2>
-            <div class="comparison">
-                <div class="option">
-                    <h3>Asura</h3>
-                    <p>Preço fixo com garantia de qualidade.</p>
-                    <ul>
-                        <li>Preço: R$15.000,00</li>
-                        <li>Garantia de entrega em 2 meses</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Freelancer</h3>
-                    <p>Preço variável com risco de não entrega.</p>
-                    <ul>
-                        <li>Preço: R$5.000,00 a R$25.000,00</li>
-                        <li>Risco de não entrega ou qualidade inferior</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Agência</h3>
-                    <p>Preço alto com garantia de entrega e qualidade.</p>
-                    <ul>
-                        <li>Preço: R$30.000,00 a R$50.000,00</li>
-                        <li>Garantia de entrega em 3 meses</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section>
-            <h2>Prazo</h2>
-            <div class="comparison">
-                <div class="option">
-                    <h3>Asura</h3>
-                    <p>Prazo fixo e garantido.</p>
-                    <ul>
-                        <li>Prazo: 2 meses</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Freelancer</h3>
-                    <p>Prazo não garantido.</p>
-                    <ul>
-                        <li>Prazo: 1 a 3 meses</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Agência</h3>
-                    <p>Prazo garantido com possibilidade de adiamento.</p>
-                    <ul>
-                        <li>Prazo: 3 meses</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section>
-            <h2>Processo</h2>
-            <div class="comparison">
-                <div class="option">
-                    <h3>Asura</h3>
-                    <p>Processo estruturado com acompanhamento constante.</p>
-                    <ul>
-                        <li>Reuniões semanais</li>
-                        <li>Feedback constante</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Freelancer</h3>
-                    <p>Processo menos estruturado e com menos feedback.</p>
-                    <ul>
-                        <li>Reuniões mensais</li>
-                        <li>Feedback menos frequente</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Agência</h3>
-                    <p>Processo estruturado e profissional.</p>
-                    <ul>
-                        <li>Reuniões quinzenais</li>
-                        <li>Feedback constante</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section>
-            <h2>Vantagens</h2>
-            <div class="comparison">
-                <div class="option">
-                    <h3>Asura</h3>
-                    <p>Vantagens de custo-benefício e garantia de qualidade.</p>
-                    <ul>
-                        <li>Preço fixo</li>
-                        <li>Garantia de qualidade</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Freelancer</h3>
-                    <p>Vantagens de flexibilidade e personalização.</p>
-                    <ul>
-                        <li>Flexibilidade no orçamento</li>
-                        <li>Personalização do projeto</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Agência</h3>
-                    <p>Vantagens de experiência e escala de trabalho.</p>
-                    <ul>
-                        <li>Experiência profissional</li>
-                        <li>Escala de trabalho maior</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section>
-            <h2>Limitações</h2>
-            <div class="comparison">
-                <div class="option">
-                    <h3>Asura</h3>
-                    <p>Limitações de flexibilidade no orçamento e prazo.</p>
-                    <ul>
-                        <li>Orçamento fixo</li>
-                        <li>Prazo fixo</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Freelancer</h3>
-                    <p>Limitações de garantia de qualidade e prazo.</p>
-                    <ul>
-                        <li>Qualidade variável</li>
-                        <li>Prazo não garantido</li>
-                    </ul>
-                </div>
-                <div class="option">
-                    <h3>Agência</h3>
-                    <p>Limitações de custo e processos burocráticos.</p>
-                    <ul>
-                        <li>Custo alto</li>
-                        <li>Burocracia no processo</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-    </div>
-    <script src="/assets/visit.js" defer></script>
+    <header>
+        <h1>Comparação: Asura, Freelancer e Agência</h1>
+    </header>
+    <section>
+        <h2>Preço Relativo</h2>
+        <ul>
+            <li><strong>Asura:</strong> Preço fixo, ideal para projetos com orçamento definido.</li>
+            <li><strong>Freelancer:</strong> Preço por hora ou tarefa, variável conforme complexidade.</li>
+            <li><strong>Agência:</strong> Preço geralmente mais alto, com custos fixos e inclusos.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Prazo</h2>
+        <ul>
+            <li><strong>Asura:</strong> Prazo flexível, ajustável conforme demanda.</li>
+            <li><strong>Freelancer:</strong> Prazo por tarefa, depende da disponibilidade do profissional.</li>
+            <li><strong>Agência:</strong> Prazo fixo, geralmente com cronograma definido desde o início.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Processo</h2>
+        <ul>
+            <li><strong>Asura:</strong> Processo ágil, com comunicação direta e transparência.</li>
+            <li><strong>Freelancer:</strong> Processo mais informal, com possíveis atrasos na comunicação.</li>
+            <li><strong>Agência:</strong> Processo estruturado, com etapas bem definidas e supervisão contínua.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Vantagens</h2>
+        <ul>
+            <li><strong>Asura:</strong> Custo previsível, agilidade e foco em um único projeto.</li>
+            <li><strong>Freelancer:</strong> Flexibilidade de horário e possibilidade de personalização.</li>
+            <li><strong>Agência:</strong> Profissionais especializados, suporte técnico e gestão de riscos.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Limitações</h2>
+        <ul>
+            <li><strong>Asura:</strong> Pode limitar a escala e a capacidade de gerenciar projetos complexos.</li>
+            <li><strong>Freelancer:</strong> Risco de inconsistência e falta de suporte em caso de imprevistos.</li>
+            <li><strong>Agência:</strong> Custo elevado e possibilidade de burocracia no processo.</li>
+        </ul>
+    </section>
+    <footer>
+        <p>© 2025 - Comparação entre Asura, Freelancer e Agência</p>
+        <script src="/assets/visit.js" defer></script>
+    </footer>
 </body>
 </html>
