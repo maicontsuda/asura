@@ -2,83 +2,91 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Análise Técnica em Investimentos</title>
+    <title>Análise Técnica em Trading</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #f0f0f0;
+            background-color: #121212;
+            color: #ffffff;
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
         header {
-            text-align: center;
+            background: #1e1e1e;
             padding: 20px;
-            background-color: #2b2b2b;
+            text-align: center;
         }
         main {
-            padding: 20px;
-        }
-        h1, h2 {
-            color: #d7d7d7;
-        }
-        p {
-            line-height: 1.6;
-        }
-        .container {
+            width: 80%;
             max-width: 800px;
-            margin: 0 auto;
+            padding: 20px;
+            background: #242424;
+            border-radius: 8px;
         }
-        .section {
-            margin-bottom: 30px;
+        h1, h2, p, ul {
+            color: #ffffff;
         }
-        .footer {
+        h1 {
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        a {
+            color: #007acc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background: #1e1e1e;
+            color: #ffffff;
+            padding: 10px 20px;
             text-align: center;
-            padding: 10px;
-            background-color: #2b2b2b;
-            color: #d7d7d7;
-        }
-        .footer a {
-            color: #f0f0f0;
+            margin-top: 20px;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Análise Técnica em Investimentos</h1>
+        <h1>Análise Técnica em Trading</h1>
+        <p>(Conteúdo educacional, não é recomendação)</p>
     </header>
-    <main class="container">
-        <section class="section">
-            <h2>Tendências</h2>
-            <p>A análise técnica é uma ferramenta que utiliza gráficos e indicadores para identificar tendências de mercado. Uma tendência é a direção principal no qual os preços estão se movendo. Existem três tipos principais de tendências: ascendente, descendente e lateral.</p>
-        </section>
-        <section class="section">
-            <h2>Suporte e Resistência</h2>
-            <p>Os níveis de suporte são áreas onde os preços tendem a encontrar compradores suficientes para impedir uma queda adicional. Por outro lado, os níveis de resistência são áreas onde os preços tendem a encontrar vendedores suficientes para impedir um aumento adicional. Estes níveis são importantes para identificar onde o mercado pode encontrar equilíbrio.</p>
-        </section>
-        <section class="section">
-            <h2>Candlestick</h2>
-            <p>O gráfico de candlestick é uma representação visual de preços que mostra a abertura, fechamento, alta e baixa de um período específico. Ele fornece uma visão rápida e clara do movimento de preços e pode ser usado para identificar padrões de mercado.</p>
-        </section>
-        <section class="section">
-            <h2>Médias Móveis</h2>
-            <p>A média móvel é um indicador técnico que suaviza os preços ao longo de um período de tempo. Ela é usada para identificar a tendência e a velocidade do mercado. As médias móveis podem ser simples ou exponenciais, dependendo do que se deseja analisar.</p>
-        </section>
-        <section class="section">
-            <h2>RSI (Índice de Força Relativa)</h2>
-            <p>O RSI é um indicador técnico que mede a força relativa do preço. Ele varia de 0 a 100 e é usado para identificar possíveis pontos de entrada e saída. O RSI é especialmente útil para identificar overbought (comprado demais) e oversold (vendido demais) condições.</p>
-        </section>
-        <section class="section">
-            <h2>VOLUME</h2>
-            <p>O volume é um indicador que mostra a quantidade de ações negociadas durante um período de tempo. Ele é usado para confirmar a força de uma tendência ou a validade de um padrão de mercado. Um aumento no volume pode indicar uma força crescente na tendência, enquanto uma diminuição pode indicar uma fraqueza.</p>
-        </section>
-        <section class="section">
-            <h2>Padrões Comuns</h2>
-            <p>Padrões comuns em gráficos de candlestick incluem o "Topo Triangular", "Head and Shoulders" e "Inversão Triangular". Estes padrões podem indicar a reversão ou continuação de uma tendência. No entanto, é importante lembrar que eles não garantem a reversão ou continuação.</p>
-        </section>
+    <main>
+        <h2>Tendências</h2>
+        <p>A análise técnica é um método usado para prever as tendências de mercado. As tendências podem ser ascendentes, descendentes ou laterais. As tendências ascendentes são marcadas por preços em alta, enquanto as descendentes mostram preços em queda. A lateralidade ocorre quando os preços oscilam dentro de um intervalo.</p>
+
+        <h2>Suporte e Resistência</h2>
+        <p>O suporte é um nível onde a ação do mercado tende a parar a queda do preço, enquanto a resistência é um nível que impede o aumento do preço. Estes níveis são identificados através de padrões históricos de preços. As zonas de suporte e resistência podem ser usadas para fazer previsões sobre os próximos movimentos do mercado.</p>
+
+        <h2>Candlestick</h2>
+        <p>O gráfico de candlestick é uma ferramenta visual que resume o movimento do preço durante um período. Cada "candle" representa o preço de abertura, a de fechamento, o menor e o maior valor do período. Os candlesticks facilitam a identificação de tendências e padrões.</p>
+
+        <h2>Médias Móveis</h2>
+        <p>A média móvel é uma ferramenta que suaviza os dados de preço, reduzindo a volatilidade. Ela é calculada como a média de um conjunto de preços ao longo de um determinado período. As médias móveis podem ajudar a identificar tendências e pontos de entrada ou saída.</p>
+
+        <h2>RSI (Índice de Força Relativa)</h2>
+        <p>O RSI é um indicador que mede a força do movimento de preços. Um valor acima de 70 sugere sobrecompra, enquanto um valor abaixo de 30 sugere sobrevenda. O RSI é útil para identificar momentos de compra ou venda.</p>
+
+        <h2>Volume</h2>
+        <p>O volume é um indicador de quantidade de negociações realizadas em um determinado período. O volume pode ser usado para confirmar tendências e confirmar o movimento de preços. Por exemplo, um aumento de volume durante um movimento de preços pode indicar uma confirmação da tendência.</p>
+
+        <h2>Padrões Comuns</h2>
+        <p>Existem vários padrões comuns em gráficos de candlestick que podem indicar futuros movimentos de preços. Alguns dos mais comuns são:</p>
+        <ul>
+            <li><strong>Forma de Tesouro</strong>: Indica uma tendência de alta.</li>
+            <li><strong>Forma de Cabeça Invertida</strong>: Indica um possível fim da tendência de alta.</li>
+            <li><strong>Forma de Cabeça de Ouro</strong>: Indica um possível fim da tendência de alta.</li>
+            <li><strong>Forma de Punho de Cão</strong>: Indica uma tendência de baixa.</li>
+        </ul>
     </main>
-    <footer class="footer">
-        <p>Conteúdo educacional, não é recomendação. Visite <a href="#" onclick="window.open('/assets/visit.js', '_blank');">nosso site</a> para mais informações.</p>
+    <footer>
+        <p>Conteúdo educacional, não é recomendação. Use com responsabilidade.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
