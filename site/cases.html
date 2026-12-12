@@ -1,118 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Estudos de Caso - Asura</title>
+    <title>Estudos de Caso Asura - Exemplos</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
-        }
-        header {
             background-color: #1e1e1e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .caso {
+            max-width: 800px;
+            width: 100%;
+            margin: 20px 0;
             padding: 20px;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5em;
-            color: #ffffff;
-        }
-        section {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
-            background-color: #1e1e1e;
+            background-color: #282828;
             border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
         }
-        h2 {
-            color: #ffffff;
-            margin-bottom: 15px;
+        .caso h2 {
+            margin-top: 0;
         }
-        .cliente {
-            margin-bottom: 25px;
-            border-left: 4px solid #4caf50;
-            padding-left: 15px;
-        }
-        .cliente h3 {
-            color: #ffffff;
+        .caso p {
             margin-bottom: 10px;
         }
-        .cliente p {
-            color: #cccccc;
-        }
-        .resultado {
+        .caso .resultado {
             margin-top: 20px;
-            color: #ffffff;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
-            font-size: 0.9em;
-        }
-        .exemplo {
-            margin-bottom: 25px;
-        }
-        .exemplo h3 {
-            color: #ffffff;
-        }
-        .exemplo p {
-            color: #cccccc;
-        }
-        .exemplo .destaque {
-            color: #ffffff;
             font-weight: bold;
         }
-        .exemplo .resultado {
+        .caso .botao {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
             color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Estudos de Caso - Asura</h1>
-    </header>
+    <div class="caso">
+        <h2>Loja de Plantas Asura</h2>
+        <p>Um cliente da região metropolitana de São Paulo pediu uma variedade de plantas para decorar o seu escritório. O pedido incluiu 5 plantas de tamanho médio, 3 vasos personalizados e um kit de iluminação especial para ambientes internos.</p>
+        <p>Os vasos foram personalizados com nomes dos funcionários do escritório, criando um ambiente acolhedor e amigável. O kit de iluminação foi escolhido para proporcionar iluminação suave e natural, ideal para ambientes de trabalho.</p>
+        <p class="resultado">O resultado foi uma transformação positiva, com o escritório ganhando uma atmosfera mais relaxante e produtiva, aumentando a moral dos funcionários e reduzindo o estresse.</p>
+        <a href="#" class="botao">Saiba mais</a>
+    </div>
 
-    <section>
-        <div class="exemplo">
-            <h3>Cliente: Loja de Plantas "Verde e Fresco"</h3>
-            <p class="destaque">Pedido:</p>
-            <p>Reestruturação completa do site para melhorar a experiência do cliente e facilitar a venda de plantas e acessórios. Necessitava de uma página de produtos com filtros, carrinho e integração com sistema de pedidos.</p>
-            <p class="destaque">Entregue:</p>
-            <p>Site responsivo com navegação intuitiva, filtros por tipo de planta, carrinho de compras e sistema de checkout integrado. Foi criado também uma seção de dicas de cuidados com plantas e um blog com tutoriais.</p>
-            <p class="destaque">Resultado Esperado:</p>
-            <p>Aumento de 40% nas vendas no primeiro trimestre, maior engajamento com os clientes e aumento da taxa de conversão.</p>
-        </div>
+    <div class="caso">
+        <h2>Doceria Artesanal Asura</h2>
+        <p>Uma doceria local de São Paulo contratou o Asura para criar uma exposição de doces artesanais. O pedido incluiu a criação de 10 estandes personalizados e a montagem de uma exposição de doces.</p>
+        <p>Os estandes foram criados com materiais sustentáveis e artesanais, combinando perfeitamente com a temática da doceria. A exposição de doces foi montada com cuidado, destacando os sabores e texturas únicos de cada prato.</p>
+        <p class="resultado">O resultado foi uma exposição bem-sucedida, com clientes interessados em conhecer mais sobre a doceria e suas técnicas de fabricação artesanal. O evento gerou grande visibilidade e aumentou o número de clientes.</p>
+        <a href="#" class="botao">Saiba mais</a>
+    </div>
 
-        <div class="exemplo">
-            <h3>Cliente: Doceria Artesanal "Doce da Terra"</h3>
-            <p class="destaque">Pedido:</p>
-            <p>Site para exibir a linha de doces artesanais, incluindo fotos, descrições dos produtos, preços e sistema de encomendas. A loja queria destacar a qualidade e a origem dos ingredientes.</p>
-            <p class="destaque">Entregue:</p>
-            <p>Site com galeria de fotos, seção de produtos com imagens e descrições detalhadas, sistema de encomendas e página de contato. Foi incluída uma seção de depoimentos de clientes e um blog com receitas.</p>
-            <p class="destaque">Resultado Esperado:</p>
-            <p>Expansão do público alvo, aumento de 30% nas encomendas online e melhoria da imagem da marca como referência de qualidade.</p>
-        </div>
-
-        <div class="exemplo">
-            <h3>Cliente: Estúdio de Tatuagem "Linha de Pena"</h3>
-            <p class="destaque">Pedido:</p>
-            <p>Site para apresentar o portfólio de tatuagens, agendar consultas e exibir informações sobre os serviços oferecidos. O estúdio queria um site moderno e profissional que destacasse o estilo e a experiência do artista.</p>
-            <p class="destaque">Entregue:</p>
-            <p>Portfólio interativo com galeria de tatuagens, seção de agendamento online, informações sobre serviços e preços, e uma área de contato. Foi incluída uma seção de notícias sobre tendências de tatuagem e eventos.</p>
-            <p class="destaque">Resultado Esperado:</p>
-            <p>Aumento de 50% nas agendamentos online, maior visibilidade no mercado local e aumento da confiança dos clientes na qualidade do serviço.</p>
-        </div>
-    </section>
-
-    <footer>
-        <p>Os estudos de caso apresentados são exemplos fictícios, mas realistas, criados para ilustrar o trabalho da Asura.</p>
-    </footer>
+    <div class="caso">
+        <h2>Estúdio de Tatuagem Asura</h2>
+        <p>Um estúdio de tatuagem em São Paulo pediu a criação de um espaço dedicado ao desenho de tatuagens. O pedido incluiu a criação de um mural de inspiração e a montagem de equipamentos de iluminação especial.</p>
+        <p>O mural foi desenhado com detalhes inspirados nas obras de grandes artistas de tatuagem, criando um ambiente criativo e estimulante. A iluminação foi projetada para projetar sombras suaves e criar um ambiente relaxante para os clientes.</p>
+        <p class="resultado">O resultado foi um espaço de tatuagem único e inspirador, que atraiu muitos clientes interessados em tatuagens de alta qualidade. O estúdio viu um aumento significativo no número de clientes e na qualidade dos trabalhos realizados.</p>
+        <a href="#" class="botao">Saiba mais</a>
+    </div>
 
     <script src="/assets/visit.js" defer></script>
 </body>
