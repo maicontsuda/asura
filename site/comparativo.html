@@ -11,61 +11,73 @@
             color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 40px;
             text-align: center;
         }
+
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
+            color: #ffffff;
         }
+
         section {
-            padding: 20px;
-            margin: 20px auto;
-            max-width: 900px;
-            background-color: #1e1e1e;
-            border-radius: 8px;
+            padding: 30px 40px;
+            max-width: 1000px;
+            margin: auto;
+            border-bottom: 1px solid #333;
         }
+
         h2 {
-            font-size: 1.5em;
+            color: #ffffff;
             margin-top: 0;
         }
-        ul {
-            list-style-type: none;
-            padding: 0;
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
         }
-        li {
-            margin-bottom: 10px;
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #444;
         }
+
+        th {
+            background-color: #2a2a2a;
+        }
+
         .option {
             margin-bottom: 30px;
         }
+
         .option h3 {
-            margin-top: 0;
-            font-size: 1.2em;
+            color: #ffffff;
+            margin-bottom: 10px;
         }
+
+        .option p {
+            margin: 0;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
+            color: #888;
+            font-size: 0.9em;
         }
-        .comparison {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
+
+        script {
+            display: none;
         }
-        .comparison div {
-            flex: 1;
-            margin: 0 10px;
-        }
-        .comparison div h3 {
-            margin-top: 0;
-            margin-bottom: 10px;
-        }
-        .comparison div ul {
-            padding-left: 20px;
+
+        script[src="/assets/visit.js"] {
+            display: block;
         }
     </style>
 </head>
@@ -73,129 +85,38 @@
     <header>
         <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
+
     <section class="option">
-        <h2>Asura</h2>
-        <div class="comparison">
-            <div>
-                <h3>Preço Relativo</h3>
-                <ul>
-                    <li>Custo fixo por projeto, com preços mais previsíveis.</li>
-                    <li>Alta taxa de custo por hora, dependendo da complexidade.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Prazo</h3>
-                <ul>
-                    <li>Entregas em prazos definidos, mas podem haver atrasos em projetos complexos.</li>
-                    <li>Flexibilidade em ajustes de cronograma.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Processo</h3>
-                <ul>
-                    <li>Processo mais estruturado, com revisões e feedback contínuo.</li>
-                    <li>Comunicação direta, sem intermediários.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Vantagens</h3>
-                <ul>
-                    <li>Qualidade consistente e profissional.</li>
-                    <li>Flexibilidade em ajustes de projeto.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Limitações</h3>
-                <ul>
-                    <li>Preço mais elevado em projetos de grande porte.</li>
-                    <li>Menor flexibilidade em ajustes de cronograma.</li>
-                </ul>
-            </div>
-        </div>
+        <h3>Asura: Plataforma de Contratação</h3>
+        <p><strong>Preço relativo:</strong> Geralmente mais acessível que uma agência, com contratos flexíveis e transparentes.</p>
+        <p><strong>Prazo:</strong> Pode ser ajustado conforme o projeto, mas geralmente oferece prazos mais previsíveis e bem definidos.</p>
+        <p><strong>Processo:</strong> Registra-se, escolhe o profissional e define o escopo do trabalho com clareza. A plataforma oferece suporte e medição do progresso.</p>
+        <p><de><strong>Vantagens:</strong> Transparência, custos controlados e acesso a um grande número de profissionais qualificados.</p>
+        <p><strong>Limitações:</strong> Menor controle sobre o processo de trabalho e menos personalização em relação a demandas complexas.</p>
     </section>
+
     <section class="option">
-        <h2>Freelancer</h2>
-        <div class="comparison">
-            <div>
-                <h3>Preço Relativo</h3>
-                <ul>
-                    <li>Custo variável, dependendo do mercado e da experiência.</li>
-                    <li>Preços podem ser mais acessíveis em certas áreas.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Prazo</h3>
-                <ul>
-                    <li>Flexibilidade em prazos, mas risco de atrasos.</li>
-                    <li>Depende da disponibilidade do profissional.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Processo</h3>
-                <ul>
-                    <li>Processo mais informal, com menos supervisão.</li>
-                    <li>Comunicação direta, mas com risco de mal-entendidos.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Vantagens</h3>
-                <ul>
-                    <li>Preço mais acessível em projetos simples.</li>
-                    <li>Flexibilidade de horário e escopo.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Limitações</h3>
-                <ul>
-                    <li>Risco de qualidade inconsistente.</li>
-                    <li>Menor suporte em projetos complexos.</li>
-                </ul>
-            </div>
-        </div>
+        <h3>Freelancer</h3>
+        <p><strong>Preço relativo:</strong> Pode variar conforme a experiência, mas geralmente é mais barato do que uma agência.</p>
+        <p><strong>Prazo:</strong> Pode ser flexível, mas depende da disponibilidade e prioridades do profissional.</p>
+        <p><strong>Processo:</strong> Contratação direta, com possibilidade de negociação de termos e flexibilidade no escopo do trabalho.</p>
+        <p><strong>Vantagens:</strong> Personalização, maior liberdade de comunicação e adaptabilidade ao projeto.</p>
+        <p><strong>Limitações:</strong> Risco de falta de suporte técnico, menor garantia de qualidade e possíveis atrasos.</p>
     </section>
+
     <section class="option">
-        <h2>Agência</h2>
-        <div class="comparison">
-            <div>
-                <h3>Preço Relativo</h3>
-                <ul>
-                    <li>Custo alto, com preços baseados em escopo e equipe.</li>
-                    <li>Alta taxa de custo por hora, dependendo do porte da agência.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Prazo</h3>
-                <ul>
-                    <li>Entregas em prazos rigorosamente definidos.</li>
-                    <li>Menor flexibilidade em ajustes de cronograma.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Processo</h3>
-                <ul>
-                    <li>Processo estruturado com supervisão de equipe.</li>
-                    <li>Comunicação via gerentes de projeto, com menos interação direta.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Vantagens</h3>
-                <ul>
-                    <li>Qualidade e consistência em projetos complexos.</li>
-                    <li>Supervisão de equipe e melhores resultados.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Limitações</h3>
-                <ul>
-                    <li>Custo elevado, especialmente em projetos pequenos.</li>
-                    <li>Menor flexibilidade em ajustes de escopo.</li>
-                </ul>
-            </div>
-        </div>
+        <h3>Agência</h3>
+        <p><strong>Preço relativo:</strong> Mais caro, mas com valor agregado em estrutura, gestão e expertise coletiva.</p>
+        <p><strong>Prazo:</strong> Geralmente mais longo, com planejamento detalhado e divisão de tarefas entre equipes.</p>
+        <p><strong>Processo:</strong> Contratação formal, com reuniões de alinhamento, gestão de riscos e relatórios de progresso.</p>
+        <p><strong>Vantagens:</strong> Qualidade garantida, gestão de tempo e riscos, e suporte completo ao projeto.</p>
+        <p><strong>Limitações:</strong> Custos elevados, menor flexibilidade e tempo de resposta mais longo.</p>
     </section>
+
     <footer>
-        <p>© 2025 Comparação de Serviços de Desenvolvimento</p>
+        &copy; 2025 Comparação de Contratações. Todos os direitos reservados.
     </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
