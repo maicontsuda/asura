@@ -13,53 +13,42 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
             font-size: 2em;
         }
-        main {
+        section {
             padding: 20px;
             max-width: 1000px;
             margin: auto;
         }
-        section {
-            margin-bottom: 40px;
-        }
-        section h2 {
-            color: #ffffff;
-            margin-bottom: 10px;
+        h2 {
+            color: #00bcd4;
         }
         p {
             font-size: 1em;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #ff4d4d;
-            margin: 30px 0;
+        ul {
+            padding-left: 20px;
         }
-        .aviso p {
-            font-weight: bold;
+        .aviso {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            padding: 15px;
+            margin: 30px 0;
+            font-style: italic;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
-        }
-        footer p {
-            margin: 0;
             font-size: 0.9em;
+            color: #888;
         }
-        a {
-            color: #00bcd4;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -67,35 +56,26 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <section>
-            <h2>Risco por Operação</h2>
-            <p>Para garantir a sustentabilidade em operações de trading, é essencial limitar o risco por operação a um pequeno percentual do capital total. Normalmente, recomenda-se que cada operação não ultrapasse 1 a 2% do capital investido. Isso ajuda a proteger o capital contra perdas significativas em caso de operações mal-sucedidas.</p>
-        </section>
-        <section>
-            <h2>Stop Loss e Take Profit</h2>
-            <p>Os stop loss e take profit são ferramentas fundamentais na gestão de risco. O stop loss é o ponto de venda automática em caso de queda no preço, enquanto o take profit define o nível de lucro desejado. Esses limites ajudam a manter disciplina e evitar emoções durante as operações.</p>
-        </section>
-        <section>
-            <h2>Position Sizing</h2>
-            <p>O position sizing refere-se ao tamanho da posição que um trader decide abrir com base no risco aceitável. Isso envolve calcular o valor em risco e determinar a quantidade de ativos a serem comprados ou vendidos para não exceder o limite estabelecido.</p>
-        </section>
-        <section>
-            <h2>Risco/Retorno</h2>
-            <p>O risco/retorno é uma métrica que avalia a relação entre o potencial de lucro e o risco assumido. Operações com uma relação risco/retorno de 1:2 ou maior são consideradas mais favoráveis, pois indicam que o potencial de ganho supera o risco envolvido.</p>
-        </section>
-        <section>
-            <h2>Drawdown</h2>
-            <p>O drawdown é a perda percentual do capital desde o máximo atingido. Ele mede a volatilidade e o risco de perda em um período específico. Um drawdown elevado pode indicar que a estratégia não está bem alinhada com a gestão de risco.</p>
-        </section>
-        <section>
-            <h2>Por Que a Maioria Perde Dinheiro</h2>
-            <p>Muitos traders perdem dinheiro devido à falta de disciplina, falta de planejamento e emoções. Operar sem uma estratégia clara, ignorar a gestão de risco e não seguir regras estabelecidas são fatores comuns que levam ao fracasso. A educação e a prática contínuas são fundamentais para melhorar as probabilidades de sucesso.</p>
-        </section>
+    <section>
+        <h2>Risco por Operação</h2>
+        <p>Em operações de trading, é fundamental limitar o risco por operação a um máximo de 1% a 2% do seu capital total. Isso significa que, em cada operação, você deve estar disposto a perder no máximo 1% do seu capital. Essa regra é essencial para proteger seu capital e evitar perdas irreparáveis.</p>
+        <h2>Stop Loss e Take Profit</h2>
+        <p>Um stop loss é uma ordem que limita as perdas em uma operação, enquanto o take profit é o ponto em que você define para encerrar a operação com lucro. Esses limites ajudam a manter disciplina e evitar emoções durante o trading.</p>
+        <h2>Position Sizing</h2>
+        <p>O position sizing refere-se ao tamanho da posição que você vai abrir em cada operação. Ele deve ser calculado com base no risco por operação e na volatilidade do ativo. Isso garante que você não está exposto a riscos maiores do que o planejado.</p>
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno é a relação entre o risco de uma operação e o potencial lucro. É importante que essa relação seja favorável, geralmente acima de 1:2. Isso significa que, para cada unidade de risco, você deve ter ao menos duas unidades de lucro potencial.</p>
+        <h2>Drawdown</h2>
+        <p>O drawdown é a perda acumulada em relação ao valor máximo atingido em seu capital. Ele é uma medida da volatilidade e da performance de um sistema de trading. Um drawdown elevado pode indicar que o sistema está exposto a riscos inaceitáveis.</p>
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>A maioria dos traders perde dinheiro por falta de disciplina, gestão de risco inadequada e emoções. Muitos entram no mercado sem um plano claro, ignoram os limites de risco e operam com posições muito grandes. A educação e a consistência são fundamentais para o sucesso.</p>
         <div class="aviso">
-            <p><strong>AVISO:</strong> Este conteúdo é educacional e não é uma recomendação de investimento. Trading envolve riscos e pode resultar em perdas financeiras.</p>
+            *Este conteúdo é educacional e não constitui recomendação de investimento.
         </div>
-    </main>
+    </section>
+    <footer>
+        &copy; 2025 - Gestão de Risco em Operações
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
