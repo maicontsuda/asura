@@ -2,14 +2,14 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações</title>
+    <title>Plano de Trade - Modelo para Operações de Investimento</title>
     <style>
         body {
+            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #1e1e1e;
-            color: #f0f0f0;
-            margin: 0;
-            padding: 0;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
         header {
             background-color: #2a2a2a;
@@ -19,142 +19,163 @@
         h1 {
             margin: 0;
             font-size: 2em;
+            color: #00ffcc;
+        }
+        main {
+            padding: 20px;
         }
         section {
-            background-color: #2a2a2a;
-            padding: 20px;
-            margin: 20px 0;
-            border-left: 4px solid #00bfff;
+            margin-bottom: 30px;
         }
         h2 {
-            color: #00bfff;
-            margin-top: 0;
+            color: #00ffcc;
+            margin-top: 20px;
         }
         p {
-            line-height: 1.6;
+            font-size: 1em;
         }
         ul {
+            margin: 10px 0;
             padding-left: 20px;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #00bfff;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 5px;
-        }
-        .aviso p {
-            font-style: italic;
-        }
-        .checklist {
-            background-color: #1e1e1e;
-            border: 1px solid #00bfff;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 5px;
-        }
-        .checklist ul {
-            list-style-type: none;
-            padding: 0;
-        }
         .checklist li {
-            margin: 10px 0;
+            background-color: #2a2a2a;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 5px solid #00ffcc;
         }
         .checklist li::before {
-            content: "✓";
-            color: #00bfff;
+            content: "✅";
             margin-right: 10px;
+        }
+        .registro {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .registro h3 {
+            color: #00ffcc;
+        }
+        .registro table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .registro th, .registro td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin-top: 30px;
+            border-left: 5px solid #00ffcc;
+        }
+        .aviso p {
+            font-size: 0.9em;
+            color: #ccc;
         }
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 0.9em;
-            color: #888;
-        }
-        .template {
-            background-color: #1e1e1e;
-            border: 1px solid #00bfff;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 5px;
-        }
-        .template table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        .template th, .template td {
-            border: 1px solid #00bfff;
-            padding: 8px;
-            text-align: center;
-        }
-        .template th {
             background-color: #2a2a2a;
+            margin-top: 40px;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações</h1>
+        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
     </header>
-    <section>
-        <h2>Objetivos</h2>
-        <p>Definir metas claras e mensuráveis para cada operação. Exemplo: Alcance de 5% de lucro em 3 dias, com risco máximo de 2% por operação.</p>
-    </section>
-    <section>
-        <h2>Mercados</h2>
-        <p>Escolha do mercado de atuação (ex: forex, ações, criptomoedas). Defina o par de moedas ou ativo específico a ser negociado.</p>
-    </section>
-    <section>
-        <h2>Horários</h2>
-        <p>Estabeleça horários de abertura e fechamento das operações. Exemplo: Operar apenas entre 08:00 e 16:00 (horário de Brasília).</p>
-    </section>
-    <section>
-        <h2>Regras de Entrada e Saída</h2>
-        <ul>
-            <li>Entrada: Apenas quando a tendência é clara e o sinal confirma o movimento.</li>
-            <li>Saída: Completar a meta estabelecida ou atingir o limite de perda.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Defina um limite máximo de perda para o dia, como 3% do capital total. Respeite esse limite para proteger o capital.</p>
-    </section>
-    <section class="checklist">
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <ul>
-            <li>Verifique se o mercado está em tendência clara.</li>
-            <li>Confirme os níveis de suporte/resistência.</li>
-            <li>Verifique se o stop loss está alinhado com o risco.</li>
-            <li>Avalie se a posição é alinhada com os objetivos estabelecidos.</li>
-            <li>Confirme a disponibilidade de capital.</li>
-        </ul>
-    </section>
-    <section class="template">
-        <h2>Template de Registro</h2>
-        <table>
-            <tr>
-                <th>Data/Hora</th>
-                <th>Ativo</th>
-                <th>Entrada</th>
-                <th>Saída</th>
-                <th>Resultado</th>
-                <th>Observações</th>
-            </tr>
-            <tr>
-                <td>2025-04-05 10:30</td>
-                <td>EUR/USD</td>
-                <td>1.0850</td>
-                <td>1.0900</td>
-                <td>+50 pips</td>
-                <td>Stop loss ativo</td>
-            </tr>
-        </table>
-    </section>
+    <main>
+        <section>
+            <h2>Objetivos</h2>
+            <p>Definir claramente os objetivos de curto, médio e longo prazo para cada operação. Por exemplo:</p>
+            <ul>
+                <li>Objetivo de curto prazo: Alcançar 5% de lucro em 2 dias.</li>
+                <li>Objetivo de médio prazo: Retirar 10% de lucro em 1 semana.</li>
+                <li>Objetivo de longo prazo: Gerar 20% de retorno mensal com risco controlado.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Mercados</h2>
+            <p>Escolha o mercado de atuação com base em sua experiência e análise:</p>
+            <ul>
+                <li>Forex: EUR/USD, USD/JPY, GBP/USD</li>
+                <li>Acionários: BOVA11, PETR4, VALE5</li>
+                <li>Moedas Digitais: BTC/USDT, ETH/USDT</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Horários</h2>
+            <p>Defina os horários de operação com base no mercado escolhido:</p>
+            <ul>
+                <li>Horário de operação: 9h às 17h (Horário de Brasília)</li>
+                <li>Período de análise: 15 minutos antes do horário de entrada</li>
+                <li>Período de saída: 15 minutos após o horário de fechar a operação</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Regras de Entrada e Saída</h2>
+            <p>As regras devem ser claras e objetivas:</p>
+            <ul>
+                <li>Entrada: Quando a média móvel 50 cruza a média móvel 200 no sentido ascendente.</li>
+                <li>Saída: Quando a tendência se inverte ou o stop loss é atingido.</li>
+                <li>Stop loss: 2% da posição.</li>
+                <li>Take profit: 5% da posição.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Limite de Perdas Diárias</h2>
+            <p>Defina o limite máximo de perdas para evitar riscos excessivos:</p>
+            <ul>
+                <li>Limite de perdas diária: 1% do capital investido.</li>
+                <li>Se o limite for ultrapassado, interrompa as operações do dia.</li>
+            </ul>
+        </section>
+        <section class="checklist">
+            <h2>Checklist Antes de Abrir Operação</h2>
+            <ul>
+                <li>Verifique se o mercado está em tendência clara.</li>
+                <li>Confirme as regras de entrada e saída.</li>
+                <li>Verifique o stop loss e take profit.</li>
+                <li>Analise o gráfico e os indicadores.</li>
+                <li>Confirme que o capital está dentro do limite estabelecido.</li>
+            </ul>
+        </section>
+        <section class="registro">
+            <h3>Template de Registro de Operações</h3>
+            <table>
+                <tr>
+                    <th>Data</th>
+                    <th>Ativo</th>
+                    <th>Entrada</th>
+                    <th>Saída</th>
+                    <th>Resultado</th>
+                </tr>
+                <tr>
+                    <td>01/10/2025</td>
+                    <td>BOVA11</td>
+                    <td>100,00</td>
+                    <td>105,00</td>
+                    <td>+5,00%</td>
+                </tr>
+                <tr>
+                    <td>02/10/2025</td>
+                    <td>PETR4</td>
+                    <td>10,00</td>
+                    <td>9,50</td>
+                    <td>-5,00%</td>
+                </tr>
+            </table>
+        </section>
+    </main>
     <div class="aviso">
-        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As operações no mercado financeiro envolvem riscos, e você deve buscar orientação profissional antes de investir.</p>
+        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações de mercado envolvem riscos e podem resultar em perdas. Consulte um profissional antes de investir.</p>
     </div>
     <footer>
-        &copy; 2025 - Plano de Trade - Modelo para Operações
+        <p>© 2025 - Plano de Trade - Modelo para Operações de Investimento</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
