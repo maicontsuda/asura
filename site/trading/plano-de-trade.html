@@ -2,11 +2,11 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
@@ -17,130 +17,105 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
+            margin: 0;
+            font-size: 24px;
         }
         section {
-            margin: 30px auto;
-            max-width: 1000px;
+            margin: 20px;
             padding: 20px;
             background-color: #1e1e1e;
             border-radius: 8px;
         }
         h2 {
-            color: #ffffff;
+            color: #00ffcc;
             margin-top: 0;
         }
         p {
             line-height: 1.6;
         }
-        ul, ol {
-            margin: 15px 0;
-            padding-left: 20px;
+        ul {
+            margin: 10px 0;
+        }
+        li {
+            margin: 5px 0;
         }
         .checklist {
-            background-color: #2a2a2a;
+            background-color: #2c2c2c;
             padding: 15px;
-            border-radius: 6px;
-            margin-top: 20px;
+            border-left: 4px solid #00ffcc;
         }
-        .checklist li {
-            margin: 8px 0;
+        .checklist h3 {
+            margin: 0 0 10px 0;
         }
         .registro {
-            background-color: #2a2a2a;
+            background-color: #2c2c2c;
             padding: 15px;
-            border-radius: 6px;
+            border-left: 4px solid #00ffcc;
             margin-top: 20px;
         }
-        .registro table {
-            width: 100%;
-            border-collapse: collapse;
+        .registro h3 {
+            margin: 0 0 10px 0;
         }
-        .registro th, .registro td {
-            border: 1px solid #444;
-            padding: 8px;
-            text-align: center;
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 4px solid #ff4081;
         }
-        .registro th {
-            background-color: #333;
+        .aviso p {
+            margin: 0;
         }
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 0.9em;
-            color: #aaa;
-        }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 6px;
-            margin-top: 20px;
-        }
-        .aviso p {
-            margin: 0;
+            font-size: 12px;
+            color: #999;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
+        <h1>Plano de Trade - Modelo de Estratégia</h1>
     </header>
     <section>
         <h2>Objetivos</h2>
-        <p>Definir metas claras e realistas para cada operação, como ganho esperado, tempo de detenção e alinhamento com a estratégia de longo prazo. Exemplo: "Alcançar 5% de ganho em 5 dias com base em análise técnica de médias móveis."</p>
-
-        <h2>Mercados</h2>
-        <p>Identificar o mercado alvo (ações, forex, criptomoedas, etc.) e os ativos específicos. Exemplo: "Operar no mercado de ações brasileiro, focando em empresas de tecnologia com alta liquidez."</p>
-
-        <h2>Horários</h2>
-        <p>Definir quando e por quanto tempo a operação será mantida. Exemplo: "Entrar entre 9h e 10h, sair no dia seguinte após 15h ou ao atingir o objetivo."</p>
-
-        <h2>Regras de Entrada e Saída</h2>
-        <p>Estabelecer condições claras para abrir e fechar operações. Exemplo: "Entrar ao cruzar a média móvel de 50 dias acima da de 200 dias, sair ao atingir 3% de ganho ou 5% de perda."</p>
-
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Definir um limite máximo de perdas que não será ultrapassado. Exemplo: "Perda máxima diária de 2% do capital investido, com parada automática."</p>
-
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <div class="checklist">
-            <ul>
-                <li>Verificar condições de entrada</li>
-                <li>Confirmar análise técnica e fundamentalista</li>
-                <li>Avaliar risco em relação ao capital</li>
-                <li>Confirmar horário de operação</li>
-                <li>Verificar se o mercado está em tendência</li>
-            </ul>
-        </div>
-
-        <h2>Template de Registro</h2>
-        <div class="registro">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Data</th>
-                        <th>Ativo</th>
-                        <th>Entrada</th>
-                        <th>Saída</th>
-                        <th>Ganho/Perda</th>
-                        <th>Anotações</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2025-04-05</td>
-                        <td>AEEF6</td>
-                        <td>12,50</td>
-                        <td>12,80</td>
-                        <td>+2,4%</td>
-                        <td>Entrada em médias móveis, saída em 3% de ganho.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        <p>Definir metas claras e mensuráveis para o período de operação. Exemplo: Obter 10% de retorno mensal com risco máximo de 2% por dia.</p>
     </section>
-    <div class="aviso">
-        <p><strong>Aviso:</strong> O conteúdo apresentado é educacional e não é uma recomendação de investimento. As operações de mercado envolvem risco e podem resultar em perdas.</p>
-    </div>
+    <section>
+        <h2>Mercados</h2>
+        <p>Seleção de ativos a serem operados: Exemplos: EUR/USD, BTC/USD, ações de empresas de tecnologia.</p>
+    </section>
+    <section>
+        <h2>Horários de Operação</h2>
+        <p>Horário de operação diária: 08:00 às 16:00 (horário de Brasília). Operações só podem ser realizadas nesse período.</p>
+    </section>
+    <section>
+        <h2>Regras de Entrada e Saída</h2>
+        <ul>
+            <li>Entrada: Quando a média móvel de 50 períodos cruza a média móvel de 200 períodos para cima.</li>
+            <li>Saída: Quando a média móvel de 50 períodos cruza a média móvel de 200 períodos para baixo ou quando o stop loss é acionado.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Não ultrapassar 2% do capital em risco por dia. Em caso de perda superior, interromper a operação e revisar o plano.</p>
+    </section>
+    <section class="checklist">
+        <h3>Checklist Antes de Abrir Operação</h3>
+        <ul>
+            <li>Verificar se o mercado está em tendência clara.</li>
+            <li>Confirmar que as condições técnicas estão alinhadas com a estratégia.</li>
+            <li>Verificar se há notícias relevantes que possam impactar o ativo.</li>
+            <li>Confirmar que o stop loss está ajustado de acordo com o risco tolerado.</li>
+        </ul>
+    </section>
+    <section class="registro">
+        <h3>Template de Registro de Operações</h3>
+        <p>Data: _________ | Ativo: _________ | Tipo: Compra/Venda | Preço de entrada: _________ | Stop Loss: _________ | Take Profit: _________ | Resultado: _________</p>
+    </section>
+    <section class="aviso">
+        <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. A operação de mercado envolve riscos e você deve realizar sua própria pesquisa e consultoria financeira.</p>
+    </section>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
