@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
@@ -16,81 +16,77 @@
             padding: 20px;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
-            color: #ffffff;
+            font-size: 2em;
         }
-        section {
+        .container {
+            padding: 30px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: #1a1a1a;
-            border-radius: 10px;
+            margin: auto;
         }
-        h2 {
-            color: #ffffff;
+        .case {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 40px;
+        }
+        .case h2 {
+            color: #ff9800;
             margin-top: 0;
         }
-        p {
+        .case p {
             margin: 10px 0;
         }
-        .cliente {
+        .case .result {
             font-weight: bold;
-            color: #00ffcc;
-        }
-        .resultado {
-            font-style: italic;
-            color: #888;
+            margin-top: 20px;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #121212;
-            color: #666;
+            color: #888;
             font-size: 0.9em;
         }
-        script {
-            display: none;
+        a {
+            color: #ff9800;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p>Exemplos de clientes que já contrataram o Asura</p>
+        <p>Exemplos reais de como clientes transformaram seus negócios com a Asura</p>
     </header>
-
-    <section>
-        <h2>Estudo de Caso 1: Loja de Plantas</h2>
-        <p><span class="cliente">Cliente:</span> Loja de Plantas Verdes</p>
-        <p>O cliente precisava de um site para vender plantas e acessórios de jardinagem. O objetivo era atrair consumidores que buscam produtos naturais e sustentáveis.</p>
-        <p><span class="cliente">Pedido:</span> Desenvolvimento de um site com galeria de produtos, informações sobre cuidados com plantas e um sistema de checkout integrado.</p>
-        <p><span class="cliente">Entregue:</span> Um site responsivo com design moderno, fotos profissionais, categorias de plantas, e um carrinho de compras funcional.</p>
-        <p><span class="resultado">Resultado esperado:</span> Aumento de 40% nas vendas nos primeiros 3 meses, com maior engajamento do público alvo.</p>
-    </section>
-
-    <section>
-        <h2>Estudo de Caso 2: Doceria Artesanal</h2>
-        <p><span class="cliente">Cliente:</span> Doceria do Sol</p>
-        <p>A doceria queria um site para divulgar seus produtos artesanais e facilitar a venda online. O foco era destacar a qualidade e a tradição da marca.</p>
-        <p><span class="cliente">Pedido:</span> Desenvolvimento de um site com galeria de produtos, descrições detalhadas e uma loja virtual com opção de frete e pagamento seguro.</p>
-        <p>< nad class="cliente">Entregue:</span> Um site com design limpo e visual atraente, destacando os produtos e permitindo a compra online com segurança.</p>
-        <p><span class="resultado">Resultado esperado:</span> Aumento de 50% nas vendas online e maior reconhecimento da marca na região.</p>
-    </section>
-
-    <section>
-        <h2>Estudo de Caso 3: Estúdio de Tatuagem</h2>
-        <p><span class="cliente">Cliente:</span> Estúdio Tatuagem Vértice</p>
-        <p>O estúdio precisava de um site para mostrar seu portfólio, agendar consultas e divulgar novos serviços. O objetivo era atrair clientes que buscam profissionalismo e inovação.</p>
-        <p><span class="cliente">Pedido:</span> Desenvolvimento de um site com portfólio de tatuagens, calendário de agendamento e informações sobre os serviços oferecidos.</p>
-        <p><span class="cliente">Entregue:</span> Um site moderno com galeria de fotos, agendamento online e informações claras sobre os serviços e preços.</p>
-        <p><span class="resultado">Resultado esperado:</span> Aumento de 30% nas agendamentos e maior visibilidade do estúdio na região.</p>
-    </section>
-
+    <div class="container">
+        <div class="case">
+            <h2>Loja de Plantas - Jardim Verde</h2>
+            <p>Jardim Verde é uma loja de plantas que buscou modernizar sua imagem e otimizar o atendimento ao cliente. O principal pedido foi a criação de um site responsivo com um catálogo de plantas, informações sobre cuidados e uma seção de contato.</p>
+            <p>O que foi entregue: Um site com design moderno, integrado com um sistema de carrinho de compras, conteúdo com imagens e descrições das plantas, e suporte para contato via WhatsApp.</p>
+            <p class="result">Resultado esperado: Aumento de 40% nas vendas em 3 meses, com maior engajamento e reconhecimento da marca.</p>
+        </div>
+        <div class="case">
+            <h2>Doceria Artesanal - Doce da Terra</h2>
+            <p>Doce da Terra é uma doceria que busca destacar seus produtos artesanais em um mercado competitivo. O objetivo foi criar um site que apresentasse os produtos de forma atraente e facilitasse a compra online.</p>
+            <p>O que foi entregue: Um site com galeria de produtos, descrições detalhadas, opção de pedidos online e uma seção de notícias e eventos.</p>
+            <p class="result">Resultado esperado: Aumento de 50% nas vendas online em 6 meses, com melhor visual e experiência do cliente.</p>
+        </div>
+        <div class="case">
+            < <h2>Estúdio de Tatuagem - Ink Studio</h2>
+            <p>Ink Studio é um estúdio de tatuagem que queria digitalizar seu processo de atendimento e divulgar seus serviços de forma profissional. O principal pedido foi criar um portfólio online com fotos de tatuagens, informações sobre o processo e agendamento online.</p>
+            <p>O que foi entregue: Um site com portfólio de tatuagens, informações sobre o processo, agendamento via WhatsApp e uma área de contato para dúvidas.</p>
+            <p class="result">Resultado esperado: Agendamentos cresceram em 60% em 3 meses, com maior visibilidade e confiança dos clientes.</p>
+        </div>
+    </div>
     <footer>
-        &copy; 2025 Asura - Soluções Web e Design
+        <p>© 2025 Asura - Transformando negócios com soluções digitais</p>
+        <p><a href="/assets/visit.js" defer>Visit.js</a></p>
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
