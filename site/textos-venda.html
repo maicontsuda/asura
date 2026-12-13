@@ -2,552 +2,73 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Modelos de Texto de Venda - Pequenos Negócios</title>
+    <title>Modelos de Texto de Venda para Pequenos Negócios</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #f5f5f5;
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: #1e1e1e;
-            padding: 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            color: #ffcc00;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
+            padding: 0;
         }
-
-        section {
-            padding: 40px 20px;
+        .container {
             max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .modelo {
+            margin: 40px auto;
+            padding: 20px;
             background-color: #1e1e1e;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 25px;
-            margin-bottom: 40px;
+            border-radius: 10px;
         }
-
-        .modelo h2 {
-            color: #ffcc00;
+        h2 {
+            color: #ff9800;
             margin-top: 0;
         }
-
-        .modelo p {
-            margin: 10px 0;
+        p {
+            line-height: 1.6;
         }
-
-        .modelo .gancho {
-            font-weight: bold;
-            color: #ffcc00;
-        }
-
-        .modelo .corpo {
-            font-size: 1.1rem;
-        }
-
-        .modelo .acao {
-            font-weight: bold;
-            color: #ff9800;
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #999;
-        }
-
-        footer p {
-            margin: 0;
-        }
-
-        .container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .container h1 {
-            margin-bottom: 20px;
-        }
-
-        .container .modelo {
-            width: 100%;
-        }
-
-        .container .modelo {
-            margin-bottom: 30px;
-        }
-
-        .container .modelo:last-child {
-            margin-bottom: 0;
-        }
-
-        .container .modelo .acao {
+        .call-to-action {
             margin-top: 20px;
-        }
-
-        .container .modelo .corpo {
-            margin-bottom: 10px;
-        }
-
-        .container .modelo .gancho {
-            margin-bottom: 10px;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .corpo {
-            font-size: 1rem;
-        }
-
-        .container .modelo .gancho {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .corpo {
-            line-height: 1.8;
-        }
-
-        .container .modelo .acao {
-            margin-top: 20px;
-        }
-
-        .container .modelo .acao {
             font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            color: #ff9800;
-        }
-
-        .container .modelo .acao:hover {
-            text-decoration: underline;
-        }
-
-        .container .modelo .acao:visited {
-            color: #ff9800;
-        }
-
-        .container .modelo .acao:active {
-            color: #ff6600;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            cursor: pointer;
-        }
-
-        .container .modelo .acao {
-            transition: color 0.3s ease;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            text-align: center;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .container .modelo .acao {
-            padding: 10px 20px;
-        }
-
-        .container .modelo .acao {
-            border-radius: 5px;
-        }
-
-        .container .modelo .acao {
-            background-color: #222;
-        }
-
-        .container .modelo .acao:hover {
-            background-color: #333;
-        }
-
-        .container .modelo .acao:active {
-            background-color: #444;
-        }
-
-        .container .modelo .acao:focus {
-            outline: none;
-        }
-
-        .container .modelo .acao {
-            text-decoration: none;
-        }
-
-        .container .modelo .acao {
-            white-space: nowrap;
-        }
-
-        .container .modelo .acao {
-            font-weight: bold;
-        }
-
-        .container .modelo .acao {
-            font-size: 1.2rem;
-        }
-
-        .container .modelo .acao {
-            margin-top: 15px;
-        }
-
-        .container .modelo .acao {
-            display: inline-block;
-        }
-
-        .
+            color: #ffeb3b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Cafeteria</h2>
+        <p>Se você busca um lugar acolhedor para desfrutar de momentos especiais, nossa cafeteria é o destino ideal. Com um ambiente aconchegante e deliciosas especialidades, como café especial, chocolate quente e doces caseiros, cada visita se torna uma experiência única. Nossa equipe é apaixonada por sabores e pratos que combinam sabor e qualidade, com ingredientes frescos e preparados com carinho. Seja para um café da manhã tranquilo, um lanche rápido ou um momento de relaxamento, aqui é o lugar perfeito. Venha experimentar nossa gastronomia e descubra por que nossos clientes voltam sempre.</p>
+        <div class="call-to-action">Venha conhecer nossa cafeteria e saboreie o melhor do que temos a oferecer!</div>
+    </div>
+
+    <div class="container">
+        <h2>Doceria</h2>
+        <p>Combinando tradição e inovação, nossa doceria é um verdadeiro paraíso para os amantes de doces. Cada peça é feita com carinho, usando ingredientes de qualidade e receitas testadas por anos. Do tradicional bombom ao doce de leite artesanal, cada sabor é uma experiência única. Nossa loja oferece desde opções clássicas até itens mais modernos, adaptados para todos os gostos. Seja para um presente especial, um lanche tranquilo ou um momento de delícia, nossa doceria é o lugar certo. Venha conhecer nossa seleção e descubra por que o sabor de nossos doces é inigualável.</p>
+        <div class="call-to-action">Aproveite os sabores mais doces da região!</div>
+    </div>
+
+    <div class="container">
+        < <h2>Floricultura</h2>
+        <p>Que tal transformar um simples momento em algo especial? Na nossa floricultura, cada arranjo é uma narrativa de beleza e emoção. Seja para um presente surpresa, uma decoração para um evento ou um pequeno gesto de carinho, nossos profissionais são especialistas em criar combinações que surpreendem e encantam. Oferecemos flores frescas, plantas decorativas e arranjos personalizados, todos feitos com o máximo cuidado. Nossa loja também conta com opções para quem busca um toque de natureza em seu lar ou escritório. Venha visitar nossa floricultura e deixe a beleza da natureza iluminar seus dias.</p>
+        <div class="call-to-action">Enfeite sua vida com as flores mais lindas e frescas da região!</div>
+    </div>
+
+    <div class="container">
+        <h2>Barbearia</h2>
+        <p>Se você busca um lugar onde a beleza e o cuidado são prioridade, nossa barbearia é o destino certo. Com profissionais qualificados e equipamentos de última geração, garantimos um serviço de qualidade para todos os gostos. Seja um corte de precisão, uma barba bem feita ou um tratamento para o couro cabeludo, cada visita é uma experiência única. Além dos serviços tradicionais, oferecemos opções de cabelo, tintura e tratamento facial, adequando-se às necessidades de cada cliente. Nossa barbearia é o lugar onde você se sente valorizado e bem cuidado. Venha descobrir o que temos de melhor para o seu cabelo e sua imagem.</p>
+        <div class="call-to-action">Transforme seu cabelo com o melhor da barbearia!</div>
+    </div>
+
+    <div class="container">
+        <h2>Petshop</h2>
+        <p>Seu pet merece o melhor cuidado e atenção, e nossa petshop é o lugar certo para proporcionar esse tratamento. Com uma seleção de produtos de qualidade, como ração, acessórios, brinquedos e cuidados para animais, garantimos que cada um dos seus companheiros fique feliz e saudável. Nossa equipe é apaixonada por animais e oferece orientações personalizadas para cada tipo de pet, seja cão, gato ou outro animal de estimação. Além disso, temos um espaço de lazer para que seus pets se exercitem e se sintam confortáveis. Venha conhecer nossa petshop e descubra como cuidar melhor do seu animal de estimação.</p>
+        <div class="call-to-action">Cuide do seu pet com o melhor da petshop!</div>
+    </div>
+
+    <div class="container">
+        <h2>Loja de Roupa</h2>
+        <p>Na nossa loja de roupas, você encontrará peças que combinam estilo, conforto e qualidade. Com uma seleção variada de roupas para todos os gostos, desde roupas íntimas, camisas, calças e acessórios, cada item é escolhido com cuidado para atender as necessidades de todos os clientes. Nossa loja oferece opções para homens, mulheres e crianças, com preços acessíveis e qualidade garantida. Além disso, temos um atendimento personalizado para ajudar você a encontrar o que melhor combina com seu estilo. Venha conhecer nossa loja e descubra como a moda pode se tornar parte do seu dia a dia com mais estilo e conforto.</p>
+        <div class="call-to-action">Encontre a moda que combina com você!</div>
+    </div>
+
+    <script src="/assets/visit.js" defer></script>
+</body>
+</html>
