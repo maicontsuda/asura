@@ -6,30 +6,31 @@
     <style>
         body {
             background-color: #1e1e1e;
-            color: #e0e0e0;
-            font-family: Arial, sans-serif;
+            color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #2a2a2a;
             padding: 20px;
-            text-align: center;
         }
         h1 {
             color: #ffffff;
+            text-align: center;
+            margin-bottom: 30px;
         }
-        section {
-            padding: 20px;
+        h2 {
+            color: #ffffff;
+            margin-top: 40px;
+        }
+        p {
+            line-height: 1.6;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 30px;
         }
         th, td {
             border: 1px solid #555;
-            padding: 10px;
+            padding: 12px;
             text-align: center;
         }
         th {
@@ -38,53 +39,64 @@
         tr:nth-child(even) {
             background-color: #222;
         }
-        .nota {
-            font-weight: bold;
-            color: #ff9900;
-        }
-        footer {
-            background-color: #2a2a2a;
-            text-align: center;
-            padding: 15px;
+        .avaliacao {
             margin-top: 40px;
         }
-        .avaliacao {
-            margin-top: 30px;
-        }
-        .avaliacao h2 {
-            margin-top: 20px;
+        .avaliacao h3 {
+            color: #ffffff;
         }
         .avaliacao p {
-            margin-bottom: 10px;
+            margin: 10px 0;
         }
-        .avaliacao ul {
-            list-style-type: disc;
-            margin-left: 20px;
+        .avaliacao label {
+            display: block;
+            margin-top: 15px;
+        }
+        .avaliacao input[type="number"] {
+            width: 50px;
+            padding: 5px;
+            background-color: #333;
+            color: #f5f5f5;
+            border: 1px solid #555;
+        }
+        .avaliacao button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .avaliacao button:hover {
+            background-color: #45a049;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Critérios para Avaliação de Conteúdo</h1>
-    </header>
-    <section>
-        <h2>Introdução</h2>
-        <p>A avaliação de conteúdo é um processo fundamental para garantir que a informação entregue ao público atenda aos objetivos estabelecidos. A seguir, apresentamos critérios objetivos que o cliente pode utilizar para avaliar a qualidade e a relevância de um conteúdo recebido.</p>
-    </section>
-    <section>
-        <h2>Critérios para Avaliação</h2>
-        <p>Os critérios a seguir são utilizados para avaliar a qualidade e a eficácia do conteúdo produzido.</p>
-        <ul>
-            <li><strong>Clareza:</strong> O conteúdo deve ser fácil de compreender, com linguagem direta e sem ambiguidades.</li>
-            <li><strong>Aderência ao briefing:</strong> O conteúdo deve seguir os objetivos e diretrizes estabelecidas no briefing inicial.</li>
-            <li><strong>Tom:</strong> O tom do texto deve ser adequado ao público-alvo e ao contexto da comunicação.</li>
-            <li><strong>Estrutura:</strong> O conteúdo deve ter uma organização lógica, com introdução, desenvolvimento e conclusão bem definidos.</li>
-            <li><strong>Erros de português:</strong> O texto deve ser gramatical e ortográficamente correto, com mínimos erros.</li>
-            <li><strong>Chamada para ação:</strong> O conteúdo deve incluir uma chamada para ação clara e direcionada, incentivando a interação do público.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Tabela de Notas</h2>
+    <h1>Critérios para Avaliação de Conteúdo</h1>
+    <p>Avalie o conteúdo com base nos critérios abaixo, com notas de 0 a 10. Esses critérios ajudam a garantir que o material atenda aos objetivos do briefing e seja eficaz para o público-alvo.</p>
+
+    <h2>1. Clareza</h2>
+    <p>Verifique se o conteúdo é fácil de entender, com ideias bem estruturadas e linguagem direta. Evite ambiguidades e termos técnicos sem explicação.</p>
+
+    <h2>2. Aderência ao Briefing</h2>
+    <p>Confirme se o conteúdo aborda corretamente os pontos principais do briefing. Ele deve estar alinhado com os objetivos, público-alvo e mensagem principal.</p>
+
+    <h2>3. Tom</h2>
+    <p>O tom deve ser adequado ao público e ao propósito do conteúdo. Verifique se é profissional, amigável, formal ou informal, conforme solicitado.</p>
+
+    <h2>4. Estrutura</h2>
+    <p>Analise se o conteúdo tem uma organização lógica, com introdução, desenvolvimento e conclusão. Verifique se os tópicos são bem definidos e o fluxo é claro.</p>
+
+    <h2>5. Erros de Português</h2>
+    <p>Verifique a gramática, ortografia, pontuação e uso adequado da língua. Erros frequentes podem prejudicar a credibilidade do conteúdo.</p>
+
+    <h2>6. Chamada para a Ação</h2>
+    <p>Verifique se há uma chamada para ação clara e direcionada. O conteúdo deve encorajar o público a agir, seja através de um link, contato ou outro meio.</p>
+
+    <div class="avaliacao">
+        <h3>Avaliação dos Critérios</h3>
+        <p>Use a tabela abaixo para atribuir notas de 0 a 10 a cada critério.</p>
         <table>
             <thead>
                 <tr>
@@ -93,23 +105,17 @@
                 </tr>
             </thead>
             <tbody>
-                <tr><td>Clareza</td><td class="nota">9.5</td></tr>
-                <tr><td>Aderência ao briefing</td><td class="nota">8.7</td></tr>
-                <tr><td>Tom</td><td class="nota">9.0</td></tr>
-                <tr><td>Estrutura</td><td class="nota">8.8</td></tr>
-                <tr><td>Erros de português</td><td class="nota">9.2</td></tr>
-                <tr><td>Chamada para ação</td><td class="nota">8.5</td></tr>
+                <tr><td>Clareza</td><td><input type="number" min="0" max="10" value="0"></td></tr>
+                <tr><td>Aderência ao Briefing</td><td><input type="number" min="0" max="10" value="0"></td></tr>
+                <tr><td>Tom</td><td><input type="number" min="0" max="10" value="0"></td></tr>
+                <tr><td>Estrutura</td><td><input type="number" min="0" max="10" value="0"></td></tr>
+                <tr><td>Erros de Português</td><td><input type="number" min="0" max="10" value="0"></td></tr>
+                <tr><td>Chamada para a Ação</td><td><input type="number" min="0" max="10" value="0"></td></tr>
             </tbody>
         </table>
-    </section>
-    <section class="avaliacao">
-        <h2>Avaliação Final</h2>
-        <p>Com base nos critérios acima, o conteúdo foi avaliado e recebeu uma média de 8.9 pontos em uma escala de 10.</p>
-        <p>Este conteúdo é considerado de alta qualidade e atende aos padrões estabelecidos. Recomenda-se a sua utilização com pequenas ajustes pontuais que possam melhorar a clareza e a chamada para ação.</p>
-    </section>
-    <footer>
-        <p>© 2025 - Todos os direitos reservados</p>
-    </footer>
+        <button type="button">Calcular Média</button>
+    </div>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
