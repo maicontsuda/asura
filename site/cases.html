@@ -8,67 +8,79 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
 
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
 
-        header h1 {
+        h1 {
             margin: 0;
             font-size: 2em;
             color: #ffffff;
         }
 
-        .container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 20px;
+        .highlight {
+            background-color: #2a2a2a;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #ff6b6b;
         }
 
-        .case-study {
-            background-color: #1e1e1e;
-            border-radius: 10px;
-            padding: 25px;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-        }
-
-        .case-study h2 {
-            color: #ffffff;
+        .highlight h2 {
             margin-top: 0;
+            color: #ffffff;
         }
 
-        .case-study p {
+        .highlight p {
             color: #cccccc;
         }
 
-        .case-study .client {
-            font-weight: bold;
+        .fake-case {
+            background-color: #1e1e1e;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #4caf50;
+        }
+
+        .fake-case h2 {
+            margin-top: 0;
             color: #ffffff;
         }
 
-        .case-study .order {
-            color: #ff9800;
+        .fake-case p {
+            color: #cccccc;
         }
 
-        .case-study .result {
-            color: #4caf50;
+        .note {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin: 30px 0;
+            border-left: 5px solid #2196f3;
+            font-style: italic;
         }
 
         footer {
             text-align: center;
             padding: 20px;
             font-size: 0.9em;
-            color: #888;
+            color: #888888;
         }
 
-        script {
-            display: none;
+        .case {
+            margin-bottom: 40px;
+        }
+
+        .case h3 {
+            color: #ff6b6b;
+        }
+
+        .case p {
+            color: #dddddd;
         }
     </style>
 </head>
@@ -76,29 +88,33 @@
     <header>
         <h1>Estudos de Caso - Asura</h1>
     </header>
-    <div class="container">
-        <div class="case-study">
-            <h2>Loja de Plantas - Renovação de Loja</h2>
-            <p><span class="client">Cliente:</span> Jardim Verde S/A</p>
-            <p><span class="order">Pedido:</span> Reestruturação da loja física com layout moderno, mobiliário sustentável e iluminação eco-friendly.</p>
-            <p><span class="result">Resultado esperado:</span> Aumento de 30% nas vendas e melhoria da experiência do cliente, com destaque para a sustentabilidade.</p>
-            <p>Com a reorganização do espaço, a loja passou a ter um ambiente mais acolhedor e funcional. O uso de materiais recicláveis e a presença de plantas em todos os ambientes reforçaram a identidade da marca e atrairam mais clientes.</p>
-        </div>
-        <div class="case-study">
-            <h2>Doceria Artesanal - Web e Marketing</h2>
-            <p><span class="client">Cliente:</span> Doce da Terra</p>
-            <p><3span class="order">Pedido:</span> Desenvolvimento de site e campanha de marketing digital para aumentar a visibilidade da marca.</p>
-            <p><span class="result">Resultado esperado:</span> Aumento de 50% nas vendas online e crescimento de 40% nas redes sociais.</p>
-            <p>O site foi desenvolvido com foco em experiência do usuário, incluindo um catálogo interativo e uma seção de pedidos online. A campanha de marketing envolveu influenciadores locais e promoções exclusivas, que geraram um aumento significativo de engajamento e vendas.</p>
-        </div>
-        <div class="case-study">
-            <h2>Estúdio de Tatuagem - Rebranding</h2>
-            <p><span class="client">Cliente:</span> Ink Studio</p>
-            <p><span class="order">Pedido:</span> Rebranding da marca, incluindo identidade visual, site e material de divulgação.</p>
-            <p><span class="result">Resultado esperado:</span> Aumento de 25% de novos clientes e reconhecimento da marca no mercado.</p>
-            <p>O rebranding trouxe uma nova identidade visual com tons de preto e dourado, alinhada ao estilo da marca. O site foi redesenhado para ser mais profissional e facilitar o agendamento de consultas. O material de divulgação, como folhetos e banners, foi revisado para melhorar a percepção da marca.</p>
-        </div>
+
+    <div class="case">
+        <h3>Loja de Plantas</h3>
+        <p>O cliente precisava de um site para vender plantas e acessórios de jardinagem. Buscava uma experiência de compra intuitiva e uma identidade visual que transmitisse naturalidade e sustentabilidade.</p>
+        <p>Entregamos um site responsivo com seções de destaque, categorias de produtos, um carrinho de compras integrado e um blog com dicas de jardinagem. O resultado esperado era aumentar o engajamento do público e a taxa de conversão.</p>
     </div>
+
+    <div class="case">
+        <h3>Doceria Artesanal</h3>
+        <p>A doceria queria um site que destacasse os produtos artesanais e permitisse a venda online. A identidade visual precisava ser atraente, com tons quentes e uma sensação de sabor e tradição.</p>
+        <p>Entregamos uma loja virtual com imagens de alta qualidade, descrições dos produtos, opções de pagamento e envio rápido. O resultado esperado era ampliar o alcance do público e aumentar as vendas.</p>
+    </div>
+
+    <div class="case">
+        <h3>Estúdio de Tatuagem</h3>
+        <p>O estúdio precisava de um site para divulgar seus serviços, mostrar portfolios e agendar consultas. A identidade visual precisava ser moderna, com tons de preto e branco e um toque de elegância.</p>
+        <p>Entregamos um site com portfólio de tatuagens, informações sobre os serviços, agendamento online e contato. O resultado esperado era aumentar a visibilidade do estúdio e facilitar o contato com os clientes.</p>
+    </div>
+
+    <div class="note">
+        <p>Os estudos de caso apresentados são exemplos fictícios e não representam clientes reais.</p>
+    </div>
+
+    <footer>
+        &copy; 2025 Asura. Todos os direitos reservados.
+    </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
