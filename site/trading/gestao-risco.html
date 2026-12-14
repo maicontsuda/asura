@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
@@ -16,44 +16,50 @@
             padding: 20px;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
             font-size: 2.5em;
             color: #ffffff;
         }
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
         h2 {
             color: #ffffff;
-            margin-top: 40px;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
         }
         p {
-            margin: 15px 0;
+            font-size: 1.1em;
         }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
+        ul {
+            margin-left: 20px;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin: 30px 0;
+            border-left: 5px solid #ff4081;
+        }
+        .aviso p {
+            font-weight: bold;
+            margin: 0;
+        }
+        footer {
+            text-align: center;
             padding: 20px;
+            background-color: #1e1e1e;
+            color: #888;
+            font-size: 0.9em;
         }
         a {
-            color: #00bcd4;
+            color: #4caf50;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            margin-top: 60px;
-            font-size: 0.9em;
-            color: #aaa;
-        }
-        .aviso {
-            background-color: #222;
-            padding: 15px;
-            margin: 30px 0;
-            border-left: 5px solid #00bcd4;
-        }
-        .aviso p {
-            margin: 0;
         }
     </style>
 </head>
@@ -61,31 +67,31 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <div class="container">
-        <p>A gestão de risco é um dos pilares fundamentais para o sucesso em operações financeiras. Sem uma abordagem sólida, até mesmo os traders mais experientes podem enfrentar perdas significativas. A chave está em compreender e aplicar estratégias de risco de forma consistente.</p>
-
+    <section>
         <h2>Risco por Operação</h2>
-        <p>É comum que investidores definam um risco máximo por operação de 1 a 2% do capital total. Isso significa que, em caso de perda, o valor máximo a ser sacrificado em uma única operação não ultrapassará esse limite. Essa regra ajuda a proteger o capital e evitar situações de liquidação total.</p>
-
+        <p>Uma das bases da gestão de risco é limitar o risco por operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso significa que, em cada operação, você deve estar disposto a perder no máximo 1% a 2% do seu capital. Essa regra ajuda a proteger o capital e evitar perdas irreparáveis.</p>
+        
         <h2>Stop Loss e Take Profit</h2>
-        <p>Os stop loss e take profit são ferramentas essenciais para definir limites de entrada e saída. O stop loss protege contra perdas excessivas, enquanto o take profit garante lucros em operações bem-sucedidas. Ambos devem ser definidos antes de qualquer operação.</p>
-
+        <p>Os stop loss e take profit são ferramentas essenciais para definir limites de entrada e saída. O stop loss é um limite de perda que você estabelece antes de entrar em uma operação, enquanto o take profit é o limite de lucro. Esses limites ajudam a manter a disciplina e a evitar emoções no mercado.</p>
+        
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que o trader decide assumir em cada operação. Ele deve ser calculado com base no risco tolerável, garantindo que a operação não comprometa o capital em excesso.</p>
-
+        <p>O position sizing refere-se ao tamanho da posição que você entra em uma operação. Ele deve ser calculado com base no risco aceitável e no valor do stop loss. Por exemplo, se você tem um capital de R$100.000 e está disposto a perder 1%, seu stop loss deve ser de R$1.000. Com isso, você define o tamanho da posição com base na quantidade de capital que está disposto a perder.</p>
+        
         <h2>Risco/Retorno</h2>
-        <p>O risco/retorno é uma métrica que indica a relação entre a potencial perda e o potencial lucro de uma operação. Uma relação acima de 1:2 é considerada favorável, pois indica que o retorno supera o risco.</p>
-
+        <p>O risco/retorno é a proporção entre o risco de uma operação e o potencial lucro. Idealmente, esse valor deve ser de 1:3 ou superior, o que significa que para cada R$1 de risco, você espera ganhar R$3. Isso garante que, mesmo com perdas frequentes, o lucro total seja sustentável.</p>
+        
         <h2>Drawdown</h2>
-        <p>O drawdown é a queda percentual do capital em relação ao valor máximo atingido. Ele mede o impacto emocional e financeiro de uma sequência de perdas. Um drawdown controlado é sinal de gestão de risco eficaz.</p>
-
+        <p>O drawdown é o valor máximo que o capital sofre em uma sequência de operações. Ele é um indicador de risco que mostra o impacto de perdas consecutivas. Um drawdown controlado é essencial para manter a resiliência financeira.</p>
+        
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por não seguir regras de risco, emocionalizar as decisões, ou não ter disciplina. A falta de gestão de risco leva à sobreexposição e à falência de contas.</p>
-
-        <div class="aviso">
-            <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. A tomada de decisão financeira deve ser feita com cuidado e em consulta a profissionais especializados.</p>
-        </div>
+        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco. Eles entram em operações sem definir limites, não controlam o tamanho das posições e deixam emoções influenciar suas decisões. Além disso, muitos não têm paciência para esperar oportunidades certas, resultando em decisões impulsivas.</p>
+    </section>
+    <div class="aviso">
+        <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As estratégias apresentadas não garantem lucro e devem ser testadas em ambiente simulado antes de serem aplicadas em operações reais.</p>
     </div>
+    <footer>
+        &copy; 2025 - Conteúdo educacional sobre finanças e trading. Todos os direitos reservados.
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
