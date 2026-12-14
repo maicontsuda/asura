@@ -5,97 +5,64 @@
     <title>Teste de Estratégias: Backtest, Forward Test e Conta Demo</title>
     <style>
         body {
-            background-color: #121212;
-            color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
-            padding: 0;
-        }
-
-        header {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #1e1e1e;
-            padding: 20px 0;
+            color: #f0f0f0;
+        }
+        header {
+            background-color: #2a2a2a;
+            padding: 20px;
             text-align: center;
         }
-
         h1 {
-            color: #ffffff;
-            font-size: 2.5em;
+            margin: 0;
+            font-size: 2em;
         }
-
         section {
-            padding: 30px 20px;
+            padding: 20px;
             max-width: 1000px;
-            margin: 0 auto;
+            margin: auto;
         }
-
         h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #4caf50;
-            padding-bottom: 5px;
+            color: #00cccc;
         }
-
         p {
             line-height: 1.6;
         }
-
         ul {
-            margin-top: 10px;
+            margin-left: 20px;
         }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        .metricas {
-            background-color: #1e1e1e;
-            padding: 15px;
+        table {
+            width: 100%;
+            border-collapse: collapse;
             margin-top: 20px;
-            border-left: 4px solid #4caf50;
         }
-
-        .metricas p {
-            margin: 5px 0;
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
         }
-
+        th {
+            background-color: #333;
+        }
         .aviso {
-            background-color: #1e1e1e;
+            background-color: #222;
             padding: 15px;
+            border-left: 5px solid #00cccc;
             margin-top: 30px;
-            border-left: 4px solid #ff4081;
         }
-
         .aviso p {
-            margin: 5px 0;
+            font-style: italic;
         }
-
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
             font-size: 0.9em;
             color: #888;
         }
-
-        a {
-            color: #4caf50;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .diario {
-            background-color: #1e1e1e;
-            padding: 15px;
-            margin-top: 20px;
-            border-left: 4px solid #2196f3;
-        }
-
-        .diario p {
-            margin: 5px 0;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -104,42 +71,46 @@
         <h1>Teste de Estratégias: Backtest, Forward Test e Conta Demo</h1>
     </header>
     <section>
-        <h2>O que é um backtest?</h2>
-        <p>O backtest é o processo de testar uma estratégia de investimento com dados históricos. Ele permite avaliar se a estratégia teria gerado lucro ao longo do tempo, simular como ela se comportaria em mercados anteriores e identificar possíveis falhas ou pontos de melhoria.</p>
-        
-        <h2>Qual é o forward test?</h2>
-        <p>O forward test é o teste da estratégia em dados recentes, mas ainda não publicados. Ele é uma etapa intermediária entre o backtest e a aplicação real da estratégia, ajudando a validar se a estratégia é realmente eficaz e não está apenas funcionando com dados históricos.</p>
-        
-        <h2>Como funciona uma conta demo?</h2>
-        <p>Uma conta demo é uma conta virtual que simula o mercado, permitindo que o investidor execute operações sem arriscar dinheiro real. É ideal para testar estratégias, entender o funcionamento do mercado e desenvolver disciplina operacional.</p>
-
-        <div class="metricas">
-            <h2>Métricas Importantes</h2>
-            <p><strong>Taxa de acerto:</strong> Proporção de operações que resultaram em lucro.</p>
-            <p><strong>Payoff:</strong> Relação entre lucro e perda em operações.</p>
-            <p><strong>Drawdown:</strong> Perda máxima acumulada em um período.</p>
-        </div>
-
-        <div class="diario">
-            <h2>Diário de Operações</h2>
-            <p>Registre cada operação com data, ativo, entrada, saída, resultado e comentário. Isso ajuda a identificar padrões e melhorar a estratégia.</p>
-        </div>
-
-        <h2>Critérios para Passar da Conta Demo para o Real</h2>
-        <ul>
-            <li>Consistência nas operações (taxa de acerto > 50%).</li>
-            <li>Resultado positivo em pelo menos 6 meses de demo.</li>
-            <li>Capacidade de gerenciar risco e manter disciplina.</li>
-            <li>Resultados que se repetem em diferentes mercados.</li>
-        </ul>
-
-        <div class="aviso">
-            <h2>Aviso Importante</h2>
-            <p><strong>A conta demo não garante resultados reais.</strong> O mercado é volátil e os resultados podem variar significativamente. Teste com cuidado e sempre busque orientação profissional.</p>
-        </div>
+        <h2>O que é Backtest?</h2>
+        <p>O <strong>backtest</strong> é o processo de testar uma estratégia de trading com dados históricos para avaliar seu desempenho potencial. Ele simula como a estratégia teria se comportado no passado, permitindo que o trader identifique padrões, métricas e possíveis falhas antes de aplicá-la no mercado real.</p>
+        <p>As principais métricas incluem: <strong>taxa de acerto</strong> (porcentagem de operações corretas), <strong>payoff</strong> (relação entre ganhos e perdas) e <strong>drawdown</strong> (perda máxima acumulada em um período).</p>
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Descrição</th>
+            </tr>
+            <tr>
+                <td>Taxa de Acerto</td>
+                <td>Quantidade de operações corretas em relação ao total.</td>
+            </tr>
+            <tr>
+                <td>Payoff</td>
+                <td>Relação entre ganhos e perdas de uma estratégia.</td>
+            </tr>
+            <tr>
+                <td>Drawdown</td>
+                <td>Perda máxima acumulada em um período, geralmente expressa em porcentagem.</td>
+            </tr>
+        </table>
     </section>
+    <section>
+        <h2>Forward Test</h2>
+        <p>O <strong>forward test</strong> é a etapa seguinte ao backtest, onde a estratégia é testada em dados mais recentes, geralmente com um período de validação. Ele ajuda a verificar se a estratégia é robusta e não é apenas fruto de uma coincidência nos dados históricos.</p>
+    </section>
+    <section>
+        <h2>Conta Demo</h2>
+        <p>Uma <strong>conta demo</strong> é uma conta virtual que simula o mercado real, permitindo que o trader execute operações sem arriscar dinheiro real. É ideal para praticar, ajustar estratégias e testar novos métodos.</p>
+        <p>Um diário de operações é essencial para acompanhar cada entrada e saída, analisando o que funcionou e o que não funcionou. Ele ajuda a desenvolver disciplina e a identificar padrões de comportamento.</p>
+    </section>
+    <section>
+        <h2>Passando da Conta Demo para o Real</h2>
+        <p>Para passar da conta demo para o mercado real, é necessário atingir certos critérios, como: <strong>taxa de acerto mínima</strong>, <strong>payoff positivo</strong> e <strong>drawdown controlado</strong>. Além disso, o trader deve ter experiência, disciplina e entendimento do risco.</p>
+    </section>
+    <div class="aviso">
+        <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado financeiro é volátil e envolve riscos. Não invista dinheiro que você não pode perder.</p>
+    </div>
     <footer>
-        &copy; 2025 - Guia de Teste de Estratégias. Todos os direitos reservados.
+        &copy; 2025 - Guia de Teste de Estratégias
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
