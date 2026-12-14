@@ -2,12 +2,12 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
         }
@@ -23,7 +23,7 @@
             margin: 20px;
             padding: 20px;
             background-color: #1e1e1e;
-            border-left: 4px solid #00ffcc;
+            border-left: 5px solid #ff4081;
         }
         h2 {
             color: #ffffff;
@@ -32,105 +32,92 @@
         p {
             line-height: 1.6;
         }
-        .checklist li {
+        .checklist, .registro {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 5px solid #81d4fa;
+        }
+        .checklist h3, .registro h3 {
+            color: #ffffff;
+        }
+        .checklist ul, .registro ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .checklist li, .registro li {
             margin: 8px 0;
         }
-        .checklist input[type="checkbox"] {
-            margin-right: 10px;
-        }
-        .table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-        }
-        .table th, .table td {
-            border: 1px solid #444;
-            padding: 10px;
-            text-align: center;
-        }
-        .table th {
-            background-color: #2e2e2e;
+        .checklist li::before, .registro li::before {
+            content: "✓";
+            color: #81d4fa;
+            margin-right: 8px;
         }
         footer {
             background-color: #1e1e1e;
+            padding: 20px;
             text-align: center;
-            padding: 15px;
-            margin-top: 30px;
             font-size: 0.9em;
-            color: #888;
+            color: #9e9e9e;
         }
         .aviso {
             background-color: #1e1e1e;
             padding: 15px;
+            border-left: 5px solid #ff8a65;
             margin-top: 20px;
-            border-left: 4px solid #ff4081;
         }
-        .aviso p {
-            color: #ff4081;
+        .aviso h3 {
+            color: #ffffff;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
+        <h1>Plano de Trade - Modelo de Estratégia</h1>
     </header>
     <section>
         <h2>Objetivos</h2>
-        <p>Definir metas claras e realistas para cada operação, como alvo de lucro e limite de perda. Estabelecer um horizonte de tempo para a operação e identificar o motivo da entrada, seja por tendência, reversão ou oportunidade de valor.</p>
+        <p>Objetivo principal: Gerenciar riscos e maximizar o retorno em operações de curto prazo. Atingir uma taxa de sucesso de 60% em operações de 1 a 5 dias. Mantendo um capital de 10% de risco por operação.</p>
     </section>
     <section>
         <h2>Mercados</h2>
-        <p>Selecionar ativos com baixa volatilidade e alta liquidez, como ações, ETFs ou moedas. Focar em mercados que sejam alinhados com o perfil de risco do trader, evitando operações em ativos voláteis sem estratégias sólidas.</p>
+        <p>Operações em mercados de ações, forex e criptomoedas. Foco em ativos com liquidez alta e volatilidade moderada. Exemplos: EUR/USD, AAPL, BTC/USD.</p>
     </section>
     <section>
         <h2>Horários</h2>
-        <p>Definir horários específicos para análise e operação. Por exemplo, operar apenas entre 09:00 e 15:00, evitando decisões em momentos de alta volatilidade ou emocionalidade. Estabelecer pausas para evitar burnout.</p>
+        <p>Operações realizadas de segunda a sexta-feira, entre 08:00 e 16:00 (horário de Brasília). Não são permitidas operações no horário de fechamento de mercados.</p>
     </section>
     <section>
         <h2>Regras de Entrada e Saída</h2>
-        <p>Entrar apenas com sinais confiáveis, como confirmações de indicadores ou padrões técnicos. Sair com lucro ou perda conforme o plano, sem tentar "salvar" operações que já estão fora do controle.</p>
+        <p>Entrada: Compra ou venda em níveis de suporte/resistência com confirmação de candle. Saída: Limite de 10% de ganho ou 5% de perda. Parar perdas em 2% do capital.</p>
     </section>
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Definir um limite máximo de perdas por dia, como 2% do capital disponível, para evitar riscos excessivos. Apenas operar com capital que você pode perder sem impactar a sua vida financeira.</p>
+        <p>Perda diária máxima de 1% do capital. Se ultrapassado, o dia é encerrado e a operação é cancelada.</p>
     </section>
-    <section>
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <ul class="checklist">
-            <li><input type="checkbox"> Verificar condições técnicas e fundamentais</li>
-            <li><input type="checkbox"> Confirmar alvo de lucro e limite de perda</li>
-            <li><input type="checkbox"> Verificar volume e liquidez do ativo</li>
-            <li><input type="checkbox"> Confirmar que o plano de trade está alinhado com o objetivo</li>
-            <li><input type="checkbox"> Verificar se o capital disponível permite a operação</li>
+    <section class="checklist">
+        <h3>Checklist Antes de Abrir Operação</h3>
+        <ul>
+            <li>Verificar se o mercado está em tendência clara.</li>
+            <li>Confirmar níveis de suporte/resistência com candles.</li>
+            <li>Avaliar volatilidade atual e ajustar stop loss.</li>
+            <li>Verificar se o capital está dentro do limite de risco.</li>
+            <li>Confirmar que todas as regras foram seguidas.</li>
         </ul>
     </section>
-    <section>
-        <h2>Template de Registro</h2>
-        <table class="table">
-            <thead>
-                <tr>
-                    <th>Data</th>
-                    <th>Ativo</th>
-                    <th>Entrada</th>
-                    <th>Saída</th>
-                    <th>Resultado</th>
-                    <th>Comentário</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>01/04/2025</td>
-                    <td>BOVA11</td>
-                    <td>100,00</td>
-                    <td>102,00</td>
-                    <td>+2%</td>
-                    <td>Confirmação de tendência de alta</td>
-                </tr>
-            </tbody>
-        </table>
+    <section class="registro">
+        <h3>Template de Registro</h3>
+        <ul>
+            <li>Data e Hora da Operação</li>
+            <li>Ativo e Tipo (Compra/Venda)</li>
+            <li>Nível de Entrada</li>
+            <li>Stop Loss e Take Profit</li>
+            <li>Resultado (%)</li>
+            <li>Observações</li>
+        </ul>
     </section>
     <div class="aviso">
-        <p><strong>Aviso Legal:</strong> O conteúdo apresentado é apenas educacional e não constitui recomendação de investimento. As operações de mercado envolvem riscos e podem resultar em perdas. Consulte um profissional antes de investir.</p>
+        <h3>Aviso Legal</h3>
+        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações em mercados financeiros envolvem riscos e podem resultar em perdas. Consulte um profissional antes de investir.</p>
     </div>
     <script src="/assets/visit.js" defer></script>
 </body>
