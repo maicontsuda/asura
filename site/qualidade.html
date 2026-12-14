@@ -8,46 +8,72 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
-            line-height: 1.6;
+            color: #e0e0e0;
+            padding: 20px;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
         h1 {
-            margin: 0;
-            font-size: 2.5rem;
+            color: #ffffff;
         }
         section {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
+            margin-bottom: 40px;
         }
         h2 {
             color: #ffffff;
-            margin-bottom: 15px;
+            margin-top: 30px;
         }
-        p {
-            font-size: 1rem;
+        .criteria {
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-left: 4px solid #ff4081;
+            margin-bottom: 20px;
         }
-        ul {
-            margin: 15px 0;
-            padding-left: 20px;
+        .criteria h3 {
+            color: #ffffff;
         }
-        li {
-            margin-bottom: 10px;
+        .criteria p {
+            color: #cccccc;
+        }
+        .errors {
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-left: 4px solid #ff8c00;
+            margin-bottom: 20px;
+        }
+        .errors h3 {
+            color: #ffffff;
+        }
+        .errors ul {
+            color: #cccccc;
+        }
+        .review {
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-left: 4px solid #4caf50;
+            margin-bottom: 20px;
+        }
+        .review h3 {
+            color: #ffffff;
+        }
+        .review ul {
+            color: #cccccc;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
             margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
         }
-        .section-title {
-            font-weight: bold;
-            margin-bottom: 10px;
+        a {
+            color: #ff4081;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -57,92 +83,119 @@
     </header>
     <section>
         <h2>Landing Page</h2>
-        <p>O objetivo da landing page é atrair o visitante e converter em leads ou clientes. Para atingir esse objetivo, o conteúdo deve ser claro, direto e com chamada para ação (CTA) eficaz.</p>
-        <h3>Critérios de Aceite</h3>
-        <ul>
-            <li>Objetivo claro e alinhado com o público-alvo.</li>
-            <li>CTA bem definido, com botão ou link de ação clara.</li>
-            <li>Informações relevantes e não super dimensionadas.</li>
-            <li>Design responsivo e compatível com todos os dispositivos.</li>
-        </ul>
-        <h3>Erros Comuns</h3>
-        <ul>
-            <li>Texto muito longo sem divisão visual.</li>
-            <li>Falta de CTA ou CTA pouco visível.</li>
-            <li>Imagens irrelevantes ou de baixa qualidade.</li>
-            <li>Conteúdo repetitivo ou sem foco.</li>
-        </ul>
-        <h3>Como Revisar</h3>
-        <ul>
-            <li>Verifique se o conteúdo é direto e atende ao objetivo.</li>
-            <li>Teste a usabilidade em diferentes dispositivos.</li>
-            <li>Confira se todos os links e botões funcionam corretamente.</li>
-            <li>Verifique a legibilidade do texto e a qualidade das imagens.</li>
-        </ul>
+        <div class="criteria">
+            <h3>Critérios de Aceite</h3>
+            <p>• Texto direto e objetivo, destacando benefícios e valor único.<br>
+            • CTA clara e visível com link direto para conversão.<br>
+            • Design limpo e responsivo, adaptado a todos os dispositivos.<br>
+            • Elementos visuais que reforcem a mensagem principal.</p>
+        </div>
+        <div class="errors">
+            <h3>Erros Comuns a Evitar</h3>
+            <ul>
+                <li>• Texto muito longo ou excessivamente técnico.</li>
+                <li>• CTA fraca ou mal posicionada.</li>
+                <li>• Imagens irrelevantes ou de baixa qualidade.</li>
+                <li>• Falta de diferenciação do produto ou serviço.</li>
+            </ul>
+        </div>
+        <div class="review">
+            <h3>Como Revisar Antes de Entregar</h3>
+            <ul>
+                <li>• Verifique se o CTA é visível e direto.</li>
+                <li>• Teste a landing page em diferentes dispositivos.</li>
+                <li>• Confira se o texto é claro e não possui erros gramaticais.</li>
+                <li>• Avalie se a imagem principal reforça a mensagem principal.</li>
+            </ul>
+        </div>
     </section>
     <section>
         <h2>Texto de Apresentação</h2>
-        <p>O texto de apresentação é o primeiro contato do público com a marca. Ele deve ser envolvente, informativo e transmitir a identidade da empresa.</p>
-        <h3>Critérios de Aceite</h3>
-        <ul>
-            <li>Identidade da marca clara e consistente.</li>
-            <li>Conteúdo relevante e direcionado ao público-alvo.</li>
-            <li>Tom de voz adequado ao público e ao propósito.</li>
-            <li>Uso de linguagem clara e objetiva.</li>
-        </ul>
-        <h3>Erros Comuns</h3>
-        <ul>
-            <li>Texto muito técnico ou pouco acessível.</li>
-            <li>Falta de tom de voz ou identidade da marca.</li>
-            <li>Conteúdo pouco estruturado ou sem foco.</li>
-            <li>Uso excessivo de jargões ou linguagem complexa.</li>
-        </ul>
-        <h3>Como Revisar</h3>
-        <ul>
-            <li>Verifique se o tom de voz e a identidade da marca estão alinhados.</li>
-            <li>Confira se o conteúdo é coeso e direcionado ao público-alvo.</li>
-            <li>Verifique a clareza do texto e a ausência de erros gramaticais.</li>
-            <li>Teste o conteúdo com um público-alvo para obter feedback.</li>
-        </ul>
+        <div class="criteria">
+            <h3>Critérios de Aceite</h3>
+            <p>• Estrutura clara com introdução, corpo e conclusão.<br>
+            • Linguagem acessível e sem jargão excessivo.<br>
+            • Valor proposto é claro e comprovável.<br>
+            • Destaque diferenciais e benefícios ao público-alvo.</p>
+        </div>
+        <div class="errors">
+            <h3>Erros Comuns a Evitar</h3>
+            <ul>
+                <li>• Texto muito técnico ou excessivamente formal.</li>
+                <li>• Falta de clareza na proposta de valor.</li>
+                <li>• Texto muito longo sem divisão lógica.</li>
+                <li>• Não destacar o que o cliente vai ganhar.</li>
+            </ul>
+        </div>
+        <div class="review">
+            <h3>Como Revisar Antes de Entregar</h3>
+            <ul>
+                <li>• Confira se o texto está alinhado com o público-alvo.</li>
+                <li>• Verifique se os benefícios estão claramente destacados.</li>
+                <li>• Releia para garantir que não há erros gramaticais ou de pontuação.</li>
+                <li>• Teste a leitura em voz alta para avaliar a fluidez.</li>
+            </ul>
+        </div>
     </section>
     <section>
         <h2>Revisão de Texto</h2>
-        <p>A revisão de texto é um processo fundamental para garantir que o conteúdo esteja claro, correto e alinhado com a estratégia da marca. Ela envolve a correção de erros gramaticais, ortográficos e de pontuação, além da verificação da coesão e da clareza.</p>
-        <h3>Critérios de Aceite</h3>
-        <ul>
-            <li>Textos sem erros gramaticais, ortográficos e de pontuação.</li>
-            <li>Coerência e clareza em todas as partes do conteúdo.</li>
-            <li>Tom de voz consistente e adequado ao público-alvo.</li>
-            <li>Conformidade com as diretrizes de estilo da marca.</li>
-        </ul>
-        <h3>Erros Comuns</h3>
-        <ul>
-            <li>Erros de concordância ou regência.</li>
-            <li>Uso incorreto de pontuação e formatação.</li>
-            <li>Textos repetitivos ou sem estrutura clara.</li>
-            <li>Erros de gramática e uso inadequado de palavras.</li>
-        </ul>
-        <h3>Como Revisar</h3>
-        <ul>
-            <li>Verifique todos os erros gramaticais e ortográficos.</li>
-            <li>Confira a coerência e a clareza do texto.</li>
-            <li>Verifique se o tom de voz e a identidade da marca estão alinhados.</li>
-            <li>Teste o conteúdo com um revisor externo para garantir a qualidade.</li>
-        </ul>
+        <div class="criteria">
+            <h3>Critérios de Aceite</h3>
+            <p>• Texto revisado com atenção a erros gramaticais e ortográficos.<br>
+            • Coerência e coesão entre as ideias.<br>
+            • Estilo consistente e adequado ao público-alvo.<br>
+            • Formatação clara com parágrafos e títulos organizados.</p>
+        </div>
+        <div class="errors">
+            <h3>Erros Comuns a Evitar</h3>
+            <ul>
+                <li>• Erros de concordância ou regência.</li>
+                <li>• Repetição excessiva de ideias ou frases.</li>
+                <li>• Texto muito denso ou sem pausas.</li>
+                <li>• Não respeitar o tom do conteúdo original.</li>
+            </ul>
+        </div>
+        <div class="review">
+            <h3>Como Revisar Antes de Entregar</h3>
+            <ul>
+                <li>• Releia o texto com atenção a erros de pontuação e gramática.</li>
+                <li>• Verifique a coerência e a lógica do conteúdo.</li>
+                <li>• Confira se o tom e o estilo estão alinhados ao original.</li>
+                <li>• Teste a leitura em voz alta para identificar partes que precisam de ajuste.</li>
+            </ul>
+        </div>
     </section>
     <section>
         <h2>5 Ideias de Conteúdo</h2>
-        <p>Para auxiliar na produção de conteúdo de qualidade, aqui estão cinco ideias que podem ser desenvolvidas para os serviços do Asura:</p>
-        <ul>
-            <li><strong>Guia de Boas Práticas para Landing Pages:</strong> Explica como criar uma landing page eficaz, com dicas práticas e exemplos.</li>
-            <li><strong>Como Escrever um Texto de Apresentação:</strong> Dicas e modelos para escrever textos de apresentação que resolvam problemas do público-alvo.</li>
-            <li><strong>Revisão de Texto: Dicas para Revisores:</strong> Dicas e checklist para revisores de texto, com foco em qualidade e eficiência.</li>
-            <li><strong>Como Evitar Erros Comuns em Textos:</strong> Um guia com erros comuns e como corrigi-los, com exemplos práticos.</li>
-            <li><strong>5 Modelos de Textos de Apresentação:</strong> Modelos prontos para diferentes contextos, como eventos, lançamentos e campanhas.</li>
-        </ul>
+        <div class="criteria">
+            <h3>Critérios de Aceite</h3>
+            <p>• Ideias alinhadas ao público-alvo e ao nicho do cliente.<br>
+            • Valor claro e diferencial em cada proposta.<br>
+            • Estrutura clara com objetivo definido para cada conteúdo.<br>
+            • Diversidade de formatos (artigo, vídeo, infográfico, etc).</p>
+        </div>
+        <div class="errors">
+            <h3>Erros Comuns a Evitar</h3>
+            <ul>
+                <li>• Ideias genéricas sem valor diferencial.</li>
+                <li>• Propostas que não se alinham ao público-alvo.</li>
+                <li>• Falta de clareza no objetivo do conteúdo.</li>
+                <li>• Repetição de formatos sem diversidade.</li>
+            </ul>
+        </div>
+        <div class="review">
+            <h3>Como Revisar Antes de Entregar</h3>
+            <ul>
+                <li>• Avalie se cada ideia tem um propósito claro e definido.</li>
+                <li>• Confira se as ideias são alinhadas ao público-alvo.</li>
+                <li>• Verifique a diversidade de formatos e a originalidade.</li>
+                <li>• Releia para garantir que não há erros de formatação ou gramática.</li>
+            </ul>
+        </div>
     </section>
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
+        <p>© 2025 Asura. Todos os direitos reservados.</p>
+        <p><a href="/politica-de-privacidade">Política de Privacidade</a> | <a href="/termos-de-uso">Termos de Uso</a></p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
