@@ -8,54 +8,51 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
             color: #ffffff;
-        }
-        main {
-            padding: 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        section {
-            margin-bottom: 40px;
         }
         h2 {
             color: #ffffff;
-            margin-top: 30px;
+            margin-top: 40px;
         }
         p {
-            font-size: 1em;
-        }
-        ul {
             margin: 15px 0;
-            padding-left: 20px;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            margin-top: 30px;
-            border-left: 5px solid #ff4081;
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
         }
-        .aviso p {
-            font-style: italic;
+        a {
+            color: #00bcd4;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
+            margin-top: 60px;
+            font-size: 0.9em;
+            color: #aaa;
         }
-        footer p {
+        .aviso {
+            background-color: #222;
+            padding: 15px;
+            margin: 30px 0;
+            border-left: 5px solid #00bcd4;
+        }
+        .aviso p {
             margin: 0;
         }
     </style>
@@ -64,31 +61,31 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <section>
-            <h2>Risco por Operação</h2>
-            <p>Em operações de mercado, é essencial limitar o risco de cada operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso garante que mesmo em operações mal-sucedidas, o capital não seja comprometido de forma significativa.</p>
-            <p>Por exemplo, se você possui um capital de R$ 100.000, o risco máximo por operação deve ser de R$ 1.000 a R$ 2.000. Isso permite que você mantenha a flexibilidade para continuar operando mesmo em períodos de baixa performance.</p>
-        </section>
-        <section>
-            <h2>Stop Loss e Take Profit</h2>
-            <p>O stop loss é uma ordem que limita as perdas ao definir um ponto de venda automática em caso de movimento adverso. Já o take profit é o ponto de venda que define o lucro almejado.</p>
-            <p>Esses limites devem ser definidos com base no risco/retorno, garantindo que o potencial de lucro ultrapasse o potencial de perda. Isso promove disciplina e evita decisões emocionais.</p>
-        </section>
-        <section>
-            <h2>Position Sizing e Risco/Retorno</h2>
-            <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco máximo aceitável e no potencial de recompensa.</p>
-            <p>O risco/retorno (risk/reward) é a proporção entre a perda potencial e o lucro esperado. Um bom risco/retorno deve ser de no mínimo 1:2, ou seja, para cada unidade de risco, você deve esperar ganhar pelo menos duas unidades.</p>
-        </section>
-        <section>
-            <h2>Drawdown e Por Que a Maioria Perde Dinheiro</h2>
-            <p>O drawdown é a perda acumulada em um período de tempo, geralmente expressa em percentual do capital. Ele mede a volatilidade e a consistência das operações.</p>
-            <p>Muitos traders perdem dinheiro por não respeitarem regras de gestão de risco, por falta de disciplina, por emocionalidade ou por não ter um plano de operações bem definido. A maioria dos traders não consegue manter uma estratégia consistente por longo prazo.</p>
-        </section>
+    <div class="container">
+        <p>A gestão de risco é um dos pilares fundamentais para o sucesso em operações financeiras. Sem uma abordagem sólida, até mesmo os traders mais experientes podem enfrentar perdas significativas. A chave está em compreender e aplicar estratégias de risco de forma consistente.</p>
+
+        <h2>Risco por Operação</h2>
+        <p>É comum que investidores definam um risco máximo por operação de 1 a 2% do capital total. Isso significa que, em caso de perda, o valor máximo a ser sacrificado em uma única operação não ultrapassará esse limite. Essa regra ajuda a proteger o capital e evitar situações de liquidação total.</p>
+
+        <h2>Stop Loss e Take Profit</h2>
+        <p>Os stop loss e take profit são ferramentas essenciais para definir limites de entrada e saída. O stop loss protege contra perdas excessivas, enquanto o take profit garante lucros em operações bem-sucedidas. Ambos devem ser definidos antes de qualquer operação.</p>
+
+        <h2>Position Sizing</h2>
+        <p>O position sizing refere-se ao tamanho da posição que o trader decide assumir em cada operação. Ele deve ser calculado com base no risco tolerável, garantindo que a operação não comprometa o capital em excesso.</p>
+
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno é uma métrica que indica a relação entre a potencial perda e o potencial lucro de uma operação. Uma relação acima de 1:2 é considerada favorável, pois indica que o retorno supera o risco.</p>
+
+        <h2>Drawdown</h2>
+        <p>O drawdown é a queda percentual do capital em relação ao valor máximo atingido. Ele mede o impacto emocional e financeiro de uma sequência de perdas. Um drawdown controlado é sinal de gestão de risco eficaz.</p>
+
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro por não seguir regras de risco, emocionalizar as decisões, ou não ter disciplina. A falta de gestão de risco leva à sobreexposição e à falência de contas.</p>
+
         <div class="aviso">
-            <p>Este conteúdo é educacional e não é uma recomendação de investimento.</p>
+            <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. A tomada de decisão financeira deve ser feita com cuidado e em consulta a profissionais especializados.</p>
         </div>
-    </main>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
