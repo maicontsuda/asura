@@ -2,58 +2,53 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Teste de Estratégias: Backtest, Forward Test e Conta Demo</title>
+    <title>Como Testar Estratégias de Trading sem Arriscar Dinheiro</title>
     <style>
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1e1e1e;
-            color: #f0f0f0;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
         }
         header {
-            background-color: #2a2a2a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
+            color: #ffffff;
         }
         section {
             padding: 20px;
-            max-width: 1000px;
-            margin: auto;
+            margin: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
         }
         h2 {
-            color: #00cccc;
+            color: #ffffff;
+            margin-top: 0;
         }
         p {
-            line-height: 1.6;
+            font-size: 1em;
         }
         ul {
-            margin-left: 20px;
+            padding-left: 20px;
         }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-        th, td {
-            border: 1px solid #444;
-            padding: 10px;
-            text-align: center;
-        }
-        th {
-            background-color: #333;
+        .metricas {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
         }
         .aviso {
-            background-color: #222;
+            background-color: #2a2a2a;
             padding: 15px;
-            border-left: 5px solid #00cccc;
+            border-radius: 8px;
             margin-top: 30px;
-        }
-        .aviso p {
-            font-style: italic;
+            font-weight: bold;
         }
         footer {
             text-align: center;
@@ -61,56 +56,55 @@
             font-size: 0.9em;
             color: #888;
         }
-        script {
-            display: none;
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Teste de Estratégias: Backtest, Forward Test e Conta Demo</h1>
+        <h1>Como Testar Estratégias de Trading sem Arriscar Dinheiro</h1>
     </header>
     <section>
-        <h2>O que é Backtest?</h2>
-        <p>O <strong>backtest</strong> é o processo de testar uma estratégia de trading com dados históricos para avaliar seu desempenho potencial. Ele simula como a estratégia teria se comportado no passado, permitindo que o trader identifique padrões, métricas e possíveis falhas antes de aplicá-la no mercado real.</p>
-        <p>As principais métricas incluem: <strong>taxa de acerto</strong> (porcentagem de operações corretas), <strong>payoff</strong> (relação entre ganhos e perdas) e <strong>drawdown</strong> (perda máxima acumulada em um período).</p>
-        <table>
-            <tr>
-                <th>Métrica</th>
-                <th>Descrição</th>
-            </tr>
-            <tr>
-                <td>Taxa de Acerto</td>
-                <td>Quantidade de operações corretas em relação ao total.</td>
-            </tr>
-            <tr>
-                <td>Payoff</td>
-                <td>Relação entre ganhos e perdas de uma estratégia.</td>
-            </tr>
-            <tr>
-                <td>Drawdown</td>
-                <td>Perda máxima acumulada em um período, geralmente expressa em porcentagem.</td>
-            </tr>
-        </table>
+        <h2>Backtest, Forward Test e Conta Demo: O Que São e Como Funcionam</h2>
+        <p>O trading envolve riscos, mas é possível testar estratégias de forma segura antes de aplicá-las no mercado real. Três métodos comuns são o <strong>backtest</strong>, o <strong>forward test</strong> e a <strong>conta demo</strong>. Cada um tem sua finalidade e é essencial para validar a eficácia de uma estratégia.</p>
     </section>
     <section>
-        <h2>Forward Test</h2>
-        <p>O <strong>forward test</strong> é a etapa seguinte ao backtest, onde a estratégia é testada em dados mais recentes, geralmente com um período de validação. Ele ajuda a verificar se a estratégia é robusta e não é apenas fruto de uma coincidência nos dados históricos.</p>
+        <h2>Backtest: Testando no Passado</h2>
+        <p>O backtest é a análise de uma estratégia em dados históricos. Ele simula o que aconteceria se a estratégia tivesse sido aplicada no passado. É útil para identificar padrões e métricas, como <strong>taxa de acerto</strong>, <strong>payoff</strong> e <strong>drawdown</strong>.</p>
+        <div class="metricas">
+            <p><strong>Taxa de acerto:</strong> Percentual de operações que resultaram em ganho.</p>
+            <p><strong>Payoff:</strong> Relação entre ganhos e perdas médias.</p>
+            <p><strong>Drawdown:</strong> Perda máxima acumulada em um período.</p>
+        </div>
     </section>
     <section>
-        <h2>Conta Demo</h2>
-        <p>Uma <strong>conta demo</strong> é uma conta virtual que simula o mercado real, permitindo que o trader execute operações sem arriscar dinheiro real. É ideal para praticar, ajustar estratégias e testar novos métodos.</p>
-        <p>Um diário de operações é essencial para acompanhar cada entrada e saída, analisando o que funcionou e o que não funcionou. Ele ajuda a desenvolver disciplina e a identificar padrões de comportamento.</p>
+        <h2>Forward Test: Testando no Presente</h2>
+        <p>O forward test é a aplicação da estratégia em dados recentes, geralmente com um período limitado. Ele simula a performance em condições reais, mas com menos risco, pois envolve apenas uma pequena quantidade de dinheiro ou capital virtual.</p>
+    </section>
+    <section>
+        <h2>Conta Demo: O Meio Entre o Virtual e o Real</h2>
+        <p>A conta demo é uma conta de trading virtual que permite operar com dinheiro fictício. É ideal para praticar, testar estratégias e entender o funcionamento da plataforma sem risco financeiro. É um passo fundamental antes de investir com dinheiro real.</p>
+    </section>
+    <section>
+        <h2>Diário de Operações: Registre Tudo</h2>
+        <p>Manter um diário de operações é essencial. Registre cada entrada, saída, motivo da operação, resultado e lições aprendidas. Isso ajuda a identificar padrões e aperfeiçoar a estratégia.</p>
     </section>
     <section>
         <h2>Passando da Conta Demo para o Real</h2>
-        <p>Para passar da conta demo para o mercado real, é necessário atingir certos critérios, como: <strong>taxa de acerto mínima</strong>, <strong>payoff positivo</strong> e <strong>drawdown controlado</strong>. Além disso, o trader deve ter experiência, disciplina e entendimento do risco.</p>
+        <p>Para passar da conta demo para o mercado real, é importante atingir métricas consistentes, como <strong>taxa de acerto acima de 50%</strong>, <strong>payoff positivo</strong> e <strong>drawdown controlado</strong>. Além disso, é necessário ter <strong>disciplina</strong> e <strong>confiança</strong> na estratégia.</p>
+        <div class="aviso">
+            <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado é volátil e o risco de perda existe sempre.</p>
+        </div>
     </section>
-    <div class="aviso">
-        <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado financeiro é volátil e envolve riscos. Não invista dinheiro que você não pode perder.</p>
-    </div>
     <footer>
-        &copy; 2025 - Guia de Teste de Estratégias
+        &copy; 2025 - Guia de Teste de Estratégias de Trading
+        <br>
+        <a href="#" target="_blank">Visite a nossa plataforma</a>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
