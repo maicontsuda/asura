@@ -7,7 +7,7 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #ffffff;
             margin: 0;
             padding: 0;
         }
@@ -17,41 +17,46 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
+            margin: 0;
+            font-size: 2em;
         }
-        section {
-            padding: 20px;
+        .aviso {
+            background-color: #222;
+            border: 1px solid #555;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 800px;
+            border-radius: 8px;
+            font-style: italic;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin: 30px auto;
+            background-color: #1e1e1e;
+            border: 1px solid #555;
         }
         th, td {
-            border: 1px solid #555;
             padding: 12px;
             text-align: center;
+            border: 1px solid #555;
         }
         th {
             background-color: #2a2a2a;
         }
         tr:nth-child(even) {
-            background-color: #1a1a1a;
+            background-color: #2a2a2a;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 4px solid #ff4757;
-            margin-top: 30px;
-        }
-        .aviso p {
-            font-size: 16px;
-            line-height: 1.6;
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
         }
         footer {
             text-align: center;
             padding: 20px;
-            color: #888;
+            font-size: 0.9em;
+            color: #aaa;
         }
         script {
             display: none;
@@ -62,12 +67,13 @@
     <header>
         <h1>Comparação entre Forex, Ações e Criptomoedas</h1>
     </header>
-    <section>
-        <h2>Visão Geral</h2>
-        <p>O mercado financeiro oferece diversas opções para investidores, cada uma com características específicas. Forex, Ações e Criptomoedas são três dos principais ativos, mas possuem diferenças significativas em termos de liquidez, volatilidade, horário de operação, alavancagem, riscos e regulamentação. Abaixo, uma tabela comparativa apresenta essas diferenças de forma clara.</p>
-    </section>
-    <section>
-        <h2>Comparação Detalhada</h2>
+    <div class="container">
+        <p>
+            Forex, ações e criptomoedas são três dos principais mercados financeiros disponíveis para investidores. Cada um possui características distintas em termos de liquidez, volatilidade, horário de negociação, alavancagem, riscos e regulamentação. Abaixo, uma tabela comparativa que ajuda a entender as diferenças entre eles.
+        </p>
+        <div class="aviso">
+            Este conteúdo é educacional e não constitui recomendação de investimento. Antes de investir, consulte um profissional qualificado.
+        </div>
         <table>
             <thead>
                 <tr>
@@ -80,55 +86,55 @@
             <tbody>
                 <tr>
                     <td><strong>Liquidez</strong></td>
-                    <td>Extremamente líquido devido à alta demanda global.</td>
-                    <td>Líquido, especialmente em mercados grandes como NYSE ou NASDAQ.</td>
-                    <td>Líquido em exchanges de grande porte, mas pode variar.</td>
+                    <td>Extrema, devido à alta demanda global.</td>
+                    <td>Boa, mas varia conforme o ativo.</td>
+                    <td>Varia, geralmente menor que o Forex.</td>
                 </tr>
                 <tr>
                     <td><strong>Volatilidade</strong></td>
-                    <td>Alta, mas mais previsível em longo prazo.</td>
-                    <td>Média, influenciada por notícias e eventos macroeconômicos.</td>
-                    <td>Extremamente volátil, com movimentos bruscos.</td>
+                    <td>Alta, mas mais previsível.</td>
+                    <td>Média, dependendo do mercado.</td>
+                    <td>Extrema, com movimentos bruscos.</td>
                 </tr>
                 <tr>
-                    <td><strong>Horário de Operação</strong></td>
+                    <td><strong>Horário de Negociação</strong></td>
                     <td>24 horas por dia, 5 dias por semana.</td>
-                    <td>Horário de mercado (ex: 9h a 16h, horário de Nova York).</td>
+                    <td>Horário de mercado fixo (ex: 9h-15h).</td>
                     <td>24 horas por dia, 7 dias por semana.</td>
                 </tr>
                 <tr>
                     <td><strong>Alavancagem Típica</strong></td>
                     <td>1:100 a 1:500.</td>
-                    <td>1:2 a 1:50.</td>
-                    <td>1:20 a 1:100.</td>
+                    <td>1:10 a 1:50.</td>
+                    <td>1:10 a 1:100.</td>
                 </tr>
                 <tr>
                     <td><strong>Riscos</strong></td>
-                    <td>Alta exposição a flutuações cambiais.</td>
-                    <td>Risco de mercado e volatilidade de preços.</td>
-                    <td>Extremamente volátil, com risco de perda significativa.</td>
+                    <td>Alto, devido à alavancagem e flutuações cambiais.</td>
+                    <td>Médio, dependendo da empresa e do mercado.</td>
+                    <td>Extremo, com risco de perda total.</td>
                 </tr>
                 <tr>
                     <td><strong>Regulamentação</strong></td>
-                    <td>Regulamentado por organismos como BIS e FED.</td>
-                    <td>Regulamentado por comissões como SEC.</td>
-                    <td>Varia conforme o país e a exchange, muitas vezes menos regulamentado.</td>
+                    <td>Regulamentado por entidades como BIS e CFTC.</td>
+                    <td>Regulado por bolsas e autoridades nacionais.</td>
+                    <td>Varia conforme a região e a plataforma.</td>
                 </tr>
                 <tr>
                     <td><strong>Perfil Adequado</strong></td>
-                    <td>Investidores com maior tolerância a risco e horizonte de médio a longo prazo.</td>
-                    <td>Investidores com visão de médio a longo prazo e tolerância moderada a risco.</td>
-                    <td>Investidores com alto conhecimento e tolerância a risco extremo.</td>
+                    <td>Investidores com experiência e tolerância a risco.</td>
+                    <td>Investidores moderados com horizonte de médio prazo.</td>
+                    <td>Investidores com alto risco e tolerância a volatilidade.</td>
                 </tr>
             </tbody>
         </table>
-    </section>
-    <div class="aviso">
-        <p><strong>Aviso:</strong> O conteúdo apresentado é educacional e informativo. Não constitui recomendação de investimento. Aprenda, analise e consulte profissionais antes de tomar decisões financeiras.</p>
+        <p>
+            Ao escolher um mercado, é fundamental considerar seu objetivo de investimento, horizonte temporal e tolerância ao risco. Cada ativo oferece oportunidades e riscos únicos, e a diversificação é uma estratégia importante para mitigar os riscos.
+        </p>
     </div>
-    <footer>
-        © 2025 - Comparação de Mercados Financeiros
-    </footer>
     <script src="/assets/visit.js" defer></script>
+    <footer>
+        © 2025 - Conteúdo Educacional
+    </footer>
 </body>
 </html>
