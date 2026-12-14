@@ -14,7 +14,7 @@
 
         header {
             background-color: #1e1e1e;
-            padding: 20px 40px;
+            padding: 20px;
             text-align: center;
         }
 
@@ -25,31 +25,16 @@
         }
 
         section {
-            padding: 30px 40px;
-            max-width: 1000px;
-            margin: auto;
-            border-bottom: 1px solid #333;
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
         }
 
         h2 {
             color: #ffffff;
             margin-top: 0;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-
-        th, td {
-            padding: 12px 15px;
-            text-align: left;
-            border-bottom: 1px solid #444;
-        }
-
-        th {
-            background-color: #2a2a2a;
         }
 
         .option {
@@ -65,19 +50,27 @@
             margin: 0;
         }
 
+        .comparison {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .comparison-item {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            color: #888;
             font-size: 0.9em;
+            color: #888;
         }
 
         script {
             display: none;
-        }
-
-        script[src="/assets/visit.js"] {
-            display: block;
         }
     </style>
 </head>
@@ -86,35 +79,85 @@
         <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
 
-    <section class="option">
-        <h3>Asura: Plataforma de Contratação</h3>
-        <p><strong>Preço relativo:</strong> Geralmente mais acessível que uma agência, com contratos flexíveis e transparentes.</p>
-        <p><strong>Prazo:</strong> Pode ser ajustado conforme o projeto, mas geralmente oferece prazos mais previsíveis e bem definidos.</p>
-        <p><strong>Processo:</strong> Registra-se, escolhe o profissional e define o escopo do trabalho com clareza. A plataforma oferece suporte e medição do progresso.</p>
-        <p><de><strong>Vantagens:</strong> Transparência, custos controlados e acesso a um grande número de profissionais qualificados.</p>
-        <p><strong>Limitações:</strong> Menor controle sobre o processo de trabalho e menos personalização em relação a demandas complexas.</p>
+    <section>
+        <h2>Introdução</h2>
+        <p>Escolher entre contratar um profissional como o Asura, um freelancer ou uma agência pode ser uma decisão complexa. Cada opção tem suas vantagens e limitações, e a escolha depende do projeto, do orçamento e das expectativas. Abaixo, compare os três modelos em termos de preço, prazo, processo, vantagens e limitações.</p>
     </section>
 
-    <section class="option">
-        <h3>Freelancer</h3>
-        <p><strong>Preço relativo:</strong> Pode variar conforme a experiência, mas geralmente é mais barato do que uma agência.</p>
-        <p><strong>Prazo:</strong> Pode ser flexível, mas depende da disponibilidade e prioridades do profissional.</p>
-        <p><strong>Processo:</strong> Contratação direta, com possibilidade de negociação de termos e flexibilidade no escopo do trabalho.</p>
-        <p><strong>Vantagens:</strong> Personalização, maior liberdade de comunicação e adaptabilidade ao projeto.</p>
-        <p><strong>Limitações:</strong> Risco de falta de suporte técnico, menor garantia de qualidade e possíveis atrasos.</p>
+    <section>
+        <h2>Asura</h2>
+        <div class="option">
+            <h3>Preço relativo</h3>
+            <p>O Asura é uma plataforma que conecta profissionais e clientes, oferecendo um modelo de pagamento baseado em projeto. O custo é geralmente mais baixo do que contratar uma agência, mas pode variar conforme a complexidade do trabalho.</p>
+        </div>
+        <div class="option">
+            <h3>Prazo</h3>
+            <p>Os prazos são flexíveis e dependem da disponibilidade do profissional. Geralmente, há uma entrega mais ágil do que com uma agência, mas pode haver atrasos se o profissional não estiver alinhado com o projeto.</p>
+        </div>
+        <div class="option">
+            < <h3>Processo</h3>
+            <p>O processo é mais direto e envolve a seleção do profissional, a definição do escopo e o pagamento por etapas. Há menos burocracia e mais transparência.</p>
+        </div>
+        <div class="option">
+            <h3>Vantagens</h3>
+            <p>Preço acessível, maior liberdade de escolha, processos ágeis e transparência.</p>
+        </div>
+        <div class="option">
+            <h3>Limitações</h3>
+            <p>Menor suporte técnico, possíveis limitações em recursos e falta de escala para projetos complexos.</p>
+        </div>
     </section>
 
-    <section class="option">
-        <h3>Agência</h3>
-        <p><strong>Preço relativo:</strong> Mais caro, mas com valor agregado em estrutura, gestão e expertise coletiva.</p>
-        <p><strong>Prazo:</strong> Geralmente mais longo, com planejamento detalhado e divisão de tarefas entre equipes.</p>
-        <p><strong>Processo:</strong> Contratação formal, com reuniões de alinhamento, gestão de riscos e relatórios de progresso.</p>
-        <p><strong>Vantagens:</strong> Qualidade garantida, gestão de tempo e riscos, e suporte completo ao projeto.</p>
-        <p><strong>Limitações:</strong> Custos elevados, menor flexibilidade e tempo de resposta mais longo.</p>
+    <section>
+        <h2>Freelancer</h2>
+        <div class="option">
+            <h3>Preço relativo</h3>
+            <p>Freelancers têm preços variáveis, mas geralmente são mais acessíveis do que agências. O custo pode ser ajustado conforme o projeto e o tempo de trabalho.</p>
+        </div>
+        <div class="option">
+            <h3>Prazo</h3>
+            <p>Os prazos são negociados diretamente com o freelancer. Pode haver maior flexibilidade, mas também maior risco de atrasos se o profissional não tiver prioridade.</p>
+        </div>
+        <div class="option">
+            <h3>Processo</h3>
+            <p>O processo é similar ao do Asura, com contratação direta e comunicação mais pessoal. Pode haver mais adaptação ao projeto, mas menos garantias.</p>
+        </div>
+        <div class="option">
+            <h3>Vantagens</h3>
+            <p>Personalização, maior flexibilidade e possibilidade de trabalho em equipe.</p>
+        </div>
+        <div class="option">
+            <h3>Limitações</h3>
+            <p>Falta de estrutura, possíveis problemas de comunicação e menor escalabilidade.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Agência</h2>
+        <div class="option">
+            <h3>Preço relativo</h3>
+            <p>Agências costumam ter custos mais altos, pois incluem múltiplos profissionais e estrutura organizacional. O valor é geralmente fixo, mas pode ser mais caro para projetos menores.</p>
+        </div>
+        <div class="option">
+            <h3>Prazo</h3>
+            <p>Os prazos são mais previsíveis e geralmente incluem planos de entrega detalhados. A agência pode garantir a entrega dentro do prazo estabelecido.</p>
+        </div>
+        <div class="option">
+            <h3>Processo</h3>
+            <p>Envolve uma equipe de especialistas, com planejamento, gestão e entrega. É mais estruturado e pode incluir revisões e ajustes ao longo do projeto.</p>
+        </div>
+        <div class="option">
+            <h3>Vantagens</h3>
+            <p>Profissionais especializados, estrutura de gestão e suporte técnico.</p>
+        </div>
+        <div class="option">
+            <h3>Limitações</h3>
+            <p>Custo elevado, processos burocráticos e menos flexibilidade.</p>
+        </div>
     </section>
 
     <footer>
-        &copy; 2025 Comparação de Contratações. Todos os direitos reservados.
+        &copy; 2025 - Comparação de Modelos de Contratação
     </footer>
 
     <script src="/assets/visit.js" defer></script>
