@@ -2,158 +2,269 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
         }
+
         header {
             background-color: #1e1e1e;
-            padding: 1rem;
+            padding: 20px;
             text-align: center;
         }
+
         h1 {
             color: #ffffff;
         }
+
         section {
-            margin: 1rem;
-            padding: 1rem;
+            margin: 20px;
+            padding: 20px;
             background-color: #1e1e1e;
             border-radius: 8px;
         }
+
         h2 {
             color: #ffffff;
             margin-top: 0;
         }
-        p {
-            line-height: 1.6;
-        }
+
         ul {
-            padding-left: 1.5rem;
+            list-style-type: none;
+            padding-left: 0;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 1rem;
-            border-left: 5px solid #ff4081;
-            margin-top: 1rem;
+
+        li {
+            margin-bottom: 10px;
         }
-        .aviso p {
+
+        .checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .checklist input {
+            margin-right: 10px;
+        }
+
+        .checklist label {
+            display: flex;
+            align-items: center;
+        }
+
+        .checklist label span {
             font-weight: bold;
         }
-        .checklist {
-            background-color: #2a2a2a;
-            padding: 1rem;
-            border-left: 5px solid #00ff99;
-            margin-top: 1rem;
-        }
-        .checklist h3 {
-            color: #ffffff;
-        }
-        .checklist ul {
-            padding-left: 1.5rem;
-        }
-        .template {
-            background-color: #2a2a2a;
-            padding: 1rem;
-            border-left: 5px solid #00bfa5;
-            margin-top: 1rem;
-        }
-        .template h3 {
-            color: #ffffff;
-        }
-        .template table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 1rem;
-        }
-        .template th, .template td {
-            border: 1px solid #444;
-            padding: 0.5rem;
-            text-align: left;
-        }
-        .template th {
-            background-color: #333;
-        }
-        .template tr:nth-child(even) {
-            background-color: #222;
-        }
+
         footer {
             text-align: center;
-            padding: 1rem;
+            padding: 20px;
             background-color: #1e1e1e;
-            color: #888;
-            margin-top: 2rem;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #999;
         }
-        script {
+
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 4px solid #ff4081;
+            margin: 20px 0;
+        }
+
+        .aviso p {
+            font-style: italic;
+            margin: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2a2a2a;
+        }
+
+        .template {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .template h3 {
+            margin-top: 0;
+        }
+
+        .template p {
+            margin: 5px 0;
+        }
+
+        .template .campo {
+            margin-bottom: 5px;
+        }
+
+        .template .campo label {
+            display: block;
+            font-weight: bold;
+        }
+
+        .template .campo input {
+            width: 100%;
+            padding: 8px;
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 4px;
+        }
+
+        .template .campo textarea {
+            width: 100%;
+            padding: 8px;
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 4px;
+            resize: vertical;
+        }
+
+        .template .campo select {
+            width: 100%;
+            padding: 8px;
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 4px;
+        }
+
+        .template .campo button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .template .campo button:hover {
+            background-color: #e90060;
+        }
+
+        .script {
             display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
+        <h1>Plano de Trade - Modelo de Estratégia</h1>
     </header>
+
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente os objetivos de cada operação, como ganho esperado, tempo de detenção e alinhamento com a estratégia geral de investimento. Exemplo: "Objetivo de 5% de ganho em 3 dias com risco máximo de 2%." </p>
-    </section>
-    <section>
-        <h2>Mercados</h2>
-        <p>Identifique o mercado alvo (ex: ações, criptomoedas, forex) e selecione ativos específicos com base em análise técnica e fundamentalista. Exemplo: "Mercado: Ações brasileiras; Ativos: PETR4, BBAS3, VALE3." </p>
-    </section>
-    <section>
-        <0>
-        <h2>Horários</h2>
-        <p>Estabeleça horários de abertura e fechamento da operação. Exemplo: "Abertura: 09:00, Fechamento: 15:30, com monitoramento em intervalos de 30 minutos." </p>
-    </section>
-    <section>
-        <h2>Regras de Entrada e Saída</h2>
-        <p>Defina condições claras para entrar e sair da operação. Exemplo: "Entrada: Quando a média móvel de 50 dias cruza a de 200 dias para cima; Saída: Após 10% de ganho ou 3% de perda." </p>
-    </section>
-    <section>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Defina o limite máximo de perdas que você está disposto a aceitar diariamente. Exemplo: "Limite de perdas: 2% do capital total por dia." </p>
-    </section>
-    <section class="aviso">
-        <p><strong>Aviso:</strong> O conteúdo aqui apresentado é educacional e não constitui recomendação de investimento. As operações de mercado envolvem riscos, e você deve buscar orientação profissional antes de investir.</p>
-    </section>
-    <section class="checklist">
-        <h3>Checklist Antes de Abrir Operação</h3>
         <ul>
-            <li>Verificar condições de mercado e análise técnica</li>
-            <li>Confirmar alinhamento com objetivos e estratégias</li>
-            <li>Verificar disponibilidade de capital</li>
-            <li>Confirmar horários de operação</li>
-            <li>Assegurar que o plano de saída está definido</li>
+            <li>Alcançar um retorno médio de 5% por mês.</li>
+            <li>Manter um risco de perda diária máximo de 1% do capital.</li>
+            <li>Mantener uma relação de risco/recompensa mínima de 1:3.</li>
         </ul>
     </section>
-    <section class="template">
-        <h3>Template de Registro de Operações</h3>
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Ativo</th>
-                <th>Entrada</th>
-                <th>Saída</th>
-                <th>Ganho/Perda</th>
-                <th>Comentários</th>
-            </tr>
-            <tr>
-                <td>01/10/2025</td>
-                <td>PETR4</td>
-                <td>R$ 30,00</td>
-                <td>R$ 32,00</td>
-                <td>+6,67%</td>
-                <td>Operação bem-sucedida com forte tendência de alta.</td>
-            </tr>
-        </table>
+
+    <section>
+        <h2>Mercados</h2>
+        <ul>
+            <li>Forex: EUR/USD, GBP/USD, USD/JPY.</li>
+            <li>Índices: DAX, NIKKEI 225, S&P 500.</li>
+            <li>Ativos: Bitcoin, Ethereum, Litecoin.</li>
+        </ul>
     </section>
-    <footer>
-        <p>© 2025 - Plano de Trade - Modelo para Operações de Investimento</p>
-    </footer>
+
+    <section>
+        <h2>Horários de Operação</h2>
+        <ul>
+            <li>Operações de abertura entre 08:00 e 15:00 (horário de Brasília).</li>
+            <li>Operações de fechamento até 18:00.</li>
+            <li>Exceções para eventos macroeconômicos, que serão monitorados em tempo real.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Regras de Entrada e Saída</h2>
+        <ul>
+            <li>Entrada apenas em níveis de suporte e resistência com confirmação de candle.</li>
+            <li>Use stop loss 20 pips abaixo da entrada e take profit 60 pips acima.</li>
+            <li>Fechar posição se o preço romper a linha de tendência.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Limite de perdas diária de 1% do capital. Se ultrapassado, suspender todas as operações até o próximo dia útil.</p>
+    </section>
+
+    <section class="aviso">
+        <p>Este conteúdo é educacional e não constitui recomendação de investimento.</p>
+    </section>
+
+    <section>
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <div class="checklist">
+            <label><input type="checkbox"> Verificar condições técnicas e fundamentais</label>
+            <label><input type="checkbox"> Confirmar níveis de suporte/resistência</label>
+            <label><input type="checkbox"> Verificar volume e confirmação do candle</label>
+            <label><input type="checkbox"> Definir stop loss e take profit</label>
+            <label><input type="checkbox"> Confirmar limite de perdas diário</label>
+        </div>
+    </section>
+
+    <section class="template">
+        <h3>Template de Registro de Operação</h3>
+        <div class="campo">
+            <label>Data e Hora:</label>
+            <input type="text" placeholder="01/01/2025 10:00">
+        </div>
+        <div class="campo">
+            <label>Ativo:</label>
+            <input type="text" placeholder="EUR/USD">
+        </div>
+        <div class="campo">
+            <label>Entrada:</label>
+            <input type="text" placeholder="1.0850">
+        </div>
+        <div class="campo">
+            <label>Stop Loss:</label>
+            <input type="text" placeholder="1.0830">
+        </div>
+        <div class="campo">
+            <label>Take Profit:</label>
+            <input type="text" placeholder="1.0870">
+        </div>
+        <div class="campo">
+            <label>Resultado:</label>
+            <input type="text" placeholder="Lucro/Prejuízo">
+        </div>
+        <div class="campo">
+            <label>Observações:</label>
+            <textarea rows="4" placeholder="Detalhe o motivo da operação e o desempenho"></textarea>
+        </div>
+        <div class="campo">
+            <button>Registrar Operação</button>
+        </div>
+    </section>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
