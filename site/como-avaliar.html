@@ -5,23 +5,19 @@
     <title>Critérios para Avaliação de Conteúdo</title>
     <style>
         body {
-            background-color: #121212;
-            color: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
             margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #1e1e1e;
             padding: 20px;
-            text-align: center;
         }
         h1 {
-            margin: 0;
-            font-size: 24px;
+            color: #ff9800;
+            margin-bottom: 20px;
         }
-        main {
-            padding: 20px;
+        h2 {
+            color: #ffffff;
+            margin-top: 40px;
         }
         table {
             width: 100%;
@@ -29,105 +25,91 @@
             margin-top: 20px;
         }
         th, td {
-            border: 1px solid #555;
-            padding: 10px;
-            text-align: left;
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: center;
         }
         th {
-            background-color: #2a2a2a;
+            background-color: #2e2e2e;
         }
         tr:nth-child(even) {
-            background-color: #1a1a1a;
-        }
-        .nota {
-            font-weight: bold;
-            color: #00ff88;
-        }
-        footer {
-            text-align: center;
-            padding: 15px;
             background-color: #1e1e1e;
-            margin-top: 30px;
         }
         .avaliacao {
-            margin-top: 30px;
+            margin-top: 40px;
+            background-color: #1e1e1e;
             padding: 20px;
-            background-color: #1a1a1a;
             border-radius: 8px;
         }
-        .avaliacao h2 {
-            margin-top: 0;
+        .avaliacao h3 {
+            color: #ffffff;
+            margin-bottom: 15px;
         }
         .avaliacao p {
-            margin: 10px 0;
+            line-height: 1.6;
+        }
+        .avaliacao ul {
+            margin-top: 10px;
+        }
+        .avaliacao li {
+            margin-bottom: 10px;
+        }
+        .avaliacao li::before {
+            content: "• ";
+            color: #ff9800;
+        }
+        .avaliacao a {
+            color: #ff9800;
+            text-decoration: none;
+        }
+        .avaliacao a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Critérios para Avaliação de Conteúdo</h1>
-    </header>
-    <main>
-        <p>A avaliação de um conteúdo deve ser feita com base em critérios objetivos e claros. Abaixo estão os critérios que devem ser utilizados para analisar a qualidade e a adequação do conteúdo recebido.</p>
+    <h1>Critérios para Avaliação de Conteúdo</h1>
 
-        <h2>1. Clareza</h2>
-        <p>O conteúdo deve ser fácil de entender, com linguagem direta e sem ambiguidades. O autor deve transmitir suas ideias de forma clara, sem confusões ou redundâncias.</p>
+    <h2>Clareza</h2>
+    <p>O conteúdo deve ser claro e direto, facilitando a compreensão do leitor. Evite ambiguidades, linguagem confusa ou excesso de jargão. O texto deve transmitir a mensagem de forma objetiva e sem rodeios.</p>
 
-        <h2>2. Aderência ao Briefing</h2>
-        <p>O conteúdo deve estar alinhado com os objetivos e diretrizes definidos no briefing. Ele deve abordar os pontos principais e não se desviar do foco estabelecido.</p>
+    <h2>Aderência ao Briefing</h2>
+    <p>O conteúdo deve estar alinhado com os objetivos e diretrizes definidos no briefing. Verifique se todos os pontos-chave foram abordados e se o tom e o público-alvo foram respeitados.</p>
 
-        <h2>3. Tom</h2>
-        <p>O tom do conteúdo deve ser adequado ao público-alvo e ao propósito da comunicação. Ele deve ser coerente com o perfil da marca ou do autor e transmitir a mensagem de forma apropriada.</p>
+    <h2>Tom</h2>
+    <p>O tom do conteúdo deve ser coerente com o público-alvo e o propósito da comunicação. Use linguagem apropriada, seja formal, informal, profissional ou coloquial, conforme o briefing.</p>
 
-        <h2>4. Estrutura</h2>
-        <p>O conteúdo deve ter uma estrutura lógica e organizada, com introdução, desenvolvimento e conclusão. Parágrafos devem ser curtos e bem definidos, facilitando a leitura e a compreensão.</p>
+    <h2>Estrutura</h2>
+    <p>O conteúdo deve ter uma estrutura lógica e organizada. Inclua introdução, desenvolvimento e conclusão, com parágrafos bem definidos e transições naturais entre as ideias.</p>
 
-        <h2>5. Erros de Português</h2>
-        <p>Devem ser verificados e corrigidos erros gramaticais, ortográficos e de pontuação. O conteúdo deve ser gramaticalmente correto e com boa qualidade linguística.</p>
+    <h2>Erros de Português</h2>
+    <p>Verifique a gramática, a ortografia e o uso adequado das palavras. Erros frequentes ou excessivos podem comprometer a credibilidade do conteúdo.</p>
 
-        <h2>6. Chamada para a Ação</h2>
-        <p>O conteúdo deve conter uma chamada para ação clara e direta, incentivando o público a realizar algum tipo de ação, como visitar um site, assinar uma newsletter ou agendar um serviço.</p>
+    <h2>Chamada para a Ação</h2>
+    <p>O conteúdo deve conter uma chamada para ação clara e direta. Indique o que o leitor deve fazer após a leitura, como visitar um site, preencher um formulário ou entrar em contato.</p>
 
+    <div class="avaliacao">
+        <h3>Tabela de Notas</h3>
         <table>
             <thead>
                 <tr>
                     <th>Critério</th>
-                    <th>Nota (0 a 10)</th>
+                    <th>Nota (0-10)</th>
                 </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td>Clareza</td>
-                    <td class="nota">0</td>
-                </tr>
-                <tr>
-                    <td>Aderência ao Briefing</td>
-                    <td class="nota">0</td>
-                </tr>
-                <tr>
-                    <td>Tom</td>
-                    <td class="nota">0</td>
-                </tr>
-                <tr>
-                    <<td>Estrutura</td>
-                    <td class="nota">0</td>
-                </tr>
-                <tr>
-                    <td>Erros de Português</td>
-                    <td class="nota">0</td>
-                </tr>
-                <tr>
-                    <td>Chamada para a Ação</td>
-                    <td class="nota">0</td>
-                </tr>
+                <tr><td>Clareza</td><td></td></tr>
+                <tr><td>Aderência ao Briefing</td><td></td></tr>
+                <tr><td>Tom</td><td></td></tr>
+                <tr><td>Estrutura</td><td></td></tr>
+                <tr><td>Erros de Português</td><td></td></tr>
+                <tr><td>Chamada para a Ação</td><td></td></tr>
             </tbody>
         </table>
+        <p>Com base nesses critérios, você pode avaliar o conteúdo recebido e atribuir notas conforme a sua percepção.</p>
+        <p>Se precisar de ajuda para revisar o conteúdo, <a href="/revisao">acesse nossa ferramenta de revisão</a>.</p>
+    </div>
 
-        <div class="avaliacao">
-            <h2>Avaliação Final</h2>
-            <p>Com base nos critérios acima, avalie o conteúdo e preencha as notas correspondentes. Após a avaliação, é possível calcular a média geral para identificar a qualidade do conteúdo.</p>
-        </div>
-    </main>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
