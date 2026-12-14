@@ -17,115 +17,118 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
+            color: #00ffcc;
         }
         section {
             padding: 20px;
             margin: 20px 0;
-            background-color: #1e1e1e;
-            border-radius: 8px;
+            background-color: #1a1a1a;
+            border-left: 4px solid #00ffcc;
         }
         h2 {
-            color: #ffffff;
-            margin-top: 0;
-        }
-        p {
-            color: #cccccc;
+            color: #00ffcc;
         }
         ul {
-            color: #cccccc;
             padding-left: 20px;
         }
-        .metrica {
-            background-color: #2a2a2a;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #444;
             padding: 10px;
-            border-radius: 5px;
-            margin: 10px 0;
+            text-align: left;
+        }
+        th {
+            background-color: #2a2a2a;
+        }
+        .metricas {
+            background-color: #2a2a2a;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            margin-top: 30px;
+            padding: 15px;
+            border-left: 4px solid #ff4081;
         }
         footer {
             text-align: center;
             padding: 20px;
+            background-color: #1e1e1e;
             color: #888;
-            font-size: 0.9em;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #ff4d4d;
-            margin: 20px 0;
-            font-weight: bold;
+        a {
+            color: #00ffcc;
+            text-decoration: none;
         }
-        .critério {
-            background-color: #2a2a2a;
-            padding: 10px;
-            margin: 15px 0;
-            border-left: 5px solid #4caf50;
-        }
-        .diario {
-            background-color: #2a2a2a;
-            padding: 10px;
-            margin: 15px 0;
-            border-left: 5px solid #2196f3;
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Como Testar uma Estratégia Sem Arriscar Dinheiro</h1>
+        <h1>Teste de Estratégias: Backtest, Forward Test e Conta Demo</h1>
     </header>
     <section>
-        <h2>Backtest: Teste Histórico</h2>
-        <p>O backtest é o processo de testar uma estratégia com dados históricos, simulando como ela teria performado no passado. Ele é essencial para entender se a estratégia é robusta e se consegue gerar lucro de forma consistente.</p>
-        <p>Usamos dados reais de mercado para simular operações e medir métricas como taxa de acerto, payoff e drawdown. Essa etapa ajuda a identificar falhas e otimizar a estratégia antes de aplicá-la no mercado real.</p>
+        <h2>O que é um backtest?</h2>
+        <p>O backtest é o processo de testar uma estratégia de trading usando dados históricos. Ele permite avaliar como a estratégia teria se desempenhado no passado, sem arriscar dinheiro real. É uma ferramenta essencial para validar a viabilidade de uma estratégia.</p>
     </section>
     <section>
-        <h2>Forward Test: Teste em Tempo Real</h2>
-        <p>O forward test é uma versão do backtest, mas em tempo real. Ele consiste em aplicar a estratégia em um ambiente de mercado real, mas sem usar dinheiro próprio. É uma forma de validar se a estratégia funciona em condições reais, sem riscos.</p>
-        <p>Essa etapa é crítica, pois permite observar a performance da estratégia em cenários reais, incluindo volatilidade, slippage e condições de mercado não previstas durante o backtest.</p>
+        <h2>Forward Test</h2>
+        <p>O forward test é a etapa seguinte ao backtest. Ele consiste em aplicar a estratégia em dados recentes, mas ainda não usados, para verificar se ela mantém a consistência e a eficácia. Este teste é mais realista do que o backtest, pois não envolve seleção de dados.</p>
     </section>
     <section>
-        <h2>Conta Demo: Simulação de Mercado</h2>
-        <p>A conta demo é uma ferramenta oferecida por brokers, que simula operações com dinheiro virtual. É ideal para praticar, testar estratégias e aprender sem arriscar capital real.</p>
-        <p>Com uma conta demo, você pode aplicar a estratégia em um ambiente real, com limites de ordem, spreads e condições de mercado, mas sem perder dinheiro.</p>
-    </section>
-    <section class="aviso">
-        <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado é volátil e a performance no ambiente simulado não reflete necessariamente o desempenho no mercado real.</p>
+        <h2>Conta Demo</h2>
+        <p>A conta demo é um ambiente virtual onde traders podem praticar suas estratégias sem riscos financeiros. Ela simula o mercado real com dinheiro virtual e é ideal para testar novas ideias, ajustar parâmetros e desenvolver confiança.</p>
     </section>
     <section>
-        <h2>Métricas Fundamentais</h2>
-        <div class="metrica">
-            <strong>Taxa de Acerto:</strong> Porcentagem de operações que resultaram em ganho.
-        </div>
-        <div class="metrica">
-            <strong>Payoff:</strong> Relação entre ganho e perda em operações.
-        </div>
-        <div class="metrica">
-            <strong>Drawdown:</strong> Perda máxima acumulada durante um período de operações.
-        </div>
+        <h2>Métricas de Avaliação</h2>
+        <p>Para avaliar uma estratégia, é importante analisar métricas como:</p>
+        <ul>
+            <li><strong>Taxa de acerto:</strong> Número de operações corretas em relação ao total.</li>
+            <li><strong>Payoff:</strong> Relação entre ganhos e perdas.</li>
+            <li><strong>Drawdown:</strong> Perda máxima acumulada em um período de tempo.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Descrição</th>
+            </tr>
+            <tr>
+                <td>Taxa de Acerto</td>
+                <td>Percentual de operações com resultado positivo.</td>
+            </tr>
+            <tr>
+                <td>Payoff</td>
+                <td>Relação entre ganhos e perdas médias.</td>
+            </tr>
+            <tr>
+                <td>Drawdown</td>
+                <td>Perda máxima em um período de tempo.</td>
+            </tr>
+        </table>
     </section>
     <section>
         <h2>Diário de Operações</h2>
-        <div class="diario">
-            <p><strong>Data:</strong> 2023-10-10 | <strong>Operação:</strong> Compra de EUR/USD | <strong>Resultado:</strong> +2.5%</p>
-        </div>
-        <div class="diario">
-            <p><strong>Data:</strong> 2023-10-11 | <strong>Operação:</strong> Venda de BTC/USD | <strong>Resultado:</strong> -1.2%</p>
-        </div>
+        <p>O diário de operações é um registro detalhado de cada transação, incluindo data, ativo, entrada, saída, resultado e análise. Ele ajuda a identificar padrões, erros e oportunidades de melhoria.</p>
     </section>
     <section>
-        <h2>Critérios para Passar da Demo para o Real</h2>
-        <div class="critério">
-            <p>1. <strong>Consistência de Resultados:</strong> A estratégia deve ter um desempenho consistente em diferentes períodos.</p>
-        </div>
-        <div class="critério">
-            <p>2. <strong>Drawdown Aceitável:</strong> A perda máxima deve ser dentro do limite tolerável.</p>
-        </div>
-        <div class="critério">
-            <p>3. <strong>Confiança na Estratégia:</strong> Você deve ter certeza de que a estratégia é sólida e compreende todos os riscos.</p>
+        <h2>Passar da Conta Demo para o Real</h2>
+        <p>Para migrar de uma conta demo para o mercado real, é essencial atingir critérios como:</p>
+        <ul>
+            <li>Consistência de resultados em ao menos 6 meses de operação.</li>
+            <li>Desempenho superior ao mercado em períodos de alta volatilidade.</li>
+            <li>Confiança na estratégia e na gestão de risco.</li>
+        </ul>
+        <div class="aviso">
+            <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado é volátil e o risco de perda é alto. Sempre que passar para o mercado real, lembre-se de usar gestão de risco e não investir mais do que pode perder.</p>
         </div>
     </section>
     <footer>
-        &copy; 2023 - Guia de Teste de Estratégias
+        <p>© 2025 - Guia de Teste de Estratégias</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
