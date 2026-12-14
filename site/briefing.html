@@ -8,60 +8,90 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #f5f5f5;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
-            margin: 0;
-            font-size: 2em;
+            color: #ffffff;
         }
+
         section {
             padding: 20px;
-            border-bottom: 1px solid #333;
+            margin-bottom: 40px;
         }
+
         h2 {
-            margin-top: 30px;
-            font-size: 1.5em;
+            color: #ffffff;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
         }
+
+        p {
+            font-size: 16px;
+        }
+
         ul, ol {
-            margin: 10px 0;
-            padding-left: 20px;
+            margin-left: 20px;
+            font-size: 15px;
         }
-        code {
-            background-color: #2a2a2a;
-            padding: 2px 4px;
-            border-radius: 3px;
-            color: #00ff99;
-        }
+
         .checklist {
-            background-color: #1a1a1a;
+            background-color: #1e1e1e;
             padding: 15px;
-            border-left: 4px solid #00ff99;
+            border-left: 4px solid #4caf50;
         }
+
+        .checklist h3 {
+            color: #ffffff;
+        }
+
+        .checklist ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .checklist li {
+            margin-bottom: 10px;
+        }
+
+        .checklist li::before {
+            content: "✅";
+            color: #4caf50;
+            margin-right: 10px;
+        }
+
+        .exemplo {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 4px solid #ff9800;
+            margin-top: 20px;
+        }
+
+        .exemplo h3 {
+            color: #ffffff;
+        }
+
+        .exemplo p {
+            color: #cccccc;
+        }
+
         footer {
             background-color: #1e1e1e;
             text-align: center;
             padding: 15px;
-            margin-top: 40px;
-            font-size: 0.9em;
-            color: #aaa;
+            font-size: 14px;
+            color: #888;
         }
-        .exemplo {
-            background-color: #1a1a1a;
-            padding: 10px;
-            border-left: 4px solid #00ff93;
-            margin: 15px 0;
-        }
-        .exemplo-bom {
-            border-left-color: #00ff99;
-        }
-        .exemplo-mau {
-            border-left-color: #ff4d4d;
+
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -69,50 +99,60 @@
     <header>
         <h1>Como Escrever um Briefing Eficaz para Pedir Conteúdo</h1>
     </header>
+
     <section>
         <h2>O que Incluir em um Briefing</h2>
-        <p>Um briefing eficaz deve conter informações claras e diretas para que o conteúdo produzido atenda às expectativas. Aqui estão os elementos essenciais:</p>
+        <p>Um briefing bem estruturado garante que seu conteúdo chegue ao público certo, com a mensagem correta e no formato adequado. Aqui estão os elementos essenciais:</p>
         <ul>
-            <li><strong>Público-alvo:</strong> Quem vai ler o conteúdo? (ex: jovens, profissionais, clientes)</li>
-            <li><strong>Tom da mensagem:</strong> Formal, informal, técnico, criativo, etc.</li>
-            <li><strong>Objetivo:</strong> O que você quer que o conteúdo faça? (ex: informar, vender, engajar)</li>
-            <li><strong>Exemplos de conteúdo:</strong> Links, imagens ou frases que ilustrem o estilo desejado.</li>
-            <li><strong>Restrições:</strong> Limitações de palavras, formatos, ou temas que não podem ser abordados.</li>
+            <li><strong>Público-alvo:</strong> Quem é o seu público? Quais são suas características, interesses e necessidades?</li>
+            <li><strong>Tom e estilo:</strong> Como você quer que o conteúdo se pareça? Formal, informal, criativo, técnico?</li>
+            <li><strong>Objetivo do conteúdo:</strong> O que você quer que o público faça após ler? Informar, persuadir, entreter?</li>
+            <li><strong>Exemplos de inspiração:</strong> Quais são os conteúdos que você gosta ou que você acha que funcionam bem?</li>
+            <li><strong>Restrições e limites:</strong> Há algum conteúdo que você não quer? Alguma marca, tema ou estilo que deve ser evitado?</li>
         </ul>
     </section>
+
     <section>
-        <h2>Exemplos de Briefing</h2>
-        <div class="exemplo exemplo-bom">
-            <p><strong>Assunto:</strong> Briefing para campanha de marketing</p>
-            <p><strong>Público:</strong> Empresários de 35 a 50 anos</p>
-            <p><strong>Tom:</strong> Profissional, inspirador e confiável</p>
-            <p><strong>Objetivo:</strong> Mostrar a eficácia da plataforma em crescimento de negócios</p>
-            <p><strong>Exemplo:</strong> "Estratégias que transformaram PMEs em grandes empresas"</p>
-            <p><strong>Restrições:</strong> Não incluir termos técnicos ou dados sensíveis</p>
-        </div>
-        <div class="exemplo exemplo-mau">
-            <p><strong>Assunto:</strong> Preciso de um texto</p>
-            <p><strong>Conteúdo:</strong> Sobre tecnologia</p>
-            <p><strong>Formato:</strong> Texto</p>
-            <p><strong>Nota:</strong> Fazer algo legal</p>
+        <h2>Exemplo de Briefing Bom</h2>
+        <div class="exemplo">
+            <h3>Exemplo de Briefing para um artigo de blog:</h3>
+            <p><strong>Público:</strong> Profissionais de marketing de pequenas empresas.</p>
+            <p><strong>Tom:</strong> Informal, didático, com dicas práticas.</p>
+            <p><strong>Objetivo:</strong> Ensinar como usar métricas para medir o ROI de campanhas digitais.</p>
+            <p><strong>Exemplo:</strong> Artigos de blogs da HubSpot ou da Neil Patel.</p>
+            <p><strong>Restrições:</strong> Não usar termos técnicos sem explicações.</p>
         </div>
     </section>
+
+    <section>
+        <h2>Exemplo de Briefing Ruim</h2>
+        <div class="exemplo">
+            <h3>Exemplo de Briefing mal estruturado:</h3>
+            <p><strong>Público:</strong> Marketing.</p>
+            <p><strong>Objetivo:</strong> Fazer um artigo.</p>
+            <p><strong>Exemplo:</strong> Blogs da HubSpot.</p>
+        </div>
+    </section>
+
     <section>
         <h2>Checklist Final</h2>
         <div class="checklist">
+            <h3>Confira se seu briefing está completo:</h3>
             <ul>
-                <li>Defina o público-alvo com clareza</li>
-                <li>Escolha o tom da mensagem</li>
-                <li>Defina o objetivo principal do conteúdo</li>
-                <li>Inclua exemplos de conteúdo ou estilo desejado</li>
-                <li>Destaque restrições e limites</li>
-                <li>Revise para garantir que a mensagem seja direta e objetiva</li>
+                <li>Definiu claramente o público-alvo.</li>
+                <li>Definiu o tom e estilo desejado.</li>
+                <li>Definiu o objetivo do conteúdo.</li>
+                <li>Forneceu exemplos de inspiração.</li>
+                <li>Definiu restrições e limites.</li>
+                <li>Usou linguagem clara e direta.</li>
             </ul>
         </div>
     </section>
+
     <footer>
         &copy; 2025 - Guia de Briefing Eficaz. Todos os direitos reservados.
     </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
