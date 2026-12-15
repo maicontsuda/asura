@@ -7,101 +7,105 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #111;
-            color: #eee;
+            background-color: #1e1e1e;
+            color: #f1f1f1;
+            line-height: 1.6;
         }
 
         header {
-            background-color: #222;
-            padding: 20px;
+            background-color: #2a2a2a;
+            padding: 20px 0;
             text-align: center;
         }
 
         h1 {
             margin: 0;
-            font-size: 24px;
+            font-size: 2em;
+            color: #ffffff;
         }
 
-        .container {
-            padding: 20px;
+        section {
             max-width: 1000px;
-            margin: auto;
-        }
-
-        .case {
-            background-color: #1a1a1a;
-            border-radius: 8px;
-            margin-bottom: 30px;
+            margin: 40px auto;
             padding: 20px;
-            box-shadow: 0 0 10px #000;
+            background-color: #2a2a2a;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
         }
 
-        .case h2 {
-            margin-top: 0;
-            color: #ff6f61;
+        h2 {
+            color: #ffffff;
+            margin-bottom: 15px;
         }
 
-        .case p {
-            line-height: 1.6;
+        p {
+            font-size: 1em;
         }
 
-        .case .result {
-            margin-top: 20px;
+        .cliente {
             font-weight: bold;
+            color: #00ffcc;
+        }
+
+        .pedido {
+            color: #00ffcc;
+        }
+
+        .entregue {
+            color: #00ffcc;
+        }
+
+        .resultado {
             color: #00ffcc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #222;
-            margin-top: 40px;
+            background-color: #1e1e1e;
+            color: #888;
+            font-size: 0.9em;
+            border-top: 1px solid #333;
         }
 
-        .case .client {
-            font-style: italic;
-            color: #999;
-        }
-
-        .case .order {
-            color: #ffcc00;
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p>Exemplos reais de clientes que contrataram o Asura</p>
     </header>
-    <div class="container">
-        <div class="case">
-            <h2>Loja de Plantas - Renovação de Estoque</h2>
-            <p><span class="client">Cliente: Jardim da Vida</span><br>
-            <span class="order">Pedido: Renovação de 500 unidades de plantas de interior e 200 potes de cerâmica.</span><br>
-            O cliente precisava atualizar seu estoque para atender à demanda crescente de clientes interessados em plantas de interior. O Asura ofereceu uma seleção de variedades de plantas com alta resistência a ambientes internos, além de potes de cerâmica com design moderno.</p>
-            <p>O resultado esperado era aumentar a satisfação dos clientes e reduzir o tempo de reposição. Com a entrega pontual e a qualidade dos produtos, o cliente conseguiu triplicar suas vendas em um trimestre.</p>
-            <p class="result">Resultado: Aumento de 200% nas vendas em 3 meses.</p>
-        </div>
-        <div class="case">
-            <h2>Doceria Artesanal - Produção de Série Limitada</h2>
-            <p><span class="client">Cliente: Doce de Tradição</span><br>
-            <span class="order">Pedido: Produção de 500 unidades de brownie de chocolate e 300 unidades de bolo de canela.</span><br>
-            O cliente precisava de um lote limitado para lançamento de uma campanha de Natal. O Asura forneceu ingredientes de qualidade, assistência na produção e embalagem personalizada com logotipo da marca.</p>
-            <p>O resultado esperado era gerar interesse e fidelizar clientes. A série limitada foi esgotada em 48 horas, e o cliente recebeu feedback positivo de clientes e influenciadores do setor.</p>
-            <p class="result">Resultado: Vendas esgotadas em 48 horas, aumento de 150% nas redes sociais.</p>
-        </div>
-        <div class="case">
-            < <h2>Estúdio de Tatuagem - Equipamento de Qualidade</h2>
-            <p><span class="client">Cliente: Linhas de Sangue</span><br>
-            <span class="order">Pedido: Compra de 10 máquinas de tatuagem de última geração e 50 seringas esterilizadas.</span><br>
-            O estúdio precisava modernizar sua infraestrutura para atender a um aumento na demanda e atender padrões de higiene e segurança. O Asura ofereceu equipamentos certificados, com suporte técnico e garantia.</p>
-            <p>O resultado esperado era melhorar a experiência do cliente e aumentar a confiança na marca. Com a nova equipamento, o estúdio passou a atender mais clientes e obteve melhores avaliações online.</p>
-            <p class="result">Resultado: Aumento de 30% nas avaliações e 50% na demanda.</p>
-        </div>
-    </div>
+
+    <section>
+        <h2>Estudo de Caso 1: Loja de Plantas</h2>
+        <p><span class="cliente">Cliente:</span> Loja Verde, São Paulo</p>
+        <p><span class="pedido">Pedido:</span> Rebranding completo com identidade visual moderna, site responsivo e divulgação nas redes sociais.</p>
+        <p><span class="entregue">Entregue:</span> Novo logo, cores da marca, site com conteúdo sobre plantas, tutoriais de cultivo e galeria de fotos. Campanhas nas redes sociais com engajamento de 35%.</p>
+        <p><span class="resultado">Resultado esperado:</span> Crescimento de 200% nas vendas online e aumento da presença digital da marca.</p>
+    </section>
+
+    <section>
+        <h2>Estudo de Caso 2: Doceria Artesanal</h2>
+        <p><span class="cliente">Cliente:</span> Doce da Terra, Rio de Janeiro</p>
+        <p><span class="pedido">Pedido:</span> Desenvolvimento de site com e-commerce, landing page para novos produtos e criação de material de marketing para festas.</p>
+        <p><span class="entregue">Entregue:</span> Site com catálogo interativo, sistema de pedidos online e material de divulgação para eventos como casamentos e aniversários. Aumento de 40% nas vendas em festas.</p>
+        <p><span class="resultado">Resultado esperado:</span> Expansão para 3 novas cidades e aumento de 50% nas vendas em eventos.</p>
+    </section>
+
+    <section>
+        <h2>Estudo de Caso 3: Estúdio de Tatuagem</h2>
+        <p><span class="cliente">Cliente:</span> Ink Studio, Salvador</p>
+        <p><span class="pedido">Pedido:</span> Rebranding com identidade visual, site com portfólio e agendamento online, além de campanhas para divulgar novos serviços.</p>
+        <p><span class="entregue">Entregue:</span> Novo logo, cores da marca, site com portfólio de tatuagens, sistema de agendamento e campanhas nas redes sociais com 25% de aumento de leads.</p>
+        <p><span class="resultado">Resultado esperado:</span> Crescimento de 30% no número de clientes e aumento da visibilidade da marca na região.</p>
+    </section>
+
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
+        <p>© 2025 Asura - Exemplos de estudos de caso. Não são casos reais.</p>
     </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
