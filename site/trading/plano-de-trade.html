@@ -2,12 +2,12 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo para Operações</title>
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
         }
@@ -15,41 +15,48 @@
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
-            border-bottom: 1px solid #333;
         }
         h1 {
-            margin: 0;
-            font-size: 24px;
+            color: #ffffff;
         }
         section {
-            margin: 20px;
             padding: 20px;
+            margin: 20px auto;
+            max-width: 1000px;
             background-color: #1e1e1e;
-            border-left: 4px solid #ff6f61;
+            border-radius: 8px;
         }
         h2 {
-            color: #ff6f61;
+            color: #ffffff;
             margin-top: 0;
         }
         p {
             line-height: 1.6;
         }
         ul {
-            margin: 10px 0;
+            list-style-type: disc;
             padding-left: 20px;
         }
         .checklist {
             background-color: #2a2a2a;
             padding: 15px;
-            border-left: 4px solid #4caf50;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+        .checklist h3 {
+            color: #ffffff;
         }
         .checklist li {
-            margin: 8px 0;
+            margin-bottom: 8px;
         }
         .registro {
             background-color: #2a2a2a;
             padding: 15px;
-            border-left: 4px solid #2196f3;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+        .registro h3 {
+            color: #ffffff;
         }
         .registro table {
             width: 100%;
@@ -65,87 +72,86 @@
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 12px;
-            color: #777;
+            background-color: #1e1e1e;
+            margin-top: 40px;
         }
-        a {
-            color: #ff6f61;
-            text-decoration: none;
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+            color: #ff4444;
         }
-        a:hover {
-            text-decoration: underline;
+        .aviso p {
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
+        <h1>Plano de Trade - Modelo para Operações</h1>
     </header>
 
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente o objetivo do plano de trade, como: proteger o capital, buscar rendimento consistente, diversificar os investimentos ou atingir um retorno específico em um prazo determinado.</p>
-    </section>
+        <p>Defina claramente os objetivos de cada operação, como ganho alvo, tempo de duração e risco aceitável. Por exemplo: "Ganho de 5% em 2 dias com risco máximo de 2% por operação".</p>
 
-    <section>
         <h2>Mercados</h2>
-        <p>Escolha os mercados em que você planeja operar. Exemplos: ações, forex, criptomoedas, futuros ou opções. Defina o horizonte temporal: curto prazo (intra-dia), médio prazo (swing trading) ou longo prazo (investimento).</p>
-    </section>
+        <p>Selecione o mercado que será operado, como forex, ações, criptomoedas, etc. Exemplo: "Operações no par EUR/USD, com foco em tendências de curto prazo".</p>
 
-    <section>
-        <h2>Horários de Operação</h2>
-        <p>Determine os horários em que você será ativo no mercado. Por exemplo: operar apenas entre 9h e 15h, ou durante as sessões de Londres e Nova York.</p>
-    </section>
+        <h2>Horários</h2>
+        <p>Defina os horários em que você planeja operar. Exemplo: "Operações de 08:00 às 16:00 (horário de Brasília), com pausas para análise de mercado".</p>
 
-    <section>
         <h2>Regras de Entrada e Saída</h2>
-        <p>Estabeleça regras claras para entrar e sair do mercado. Exemplo: entrar com stop loss em -2% e take profit em +5%, ou usar indicadores técnicos específicos como RSI, MACD ou candlestick patterns.</p>
+        <ul>
+            <li>Entrada: "Apenas ao atingir o nível de suporte com volume de negociação elevado".</li>
+            <li>Saída: "Encerrar operação ao atingir o alvo ou ao ultrapassar o nível de resistência".</li>
+        </ul>
+
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Defina o limite máximo de perdas que você aceita por dia, por exemplo: "Não ultrapassar 3% do capital em um único dia".</p>
     </section>
 
     <section>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Defina o limite máximo de perdas que você está disposto a aceitar por dia. Por exemplo: não perder mais de 2% do capital total em um dia.</p>
-    </section>
-
-    <section class="checklist">
         <h2>Checklist Antes de Abrir Operação</h2>
-        <ul>
-            <li>Verificar se o plano de trade está atualizado.</li>
-            <li>Confirmar que a análise técnica e fundamentalista está alinhada com o plano.</li>
-            <li>Verificar o estado emocional e a concentração.</li>
-            <li>Confirmar que o stop loss e take profit estão definidos.</li>
-            <li>Assegurar que o capital disponível está dentro dos limites estabelecidos.</li>
-        </ul>
+        <div class="checklist">
+            <h3>Verifique:</h3>
+            <ul>
+                <li>Se os objetivos estão alinhados com o plano.</li>
+                <li>Se o mercado está em tendência ou em zona de baixa volatilidade.</li>
+                <li>Se as regras de entrada e saída foram atendidas.</li>
+                <li>Se o limite de perdas diária não foi ultrapassado.</li>
+                <li>Se há espaço para operações futuras.</li>
+            </ul>
+        </div>
     </section>
 
-    <section class="registro">
+    <section>
         <h2>Template de Registro</h2>
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Ativo</th>
-                <th>Entrada</th>
-                <th>Saída</th>
-                <th>Stop Loss</th>
-                <th>Take Profit</th>
-                <th>Resultado</th>
-            </tr>
-            <tr>
-                <td>2025-04-05</td>
-                <td>USD/BRL</td>
-                <td>5.20</td>
-                <td>5.25</td>
-                <td>5.18</td>
-                <td>5.28</td>
-                <td>+1.5%</td>
-            </tr>
-        </table>
+        <div class="registro">
+            <h3>Operação: EUR/USD</h3>
+            <table>
+                <tr>
+                    <th>Data/Hora</th>
+                    <th>Preço de Entrada</th>
+                    <th>Preço de Saída</th>
+                    <th>Ganho/Perda</th>
+                    <th>Observações</th>
+                </tr>
+                <tr>
+                    <td>2025-04-05 10:30</td>
+                    <td>1.0850</td>
+                    <td>1.0920</td>
+                    <td>+0.70%</td>
+                    <td>Entrada em suporte com volume elevado.</td>
+                </tr>
+            </table>
+        </div>
     </section>
 
-    <footer>
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. Faça sua própria pesquisa e consulte um profissional antes de investir.</p>
-        <p><a href="https://exemplo.com" target="_blank">Exemplo de site</a></p>
-    </footer>
+    <div class="aviso">
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As operações no mercado financeiro envolvem riscos e podem resultar em perdas.</p>
+    </div>
 
     <script src="/assets/visit.js" defer></script>
 </body>
