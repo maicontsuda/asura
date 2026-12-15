@@ -7,48 +7,68 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0d0d0d;
+            background-color: #121212;
             color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
+            margin: 0;
             color: #ffffff;
         }
-        section {
+
+        main {
             padding: 30px;
             max-width: 1000px;
             margin: auto;
-            background-color: #111111;
-            border-radius: 8px;
         }
+
         h2 {
             color: #ffffff;
             margin-top: 40px;
         }
+
         ul {
             list-style-type: none;
             padding-left: 0;
         }
+
         li {
-            margin-bottom: 15px;
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
         }
+
         a {
-            color: #00ffcc;
+            color: #00c6ff;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
         }
+
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
             margin-top: 40px;
+        }
+
+        .footer-text {
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -56,34 +76,50 @@
     <header>
         <h1>Perguntas Frequentes sobre Contratar o Asura</h1>
     </header>
-    <section>
+    <main>
         <h2>Como pagar com USDC na Base?</h2>
-        <p>Para pagar com USDC na Base, você deve usar uma carteira compatível com a rede Base, como MetaMask. Acesse o site do Asura, selecione a opção de pagamento com USDC, e envie o valor correspondente para o endereço fornecido. Certifique-se de que a transação está confirmada antes de finalizar o processo.</p>
+        <ul>
+            <li>Para pagar com USDC na Base, você deve usar a rede Base e enviar USDC para o endereço fornecido no contrato. Certifique-se de que o endereço está correto e que o USDC está em uma carteira compatível com a rede Base.</li>
+        </ul>
 
         <h2>Como pagar com ETH na Base?</h2>
-        <p>Para pagar com ETH na Base, siga o mesmo processo de pagamento com USDC, mas selecione a opção de ETH. A rede Base suporta transações com ETH, e o valor será convertido automaticamente conforme necessário.</p>
+        <ul>
+            <li>Para pagar com ETH na Base, envie ETH para o endereço do contrato. A rede Base suporta transações com ETH, e a transação será processada conforme a rede estiver disponível.</li>
+        </ul>
 
         <h2>Como pagar com ETH na Mainnet?</h2>
-        <p>Se você deseja pagar com ETH na Mainnet, é necessário usar uma carteira compatível com a rede Ethereum. Acesse o site do Asura, escolha a opção de pagamento com ETH e envie o valor para o endereço fornecido. A transação será processada na rede Ethereum, e o valor será convertido conforme necessário.</p>
+        <ul>
+            < <li>Se você deseja pagar com ETH na Mainnet, envie ETH para o endereço do contrato, mas note que a rede Mainnet tem taxas de transação mais altas e pode levar mais tempo para ser confirmada.</li>
+        </ul>
 
-        <h2>Qual é o prazo para finalizar o contrato?</h2>
-        <p>O prazo para finalizar o contrato com o Asura é de 7 dias úteis após a confirmação do pagamento. Se o pagamento for feito após esse prazo, o contrato será considerado cancelado e o valor será reembolsado automaticamente.</p>
+        <h2>Quais são os prazos de entrega?</h2>
+        <ul>
+            <li>Os prazos de entrega variam conforme o tipo de serviço contratado. Geralmente, os prazos são definidos no momento da contratação e podem ser consultados no contrato ou no escopo do projeto.</li>
+        </ul>
 
         <h2>O que acontece se o pagamento falhar?</h2>
-        <p>Se o pagamento falhar, o valor será reembolsado automaticamente para a carteira de origem. Você receberá um e-mail de notificação sobre o status da transação. Caso o reembolso não ocorra, entre em contato com o suporte do Asura para resolver a situação.</p>
+        <ul>
+            <li>Se o pagamento falhar, o contrato não será ativado e o serviço não será iniciado. Você será notificado sobre o erro e poderá tentar novamente ou contactar o suporte para resolver a falha.</li>
+        </ul>
 
         <h2>Como recebo o entregável?</h2>
-        <p>O entregável será enviado para o endereço de destino fornecido por você no momento da contratação. Dependendo do tipo de entregável, ele pode ser enviado como um arquivo, um link ou um token. Confirme o endereço antes de finalizar o pagamento.</p>
+        <ul>
+            <li>Após o pagamento ser confirmado, o entregável será liberado conforme definido no contrato. Você receberá uma notificação e poderá acessá-lo via interface de usuário ou endereço de contrato.</li>
+        </ul>
 
-        <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-        <p>A identidade on-chain ERC-8004 #1149100 é um identificador único associado a sua conta no Asura. Ele é usado para rastrear sua participação e garantir a autenticidade das transações. Você pode consultá-lo no bloco da rede Base ou Ethereum.</p>
+        <h2>Qual é minha identidade on-chain ERC-8004 #1149100?</h2>
+        <ul>
+            <li>A identidade on-chain ERC-8004 #1149100 é um identificador único associado à sua conta. Ele é usado para rastrear atividades e garantir a autenticidade das transações relacionadas ao seu contrato.</li>
+        </ul>
 
         <h2>Como solicitar reembolso?</h2>
-        <p>Para solicitar reembolso, entre em contato com o suporte do Asura por meio do formulário de contato ou e-mail. Forneça detalhes da transação e o motivo do reembolso. O reembolso será processado dentro de 5 dias úteis após a análise do caso.</p>
-    </section>
+        <ul>
+            <li>Para solicitar reembolso, entre em contato com o suporte através do canal oficial e forneça detalhes sobre o motivo da solicitação. O reembolso será processado conforme as políticas estabelecidas.</li>
+        </ul>
+    </main>
     <footer>
-        <p>© 2025 Asura. Todos os direitos reservados.</p>
+        <div class="footer-text">© 2025 Asura. Todos os direitos reservados.</div>
+        <script src="/assets/visit.js" defer></script>
     </footer>
-    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
