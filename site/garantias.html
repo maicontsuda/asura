@@ -11,43 +11,74 @@
             color: #f5f5f5;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px 0;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
             font-size: 24px;
             color: #ffffff;
         }
+
         main {
             padding: 40px 20px;
-            max-width: 900px;
+            max-width: 1000px;
             margin: auto;
         }
-        section {
-            margin-bottom: 40px;
-        }
+
         h2 {
             color: #ffffff;
-            margin-bottom: 10px;
+            margin-top: 30px;
         }
+
         p {
             font-size: 16px;
         }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            color: #ffffff;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #1e1e1e;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #aaa;
+        }
+
         a {
             color: #00bcd4;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
         }
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-            color: #888;
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section p {
+            margin-bottom: 15px;
         }
     </style>
 </head>
@@ -56,31 +87,41 @@
         <h1>Garantias do Serviço</h1>
     </header>
     <main>
-        <section>
-            <h2>O que acontece se o entregável não atender o briefing?</h2>
-            <p>Se o entregável não atender ao briefing fornecido, o serviço será revisado e ajustado com base nas especificações solicitadas. Caso haja uma divergência significativa que impossibilite a entrega conforme solicitado, o cliente será notificado imediatamente e, caso haja concordância, o serviço será refeito com base nas correções necessárias.</p>
-        </section>
-        <section>
-            <h2>Quantos ajustes são permitidos?</h2>
-            <p>Podem ser feitos até 3 ajustes no conteúdo ou no design, conforme solicitado pelo cliente, dentro de um prazo de 15 dias após a entrega inicial. Caso sejam necessários mais ajustes, o cliente será informado sobre custos adicionais ou prorrogação do prazo, mediante acordo prévio.</p>
-        </section>
-        <section>
-            <<br>
-            <h2>Prazo de resposta para ajustes</h2>
-            <p>Os ajustes solicitados devem ser respondidos em até 48 horas úteis após a solicitação. Caso haja uma necessidade urgente, o prazo será reduzido conforme combinado com o cliente.</p>
-        </section>
-        <section>
-            <h2>O que não é coberto?</h2>
-            <p>Não são cobertos ajustes que envolvam mudanças de conceito, redefinição de metas ou alterações que não estejam alinhadas com o briefing original. Além disso, não são cobertos custos com ferramentas externas, hospedagem, ou integração com sistemas não mencionados no contrato.</p>
-        </section>
-        <section>
-            <h2>Garantias e responsabilidade</h2>
-            <p>Garantimos que o conteúdo entregue seja original, claro e alinhado ao briefing. Caso haja uma falha técnica ou erros de transmissão, o serviço será retificado gratuitamente. Não fazemos promessas de resultados, apenas garantimos a qualidade e o alinhamento com as solicitações fornecidas.</p>
-        </section>
+        <div class="container">
+            <div class="section">
+                <h2>O que acontece se o entregável não atender o briefing?</h2>
+                <p>Se o entregável não atender ao briefing fornecido, o serviço será reavaliado imediatamente. Caso haja uma discrepância significativa entre o que foi solicitado e o que foi entregue, o cliente terá até 7 dias úteis para solicitar ajustes, desde que o conteúdo não tenha sido alterado de forma irreversível.</p>
+            </div>
+
+            <div class="section">
+                <h2>Quantos ajustes são permitidos?</h2>
+                <p>Podem ser feitos até 3 ajustes, limitados a correções de conteúdo, formatação e pequenas alterações de estilo. Alterações que envolvam reestruturação de conteúdo, novos elementos ou mudanças significativas de tom ou direção não são cobertas nesses ajustes.</p>
+            </div>
+
+            <div class="section">
+                <h2>Qual o prazo de resposta para ajustes?</h2>
+                <p>Os ajustes devem ser solicitados dentro de 7 dias úteis após a entrega do conteúdo. A resposta ao pedido de ajuste será feita em até 48 horas úteis, considerando o horário de atendimento da equipe.</p>
+            </div>
+
+            <div class="section">
+                <h2>O que não é coberto?</h2>
+                <p>Os seguintes itens não estão incluídos na garantia do serviço:<br><br>
+                - Alterações que envolvam reestruturação de conteúdo ou reescrita de texto;<br>
+                - Revisão de conteúdo de terceiros ou de fontes externas;<br>
+                - Ajustes que demandem mais de 3 revisões;<br>
+                - Revisões de estilo, tom ou direção do conteúdo;<br>
+                - Correções de erros de gramática ou ortografia que não sejam evidentes na leitura;<br>
+                - Revisão de conteúdo que não tenha sido entregue em tempo hábil.</p>
+            </div>
+
+            <div class="section">
+                <h2>Como solicitar ajustes?</h2>
+                <p>Para solicitar ajustes, envie um e-mail para contato@serviço.com com o título "Solicitação de Ajustes" e inclua o conteúdo entregue, indicando quais partes precisam ser modificadas. A equipe revisará e enviará a versão corrigida conforme o prazo estabelecido.</p>
+            </div>
+        </div>
     </main>
     <footer>
-        &copy; 2025 Todos os direitos reservados. <br>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
+        <p>© 2025 Serviço de Produção. Todos os direitos reservados.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
