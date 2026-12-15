@@ -8,72 +8,48 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #e0e0e0;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
         }
-
-        main {
-            padding: 20px;
-        }
-
         h2 {
-            border-bottom: 2px solid #555;
-            padding-bottom: 8px;
+            font-size: 1.8em;
+            margin-top: 30px;
         }
-
         p {
-            margin: 10px 0;
+            font-size: 1em;
         }
-
-        ul {
-            margin: 15px 0;
+        .section {
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-bottom: 1px solid #333;
         }
-
-        li {
-            margin: 5px 0;
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 4px solid #ff4081;
         }
-
         footer {
             text-align: center;
             padding: 20px;
             font-size: 0.9em;
-            color: #aaa;
+            color: #888;
         }
-
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            margin: 20px 0;
-            border-left: 5px solid #ff4d4d;
-        }
-
-        .aviso p {
-            margin: 0;
-        }
-
-        .botao {
-            display: inline-block;
-            padding: 10px 20px;
-            margin-top: 20px;
-            background-color: #ff4d4d;
-            color: #fff;
+        a {
+            color: #ff4081;
             text-decoration: none;
-            border-radius: 5px;
         }
-
-        .botao:hover {
-            background-color: #e60000;
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -81,37 +57,35 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <section>
-            <h2>Conceitos Básicos de Gestão de Risco</h2>
-            <p>A gestão de risco é um dos pilares fundamentais para o sucesso em operações de investimento ou trading. Ela envolve a identificação, avaliação e controle dos riscos associados às operações, visando proteger o capital e maximizar os ganhos.</p>
-            <p>Um dos principais princípios é o risco por operação, que geralmente não deve ultrapassar 1–2% do capital total. Isso significa que, em cada operação, você deve estar disposto a perder até 1–2% do seu capital, mas não mais. Esse limite ajuda a evitar perdas catastróficas.</p>
-        </section>
-
-        <section>
-            <h2>Stop Loss e Take Profit</h2>
-            <p>Stop Loss é uma ordem que limita as perdas em uma operação, enquanto o Take Profit é uma ordem que garante a realização de ganhos. Ambas são ferramentas essenciais para manter disciplina na operação.</p>
-            <p>É importante definir esses níveis antes de entrar no mercado, evitando decisões emocionais que podem levar a perdas irreparáveis.</p>
-        </section>
-
-        <section>
-            <h2>Position Sizing e Risco/Retorno</h2>
-            <p>O Position Sizing refere-se ao tamanho da posição que você entra no mercado. Ele deve ser calculado com base no risco por operação e no risco/retorno desejado. Um bom risco/retorno geralmente varia entre 1:2 e 1:5, o que significa que você deve ganhar pelo menos o dobro ou cinco vezes o que está disposto a perder.</p>
-            <p>Esses conceitos ajudam a manter a consistência nas operações e a proteger o capital ao longo do tempo.</p>
-        </section>
-
-        <section>
-            <h2>Drawdown e Por Que a Maioria Perde Dinheiro</h2>
-            <p>O Drawdown é a perda máxima acumulada de capital em um período. Ele é um indicador importante da volatilidade e do risco de uma estratégia. Uma estratégia com drawdown elevado pode ser muito arriscada, mesmo que tenha ganhos médios.</p>
-            <p>A maioria dos traders perde dinheiro por falta de disciplina, gestão de risco inadequada e emoção. Muitos entram no mercado sem planos claros e abandonam suas estratégias diante de perdas, o que leva a decisões impulsivas.</p>
-        </section>
-
-        <div class="aviso">
-            <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. A informação fornecida não deve ser considerada como conselho financeiro ou profissional.</p>
-        </div>
-    </main>
+    <div class="section">
+        <h2>Risco por Operação</h2>
+        <p>Em operações de mercado, é fundamental limitar o risco por operação. A regra geral é que cada operação não deve exceder 1–2% do capital total. Isso garante que, em caso de perda, o impacto no portfólio seja mínimo e que você possa se recuperar com operações futuras.</p>
+    </div>
+    <div class="section">
+        <h2>Stop Loss e Take Profit</h2>
+        <p>O stop loss é uma ordem que limita as perdas em uma operação, enquanto o take profit define o ponto de saída para lucro. Ambos são ferramentas essenciais para manter controle sobre o risco e garantir que as operações sejam executadas com disciplina.</p>
+    </div>
+    <div class="section">
+        <h2>Position Sizing</h2>
+        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele está diretamente ligado ao risco por operação e deve ser calculado com base no capital disponível e no risco aceitável.</p>
+    </div>
+    <div class="section">
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno é a proporção entre o risco assumido e o potencial lucro de uma operação. Uma boa relação risco/retorno é geralmente acima de 1:2, o que significa que o potencial lucro é duas vezes maior que o risco assumido.</p>
+    </div>
+    <div class="section">
+        <h2>Drawdown</h2>
+        <p>O drawdown é a perda acumulada em relação ao pico máximo atingido por um portfólio. Ele mede a volatilidade e o risco de capital, sendo uma importante métrica para avaliar a consistência das operações.</p>
+    </div>
+    <div class="section">
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco, por emocionalismo, por falta de planejamento e por não ter disciplina. A maioria entra em operações sem uma estratégia clara e sem controlar o risco, o que leva à liquidação prematura do capital.</p>
+    </div>
+    <div class="aviso">
+        <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As operações de mercado envolvem risco e podem resultar em perdas.</p>
+    </div>
     <footer>
-        <p>© 2025 - Educação Financeira</p>
+        <p>© 2025 Gestão de Risco em Operações. Todos os direitos reservados.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
