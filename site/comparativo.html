@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
@@ -23,59 +23,46 @@
             font-size: 2em;
         }
 
-        .section {
-            padding: 30px 20px;
-            border-bottom: 1px solid #333;
-        }
-
-        .section h2 {
-            margin-top: 0;
-            font-size: 1.5em;
-            margin-bottom: 15px;
-        }
-
-        .table {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .table div {
-            background-color: #2a2a2a;
-            padding: 15px;
+        section {
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 1000px;
+            background-color: #1a1a1a;
             border-radius: 8px;
         }
 
-        .table div h3 {
-            margin: 0 0 10px 0;
-            font-size: 1.2em;
+        h2 {
+            color: #ffffff;
+            margin-top: 0;
         }
 
-        .table div p {
-            margin: 0;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #333;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2a2a2a;
+        }
+
+        .descricao {
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #cccccc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
             font-size: 0.9em;
-            color: #aaa;
-        }
-
-        .conclusion {
-            background-color: #1e1e1e;
-            padding: 20px;
-            margin-top: 40px;
-        }
-
-        .conclusion h2 {
-            margin-top: 0;
-        }
-
-        .conclusion p {
-            margin: 0;
+            color: #888;
         }
 
         script {
@@ -85,49 +72,108 @@
 </head>
 <body>
     <header>
-        <h1>Comparação: Contratar Asura, Freelancer ou Agência</h1>
+        <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
 
-    <div class="section">
+    <section>
         <h2>Preço Relativo</h2>
-        <div class="table">
-            <div><h3>Asura</h3><p>Preço fixo com base em projetos pré-definidos. Ideal para tarefas específicas e com escopo claro.</p></div>
-            <div><h3>Freelancer</h3><p>Preço por hora ou por tarefa, variável conforme complexidade e experiência. Pode ser mais barato para projetos simples.</p></div>
-            <div><h3>Agência</h3><p>Preço mais elevado, geralmente por mês ou projeto. Inclui mão de obra especializada e gestão de recursos.</p></div>
-        </div>
-    </div>
+        <table>
+            <tr>
+                <th>Opção</th>
+                <th>Preço Relativo</th>
+            </tr>
+            <tr>
+                <td>Asura</td>
+                <td>Preço fixo e transparente, com custo de manutenção do projeto, ideal para projetos de médio a longo prazo.</td>
+            </tr>
+            <tr>
+                <td>Freelancer</td>
+                <td>Preço por hora ou por tarefa, com risco de custos variáveis e possíveis custos ocultos.</td>
+            </tr>
+            <tr>
+                <td>Agência</td>
+                <td>Custo elevado e geralmente por mês, com custos fixos e possíveis custos extras.</td>
+            </tr>
+        </table>
+        <div class="descricao">O custo varia conforme o escopo do projeto, a complexidade e o tempo de entrega.</div>
+    </section>
 
-    <div class="section">
+    <section>
         <h2>Prazo</h2>
-        <div class="table">
-            <div><h3>Asura</h3><p>Prazo definido e rígido, com entregas em etapas. Adequado para projetos com cronograma fixo.</p></div>
-            <div><h3>Freelancer</h3><p>Flexibilidade de prazo, mas depende da disponibilidade e produtividade do profissional.</p></div>
-            <div><h3>Agência</h3><p>Prazo mais longo e estruturado, com suporte contínuo. Ideal para projetos complexos e de longo prazo.</p></div>
-        </div>
-    </div>
+        <table>
+            <tr>
+                <th>Opção</th>
+                <th>Prazo</th>
+            </tr>
+            <tr>
+                <td>Asura</td>
+                <td>Prazo flexível, com possibilidade de ajustes conforme o progresso do projeto.</td>
+            </tr>
+            <tr>
+                <td>Freelancer</td>
+                <td>Prazo variável, dependendo da disponibilidade do profissional e da complexidade do trabalho.</td>
+            </tr>
+            <tr>
+                <td>Agência</td>
+                <td>Prazo fixo, geralmente com cronograma rígido e revisões programadas.</td>
+            </tr>
+        </table>
+        <div class="descricao">A eficiência e a disponibilidade do profissional influenciam diretamente o prazo.</div>
+    </section>
 
-    <div class="section">
+    <section>
         <h2>Processo</h2>
-        <div class="table">
-            <div><h3>Asura</h3><p>Processo direto e ágil, com foco em soluções rápidas e eficientes. Menos burocracia.</p></div>
-            <div><h3>Freelancer</h3><p>Processo mais informal, mas requer comunicação clara e gerenciamento de expectativas.</p></div>
-            <div><h3>Agência</h3><p>Processo formal e estruturado, com reuniões, relatórios e supervisão contínua.</p></div>
-        </div>
-    </div>
+        <table>
+            <tr>
+                <th>Opção</th>
+                <th>Processo</th>
+            </tr>
+            <tr>
+                <td>Asura</td>
+                <td>Processo ágil e transparente, com comunicação constante e entrega em fases.</td>
+            </tr>
+            <tr>
+                <td>Freelancer</td>
+                <td>Processo mais informal, com comunicação variável e entrega por etapas.</td>
+            </tr>
+            <tr>
+                <td>Agência</td>
+                <td>Processo estruturado, com reuniões regulares e revisões formais.</td>
+            </tr>
+        </table>
+        <div class="descricao">O processo pode ser ajustado conforme o tipo de projeto e as expectativas do cliente.</div>
+    </section>
 
-    <div class="section">
+    <section>
         <h2>Vantagens e Limitações</h2>
-        <div class="table">
-            <div><h3>Asura</h3><p><strong>Vantagens:</strong> Custo previsível, agilidade, foco em resultados. <br><strong>Limitações:</strong> Menor flexibilidade e escopo limitado.</p></div>
-            <div><h3>Freelancer</h3><p><strong>Vantagens:</strong> Flexibilidade e custo variável. <br><strong>Limitações:</strong> Risco de inconsistência e falta de suporte contínuo.</p></div>
-            <div><h3>Agência</h3><p><strong>Vantagens:</strong> Suporte especializado e gestão de recursos. <br><strong>Limitações:</strong> Custo elevado e processo mais lento.</p></div>
-        </div>
-    </div>
+        <table>
+            <tr>
+                <th>Opção</th>
+                <th>Vantagens</th>
+                <th>Limitações</th>
+            </tr>
+            <tr>
+                <td>Asura</td>
+                <td>Preço fixo, comunicação direta, flexibilidade.</td>
+                <td>Requer gestão eficiente e compromisso do cliente.</td>
+            </tr>
+            <tr>
+                <td>Freelancer</td>
+                <td>Flexibilidade, custo variável, personalização.</td>
+                <td>Menor controle sobre o processo, risco de custos ocultos.</td>
+            </tr>
+            <tr>
+                <td>Agência</td>
+                <td>Profissionais especializados, processos padronizados, suporte contínuo.</td>
+                <td>Custo elevado, possíveis custos fixos e menor flexibilidade.</td>
+            </tr>
+        </table>
+        <div class="descricao">A escolha depende da complexidade do projeto, do orçamento e das expectativas do cliente.</div>
+    </section>
 
-    <div class="conclusion">
-        <h2>Conclusão</h2>
-        <p>Escolher entre Asura, freelancer ou agência depende do porte do projeto, do orçamento disponível e da complexidade necessária. Cada opção tem seu lugar e é adequada para diferentes contextos. Avalie suas necessidades e prioridades antes de tomar uma decisão.</p>
-    </div>
+    <footer>
+        &copy; 2025 Comparação de Serviços Digitais. Todos os direitos reservados.
+    </footer>
 
     <script src="/assets/visit.js" defer></script>
 </body>
