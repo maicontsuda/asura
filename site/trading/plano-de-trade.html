@@ -23,50 +23,65 @@
             margin: 20px;
             padding: 20px;
             background-color: #1e1e1e;
-            border-left: 5px solid #00ffcc;
+            border-radius: 8px;
         }
         h2 {
-            color: #00ffcc;
+            color: #ffffff;
+            margin-top: 0;
         }
-        ul, ol {
+        p {
+            line-height: 1.6;
+        }
+        ul {
             padding-left: 20px;
         }
-        table {
+        .checklist li::before {
+            content: "✓";
+            color: #00ff88;
+            margin-right: 8px;
+        }
+        .checklist li {
+            font-weight: bold;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 5px solid #00ff88;
+            margin-top: 20px;
+        }
+        .aviso p {
+            font-style: italic;
+            font-size: 0.95em;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+        }
+        .template {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+        .template h3 {
+            color: #ffffff;
+        }
+        .template table {
             width: 100%;
             border-collapse: collapse;
             margin-top: 10px;
         }
-        th, td {
-            border: 1px solid #555;
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background-color: #2a2a2a;
-        }
-        .checklist li {
-            margin-bottom: 8px;
-        }
-        .checklist li::before {
-            content: "✅";
-            margin-right: 8px;
-            color: #00ffcc;
-        }
-        footer {
-            background-color: #1e1e1e;
-            padding: 15px;
+        .template th, .template td {
+            border: 1px solid #444;
+            padding: 8px;
             text-align: center;
-            font-size: 0.9em;
-            color: #aaa;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #ff4081;
-            margin-top: 20px;
+        .template th {
+            background-color: #3a3a3a;
         }
-        .aviso p {
-            color: #ff4081;
+        .template tr:nth-child(even) {
+            background-color: #2a2a2a;
         }
     </style>
 </head>
@@ -74,113 +89,70 @@
     <header>
         <h1>Plano de Trade - Modelo para Operações</h1>
     </header>
-
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente o objetivo da operação, seja por meio de ganho fixo, proteção de capital ou desenvolvimento de estratégia.</p>
+        <p>Defina claramente os objetivos da sua estratégia de trade. Exemplos: alavancar o capital em 20% em 6 meses, manter uma taxa de acerto de 60% em operações de longo prazo, ou obter um retorno médio de 2% por mês.</p>
     </section>
-
     <section>
         <h2>Mercados</h2>
-        <p>Selecione o mercado em que você deseja operar, como ações, forex, criptomoedas, ou outros. Defina a moeda base e a moeda de destino, se aplicável.</p>
+        <p>Escolha os mercados que deseja operar. Exemplos: forex (EUR/USD, GBP/USD), ações (B3, NYSE), criptomoedas (BTC/USD, ETH/USD) ou índices (Dow Jones, NIKKEI).</p>
     </section>
-
     <section>
         <h2>Horários</h2>
-        <table>
-            <tr>
-                <th>Dia da Semana</th>
-                <th>Horário de Abertura</th>
-                <th>Horário de Fechamento</th>
-            </tr>
-            <tr>
-                <td>Segunda</td>
-                <td>08:00</td>
-                <td>17:00</td>
-            </tr>
-            <tr>
-                <td>Terça</td>
-                <td>08:00</td>
-                <td>17:00</td>
-            </tr>
-            <tr>
-                <td>Quarta</td>
-                <td>08:00</td>
-                <td>17:00</td>
-            </tr>
-            <tr>
-                <td>Quinta</td>
-                <td>08:00</td>
-                <td>17:00</td>
-            </tr>
-            <tr>
-                <td>Sexta</td>
-                <td>08:00</td>
-                <td>17:00</td>
-            </tr>
-            <tr>
-                <td>Sábado</td>
-                <td>10:00</td>
-                <td>15:00</td>
-            </tr>
-            <tr>
-                <td>Domingo</td>
-                <td>10:00</td>
-                <td>15:00</td>
-            </tr>
-        </table>
+        <p>Defina os horários de operação. Exemplo: operar apenas de segunda a sexta-feira, entre 08:00 e 16:00 (horário de Brasília), com pausas para análise e planejamento.</p>
     </section>
-
     <section>
         <h2>Regras de Entrada e Saída</h2>
         <ul>
-            <li>Entrada: Apenas em níveis de suporte ou resistência com confirmação de candle.</li>
-            <li>Saída: Utilize stop loss e take profit fixos, ou alinhados com a tendência do mercado.</li>
-            <li>Regra de 2%: Não ultrapasse 2% do capital em nenhuma operação.</li>
+            <li>Entrada: Só operar com confirmação de sinal (ex: breakout, breakout com volume, candle de reversão).</li>
+            <li>Saída: Utilizar stop loss e take profit pré-definidos, com regra de 1:2 ou 1:3 (risco/recompensa).</li>
+            <li>Regra de reentrada: Após uma perda, aguardar 2 dias antes de tentar reentrar na mesma operação.</li>
         </ul>
     </section>
-
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Defina um limite máximo de perdas diárias, como 1% do capital total, para proteger contra variações inesperadas.</p>
+        <p>Defina o limite máximo de perdas diários, como 2% do capital. Se o limite for ultrapassado, interrompa as operações do dia e revise a estratégia.</p>
     </section>
-
     <section>
         <h2>Checklist Antes de Abrir Operação</h2>
         <ul class="checklist">
-            <li>Verifique se as condições técnicas estão alinhadas com o plano.</li>
-            <li>Confirme a confiabilidade dos indicadores e sinais.</li>
-            <li>Verifique o nível de risco em relação ao capital.</li>
-            <li>Assegure-se de ter um plano de saída definido.</li>
+            <li>Verifique se o sinal está alinhado com o plano de trade.</li>
+            <li>Confirme que o mercado está em um cenário de alta ou baixa.</li>
+            <li>Verifique se as condições técnicas estão atendidas (suporte/resistência, volume, indicadores).</li>
+            <li>Assegure-se de ter o stop loss e take profit definidos.</li>
+            <li>Verifique se o capital está dentro do limite permitido.</li>
         </ul>
     </section>
-
     <section>
         <h2>Template de Registro</h2>
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Operação</th>
-                <th>Entrada</th>
-                <th>Saída</th>
-                <th>Resultado</th>
-                <th>Comentário</th>
-            </tr>
-            <tr>
-                <td>2025-04-05</td>
-                <td>Compra de BTC/USD</td>
-                <td>30.000</td>
-                <td>30.500</td>
-                <td>+1.666</td>
-                <td>Entrada em suporte, saída em resistência.</td>
-            </tr>
-        </table>
+        <div class="template">
+            <h3>Operação #001</h3>
+            <table>
+                <tr>
+                    <th>Data</th>
+                    <th>Operação</th>
+                    <th>Preço de Entrada</th>
+                    <th>Stop Loss</th>
+                    <th>Take Profit</th>
+                    <th>Resultado</th>
+                </tr>
+                <tr>
+                    <td>01/05/2025</td>
+                    <td>Compra EUR/USD</td>
+                    <td>1.0820</td>
+                    <td>1.0780</td>
+                    <td>1.0860</td>
+                    <td>+40 pips</td>
+                </tr>
+            </table>
+        </div>
     </section>
-
     <div class="aviso">
-        <p><strong>Aviso:</strong> O conteúdo apresentado é educacional e não constitui recomendação ou orientação financeira. As operações no mercado financeiro envolvem riscos e podem resultar em perdas.</p>
+        <p>Este conteúdo é apenas educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem risco de perda de capital.</p>
     </div>
-
+    <footer>
+        <p>© 2025 - Plano de Trade Modelo</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
