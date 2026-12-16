@@ -2,12 +2,12 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo de Estratégia</title>
+    <title>Plano de Trade - Modelo para Operações</title>
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
         }
@@ -17,134 +17,170 @@
             text-align: center;
         }
         h1 {
-            margin: 0;
-            font-size: 24px;
+            color: #ffffff;
         }
         section {
             margin: 20px;
             padding: 20px;
             background-color: #1e1e1e;
-            border-radius: 8px;
+            border-left: 5px solid #00ffcc;
         }
         h2 {
-            margin-top: 0;
-            font-size: 20px;
-            border-bottom: 2px solid #444;
-            padding-bottom: 8px;
+            color: #00ffcc;
         }
-        ul {
-            list-style-type: none;
-            padding-left: 0;
+        ul, ol {
+            padding-left: 20px;
         }
-        li {
-            margin-bottom: 10px;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
         }
-        .checklist {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .checklist input {
-            margin-right: 10px;
-        }
-        .registro {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        .registro input, .registro select {
+        th, td {
+            border: 1px solid #555;
             padding: 10px;
-            font-size: 14px;
-            border: 1px solid #555;
-            border-radius: 5px;
-            background-color: #2e2e2e;
-            color: #e0e0e0;
+            text-align: left;
         }
-        .aviso {
-            margin-top: 30px;
-            padding: 15px;
-            background-color: #2e2e2e;
-            border: 1px solid #555;
-            border-radius: 8px;
-            font-style: italic;
+        th {
+            background-color: #2a2a2a;
+        }
+        .checklist li {
+            margin-bottom: 8px;
+        }
+        .checklist li::before {
+            content: "✅";
+            margin-right: 8px;
+            color: #00ffcc;
         }
         footer {
+            background-color: #1e1e1e;
+            padding: 15px;
             text-align: center;
-            margin-top: 40px;
-            font-size: 12px;
-            color: #888;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #ff4081;
+            margin-top: 20px;
+        }
+        .aviso p {
+            color: #ff4081;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo de Estratégia</h1>
+        <h1>Plano de Trade - Modelo para Operações</h1>
     </header>
+
     <section>
         <h2>Objetivos</h2>
-        <ul>
-            <li>Obter lucro consistente a longo prazo com operações estrategicamente planejadas.</li>
-            <li>Gerenciar riscos de forma controlada e evitar perdas excessivas.</li>
-            <li>Mantener disciplina e evitar emoções durante a operação.</li>
-        </ul>
+        <p>Defina claramente o objetivo da operação, seja por meio de ganho fixo, proteção de capital ou desenvolvimento de estratégia.</p>
     </section>
+
     <section>
         <h2>Mercados</h2>
-        <ul>
-            <li>Forex: EUR/USD, GBP/USD, USD/JPY.</li>
-            <li>Índices: DAX, S&P 500, NIKKEI 225.</li>
-            <li>Metais: Ouro, Prata.</li>
-        </ul>
+        <p>Selecione o mercado em que você deseja operar, como ações, forex, criptomoedas, ou outros. Defina a moeda base e a moeda de destino, se aplicável.</p>
     </section>
+
     <section>
-        <h2>Horários de Operação</h2>
-        <ul>
-            <li>Horário de negociação: 08:00 às 16:00 (horário de Brasília).</li>
-            <li>Operações apenas em dias úteis.</li>
-            <li>Recesso de 15 minutos após o fechamento do mercado.</li>
-        </ul>
+        <h2>Horários</h2>
+        <table>
+            <tr>
+                <th>Dia da Semana</th>
+                <th>Horário de Abertura</th>
+                <th>Horário de Fechamento</th>
+            </tr>
+            <tr>
+                <td>Segunda</td>
+                <td>08:00</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Terça</td>
+                <td>08:00</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Quarta</td>
+                <td>08:00</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Quinta</td>
+                <td>08:00</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Sexta</td>
+                <td>08:00</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Sábado</td>
+                <td>10:00</td>
+                <td>15:00</td>
+            </tr>
+            <tr>
+                <td>Domingo</td>
+                <td>10:00</td>
+                <td>15:00</td>
+            </tr>
+        </table>
     </section>
+
     <section>
         <h2>Regras de Entrada e Saída</h2>
         <ul>
-            <li>Entrada apenas com confirmação de tendência (vela de alta ou baixa).</li>
-            <li>Stop Loss fixo em 2% do capital.</li>
-            <li>Take Profit em 2 a 3% do capital.</li>
-            <li>Reentrada só após 50 pips de movimento.</li>
+            <li>Entrada: Apenas em níveis de suporte ou resistência com confirmação de candle.</li>
+            <li>Saída: Utilize stop loss e take profit fixos, ou alinhados com a tendência do mercado.</li>
+            <li>Regra de 2%: Não ultrapasse 2% do capital em nenhuma operação.</li>
         </ul>
     </section>
+
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <ul>
-            <li>Perda máxima diária: 1% do capital.</li>
-            <li>Se atingido, interromper todas as operações do dia.</li>
-            <li>Reanálise do plano no início da próxima sessão.</li>
-        </ul>
+        <p>Defina um limite máximo de perdas diárias, como 1% do capital total, para proteger contra variações inesperadas.</p>
     </section>
+
     <section>
         <h2>Checklist Antes de Abrir Operação</h2>
-        <div class="checklist">
-            <label><input type="checkbox"> Verificar tendências de curto e médio prazo.</label>
-            <label><input type="checkbox"> Confirmar níveis de suporte/resistência.</label>
-            <label><input type="checkbox"> Verificar volume de negociação.</label>
-            <label><input type="checkbox"> Confirmar confirmação de candle.</label>
-            <label><input type="checkbox"> Verificar se está dentro do horário de operação.</label>
-        </div>
+        <ul class="checklist">
+            <li>Verifique se as condições técnicas estão alinhadas com o plano.</li>
+            <li>Confirme a confiabilidade dos indicadores e sinais.</li>
+            <li>Verifique o nível de risco em relação ao capital.</li>
+            <li>Assegure-se de ter um plano de saída definido.</li>
+        </ul>
     </section>
+
     <section>
         <h2>Template de Registro</h2>
-        <div class="registro">
-            <label>Data: <input type="date" required></label>
-            <label>Par: <select required><option value="">Selecione</option><option value="EUR/USD">EUR/USD</option><option value="GBP/USD">GBP/USD</option></select></label>
-            <label>Entrada: <input type="text" placeholder="Preço de entrada" required></label>
-            <label>Stop Loss: <input type="text" placeholder="Preço de stop" required></label>
-            <label>Take Profit: <input type="text" placeholder="Preço de take profit" required></label>
-            <label>Resultado: <input type="text" placeholder="Lucro/perda" required></label>
-        </div>
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Operação</th>
+                <th>Entrada</th>
+                <th>Saída</th>
+                <th>Resultado</th>
+                <th>Comentário</th>
+            </tr>
+            <tr>
+                <td>2025-04-05</td>
+                <td>Compra de BTC/USD</td>
+                <td>30.000</td>
+                <td>30.500</td>
+                <td>+1.666</td>
+                <td>Entrada em suporte, saída em resistência.</td>
+            </tr>
+        </table>
     </section>
+
     <div class="aviso">
-        * Conteúdo educacional. Não é recomendação de investimento. A negociação de forex e outros mercados financeiros envolve risco de perda de capital.
+        <p><strong>Aviso:</strong> O conteúdo apresentado é educacional e não constitui recomendação ou orientação financeira. As operações no mercado financeiro envolvem riscos e podem resultar em perdas.</p>
     </div>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
