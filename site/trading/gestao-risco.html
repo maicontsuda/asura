@@ -6,7 +6,7 @@
     <style>
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
             line-height: 1.6;
@@ -19,40 +19,41 @@
         h1 {
             color: #ffffff;
         }
-        .container {
+        section {
+            padding: 30px;
             max-width: 1000px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-radius: 8px;
+            margin: auto;
         }
         h2 {
             color: #ffffff;
-            margin-top: 30px;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 5px;
         }
         p {
-            margin-bottom: 15px;
+            font-size: 16px;
         }
         ul {
-            margin-bottom: 20px;
-        }
-        .aviso {
-            margin-top: 40px;
-            font-style: italic;
-            color: #cccccc;
-            text-align: center;
-        }
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            color: #888888;
+            padding-left: 20px;
         }
         a {
-            color: #00ffcc;
+            color: #00bcd4;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
+            color: #999;
+            font-size: 14px;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 4px solid #00bcd4;
+            margin: 20px 0;
         }
     </style>
 </head>
@@ -60,29 +61,31 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <div class="container">
+    <section>
+        <p>A gestão de risco é um dos pilares fundamentais da operação no mercado financeiro. Seja em trading, investimentos ou negócios em geral, entender e controlar os riscos é essencial para preservar o capital e aumentar as chances de sucesso a longo prazo.</p>
+        
         <h2>Risco por Operação</h2>
-        <p>Em operações financeiras, é fundamental limitar o risco por operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso significa que, em caso de perda, o impacto no capital será mínimo, permitindo que o trader continue operando sem comprometer sua posição financeira.</p>
-
+        <p>É comum que operadores definam um risco máximo por operação, geralmente entre 1% e 2% do capital total. Isso significa que, em caso de perda, o valor máximo que se pode perder em uma única transação é limitado, evitando que o capital seja comprometido de forma excessiva.</p>
+        
         <h2>Stop Loss e Take Profit</h2>
-        <p>Stop Loss é uma ordem que limita as perdas ao definir um ponto de venda automática em caso de movimento adverso. Já o Take Profit é o ponto onde a operação é encerrada ao atingir um ganho almejado. Juntos, esses ferramentas ajudam a manter a disciplina e a consistência nas operações.</p>
-
+        <p>Os stop loss e take profit são ferramentas essenciais para definir limites de perda e ganho em uma operação. O stop loss protege contra perdas maiores, enquanto o take profit garante que o lucro seja capturado antes que o mercado mude de direção.</p>
+        
         <h2>Position Sizing</h2>
-        <p>O Position Sizing refere-se ao tamanho da posição que o trader decide abrir em cada operação. Ele deve ser calculado com base no risco aceitável e no capital disponível, garantindo que cada operação seja gerenciada com responsabilidade.</p>
-
+        <p>O position sizing refere-se ao tamanho da posição que será aberta em uma operação. Ele deve ser calculado com base no risco por operação e no stop loss, garantindo que a exposição ao risco seja controlada.</p>
+        
         <h2>Risco/Retorno</h2>
-        <p>O risco/retorno é a relação entre o potencial de perda e o potencial de ganho de uma operação. Uma boa gestão de risco busca manter essa relação equilibrada, geralmente com um risco/retorno de 1:2 ou maior, significando que o potencial de ganho é pelo menos o dobro do risco.</p>
-
+        <p>O risco/retorno é a relação entre o potencial de perda e o potencial de ganho. Operações com boa relação risco/retorno são mais sustentáveis a longo prazo, pois oferecem maior probabilidade de sucesso.</p>
+        
         <h2>Drawdown</h2>
-        <p>Drawdown é a perda acumulada do capital em relação ao máximo atingido. Ele é um indicador importante para medir a volatilidade e a consistência de uma estratégia de trading. Um drawdown controlado é essencial para a sobrevivência a longo prazo.</p>
-
+        <p>O drawdown é a perda acumulada em relação ao valor máximo atingido. Ele mostra o impacto de uma sequência de perdas e é um indicador importante para avaliar a resiliência de uma estratégia.</p>
+        
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por falta de disciplina, emocionalidade, falta de planejamento e não respeitarem os limites de risco. A maioria não tem uma estratégia clara, não controla o capital e acaba levando perdas consecutivas, o que pode levar à falência.</p>
-
+        <p>Muitos traders perdem dinheiro por falta de disciplina, gestão de risco inadequada, emoções ou falta de planejamento. A maioria dos operadores não segue regras claras, o que leva a decisões impulsivas e à perda de capital.</p>
+        
         <div class="aviso">
-            <p>Este conteúdo é educacional e não é uma recomendação de investimento.</p>
+            <strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. A decisão de operar no mercado financeiro deve ser feita com cuidado e baseada em análise própria.
         </div>
-    </div>
+    </section>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
