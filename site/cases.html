@@ -20,36 +20,36 @@
 
         header h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
             color: #ffffff;
         }
 
         .container {
+            padding: 40px 20px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 20px;
+            margin: auto;
         }
 
-        .case-study {
+        .case {
             background-color: #1a1a1a;
-            border-radius: 10px;
+            border-left: 6px solid #4caf50;
             padding: 25px;
             margin-bottom: 40px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
         }
 
-        .case-study h2 {
+        .case h2 {
+            margin-top: 0;
             color: #ffffff;
-            margin-bottom: 15px;
         }
 
-        .case-study p {
-            margin: 5px 0;
+        .case p {
+            margin: 10px 0;
         }
 
-        .case-study .highlight {
-            color: #ff9800;
+        .case .result {
             font-weight: bold;
+            color: #4caf50;
         }
 
         footer {
@@ -60,29 +60,33 @@
             font-size: 0.9em;
         }
 
-        .case-study .result {
-            margin-top: 20px;
+        .case .subtitle {
+            color: #cccccc;
+            margin-top: 15px;
+            font-size: 1.1em;
+        }
+
+        .case .client {
             font-style: italic;
+            color: #bbbbbb;
+            margin-bottom: 10px;
         }
 
-        .case-study .result span {
-            color: #00ff98;
+        .case .result {
+            font-weight: bold;
+            color: #4caf50;
         }
 
-        .case-study .result strong {
-            color: #ffffff;
+        .case .delivery {
+            color: #cccccc;
         }
 
-        .case-study .result em {
-            color: #ffffff;
+        .case .order {
+            color: #dddddd;
         }
 
-        .case-study .result .result-text {
-            color: #ffffff;
-        }
-
-        .case-study .result .result-text strong {
-            color: #00ff98;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -91,25 +95,31 @@
         <h1>Estudos de Caso - Asura</h1>
     </header>
     <div class="container">
-        <div class="case-study">
-            <h2>Cliente: Loja de Plantas "Verde e Fresco"</h2>
-            <p>O cliente buscou um site moderno e intuitivo para vender suas plantas de interiores. A necessidade era de destacar os produtos e facilitar a navegação para os clientes, que eram principalmente pessoas que buscavam ambientes mais saudáveis e naturais.</p>
-            <p><strong>Entregue:</strong> Um site com categorias de plantas, descrições completas com imagens de alta qualidade, opção de carrinho de compras e sistema de pagamento integrado. O site também incluía uma seção de dicas de cuidados com plantas.</p>
-            <p><strong>Resultado esperado:</strong> <span class="result-text"><strong>Aumento de 40% nas vendas nos primeiros 3 meses, com uma experiência de usuário melhorada.</strong></span></p>
+        <div class="case">
+            <div class="client">Cliente: Loja de Plantas "Verde e Fresco"</div>
+            <h2>Estudo de Caso 1</h2>
+            <p class="subtitle">Um cliente que desejava reestruturar sua loja e melhorar a experiência do cliente.</p>
+            <p class="order">Pedido: Reorganização do layout da loja, criação de um espaço para vendas online e um sistema de gestão de estoque.</p>
+            <p class="delivery">Entregue: Reorganização do layout físico, integração de um site com funcionalidades de e-commerce e um sistema de controle de estoque.</p>
+            <p class="result">Resultado esperado: Aumento de 40% nas vendas online e melhoria na eficiência operacional.</p>
         </div>
 
-        <div class="case-study">
-            <h2>Cliente: Doceria Artesanal "Doce da Vovó"</h2>
-            <p>A doceria, conhecida por seus doces caseiros e artesanais, precisava de uma presença online para atender pedidos online e aumentar sua visibilidade. O principal desafio era transmitir a autenticidade e o sabor caseiro através da web.</p>
-            <p><strong>Entregue:</strong> Um site com menu completo, fotos de produtos, opção de pedidos online e um blog com receitas e histórias da doceria. O layout era acolhedor e com tons de amarelo e bege para transmitir calor e aconchego.</p>
-            <p>< <strong>Resultado esperado:</strong> <span class="result-text"><strong>Aumento de 60% nas vendas online em 6 meses, com maior reconhecimento da marca local.</strong></span></p>
+        <div class="case">
+            <div class="client">Cliente: Doceria "Doce do Brasil"</div>
+            <h2>Estudo de Caso 2</h2>
+            <p class="subtitle">Uma doceria artesanal que precisava de um layout moderno e um site para divulgar seus produtos.</p>
+            <p class="order">Pedido: Desenvolvimento de um site responsivo com catálogo de produtos e sistema de pedidos online.</p>
+            <p class="delivery">Entregue: Um site com design moderno, integração com sistemas de pagamento e um sistema de gestão de pedidos.</p>
+            <p class="result">Resultado esperado: Expansão de 30% no público-alvo e aumento de 25% nas vendas online.</p>
         </div>
 
-        <div class="case-study">
-            <h2>Cliente: Estúdio de Tatuagem "Marcas de Vida"</h2>
-            <p>O estúdio de tatuagem buscava um site que fosse profissional, apresentasse o portfólio de artistas e facilitasse a agendamento de consultas. O principal objetivo era conquistar clientes que buscavam tatuagens com significado pessoal.</p>
-            <p><strong>Entregue:</strong> Um site com galeria de tatuagens, informações sobre os artistas, agendamento online, e uma área de contato. O design era minimalista, com cores neutras e foco nas imagens para destacar a qualidade do trabalho.</p>
-            <p><strong>Resultado esperado:</strong> <span class="result-text"><strong>Aumento de 50% nas consultas agendadas em 4 meses, com maior engajamento com o público-alvo.</strong></span></p>
+        <div class="case">
+            < <div class="client">Cliente: Estúdio de Tatuagem "Pele e Tinta"</div>
+            <h2>Estudo de Caso 3</h2>
+            <p class="subtitle">Um estúdio de tatuagem que desejava melhorar sua imagem e atrair mais clientes.</p>
+            <p class="order">Pedido: Rebranding da marca, criação de um site com portfólio e agendamento online.</p>
+            <p class="delivery">Entregue: Um novo branding, site com portfólio de tatuagens e sistema de agendamento de consultas.</p>
+            <p class="result">Resultado esperado: Aumento de 50% na demanda de agendamentos e maior reconhecimento da marca.</p>
         </div>
     </div>
     <script src="/assets/visit.js" defer></script>
