@@ -18,7 +18,7 @@
         }
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 24px;
         }
         main {
             padding: 20px;
@@ -29,39 +29,32 @@
             margin-top: 20px;
         }
         th, td {
-            border: 1px solid #444;
-            padding: 12px;
-            text-align: center;
+            border: 1px solid #555;
+            padding: 10px;
+            text-align: left;
         }
         th {
             background-color: #333;
         }
-        tr:nth-child(even) {
-            background-color: #222;
+        .criterio {
+            font-weight: bold;
         }
         .nota {
             font-weight: bold;
-            color: #00ff88;
+            color: #ff6600;
         }
-        .avaliacao {
-            margin-top: 30px;
-            padding: 20px;
-            background-color: #222;
-            border: 1px solid #444;
-            border-radius: 8px;
-        }
-        .avaliacao h2 {
-            margin-top: 0;
-        }
-        .avaliacao p {
-            margin: 10px 0;
+        .observacao {
+            color: #999;
         }
         footer {
+            background-color: #2a2a2a;
             text-align: center;
             padding: 15px;
-            background-color: #1e1e1e;
-            color: #aaa;
             margin-top: 40px;
+        }
+        footer p {
+            margin: 0;
+            font-size: 14px;
         }
     </style>
 </head>
@@ -70,63 +63,60 @@
         <h1>Critérios para Avaliação de Conteúdo</h1>
     </header>
     <main>
-        <p>Avaliar um conteúdo é uma etapa fundamental para garantir que ele atenda às expectativas do cliente. Abaixo estão os critérios objetivos que devem ser considerados para uma avaliação eficiente e consistente.</p>
-        
-        <h2>Clareza</h2>
-        <p>O conteúdo deve ser compreensível, direto e sem ambiguidades. A mensagem principal deve ser transmitida de forma clara, sem confusão ou redundâncias.</p>
-        
-        <h2>Aderência ao Briefing</h2>
-        <p>É essencial que o conteúdo esteja alinhado com os objetivos, público-alvo, tonalidade e recursos definidos no briefing. Qualquer desvio pode comprometer a eficácia do material.</p>
-        
-        <h2>Tom</h2>
-        <p>O tom do conteúdo deve ser adequado ao público-alvo e ao objetivo da comunicação. Ele deve ser profissional, amigável, formal ou informal, conforme solicitado.</p>
-        
-        <h2>Estrutura</h2>
-        <p>A estrutura do conteúdo deve ser lógica e bem organizada, com introdução, desenvolvimento e conclusão. Parágrafos devem ser curtos e bem definidos.</p>
-        
-        <h2>Erros de Português</h2>
-        <p>É fundamental que o conteúdo esteja livre de erros gramaticais, ortográficos e de pontuação. A linguagem deve ser correta e profissional.</p>
-        
-        <h2>Chamada para a Ação</h2>
-        <p>O conteúdo deve conter uma chamada para ação clara e direta, incentivando o público a agir, seja para comprar, se inscrever, visitar um site, etc.</p>
-        
-        <div class="avaliacao">
-            <h2>Avaliação</h2>
-            <p>Para cada critério, atribua uma nota de 0 a 10, onde 10 é a nota máxima. A soma das notas dará um total de 60 pontos.</p>
-            <table>
-                <tr>
-                    <th>Critério</th>
-                    <th>Nota</th>
-                </tr>
-                <tr>
-                    <td>Clareza</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-                <tr>
-                    <td>Aderência ao Briefing</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-                <tr>
-                    <td>Tom</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-                <tr>
-                    <td>Estrutura</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-                <tr>
-                    <td>Erros de Português</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-                <tr>
-                    <td>Chamada para a Ação</td>
-                    <td><span class="nota">0</span></td>
-                </tr>
-            </table>
-        </div>
+        <p>Esta página oferece critérios objetivos para que o cliente avalie o conteúdo recebido. Cada critério é avaliado com uma nota de 0 a 5, com base em fatores específicos. A tabela abaixo detalha cada critério e como ele deve ser avaliado.</p>
+
+        <p><strong>Clareza:</strong> O conteúdo deve ser compreensível, sem ambiguidades e com linguagem direta. O leitor deve conseguir entender o propósito e a mensagem principal sem dificuldade.</p>
+
+        <p><strong>Aderência ao Briefing:</strong> O conteúdo deve seguir rigorosamente os objetivos, diretrizes e informações fornecidas no briefing. Desvios relevantes impactam negativamente a pontuação.</p>
+
+        <p><s>Tom:</s> O tom do conteúdo deve ser apropriado ao público-alvo e ao contexto da comunicação. Ele deve ser consistente e alinhar-se ao propósito do conteúdo.</p>
+
+        <p><strong>Estrutura:</strong> O conteúdo deve ter uma organização lógica e clara, com introdução, desenvolvimento e conclusão. Parágrafos devem ser curtos e bem definidos.</p>
+
+        <p><strong>Erros de Português:</strong> O conteúdo deve ser gramaticalmente correto, com ortografia, pontuação e uso de termos adequados. Erros frequentes ou graves prejudicam a pontuação.</p>
+
+        <p><strong>Chamada para a Ação:</strong> O conteúdo deve incluir uma chamada para ação clara e direta, incentivando o leitor a agir de maneira específica.</p>
+
+        <table>
+            <tr>
+                <th>Critério</th>
+                <th>Nota</th>
+                <th>Observação</th>
+            </tr>
+            <tr>
+                <td class="criterio">Clareza</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Avalie com base na compreensão do conteúdo.</td>
+            </tr>
+            <tr>
+                <td class="criterio">Aderência ao Briefing</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Verifique se o conteúdo segue as diretrizes fornecidas.</td>
+            </tr>
+            <tr>
+                <td class="criterio">Tom</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Avalie se o tom é adequado ao público e ao propósito.</td>
+            </tr>
+            <tr>
+                <td class="criterio">Estrutura</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Verifique a organização e a coesão do conteúdo.</td>
+            </tr>
+            <tr>
+                <td class="criterio">Erros de Português</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Conte os erros e avalie a correção do conteúdo.</td>
+            </tr>
+            <tr>
+                <td class="criterio">Chamada para a Ação</td>
+                <td><span class="nota">0 a 5</span></td>
+                <td class="observacao">Avalie se há uma chamada clara e direta.</td>
+            </tr>
+        </table>
     </main>
     <footer>
-        &copy; 2025 - Avaliação de Conteúdo. Todos os direitos reservados.
+        <p>© 2025 - Todos os direitos reservados</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
