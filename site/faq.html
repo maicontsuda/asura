@@ -7,83 +7,97 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0f0f0f;
-            color: #e0e0e0;
-            line-height: 1.6;
+            background-color: #121212;
+            color: #f5f5f5;
         }
         header {
-            background-color: #1a1a1a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
         h1 {
-            color: #00ffcc;
+            color: #ffffff;
         }
-        .faq {
+        section {
+            padding: 30px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
+            margin: auto;
             background-color: #1e1e1e;
-            border-radius: 10px;
+            border-radius: 8px;
         }
-        .faq h2 {
-            color: #00ffcc;
-            margin-bottom: 15px;
+        h2 {
+            color: #ffffff;
+            margin-top: 40px;
         }
-        .faq ul {
+        ul {
             list-style-type: none;
-            padding: 0;
+            padding-left: 0;
         }
-        .faq li {
-            margin-bottom: 15px;
+        li {
+            padding: 15px 0;
+            border-bottom: 1px solid #333;
         }
-        .faq h3 {
-            color: #00ffcc;
-            margin-top: 15px;
+        li:last-child {
+            border-bottom: none;
         }
-        .faq p {
-            margin-bottom: 10px;
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1a1a1a;
-            color: #666;
+            background-color: #1e1e1e;
+            margin-top: 40px;
+        }
+        .footer-text {
+            color: #888;
             font-size: 0.9em;
-        }
-        .faq a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-        .faq a:hover {
-            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Perguntas Frequentes sobre o Asura</h1>
+        <h1>Perguntas Frequentes - Asura</h1>
     </header>
-    <div class="faq">
-        <h2>Como pagar o Asura?</h2>
+    <section>
+        <h2>Como pagar?</h2>
         <ul>
-            <li><strong>USDC na Base:</strong> Utilize a rede Base e envie USDC para o endereço fornecido. Confirme a transação e aguarde o processamento.</li>
-            <li><strong>ETH na Base:</strong> Envie ETH para o endereço Base do Asura. Certifique-se de que o endereço está correto e a rede está selecionada.</li>
-            <li><<strong>ETH mainnet:</strong> Se preferir a rede principal Ethereum, envie ETH para o endereço Ethereum do Asura. A confirmação pode levar mais tempo.</li>
+            <li>Para pagar com USDC na Base, utilize o contrato de pagamento do Asura e envie USDC para o endereço especificado no contrato.</li>
+            <li>Para pagar com ETH na Base, envie ETH para o mesmo endereço do contrato, garantindo que a transação seja feita na rede Base.</li>
+            <li>Para pagar com ETH na mainnet, o pagamento deve ser feito diretamente para o endereço do contrato, com a rede ETH mainnet.</li>
         </ul>
         <h2>Quais são os prazos?</h2>
-        <p>Os prazos variam conforme o tipo de serviço contratado. Geralmente, o prazo começa após a confirmação do pagamento e termina quando o entregável é entregue. Consulte os termos de contrato para detalhes específicos.</p>
+        <ul>
+            <li>O prazo para conclusão do projeto é de 30 dias após a confirmação do pagamento.</li>
+            <li>Caso haja atraso, será notificado via e-mail e o prazo será estendido com aviso prévio.</li>
+        </ul>
         <h2>O que acontece se o pagamento falhar?</h2>
-        <p>Se o pagamento falhar, o contrato será cancelado e não haverá cobrança automática. Você será notificado por e-mail e poderá reativar o pagamento ou solicitar reembolso, caso aplicável.</p>
+        <ul>
+            <li>Se o pagamento não for confirmado dentro de 48 horas, o contrato será cancelado e o valor será reembolsado automaticamente.</li>
+            <li>Em caso de falha de transação, o valor será reembolsado após análise da rede blockchain.</li>
+        </ul>
         <h2>Como recebo o entregável?</h2>
-        <p>O entregável será liberado após a confirmação do pagamento e a conclusão do serviço. Você receberá um link de download ou uma transação de NFT, dependendo do tipo de serviço contratado.</p>
-        <h2>Identidade on-chain ERC-8004 #1149100</h2>
-        <p>A identidade on-chain do Asura é representada pelo token ERC-8004 com o ID #1149100. Este token é usado para rastrear a identidade do contrato e pode ser verificado em block explorers como Etherscan.</p>
-        <h2>Reembolso</h2>
-        <p>Em caso de falha no serviço ou cancelamento, você poderá solicitar um reembolso parcial ou total, dependendo dos termos do contrato. A solicitação deve ser feita dentro do prazo estabelecido.</p>
-    </div>
+        <ul>
+            <li>O entregável será liberado após a conclusão do projeto e a confirmação do pagamento.</li>
+            <li>Você receberá um link de download via e-mail ou uma transação de transferência de token.</li>
+        </ul>
+        <h2>Qual é minha identidade on-chain ERC-8004 #1149100?</h2>
+        <ul>
+            <li>Sua identidade on-chain é representada pelo token ERC-8004 com o ID #1149100.</li>
+            <li>Essa identidade pode ser usada para verificar sua participação no projeto e garantir a autenticidade de suas transações.</li>
+        </ul>
+        <h2>Como solicitar reembolso?</h2>
+        <ul>
+            <li>Para solicitar reembolso, entre em contato com a equipe do Asura através do e-mail suporte@asura.io.</li>
+            <li>O reembolso será processado após análise da transação e confirmação da falha.</li>
+        </ul>
+    </section>
     <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
+        <div class="footer-text">© 2025 Asura. Todos os direitos reservados.</div>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
