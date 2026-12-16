@@ -1,160 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #1e1e1e;
-            padding: 20px;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 24px;
             color: #ffffff;
-        }
-        main {
+            font-family: Arial, sans-serif;
+            margin: 0;
             padding: 20px;
+        }
+        .glossario {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-size: 18px;
+        }
+        h1 {
+            text-align: center;
+            color: #0080ff;
         }
         .termo {
             margin-bottom: 20px;
         }
         .termo h2 {
-            color: #ffffff;
-            margin-bottom: 5px;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #00ff80;
         }
         .termo p {
-            color: #cccccc;
-            font-size: 14px;
+            margin-bottom: 5px;
         }
-        .termo .exemplo {
-            margin-top: 10px;
+        .termo span {
+            color: #ff6666;
+        }
+        .example {
             font-style: italic;
-            color: #bbbbbb;
+            color: #66ccff;
+        }
+        .example span {
+            color: #ffcc66;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888888;
-            font-size: 12px;
-        }
-        script {
-            display: none;
+            color: #999999;
+            font-size: 0.8em;
+            margin-top: 20px;
         }
     </style>
 </head>
 <body>
-    <header>
+    <div class="glossario">
         <h1>Glossário de Termos de Mercado</h1>
-    </header>
-    <main>
         <div class="termo">
-            <h2>Pip</h2>
-            <p>Unidade de medida de variação de preço em forex. Representa 0,0001 em pares de moedas.</p>
-            <p class="exemplo">Se o EUR/USD sobe de 1,1000 para 1,1005, houve um movimento de 5 pips.</p>
+            <h2>pip</h2>
+            <p>Representa o menor valor de movimento em uma cotação de moeda. Por exemplo, 1 pip em uma cotação de 1.12345 é 0.00001.</p>
+            <p><span>Exemplo:</span> Se a cotação do EUR/USD cai de 1.12345 para 1.12335, isso representa uma perda de 10 pips.</p>
         </div>
         <div class="termo">
-            <h2>Spread</h2>
-            <p>Diferença entre o preço de compra e venda de um ativo, expressa em pips ou pontos percentuais.</p>
-            <p class="exemplo">O spread do EUR/USD pode ser de 1,5 pip, ou seja, o preço de venda está 1,5 pip acima do preço de compra.</p>
+            <h2>spread</h2>
+            <p>A diferença entre o preço de compra e venda de um ativo. Também chamado de margem de comissão.</p>
+            <p><span>Exemplo:</span> Se o preço de compra do Bitcoin é de R$ 200.000,00 e o preço de venda é de R$ 200.100,00, o spread é de R$ 100,00.</p>
+        </div>
+        <!-- Outros termos de mercado aqui -->
+        <div class="termo">
+            <h2>take profit</h2>
+            <p>O montante de lucro que um trader deseja atingir antes de fechar uma posição. É definido com uma ordem de venda.</p>
+            <p><span>Exemplo:</span> Um trader abre uma posição comprando Bitcoin por R$ 200.000,00 e coloca um take profit de R$ 205.000,00, fechando a posição se o preço atingir esse valor.</p>
         </div>
         <div class="termo">
-            <h2>Lote</h2>
-            <p>Unidade de negociação padrão, geralmente 10.000 unidades da moeda base em forex.</p>
-            <p class="exemplo">Comprar 1 lote de EUR/USD significa posicionar 10.000 euros.</p>
+            <h2>long</h2>
+            <p>A posição de compra em um ativo. É quando um trader espera que o preço do ativo aumente e compra para vender mais tarde.</p>
+            <p><span>Exemplo:</span> Um trader compra Bitcoin por R$ 200.000,00, esperando que o preço suba para R$ 210.000,00, permitindo que ele venda com lucro.</p>
         </div>
         <div class="termo">
-            <h2>Alavancagem</h2>
-            <p>Capacidade de negociação com capital menor, ampliando o potencial de ganho e perda.</p>
-            <p class="exemplo">Com alavancagem de 1:100, um investidor com R$ 10.000 pode operar com R$ 1.000.000.</p>
+            <h2>short</h2>
+            <p>A posição de venda em um ativo. É quando um trader espera que o preço do ativo desça e vende para comprar mais tarde.</p>
+            <p><span>Exemplo:</span> Um trader vende Bitcoin por R$ 200.000,00, esperando que o preço caia para R$ 190.000,00, permitindo que ele compre de volta com lucro.</p>
         </div>
         <div class="termo">
-            <h2>Margem</h2>
-            <p>Quantia de dinheiro que o investidor deve manter em sua conta para garantir as operações.</p>
-            <p class="exemplo">A margem requerida para uma operação de 1 lote pode ser de R$ 5.000.</p>
+            <h2>gap</h2>
+            <p>Um intervalo de preços em que um ativo não se negocia, geralmente devido a uma grande mudança de preço em um curto período de tempo.</p>
+            <p><span>Exemplo:</span> Durante um feriado, a negociação de ações pode ficar suspensa, criando um gap entre o preço de fechamento do dia anterior e o preço de abertura do dia seguinte.</p>
         </div>
         <div class="termo">
-            <h2>Stop</h2>
-            <p>Ordem que limita a perda em uma operação, fechando a posição ao atingir um preço específico.</p>
-            <p class="exemplo">Um stop de 50 pips protege o investidor contra perdas excessivas.</p>
-        </div>
-        <div class="termo">
-            <h2>Take Profit</h2>
-            <p>Ordem que define o ponto de venda de uma operação, quando o preço atinge um nível desejado.</p>
-            <p class="exemplo">O take profit pode ser definido a 100 pips acima do preço de entrada.</p>
-        </div>
-        <div class="termo">
-            <h2>Long</h2>
-            <p>Posição comprada, com expectativa de que o preço suba.</p>
-            <p class="exemplo">Comprar EUR/USD em um long é esperar que o euro suba em relação ao dólar.</p>
-        </div>
-        <div class="termo">
-            <h2>Short</h2>
-            <p>Posição vendida, com expectativa de que o preço caia.</p>
-            <p class="exemplo">Vender EUR/USD em um short é esperar que o euro caia em relação ao dólar.</p>
-        </div>
-        <div class="termo">
-            <h2>Gap</h2>
-            <p>Variação abrupta no preço entre o fechamento de uma sessão e o início da próxima.</p>
-            <p class="exemplo">Um gap pode ocorrer após uma notícia impactante, como uma crise política.</p>
-        </div>
-        <div class="termo">
-            <h2>Volume</h2>
-            <p>Quantidade de negócios realizados em um ativo em um período de tempo.</p>
-            <p class="exemplo">Um alto volume pode indicar maior confiança dos investidores em uma tendência.</p>
+            <h2>volume</h2>
+            <p>A quantidade total de um ativo negociada em um determinado período de tempo.</p>
+            <p><span>Exemplo:</span> Se 10.000 contratos de Bitcoin foram negociados em um dia, então o volume diário é de 10.000 contratos.</p>
         </div>
         <div class="termo">
             <h2>RSI</h2>
-            <p>Índice de Força Relativa que mede a velocidade e o volume de mudanças de preço.</p>
-            <p class="exemplo">Um RSI acima de 70 indica possíveis níveis de sobrecompra.</p>
+            <p>O indicador RSI (Índice de Força Relativa) é usado para medir a força do movimento de preço de um ativo. Valores acima de 70 indicam overbought, enquanto valores abaixo de 30 indicam oversold.</p>
+            <p><span>Exemplo:</span> Se o RSI de um ativo está em 75, isso pode indicar que o ativo está sobrecomprado e pode sofrer uma correção de baixa.</p>
         </div>
         <div class="termo">
             <h2>MACD</h2>
-            <p>Indicador que compara a velocidade de movimento de preços e ajuda a identificar tendências.</p>
-            <p class="exemplo">O MACD cruzando a linha zero pode indicar uma mudança de tendência.</p>
+            <p>O MACD (Média Móvel Exponencial Convergência Divergência) é usado para detectar mudanças de tendência. Sinaliza compra quando as linhas de MACD cruzam para cima e vende quando cruzam para baixo.</p>
+            <p><span>Exemplo:</span> Se o MACD cruzar para cima, isso pode indicar uma mudança de tendência para alta, permitindo que um trader compre.</p>
         </div>
         <div class="termo">
-            <h2>Suporte</h2>
-            <p>Nível de preço onde o ativo tende a encontrar demanda e evitar quedas.</p>
-            <p class="exemplo">O preço pode retestar um nível de suporte após uma queda.</p>
+            <h2>suporte</h2>
+            <p>Um nível de preço onde a demanda é forte o suficiente para impedir que o preço caia mais.</p>
+            <p><span>Exemplo:</span> Se o preço de Bitcoin cai para R$ 200.000,00 e então se recupera, R$ 200.000,00 pode se tornar um nível de suporte para o ativo.</p>
         </div>
         <div class="termo">
-            <h2>Resistência</h2>
-            <p>Nível de preço onde o ativo tende a encontrar oferta e evitar subidas.</p>
-            <p class="exemplo">O preço pode retestar um nível de resistência após uma subida.</p>
+            <h2>resistência</h2>
+            <p>Um nível de preço onde a oferta é forte o suficiente para impedir que o preço suba mais.</p>
+            <p><span>Exemplo:</span> Se o preço de Bitcoin subir para R$ 250.000,00 e então se estabilizar, R$ 250.000,00 pode se tornar um nível de resistência para o ativo.</p>
         </div>
         <div class="termo">
-            <h2>Drawdown</h2>
-            <p>Perda percentual acumulada de um investimento desde o pico mais alto.</p>
-            <p class="exemplo">Um drawdown de 20% indica uma perda de 20% desde o valor máximo atingido.</p>
+            <h2>drawdown</h2>
+            <p>A perda máxima de valor de uma posição ou ativo em relação ao seu máximo histórico.</p>
+            <p><span>Exemplo:</span> Se um trader investe R$ 100.000,00 em Bitcoin e o valor cai para R$ 80.000,00 antes de se recuperar, o drawdown é de 20%.</p>
         </div>
         <div class="termo">
-            <h2>Equity</h2>
-            <p>Valor total do patrimônio de uma conta de investimento, incluindo ganhos e perdas.</p>
-            <p class="exemplo">A equity de uma conta pode subir ou cair conforme o desempenho do mercado.</p>
+            <h2>equity</h2>
+            <p>O montante total de valor que um trader tem disponível em sua conta, incluindo dinheiro e posições de mercado.</p>
+            <p><span>Exemplo:</span> Se um trader tem R$ 100.000,00 em dinheiro e uma posição de Bitcoin valorizada em R$ 200.000,00, então a equity total é de R$ 300.000,00.</p>
         </div>
         <div class="termo">
-            <h2>Margem Livre</h2>
-            <p>Quantia disponível na conta para realizar novas operações, após o uso da margem.</p>
-            <p class="exemplo">A margem livre pode diminuir conforme o valor das operações aumenta.</p>
+            <h2>ordem limitada</h2>
+            <p>Uma ordem que especifica um preço exato em que um trade quer comprar ou vender um ativo.</p>
+            <p><span>Exemplo:</span> Um trader pode colocar uma ordem limitada para vender Bitcoin por R$ 205.000,00, garantindo que ele venderá apenas se o preço atingir esse valor.</p>
         </div>
-        <div class="termo">
-            <h2>Ordem Limitada</h2>
-            <p>Ordem que é executada apenas ao atingir um preço específico definido pelo investidor.</p>
-            <p class="exemplo">Uma ordem limitada para comprar EUR/USD a 1,1000 só será executada se o preço atingir esse nível.</p>
-        </div>
-    </main>
+        <!-- Mais termos de mercado aqui -->
+    </div>
     <footer>
-        © 2025 Glossário de Mercado - Todos os direitos reservados.
+        Feito com <span style="color: #ff0000;">❤</span> por Qwen, criado pela Alibaba Cloud.
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
