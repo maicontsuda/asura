@@ -20,27 +20,27 @@
 
         header h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2em;
             color: #ffffff;
         }
 
         .container {
-            padding: 40px 20px;
             max-width: 1000px;
-            margin: auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
         .case {
             background-color: #1a1a1a;
-            border-left: 6px solid #4caf50;
-            padding: 25px;
+            border-radius: 10px;
+            padding: 30px;
             margin-bottom: 40px;
-            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
         }
 
         .case h2 {
-            margin-top: 0;
             color: #ffffff;
+            margin-top: 0;
         }
 
         .case p {
@@ -48,45 +48,81 @@
         }
 
         .case .result {
+            margin-top: 20px;
             font-weight: bold;
-            color: #4caf50;
+            color: #00ffcc;
         }
 
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #121212;
-            color: #888;
+            padding: 20px 0;
             font-size: 0.9em;
-        }
-
-        .case .subtitle {
-            color: #cccccc;
-            margin-top: 15px;
-            font-size: 1.1em;
+            color: #888;
         }
 
         .case .client {
             font-style: italic;
-            color: #bbbbbb;
-            margin-bottom: 10px;
+            color: #ccc;
         }
 
         .case .result {
+            margin-top: 15px;
             font-weight: bold;
-            color: #4caf50;
         }
 
         .case .delivery {
-            color: #cccccc;
+            margin-top: 10px;
+            color: #aaa;
         }
 
         .case .order {
-            color: #dddddd;
+            margin-top: 10px;
+            color: #aaa;
         }
 
-        script {
-            display: none;
+        .case .client {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .case .delivery {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .order {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .client {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .case .delivery {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .order {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .case .client {
+            margin-top: 10px;
+            color: #aaa;
         }
     </style>
 </head>
@@ -96,30 +132,28 @@
     </header>
     <div class="container">
         <div class="case">
-            <div class="client">Cliente: Loja de Plantas "Verde e Fresco"</div>
-            <h2>Estudo de Caso 1</h2>
-            <p class="subtitle">Um cliente que desejava reestruturar sua loja e melhorar a experiência do cliente.</p>
-            <p class="order">Pedido: Reorganização do layout da loja, criação de um espaço para vendas online e um sistema de gestão de estoque.</p>
-            <p class="delivery">Entregue: Reorganização do layout físico, integração de um site com funcionalidades de e-commerce e um sistema de controle de estoque.</p>
-            <p class="result">Resultado esperado: Aumento de 40% nas vendas online e melhoria na eficiência operacional.</p>
+            <h2>Loja de Plantas</h2>
+            <p><span class="client">Cliente: Loja Verde</span></p>
+            <p>O cliente precisava de uma loja virtual para vender plantas e cuidados com a flora. A demanda era crescente, mas a loja física não conseguia atender a todos os clientes.</p>
+            <p><span class="order">Pedido:</span> Desenvolvimento de site com catálogo interativo, checkout seguro e integração com sistema de pedidos.</p>
+            <p><span class="delivery">Entregue:</span> Site com design moderno, categorias de plantas, carrinho de compras e sistema de administração integrado.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 300% nas vendas online em 6 meses e maior visibilidade da marca.</p>
         </div>
-
         <div class="case">
-            <div class="client">Cliente: Doceria "Doce do Brasil"</div>
-            <h2>Estudo de Caso 2</h2>
-            <p class="subtitle">Uma doceria artesanal que precisava de um layout moderno e um site para divulgar seus produtos.</p>
-            <p class="order">Pedido: Desenvolvimento de um site responsivo com catálogo de produtos e sistema de pedidos online.</p>
-            <p class="delivery">Entregue: Um site com design moderno, integração com sistemas de pagamento e um sistema de gestão de pedidos.</p>
-            <p class="result">Resultado esperado: Expansão de 30% no público-alvo e aumento de 25% nas vendas online.</p>
+            <h2>Doceria Artesanal</h2>
+            <p><span class="client">Cliente: Doces da Gente</span></p>
+            <p>A doceria tinha um grande potencial de crescimento, mas precisava de uma presença digital mais sólida para atrair clientes da região metropolitana.</p>
+            <p><span class="order">Pedido:</span> Site com conteúdo sobre receitas, encomendas online e redes sociais integradas.</p>
+            <p><span class="delivery">Entregue:</span> Página com galeria de produtos, blog de receitas e integração com WhatsApp para pedidos.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 200% nas encomendas e crescimento de 50% no número de seguidores nas redes sociais.</p>
         </div>
-
         <div class="case">
-            < <div class="client">Cliente: Estúdio de Tatuagem "Pele e Tinta"</div>
-            <h2>Estudo de Caso 3</h2>
-            <p class="subtitle">Um estúdio de tatuagem que desejava melhorar sua imagem e atrair mais clientes.</p>
-            <p class="order">Pedido: Rebranding da marca, criação de um site com portfólio e agendamento online.</p>
-            <p class="delivery">Entregue: Um novo branding, site com portfólio de tatuagens e sistema de agendamento de consultas.</p>
-            <p class="result">Resultado esperado: Aumento de 50% na demanda de agendamentos e maior reconhecimento da marca.</p>
+            <h2>Estúdio de Tatuagem</h2>
+            <p><span class="client">Cliente: Tatuagem Real</span></p>
+            <p>O estúdio queria se destacar em uma área competitiva e atrair mais clientes com uma presença online moderna e profissional.</p>
+            <p><span class="order">Pedido:</span> Site com portfólio de tatuagens, agendamento online e contatos diretos.</p>
+            <p><span class="delivery">Entregue:</span> Página com galeria de trabalhos, calendário de agendamento e formulário de contato integrado.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 40% nas agendamentos e maior reconhecimento da marca na região.</p>
         </div>
     </div>
     <script src="/assets/visit.js" defer></script>
