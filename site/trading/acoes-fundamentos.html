@@ -11,68 +11,48 @@
             color: #f5f5f5;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
-            border-bottom: 1px solid #333;
         }
-
         h1 {
             margin: 0;
             font-size: 2.5em;
+            color: #ffffff;
         }
-
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff4757;
+        }
         section {
             padding: 20px;
             margin: 20px auto;
             max-width: 900px;
-            background-color: #1e1e1e;
-            border: 1px solid #333;
-            border-radius: 8px;
         }
-
         h2 {
-            color: #ffcc00;
-            margin-top: 30px;
+            color: #ffffff;
+            border-bottom: 2px solid #ff4757;
+            padding-bottom: 5px;
         }
-
         p {
             font-size: 1em;
         }
-
-        .aviso {
-            background-color: #2a2a2a;
-            border: 1px solid #ffcc00;
-            color: #ffcc00;
-            padding: 15px;
-            margin: 30px 0;
-            border-radius: 6px;
-            font-weight: bold;
+        ul {
+            margin: 15px 0;
         }
-
+        li {
+            margin: 5px 0;
+        }
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 0.9em;
             color: #aaa;
-            border-top: 1px solid #333;
         }
-
-        .btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            background-color: #ffcc00;
-            color: #121212;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-
-        .btn:hover {
-            background-color: #e6b800;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -80,41 +60,36 @@
     <header>
         <h1>Mercado de Ações: O que é e Como Funciona</h1>
     </header>
-
+    <div class="aviso">
+        <strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento.
+    </div>
     <section>
         <h2>O que é uma Ação?</h2>
-        <p>Uma ação é um título que representa a participação de um acionista em uma empresa. Ao comprar uma ação, você torna-se acionário e ganha direitos sobre os lucros da empresa, como dividendos, e pode participar de decisões importantes, como eleições de diretoria.</p>
+        Uma ação é um título que representa a propriedade parcial de uma empresa. Ao comprar uma ação, você se torna acionista e pode participar dos lucros da empresa por meio de dividendos. Cada ação representa uma fração do capital da empresa.
 
         <h2>Tipos de Ordem</h2>
-        <p>No mercado de ações, existem diferentes tipos de ordens para comprar ou vender ações:</p>
-        <ul>
-            <li><strong>Ordem de mercado:</strong> Executada imediatamente pelo preço atual.</li>
-            <li><strong>Ordem limitada:</strong> Executada apenas se o preço atingir um valor específico.</li>
-            <li><strong>Ordem stop:</strong> Ativa uma ordem de mercado quando o preço atinge um nível determinado.</li>
-        </ul>
+        - <strong>Ordem de mercado:</strong> Compra ou venda imediata ao preço atual.  
+        - <strong>Ordem limitada:</strong> Compra ou venda em um preço específico, não abaixo ou acima desse valor.  
+        - <strong>Ordem stop:</strong> Ativa uma ordem de mercado quando o preço atinge um valor determinado, usado para limitar perdas ou proteger ganhos.
 
         <h2>Dividendos</h2>
-        <p>Dividendos são pagamentos feitos pelos lucros da empresa aos acionistas. Eles podem ser distribuídos em dinheiro ou em ações, e são uma forma de retorno ao investidor.</p>
+        Dividendos são parte dos lucros da empresa distribuídos para acionistas. Eles podem ser pagos em dinheiro ou em ações, e são um indicador de saúde financeira das empresas.
 
-        <h2>Índices e Liquidez</h2>
-        <p>Índices como o Ibovespa ou S&P 500 monitoram o desempenho de um conjunto de ações. A liquidez refere-se à facilidade de comprar ou vender ações sem afetar o preço.</p>
+        <h2>Índices</h2>
+        Índices como o Ibovespa ou S&P 500 refletem o desempenho de um conjunto de ações. São úteis para medir o desempenho geral do mercado ou de setores específicos.
+
+        <h2>Liquidez</h2>
+        Liquidez refere-se à facilidade com que uma ação pode ser comprada ou vendida. Ações de alta liquidez têm maior volume de negociação e menor volatilidade.
 
         <h2>Horário de Negociação</h2>
-        <p>No Brasil, o mercado de ações abre às 10h e fecha às 17h, de segunda a sexta-feira. O horário pode variar em feriados e dias de negociação suspensa.</p>
+        No Brasil, o horário de negociação é de 10h às 17h, com pausas para almoço e intervalos. A negociação ocorre nos dias úteis, exceto feriados.
 
-        <h2>Diferenças entre Investir e Especular</h2>
-        <p><strong>Investir</strong> envolve a compra de ações com base em análises fundamentais e um horizonte de longo prazo. <strong>Especular</strong> é comprar e vender rapidamente com base em previsões de curto prazo e volatilidade.</p>
+        <h2>Diferença entre Investir e Especular</h2>
+        Investir envolve a compra de ativos com objetivo de crescimento a longo prazo, enquanto especular busca ganhos rápidos com base em previsões de curto prazo. Investir é mais seguro, enquanto especular pode gerar altos riscos.
     </section>
-
-    <div class="aviso">
-        <strong>AVISO:</strong> Este conteúdo é educacional e não é uma recomendação de investimento. Consulte um profissional antes de investir.
-    </div>
-
     <footer>
-        &copy; 2025 - Guia de Ações Educacional
-        <a href="#" class="btn">Saber Mais</a>
+        &copy; 2025 - Conteúdo educacional sobre mercado de ações
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
