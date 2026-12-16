@@ -1,106 +1,162 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Educação Financeira</title>
+    <title>Plano de Trade - Modelo para Operações</title>
     <style>
         body {
-            background: #121212;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
             margin: 0;
             padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
         }
-        .container {
-            width: 80%;
-            max-width: 800px;
-            background: #222222;
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+            text-align: center;
         }
         h1 {
-            font-size: 2.5em;
-            margin-bottom: 20px;
+            margin: 0;
+            font-size: 24px;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #ffffff;
+            margin-top: 0;
         }
         p {
-            font-size: 1.1em;
             line-height: 1.6;
-            margin-bottom: 15px;
         }
         ul {
-            list-style: disc;
-            margin-left: 20px;
-            margin-bottom: 20px;
-        }
-        .checklist {
-            margin-bottom: 20px;
+            padding-left: 20px;
         }
         .checklist li {
             margin-bottom: 10px;
         }
-        .template {
-            background: #333333;
-            padding: 15px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+        .checklist li::before {
+            content: "✓";
+            margin-right: 10px;
+            color: #4caf50;
         }
-        .template input, .template textarea {
+        .aviso {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #2c2c2c;
+            border-left: 5px solid #ff4081;
+        }
+        .aviso p {
+            font-style: italic;
+        }
+        .registro {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 8px;
+        }
+        .registro h3 {
+            color: #ffffff;
+        }
+        .registro table {
             width: 100%;
-            padding: 10px;
-            margin-bottom: 10px;
-            border: 1px solid #444;
-            border-radius: 5px;
-            font-size: 1em;
+            border-collapse: collapse;
         }
-        .template textarea {
-            height: 100px;
+        .registro th, .registro td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        .registro th {
+            background-color: #2c2c2c;
+        }
+        .registro tr:nth-child(even) {
+            background-color: #1e1e1e;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 12px;
+            color: #888;
+        }
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Plano de Trade - Educação Financeira</h1>
-        <p>Este plano de trade é uma ferramenta educacional e não deve ser interpretado como recomendação de investimento. Os objetivos, estratégias e regras apresentadas aqui são exemplos e podem ser adaptados de acordo com o perfil de cada trader.</p>
+    <header>
+        <h1>Plano de Trade - Modelo para Operações</h1>
+    </header>
+    <section>
         <h2>Objetivos</h2>
-        <p>Definir metas claras para a operação, seja ela a maximização do lucro, o atingimento de uma certa taxa de lucratividade, ou a diversificação do portfólio.</p>
+        <p>Defina claramente os objetivos de curto, médio e longo prazo. Exemplo: "Obter 10% de lucro mensal com risco máximo de 2% por operação".</p>
+    </section>
+    <section>
         <h2>Mercados</h2>
-        <p>Identificar os mercados onde se deseja operar, considerando fatores como liquidez, volatilidade e oportunidades de rentabilidade.</p>
-        <h2>Horários de Operação</h2>
-        <p>Especificando os horários durante os quais as operações serão realizadas, considerando fatores como a localização geográfica e o horário de funcionamento das bolsas.</p>
-        <h2>Regras de Entrada/Saída</h2>
-        <p>Definir claramente as condições que devem ser atendidas para entrar em uma operação e as condições que indicam a saída.</p>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Definir um limite máximo de perdas que se está disposto a suportar diariamente, visando proteger o capital investido.</p>
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <ul class="checklist">
-            <li>Verificar as condições do mercado atual</li>
-            <li>Revisar o plano de trade e as regras definidas</li>
-            <li>Verificar o saldo atual e o limite de perdas diárias</li>
-            <li>Revisar o histórico de operações recentes</li>
-            <li>Verificar a situação emocional atual</li>
+        <p>Selecione os mercados em que você operará. Exemplo: "Forex (EUR/USD), ações (B3SA3), criptomoedas (BTC/USDT)".</p>
+    </section>
+    <section>
+        <h2>Horários</h2>
+        <p>Defina os horários de operação. Exemplo: "Operações de 8h às 14h (horário de Brasília), apenas em dias úteis".</p>
+    </section>
+    <section>
+        <h2>Regras de Entrada e Saída</h2>
+        <ul>
+            <li>Entrada: "Apenas em níveis de suporte com volume de alta, após confirmação de tendência".</li>
+            <li>Saída: "Alcançar objetivo de 5% de lucro ou fechar com perda de 2% em caso de falha do plano".</li>
         </ul>
-        <h2>Template de Registro</h2>
-        <div class="template">
-            <label for="data">Data da Operação:</label>
-            <input type="date" id="data" name="data">
-            <label for="mercado">Mercado:</label>
-            <input type="text" id="mercado" name="mercado">
-            <label for="precoEntrada">Preço de Entrada:</label>
-            <input type="number" id="precoEntrada" name="precoEntrada">
-            <label for="precoSaida">Preço de Saída:</label>
-            <input type="number" id="precoSaida" name="precoSaida">
-            <label for="lucro">Lucro Realizado:</label>
-            <input type="number" id="lucro" name="lucro">
-            <label for="observacoes">Observações:</label>
-            <textarea id="observacoes" name="observacoes"></textarea>
-        </div>
+    </section>
+    <section>
+        <h2>Limite de Perdas Diárias</h2>
+        <p>Estabeleça um limite máximo de perdas diárias. Exemplo: "Máximo de 3% de perda por dia, caso contrário, encerrar todas as operações".</p>
+    </section>
+    <section class="checklist">
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <ul>
+            <li>Verificar análise técnica e fundamentalista.</li>
+            <li>Confirmar alinhamento com o plano de trade.</li>
+            <li>Verificar indicadores e sinais de confirmação.</li>
+            <li>Confirmar que o capital está dentro do limite tolerável.</li>
+            <li>Assegurar que as regras de entrada e saída foram respeitadas.</li>
+        </ul>
+    </section>
+    <section class="registro">
+        <h3>Template de Registro</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Ativo</th>
+                    <th>Entrada</th>
+                    <th>Saída</th>
+                    <th>Resultado</th>
+                    <th>Comentário</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2023-10-05</td>
+                    <td>EUR/USD</td>
+                    <td>1.0820</td>
+                    <td>1.0850</td>
+                    <td>+0.3%</td>
+                    <td>Confirmação de tendência alcista após breakout.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <div class="aviso">
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As operações no mercado financeiro envolvem risco e podem resultar em perdas.</p>
     </div>
+    <footer>
+        <p>© 2023 - Plano de Trade - Modelo para Operações</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
