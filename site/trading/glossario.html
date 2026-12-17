@@ -1,88 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Glossário de Termos do Mercado</title>
+    <title>Glossário de Termos de Mercado</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #d7d7d7;
+            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #1e1e1e;
             padding: 20px;
-            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.6;
+            text-align: justify;
         }
         h1 {
-            color: #ffffff;
+            color: #3c3c3c;
+            font-size: 36px;
+            margin-bottom: 20px;
         }
-        main {
-            padding: 20px;
-            max-width: 1200px;
-            margin: auto;
+        h2 {
+            color: #3c3c3c;
+            font-size: 24px;
+            margin-bottom: 10px;
         }
-        ul {
-            list-style-type: none;
-            padding: 0;
+        p {
+            font-size: 18px;
         }
-        li {
+        .glossario {
             margin-bottom: 20px;
         }
         .termo {
-            font-weight: bold;
-            color: #00ffcc;
+            margin-bottom: 10px;
         }
-        .definicao {
-            margin-top: 5px;
+        .termo h2 {
+            font-size: 18px;
+        }
+        .termo p {
             font-size: 16px;
-        }
-        .exemplo {
-            margin-top: 10px;
-            font-style: italic;
-            color: #cccccc;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888888;
-            font-size: 14px;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Glossário de Termos do Mercado</h1>
-    </header>
-    <main>
-        <ul>
-            <li><span class="termo">Pip</span><span class="definicao">Unidade de medida de movimento de preços em pares de moedas. Exemplo: EUR/USD move de 1,1200 para 1,1201, ou seja, 1 pip.</span></li>
-            <li><span class="termo">Spread</span><span class="definicao">Diferença entre a cotação de compra e venda de um ativo. Exemplo: Spread de 1,5 pips para EUR/USD.</span></li>
-            <li><span class="termo">Lote</span><span class="definicao">Unidade de negociação padrão. 1 lote = 100.000 unidades da moeda base. Exemplo: Comprar 1 lote de EUR/USD.</span></li>
-            <li><span class="termo">Alavancagem</span><span class="definicao">Multiplicador que amplia ganhos e perdas. Exemplo: Alavancagem de 1:100.</span></li>
-            <li><span class="termo">Margem</span><span class="definicao">Valor de garantia necessário para abrir uma posição. Exemplo: Margem de US$ 5.000 para um lote.</span></li>
-            <li><span class="termo">Stop</span><span class="definicao">Ordem que limita perdas ao atingir um preço específico. Exemplo: Stop em 1,1150 para uma posição longa.</span></li>
-            <li><span class="termo">Take Profit</span><span class="definicao">Ordem que limita ganhos ao atingir um preço específico. Exemplo: Take Profit em 1,1300.</span></li>
-            <li><span class="termo">Long</span><span class="definicao">Compra de um ativo com expectativa de valorização. Exemplo: Comprar EUR/USD em 1,1200.</span></li>
-            <li><span class="termo">Short</span><span class="definicao">Venda de um ativo com expectativa de queda de preço. Exemplo: Vender EUR/USD em 1,1200.</span></li>
-            <li><span class="termo">Gap</span><span class="definicao">Diferença entre o último preço de fechamento e o preço de abertura da sessão. Exemplo: Gap negativo após uma notícia negativa.</span></li>
-            <li><span class="termo">Volume</span><span class="definicao">Quantidade de negócios realizados em um ativo. Exemplo: Volume alto em EUR/USD indica alta liquidez.</span></li>
-            <li><span class="termo">RSI</span><span class="definicao">Índice de Força Relativa que mede a força de uma tendência. Exemplo: RSI acima de 70 indica sobrecompra.</span></li>
-            <li><span class="termo">MACD</span><span class="definicao">Indicador que compara a média móvel rápida com a lenta. Exemplo: MACD cruzando a linha zero indica mudança de tendência.</span></li>
-            <li><span class="termo">Suporte</span><span class="definicao">Nível de preço onde o ativo tende a encontrar demanda. Exemplo: Suporte em 1,1100.</span></li>
-            <li><span class="termo">Resistência</span><span class="definicao">Nível de preço onde o ativo tende a encontrar oferta. Exemplo: Resistência em 1,1300.</span></li>
-            <li><span class="termo">Drawdown</span><span class="definicao">Perda acumulada de capital em uma estratégia. Exemplo: Drawdown de 15% em uma estratégia de 1 ano.</span></li>
-            <li><span class="termo">Equity</span><span class="definicao">Valor total do capital disponível em uma conta. Exemplo: Equity de US$ 10.000.</span></li>
-            <li><span class="termo">Margem Livre</span><span class="definicao">Quantia disponível para novas operações. Exemplo: Margem livre de US$ 5.000.</span></li>
-            <li><span class="termo">Ordem Limitada</span><span class="definicao">Ordem que é executada apenas em um preço específico. Exemplo: Comprar EUR/USD a 1,1200.</span></li>
-        </ul>
-    </main>
-    <footer>
-        &copy; 2025 Glossário de Mercado | Todos os direitos reservados
-    </footer>
+    <h1>Glossário de Termos de Mercado</h1>
+
+    <div class="glossario">
+        <div class="termo">
+            <h2>Pip</h2>
+            <p>O pip é a unidade de medida para o movimento de preços nas moedas. Em trading, um pip é geralmente 0,0001 do valor nominal de uma moeda.</p>
+        </div>
+        <div class="termo">
+            <h2>Spread</h2>
+            <p>O spread é a diferença entre a menor venda (bid) e a maior compra (ask) de um ativo. É a margem de lucro que um corretor ganha com cada negociação.</p>
+        </div>
+        <div class="termo">
+            <h2>Lote</h2>
+            <p>Um lote é o tamanho padrão usado para negociar moedas. Um lote padrão é 100.000 unidades de uma moeda.</p>
+        </div>
+        <div class="termo">
+            <h2>Alavancagem</h2>
+            <p>A alavancagem permite que os traders controlem uma quantidade maior de ativos do que o dinheiro investido. Por exemplo, uma alavancagem de 1:100 significa que um investimento de R$100 pode controlar R$10.000.</p>
+        </div>
+        <div class="termo">
+            <h2>Margem</h2>
+            <p>A margem é o depósito necessário para abrir uma posição. Ela é usada como garantia para as operações realizadas no mercado.</p>
+        </div>
+        <div class="termo">
+            <h2>Stop</h2>
+            <p>Um stop é um tipo de ordem de negociação que é executada quando o preço atinge um determinado nível. Geralmente usado para limitar perdas.</p>
+        </div>
+        <div class="termo">
+            <h2>Take Profit</h2>
+            <p>O take profit é um tipo de ordem de negociação que é executada quando o preço atinge um determinado nível. Geralmente usado para proteger lucros.</p>
+        </div>
+        <div class="termo">
+            <h2>Long</h2>
+            <p>Long refere-se a uma posição de compra em um ativo. É usado quando se espera que o preço do ativo suba.</p>
+        </div>
+        <div class="termo">
+            <h2>Short</h2>
+            <p>Short refere-se a uma posição de venda em um ativo. É usado quando se espera que o preço do ativo desça.</p>
+        </div>
+        <div class="termo">
+            <h2>Gap</h2>
+            <p>Um gap é uma diferença de preço entre as sessões de negociação. Pode ocorrer quando um evento impactante interrompe a negociação normal.</p>
+        </div>
+        <div class="termo">
+            <h2>Volume</h2>
+            <p>O volume é a quantidade total de um ativo negociado durante um período específico de tempo. É usado para avaliar a liquidez do mercado.</p>
+        </div>
+        <div class="termo">
+            <h2>RSI</h2>
+            <p>O indicador RSI (Relação de Força do Índice) é usado para medir o overbought ou oversold de um ativo. Um valor acima de 70 indica overbought, enquanto um valor abaixo de 30 indica oversold.</p>
+        </div>
+        <div class="termo">
+            <h2>MACD</h2>
+            <p>O MACD (Média Móvel Exponencial de Diferença) é um indicador técnico usado para identificar tendências e possíveis reversões de tendência.</p>
+        </div>
+        <div class="termo">
+            <h2>Suporte</h2>
+            <p>O suporte é um nível de preço onde a demanda é forte o suficiente para impedir que o preço caia ainda mais.</p>
+        </div>
+        <div class="termo">
+            <h2>Resistência</h2>
+            <p>A resistência é um nível de preço onde a oferta é forte o suficiente para impedir que o preço suba ainda mais.</p>
+        </div>
+        <div class="termo">
+            <h2>Drawdown</h2>
+            <p>O drawdown é a perda de valor máxima de um ativo ou investimento desde um pico anterior. É usado para medir o risco de um investimento.</p>
+        </div>
+        <div class="termo">
+            <h2>Equity</h2>
+            <p>O equity é o valor total do capital do investidor em um ativo ou conta de negociação. É a soma da margem e do valor das posições abertas.</p>
+        </div>
+        <div class="termo">
+            <h2>Margem Livre</h2>
+            <p>A margem livre é a quantidade de dinheiro disponível para novas negociações, calculada como a diferença entre o equity e a margem total usada.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Limitada</h2>
+            <p>Uma ordem limitada é um pedido para comprar ou vender um ativo em um preço específico ou melhor. Não é executada imediatamente, mas aguarda a atingir o preço especificado.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Stop-Limit</h2>
+            <p>Uma ordem stop-limit é uma combinação de uma ordem stop e uma ordem limitada. O stop ativa a ordem limitada apenas quando o preço atinge um nível específico.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Stop-Loss</h2>
+            <p>Uma ordem stop-loss é um pedido para vender um ativo se o preço atingir um determinado nível. Geralmente usado para limitar perdas.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Take-Profit</h2>
+            <p>Uma ordem take-profit é um pedido para vender um ativo se o preço atingir um determinado nível. Geralmente usado para proteger lucros.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Stop-Limit-Order</h2>
+            <p>Uma ordem stop-limit-order é uma ordem que combina uma ordem stop e uma ordem limitada. Ela é executada quando o preço atinge o nível do stop, mas só é efetiva se atingir o preço do limit.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Market</h2>
+            <p>Uma ordem market é um pedido para comprar ou vender um ativo imediatamente no preço atual do mercado.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Market-On-Open (OMO)</h2>
+            <p>Uma ordem market-on-open é um pedido para comprar ou vender um ativo no primeiro preço de negociação do dia.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Market-On-Close (MOC)</h2>
+            <p>Uma ordem market-on-close é um pedido para comprar ou vender um ativo no último preço de negociação do dia.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Limit-On-Open (LOO)</h2>
+            <p>Uma ordem limit-on-open é um pedido para comprar ou vender um ativo no primeiro preço de negociação do dia, mas só é efetiva se atingir o preço do limit.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Limit-On-Close (LOC)</h2>
+            <p>Uma ordem limit-on-close é um pedido para comprar ou vender um ativo no último preço de negociação do dia, mas só é efetiva se atingir o preço do limit.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Trailing Stop</h2>
+            <p>Uma ordem trailing stop é um pedido que se move automaticamente com o preço do ativo, protegendo lucros ou limitando perdas.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Iceberg</h2>
+            <p>Uma ordem iceberg é uma ordem grande que é dividida em pedaços menores. A maior parte da ordem permanece oculta, enquanto uma pequena parte é visível no mercado.</p>
+        </div>
+        <div class="termo">
+            <h2>Ordem Hidden</h2>
+            <p>Uma ordem hidden é uma ordem que não aparece no mercado público. Ela é executada apenas se o preço atingir um determinado nível.</p>
+        </div>
+    </div>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
