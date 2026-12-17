@@ -8,27 +8,30 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #ffffff;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 40px;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
-            font-size: 2.5rem;
-            color: #ffffff;
+            font-size: 2.5em;
+            color: #00ffcc;
         }
-        h2 {
-            color: #ffffff;
-            margin-top: 30px;
+        main {
+            padding: 40px 40px 60px;
+            max-width: 1000px;
+            margin: auto;
         }
         section {
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-bottom: 1px solid #333;
+            margin-bottom: 50px;
+        }
+        h2 {
+            color: #00ffcc;
+            margin-bottom: 10px;
         }
         ul {
             list-style-type: disc;
@@ -37,41 +40,27 @@
         li {
             margin-bottom: 10px;
         }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #00ffcc;
+            margin-bottom: 20px;
+        }
+        .aviso p {
+            font-weight: bold;
+        }
         footer {
+            background-color: #1e1e1e;
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 30px;
-            font-size: 0.9rem;
-            color: #aaa;
+            margin-top: 60px;
         }
-        .checklist {
-            background-color: #2c2c2c;
-            padding: 15px;
-            margin-bottom: 20px;
-            border-radius: 8px;
+        footer p {
+            font-size: 0.9em;
+            color: #888;
         }
-        .checklist h3 {
-            margin-top: 0;
-            color: #ffffff;
-        }
-        .checklist ul {
-            padding-left: 20px;
-        }
-        .checklist li {
-            margin-bottom: 10px;
-        }
-        .checklist .aceite {
-            color: #00ff88;
-        }
-        .checklist .erro {
-            color: #ff4444;
-        }
-        .checklist .revisao {
-            color: #ffcc00;
-        }
-        .checklist .como-revisar {
-            color: #00ffff;
+        .script {
+            display: none;
         }
     </style>
 </head>
@@ -79,98 +68,59 @@
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
-    <section>
-        <h2>Landing Page</h2>
-        <div class="checklist">
-            <h3>Critérios de Aceite</h3>
+    <main>
+        <section>
+            <h2>Landing Page</h2>
+            <p>Para garantir uma landing page de qualidade, é essencial seguir os critérios abaixo:</p>
             <ul>
-                <li class="aceite">Destaque claro da oferta principal.</li>
-                <li class="aceite">Cta (Call to Action) visível e direcionado.</li>
-                <li class="aceite">Informações de contato e links relevantes.</li>
+                <li>Objetivo claro e direcionado ao público-alvo.</li>
+                <li>Formulário de contato ou CTA (call to action) visível e bem posicionado.</li>
+                <li>Imagens de alta qualidade e relevantes.</li>
+                <li>Conteúdo conciso, direto e sem excesso de informações.</li>
+                <li>SEO básico com palavras-chave relevantes.</li>
+                <li>Design responsivo e compatível com dispositivos móveis.</li>
+                <li>Validação de campos no formulário para evitar erros de entrada.</li>
             </ul>
-            <h3>Erros Comuns a Evitar</h3>
+        </section>
+        <section>
+            <h2>Texto de Apresentação</h2>
+            <p>Um texto de apresentação bem estruturado deve:</p>
             <ul>
-                <li class="erro">Falta de clareza na proposta.</li>
-                <li class="erro">Texto excessivamente longo sem destaque.</li>
-                <li class="erro">Falta de elementos visuais que guiam o olhar.</li>
+                <li>Ser claro, objetivo e direcionado ao público-alvo.</li>
+                <li>Usar linguagem simples e direta, evitando jargões excessivos.</li>
+                <li>Destacar benefícios e valor oferecido.</li>
+                <li>Ter tom de voz consistente com a marca.</li>
+                <li>Evitar erros gramaticais, ortográficos e de pontuação.</li>
+                <li>Ter uma estrutura lógica (introdução, desenvolvimento, conclusão).</li>
             </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
+        </section>
+        <section>
+            <h2>Revisão de Texto</h2>
+            <p>A revisão de texto deve garantir:</p>
             <ul>
-                <li class="revisao">Verifique se o Cta está em destaque e com tom persuasivo.</li>
-                <li class="revisao">Avalie a estrutura visual e a hierarquia de informações.</li>
-                <li class="revisao">Teste a navegação e a usabilidade em dispositivos móveis.</li>
+                <li>Consistência de tom e estilo.</li>
+                <li>Clareza e precisão nas informações apresentadas.</li>
+                <li>Correção de erros gramaticais, ortográficos e de pontuação.</li>
+                <li>Verificação de coerência entre o conteúdo e o público-alvo.</li>
+                <li>Revisão de metáforas, analogias e termos técnicos para garantir compreensão.</li>
+                <li>Verificação de links, imagens e elementos interativos.</li>
             </ul>
+        </section>
+        <section>
+            <h2>5 Ideias de Conteúdo</h2>
+            <p>Alguns exemplos de ideias de conteúdo que podem ser revisados:</p>
+            <ul>
+                <li>Artigos de blog sobre tendências do setor.</li>
+                <li>Case studies de clientes com resultados concretos.</li>
+                <li>Guias práticos sobre uso de ferramentas ou processos.</li>
+                <li>Scripts de vídeos para vídeos educativos.</li>
+                <li>Descrições de produtos ou serviços com destaque para benefícios.</li>
+            </ul>
+        </section>
+        <div class="aviso">
+            <p><strong>AVISO:</strong> A revisão de conteúdo é essencial para garantir a qualidade, clareza e impacto da comunicação. Sempre revise antes de entregar.</p>
         </div>
-    </section>
-    <section>
-        <h2>Texto de Apresentação</h2>
-        <div class="checklist">
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li class="aceite">Clareza e objetividade na comunicação da marca.</li>
-                <li class="aceite">Tonalidade alinhada à identidade da empresa.</li>
-                <li class="aceite">Destaque da proposta de valor.</li>
-            </ul>
-            <h3>Erros Comuns a Evitar</h3>
-            <ul>
-                <li class="erro">Falta de personalidade ou tom uniforme.</li>
-                <li class="erro">Excesso de jargão ou linguagem técnica sem explicação.</li>
-                <li class="erro">Falta de informações relevantes para o público-alvo.</li>
-            </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li class="revisao">Verifique a consistência do tom e da linguagem.</li>
-                <li class="revisao">Avalie se a mensagem é direta e impactante.</li>
-                <li class="revisao">Teste a leitura com um público-alvo para validação.</li>
-            </ul>
-        </div>
-    </section>
-    <section>
-        <h2>Revisão de Texto</h2>
-        <div class="checklist">
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li class="aceite">Correção de erros gramaticais e ortográficos.</li>
-                <li class="aceite">Consistência no uso de termos e estilo.</li>
-                <li class="aceite">Clareza na estrutura e na lógica do texto.</li>
-            </ul>
-            <h3>Erros Comuns a Evitar</h3>
-            <ul>
-                <li class="erro">Falta de revisão de coerência e coesão.</li>
-                <li class="erro">Ignorar a gramática e a pontuação.</li>
-                <li class="erro">Não verificar a compatibilidade com o público-alvo.</li>
-            </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li class="revisao">Leia o texto em voz alta para identificar erros.</li>
-                <li class="revisao">Verifique a coesão e a lógica do conteúdo.</li>
-                <li class="revisao">Use ferramentas de gramática como o Google Docs, mas não dependa delas.</li>
-            </ul>
-        </div>
-    </section>
-    <section>
-        <h2>5 Ideias de Conteúdo</h2>
-        <div class="checklist">
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li class="aceite">Relevância ao público-alvo.</li>
-                <li class="aceite">Diversidade de formatos (artigos, vídeos, infográficos).</li>
-                <li class="aceite">Alinhamento com as metas de marketing.</li>
-            </ul>
-            <h3>Erros Comuns a Evitar</h3>
-            <ul>
-                <li class="erro">Falta de originalidade ou conteúdo duplicado.</li>
-                <li class="erro">Não atender às necessidades do público-alvo.</li>
-                <li class="erro">Falta de planejamento de conteúdo.</li>
-            </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li class="revisao">Verifique se o conteúdo é atraente e informativo.</li>
-                <li class="revisao">Avalie a consistência com a marca e os valores da empresa.</li>
-                <li class="revisao">Teste o conteúdo com o público-alvo para validação.</li>
-            </ul>
-        </div>
-    </section>
+    </main>
     <footer>
         <p>© 2025 Asura. Todos os direitos reservados.</p>
     </footer>
