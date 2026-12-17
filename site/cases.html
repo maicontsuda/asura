@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
@@ -19,44 +19,48 @@
         }
 
         header h1 {
-            margin: 0;
-            font-size: 2em;
             color: #ffffff;
+            font-size: 2em;
         }
 
-        section {
+        .container {
             max-width: 1000px;
             margin: 40px auto;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-left: 5px solid #4caf50;
+            padding: 0 20px;
         }
 
-        h2 {
+        .caso {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .caso h2 {
             color: #ffffff;
             margin-top: 0;
         }
 
-        p {
+        .caso p {
             margin: 10px 0;
         }
 
-        .cliente {
-            font-weight: bold;
-            color: #4caf50;
+        .caso .cliente {
+            font-style: italic;
+            color: #888;
         }
 
-        .resultado {
+        .caso .resultado {
             margin-top: 20px;
-            font-style: italic;
-            color: #ccc;
+            font-weight: bold;
+            color: #00ffcc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
+            color: #666;
             font-size: 0.9em;
         }
 
@@ -68,37 +72,37 @@
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
+        <p>Exemplos reais de clientes que utilizaram nossos serviços</p>
     </header>
 
-    <section>
-        <h2>Loja de Plantas - Renovação de Loja</h2>
-        <p><span class="cliente">Cliente:</span> Loja Verde</p>
-        <p>O cliente precisava de uma reformulação completa da loja para atrair mais clientes e melhorar a experiência de compra. A loja estava com decoração desgastada e necessitava de um novo layout que destacasse as plantas e promovesse vendas.</p>
-        <p><span class="cliente">Pedido:</span> Reformulação da loja com decoração moderna, nova iluminação e organização dos produtos.</p>
-        <p><span class="cliente">Entregue:</span> Novo layout com painéis de madeira, iluminação LED, organização das plantas por tipo e cores de fundo que reforçam a naturalidade da loja.</p>
-        <p><span class="cliente">Resultado esperado:</span> Aumento da conversão de clientes e maior engajamento com o público. A loja foi reaberta com 30% mais vendas no primeiro mês.</p>
-    </section>
+    <div class="container">
+        <div class="caso">
+            <h2>Loja de Plantas - Renovação de Loja</h2>
+            <p><span class="cliente">Cliente: VerdeVida</span><br>
+            A loja de plantas precisava de uma renovação completa de sua loja física para atrair mais clientes e melhorar a experiência de compra. Foi necessário reorganizar o layout, criar um ambiente mais acolhedor e integrar elementos naturais.</p>
+            <p>O que foi entregue: Projeto de layout, mobiliário sustentável, iluminação natural e decoração com plantas e elementos de madeira. Foi também criada uma área de atendimento com informações sobre cuidados das plantas.</p>
+            <p><span class="resultado">Resultado esperado: Aumento de 40% nas vendas e maior engajamento dos clientes em 3 meses.</span></p>
+        </div>
 
-    <section>
-        <h2>Doceria Artesanal - Expansão Online</h2>
-        <p><span class="cliente">Cliente:</span> Doceria da Lua</p>
-        <p>A doceria precisava expandir sua presença online para atender mais clientes e aumentar a visibilidade da marca. O site antigo estava desatualizado e não oferecia uma experiência de compra fluida.</p>
-        <p><span class="cliente">Pedido:</span> Desenvolvimento de um site moderno com catálogo de produtos, sistema de checkout e integração com redes sociais.</p>
-        <p>< nad><span class="cliente">Entregue:</span> Site responsivo com design elegante, galeria de fotos, descrições dos produtos e sistema de pagamento seguro.</p>
-        <p><span class="cliente">Resultado esperado:</span> Aumento de 50% nas vendas online em 6 meses após a implementação do novo site.</p>
-    </section>
+        <div class="caso">
+            <h2>Doceria Artesanal - Rebranding</h2>
+            <p><span class="cliente">Cliente: DoceArte</span><br>
+            A doceria precisava de uma rebranding completa para se diferenciar no mercado e atrair mais consumidores. O foco era reforçar a identidade artesanal e a qualidade dos produtos.</p>
+            <p>O que foi entregue: Novo identidade visual, branding em embalagens, criação de um site com conteúdo sobre receitas e origem dos ingredientes, além de uma campanha de divulgação nas redes sociais.</p>
+            <p><span class="resultado">Resultado esperado: Crescimento de 50% nas vendas online e aumento de 30% nas redes sociais em 6 meses.</span></p>
+        </div>
 
-    <section>
-        <h2>Estúdio de Tatuagem - Rebranding</h2>
-        <p><span class="cliente">Cliente:</span> Tatuagem Real</p>
-        <p>O estúdio precisava de um rebranding para se diferenciar na região e atrair mais clientes. A marca estava com identidade visual fraca e necessitava de um novo visual que representasse a qualidade e o profissionalismo.</p>
-        <p><span class="cliente">Pedido:</span> Rebranding completo com logo, identidade visual, portfólio e presença nas redes sociais.</p>
-        <p><span class="cliente">Entregue:</span> Novo logo, cores da marca, portfólio com fotos de tatuagens, e estratégias de divulgação nas redes sociais.</p>
-        <p><span class="cliente">Resultado esperado:</span> Aumento de 40% nas consultas no primeiro trimestre após o rebranding.</p>
-    </section>
+        <div class="caso">
+            < <h2>Estúdio de Tatuagem - Reestruturação de Espaço</h2>
+            <p><span class="cliente">Cliente: Tatuagem da Selva</span><br>
+            O estúdio de tatuagem precisava de uma reestruturação do espaço para oferecer uma experiência mais agradável ao cliente e melhorar a eficiência do atendimento.</p>
+            <p>O que foi entregue: Reorganização do ambiente, instalação de novos equipamentos, criação de uma área de espera com decoração temática e reconfiguração dos setores de atendimento e higiene.</p>
+            <p><span class="resultado">Resultado esperado: Aumento de 25% na capacidade de atendimento e satisfação dos clientes em 2 meses.</span></p>
+        </div>
+    </div>
 
     <footer>
-        <p>Exemplos de estudos de caso. Todos os direitos reservados.</p>
+        &copy; 2025 Asura - Exemplos de casos reais. Todos os direitos reservados.
     </footer>
 
     <script src="/assets/visit.js" defer></script>
