@@ -13,10 +13,10 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
             font-size: 2.5em;
             color: #ffffff;
@@ -28,44 +28,56 @@
         }
         h2 {
             color: #ffffff;
-            margin-top: 30px;
-            font-size: 1.8em;
-        }
-        h3 {
-            color: #cccccc;
-            margin-top: 20px;
-            font-size: 1.4em;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 5px;
         }
         ul {
-            margin: 10px 0;
             padding-left: 20px;
         }
         li {
             margin-bottom: 10px;
         }
         .section {
-            border-bottom: 1px solid #333;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
         }
-        .section:last-child {
-            border-bottom: none;
+        .section h3 {
+            color: #ffffff;
+        }
+        .section p {
+            margin-bottom: 10px;
+        }
+        .checklist {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .checklist h4 {
+            color: #ffffff;
+        }
+        .checklist ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .checklist li {
+            margin-bottom: 10px;
+        }
+        .checklist li::before {
+            content: "✅";
+            color: #00ff99;
+            margin-right: 10px;
+        }
+        .error {
+            color: #ff4444;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
+            padding: 20px 0;
+            font-size: 0.9em;
             color: #888;
         }
-        .highlight {
-            color: #ff9800;
-            font-weight: bold;
-        }
-        .error {
-            color: #ff3333;
-        }
-        .note {
-            color: #999;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -74,94 +86,95 @@
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
     <main>
-        <div class="section">
-            <h2>Landing Page</h2>
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li>Clareza do objetivo principal.</li>
-                <li>Botões de call-to-action visíveis e bem posicionados.</li>
-                <li>Conteúdo relevante e alinhado ao público-alvo.</li>
-                <li>Imagens de alta qualidade e relevantes.</li>
-                <li>Formulário de contato ou cadastro intuitivo e funcional.</li>
-            </ul>
-            <h3>Erros Comuns</h3>
-            <ul>
-                <li>Texto excessivamente longo sem destaque.</li>
-                <li>Imagens que não transmitem a mensagem.</li>
-                <li>Falta de informações de contato claras.</li>
-                <li>Botões invisíveis ou mal posicionados.</li>
-            </ul>
-            <h3>Como Revisar</h3>
-            <ul>
-                <li>Verifique se o CTA está visível e claro.</li>
-                <li>Teste o formulário em diferentes navegadores.</li>
-                <li>Verifique a legibilidade do texto.</li>
-                <li>Reveja a estrutura visual e a hierarquia de informações.</li>
-            </ul>
-        </div>
-        <div class="section">
+        <section class="section">
+            <h2>Apresentação do Serviço</h2>
+            <p>Para garantir que seu serviço de qualidade seja bem apresentado e compreendido por seu público-alvo, siga os critérios abaixo:</p>
+            <div class="checklist">
+                <h4>Critérios de Aceite:</h4>
+                <ul>
+                    <li>Apresentação clara e objetiva do serviço, sem ambiguidades.</li>
+                    <li>Destaque dos benefícios e valor agregado do serviço.</li>
+                    <li>Informações relevantes e atualizadas sobre o processo de atendimento.</li>
+                </ul>
+                <h4>Erros Comuns:</h4>
+                <ul>
+                    <li>Texto excessivamente técnico ou complexo, sem explicação.</li>
+                    <li>Falta de informações sobre prazos e custos.</li>
+                    <li>Repetição de informações ou ausência de conteúdo relevante.</li>
+                </ul>
+                <h4>Como Revisar:</h4>
+                <ul>
+                    <li>Verifique a clareza e a objetividade do texto.</li>
+                    <li>Confirme que todas as informações importantes estão presentes e bem organizadas.</li>
+                    <li>Teste a leitura por um leitor externo para identificar lacunas.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
             <h2>Texto de Apresentação</h2>
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li>Clareza e objetividade na comunicação do valor.</li>
-                <li>Estilo consistente e alinhado ao público-alvo.</li>
-                <li>Utilização de linguagem simples e direta.</li>
-                <li>Respeito ao tom de voz da marca.</li>
-                <li>Informações relevantes e não excessivas.</li>
-            </ul>
-            <h3>Erros Comuns</h3>
-            <ul>
-                <li>Excesso de jargão técnico.</li>
-                <li>Redundâncias e repetições.</li>
-                <li>Falta de foco no público-alvo.</li>
-                <li>Erros de gramática e ortografia.</li>
-            </ul>
-            <h3>Como Revisar</h3>
-            <ul>
-                <li>Verifique a coerência e a clareza do texto.</li>
-                <li>Reveja o tom de voz e a consistência.</li>
-                <li>Teste com um leitor-alvo para validação.</li>
-                <li>Use ferramentas de correção ortográfica.</li>
-            </ul>
-        </div>
-        <div class="section">
+            <p>O texto de apresentação é a primeira impressão do seu serviço e deve ser impactante e direto. Seguem os critérios de aceite:</p>
+            <div class="checklist">
+                <h4>Critérios de Aceite:</h4>
+                <ul>
+                    <li>Texto conciso, com foco no valor do serviço.</li>
+                    <li>Destaque do público-alvo e benefícios claros.</li>
+                    <li>Chamada para ação clara e direta.</li>
+                </ul>
+                <h4>Erros Comuns:</h4>
+                <ul>
+                    <li>Excesso de informações sem priorização.</li>
+                    <li>Falta de clareza na mensagem principal.</li>
+                    <li>Uso de linguagem confusa ou ambígua.</li>
+                </ul>
+                <h4>Como Revisar:</h4>
+                <ul>
+                    <li>Leia o texto em voz alta para identificar pontos confusos.</li>
+                    <li>Verifique se o tom está alinhado ao público-alvo.</li>
+                    <li>Elimine frases repetitivas e mantenha o foco central.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
             <h2>Revisão de Texto</h2>
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li>Textos revisados com foco na clareza e precisão.</li>
-                <li>Revisão de gramática, ortografia e pontuação.</li>
-                <li>Correção de erros de concordância e regência.</li>
-                <li>Revisão de estilo e coesão.</li>
-                <li>Revisão de formatação e espaçamento.</li>
-            </ul>
-            <h3>Erros Comuns</h3>
-            <ul>
-                <li>Ignorar o contexto do texto.</li>
-                <li>Revisar apenas a gramática e ignorar o conteúdo.</li>
-                <li>Revisar sem entender o público-alvo.</li>
-                <li>Erros de formatação não corrigidos.</li>
-            </ul>
-            <h3>Como Revisar</h3>
-            <ul>
-                <li>Leia o texto em voz alta para identificar erros.</li>
-                <li>Use ferramentas de revisão automática, mas não dependa delas.</li>
-                <li>Reveja o conteúdo para garantir a coesão.</li>
-                <li>Verifique a consistência do tom e estilo.</li>
-            </ul>
-        </div>
-        <div class="section">
+            <p>A revisão de texto é fundamental para garantir que o conteúdo esteja impecável e alinhado aos objetivos. Siga os critérios abaixo:</p>
+            <div class="checklist">
+                <h4>Critérios de Aceite:</h4>
+                <ul>
+                    <li>Texto gramaticalmente correto e com coerência.</li>
+                    <li>Uso adequado de pontuação e formatação.</li>
+                    <li>Alinhamento do tom com a marca e o público-alvo.</li>
+                </ul>
+                <h4>Erros Comuns:</h4>
+                <ul>
+                    <li>Erros de concordância e regência.</li>
+                    <li>Uso impropério de palavras ou termos.</li>
+                    <li>Texto com excesso de erros gramaticais.</li>
+                </ul>
+                <h4>Como Revisar:</h4>
+                <ul>
+                    <li>Leia o texto com atenção, revisando cada parágrafo.</li>
+                    <li>Use ferramentas de revisão (como gramática e ortografia) para auxiliar.</li>
+                    <li>Verifique se o texto transmite a mensagem principal de forma clara.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
             <h2>5 Ideias de Conteúdo</h2>
+            <p>Para inspirar sua produção de conteúdo, aqui estão cinco ideias de qualidade:</p>
             <ul>
-                <li><strong>Blog de Marketing Digital</strong> – Conteúdo educativo sobre estratégias e tendências.</li>
-                <li><strong>Guia Prático de SEO</strong> – Artigo com dicas práticas e passo a passo.</li>
-                <li><strong>Case de Sucesso</strong> – História de cliente com resultados reais.</li>
-                <li><strong>Webinário Online</strong> – Aula interativa com conteúdo técnico e envolvimento do público.</li>
-                <li><strong>E-book de Marketing</strong> – Publicação em formato digital com informações detalhadas.</li>
+                <li>Guia prático para otimizar a experiência do cliente em seu serviço.</li>
+                <li>Como usar o Asura para melhorar a qualidade do seu conteúdo.</li>
+                <li>Case de sucesso de um cliente que utilizou nossos serviços.</li>
+                <li>Comparativo entre diferentes formas de produção de conteúdo.</li>
+                <li>Boas práticas para revisão de texto e garantia de qualidade.</li>
             </ul>
-        </div>
+        </section>
     </main>
     <footer>
-        <p>© 2025 Asura. Todos os direitos reservados.</p>
+        &copy; 2025 Asura. Todos os direitos reservados.
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
