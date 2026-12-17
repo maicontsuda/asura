@@ -8,59 +8,64 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 40px;
+            padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
             font-size: 2.5em;
-            color: #00ffcc;
+            color: #ffffff;
         }
         main {
-            padding: 40px 40px 60px;
+            padding: 20px;
             max-width: 1000px;
             margin: auto;
         }
-        section {
-            margin-bottom: 50px;
-        }
         h2 {
-            color: #00ffcc;
-            margin-bottom: 10px;
+            color: #ffffff;
+            margin-top: 30px;
+            font-size: 1.8em;
+        }
+        h3 {
+            color: #cccccc;
+            margin-top: 20px;
+            font-size: 1.4em;
         }
         ul {
-            list-style-type: disc;
+            margin: 10px 0;
             padding-left: 20px;
         }
         li {
             margin-bottom: 10px;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #00ffcc;
-            margin-bottom: 20px;
+        .section {
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
         }
-        .aviso p {
-            font-weight: bold;
+        .section:last-child {
+            border-bottom: none;
         }
         footer {
-            background-color: #1e1e1e;
             text-align: center;
             padding: 20px;
-            margin-top: 60px;
-        }
-        footer p {
-            font-size: 0.9em;
+            background-color: #1e1e1e;
             color: #888;
         }
-        .script {
-            display: none;
+        .highlight {
+            color: #ff9800;
+            font-weight: bold;
+        }
+        .error {
+            color: #ff3333;
+        }
+        .note {
+            color: #999;
         }
     </style>
 </head>
@@ -69,56 +74,90 @@
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
     <main>
-        <section>
+        <div class="section">
             <h2>Landing Page</h2>
-            <p>Para garantir uma landing page de qualidade, é essencial seguir os critérios abaixo:</p>
+            <h3>Critérios de Aceite</h3>
             <ul>
-                <li>Objetivo claro e direcionado ao público-alvo.</li>
-                <li>Formulário de contato ou CTA (call to action) visível e bem posicionado.</li>
+                <li>Clareza do objetivo principal.</li>
+                <li>Botões de call-to-action visíveis e bem posicionados.</li>
+                <li>Conteúdo relevante e alinhado ao público-alvo.</li>
                 <li>Imagens de alta qualidade e relevantes.</li>
-                <li>Conteúdo conciso, direto e sem excesso de informações.</li>
-                <li>SEO básico com palavras-chave relevantes.</li>
-                <li>Design responsivo e compatível com dispositivos móveis.</li>
-                <li>Validação de campos no formulário para evitar erros de entrada.</li>
+                <li>Formulário de contato ou cadastro intuitivo e funcional.</li>
             </ul>
-        </section>
-        <section>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Texto excessivamente longo sem destaque.</li>
+                <li>Imagens que não transmitem a mensagem.</li>
+                <li>Falta de informações de contato claras.</li>
+                <li>Botões invisíveis ou mal posicionados.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Verifique se o CTA está visível e claro.</li>
+                <li>Teste o formulário em diferentes navegadores.</li>
+                <li>Verifique a legibilidade do texto.</li>
+                <li>Reveja a estrutura visual e a hierarquia de informações.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>Texto de Apresentação</h2>
-            <p>Um texto de apresentação bem estruturado deve:</p>
+            <h3>Critérios de Aceite</h3>
             <ul>
-                <li>Ser claro, objetivo e direcionado ao público-alvo.</li>
-                <li>Usar linguagem simples e direta, evitando jargões excessivos.</li>
-                <li>Destacar benefícios e valor oferecido.</li>
-                <li>Ter tom de voz consistente com a marca.</li>
-                <li>Evitar erros gramaticais, ortográficos e de pontuação.</li>
-                <li>Ter uma estrutura lógica (introdução, desenvolvimento, conclusão).</li>
+                <li>Clareza e objetividade na comunicação do valor.</li>
+                <li>Estilo consistente e alinhado ao público-alvo.</li>
+                <li>Utilização de linguagem simples e direta.</li>
+                <li>Respeito ao tom de voz da marca.</li>
+                <li>Informações relevantes e não excessivas.</li>
             </ul>
-        </section>
-        <section>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Excesso de jargão técnico.</li>
+                <li>Redundâncias e repetições.</li>
+                <li>Falta de foco no público-alvo.</li>
+                <li>Erros de gramática e ortografia.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Verifique a coerência e a clareza do texto.</li>
+                <li>Reveja o tom de voz e a consistência.</li>
+                <li>Teste com um leitor-alvo para validação.</li>
+                <li>Use ferramentas de correção ortográfica.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>Revisão de Texto</h2>
-            <p>A revisão de texto deve garantir:</p>
+            <h3>Critérios de Aceite</h3>
             <ul>
-                <li>Consistência de tom e estilo.</li>
-                <li>Clareza e precisão nas informações apresentadas.</li>
-                <li>Correção de erros gramaticais, ortográficos e de pontuação.</li>
-                <li>Verificação de coerência entre o conteúdo e o público-alvo.</li>
-                <li>Revisão de metáforas, analogias e termos técnicos para garantir compreensão.</li>
-                <li>Verificação de links, imagens e elementos interativos.</li>
+                <li>Textos revisados com foco na clareza e precisão.</li>
+                <li>Revisão de gramática, ortografia e pontuação.</li>
+                <li>Correção de erros de concordância e regência.</li>
+                <li>Revisão de estilo e coesão.</li>
+                <li>Revisão de formatação e espaçamento.</li>
             </ul>
-        </section>
-        <section>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Ignorar o contexto do texto.</li>
+                <li>Revisar apenas a gramática e ignorar o conteúdo.</li>
+                <li>Revisar sem entender o público-alvo.</li>
+                <li>Erros de formatação não corrigidos.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Leia o texto em voz alta para identificar erros.</li>
+                <li>Use ferramentas de revisão automática, mas não dependa delas.</li>
+                <li>Reveja o conteúdo para garantir a coesão.</li>
+                <li>Verifique a consistência do tom e estilo.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>5 Ideias de Conteúdo</h2>
-            <p>Alguns exemplos de ideias de conteúdo que podem ser revisados:</p>
             <ul>
-                <li>Artigos de blog sobre tendências do setor.</li>
-                <li>Case studies de clientes com resultados concretos.</li>
-                <li>Guias práticos sobre uso de ferramentas ou processos.</li>
-                <li>Scripts de vídeos para vídeos educativos.</li>
-                <li>Descrições de produtos ou serviços com destaque para benefícios.</li>
+                <li><strong>Blog de Marketing Digital</strong> – Conteúdo educativo sobre estratégias e tendências.</li>
+                <li><strong>Guia Prático de SEO</strong> – Artigo com dicas práticas e passo a passo.</li>
+                <li><strong>Case de Sucesso</strong> – História de cliente com resultados reais.</li>
+                <li><strong>Webinário Online</strong> – Aula interativa com conteúdo técnico e envolvimento do público.</li>
+                <li><strong>E-book de Marketing</strong> – Publicação em formato digital com informações detalhadas.</li>
             </ul>
-        </section>
-        <div class="aviso">
-            <p><strong>AVISO:</strong> A revisão de conteúdo é essencial para garantir a qualidade, clareza e impacto da comunicação. Sempre revise antes de entregar.</p>
         </div>
     </main>
     <footer>
