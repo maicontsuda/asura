@@ -13,76 +13,125 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
             font-size: 2.5em;
         }
-        section {
-            padding: 30px;
+        main {
+            padding: 40px 20px;
             max-width: 1000px;
             margin: auto;
-            border-left: 4px solid #ff6f61;
-            border-right: 4px solid #ff6f61;
         }
-        h2 {
-            color: #ff6f61;
+        section {
+            margin-bottom: 40px;
+        }
+        section h2 {
+            font-size: 1.8em;
             margin-bottom: 15px;
+            color: #ff9800;
         }
         ul {
             list-style-type: none;
             padding-left: 0;
         }
         li {
+            background-color: #1e1e1e;
+            padding: 12px 15px;
             margin-bottom: 10px;
+            border-radius: 8px;
         }
         .warning {
-            color: #ff4d4d;
+            background-color: #2e2e2e;
+            color: #ff4081;
             font-weight: bold;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
+            font-size: 0.9em;
+            color: #888;
+        }
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Checklist de SEO Básico para uma Landing Page</h1>
+        <h1>Checklist de SEO Básico para Landing Page</h1>
     </header>
-    <section>
-        <h2>1. Title Tag</h2>
-        <p>O título da página é a primeira coisa que os motores de busca mostram ao usuário. Ele deve ser conciso, relevante e incluir palavras-chave principais. Exemplo: “Serviço de Marketing Digital - Aumente suas Vendas”.</p>
-
-        <h2>2. Meta Description</h2>
-        <p>A meta description é um resumo da página que aparece nos resultados de busca. Ela deve ser única, atrativa e não exceder 160 caracteres. Exemplo: “Descubra como aumentar suas vendas com nosso serviço de marketing digital. Agende uma demonstração hoje mesmo.”</p>
-
-        <h2>3. Headings</h2>
-        <p>Use headings (h1, h2, h3) de forma hierárquica para estruturar o conteúdo. O h1 deve ser único e incluir a palavra-chave principal. Os h2 e h3 ajudam a organizar o conteúdo e melhoram a navegação para os motores de busca.</p>
-
-        <h2>4. Texto Alternativo (Alt Text)</h2>
-        <p>Todo imagem deve ter um texto alternativo descritivo e relevante. Isso ajuda os motores de busca a entenderem o conteúdo da imagem e também é essencial para usuários que usam leitores de tela.</p>
-
-        <h2>5. Velocidade de Carregamento</h2>
-        <p>Uma landing page lenta pode afetar o ranking no Google. Optimize imagens, use CDNs, minimize CSS e JavaScript, e evite carregar muitos recursos externos.</p>
-
-        <h2>6. Links Internos</h2>
-        <p>Links internos ajudam a distribuir autoridade na página e melhoram a experiência do usuário. Conecte as páginas relevantes para que o visitante possa navegar com facilidade.</p>
-
-        <h2 class="warning">7. O que NÃO Fazer</h2>
-        <ul>
-            <li>Não use palavras-chave de forma excessiva (keyword stuffing).</li>
-            <li>Não copie conteúdo de outras páginas.</li>
-            <li>Não use meta tags duplicadas ou incompletas.</li>
-            <li>Não ignore a experiência do usuário em favor do SEO.</li>
-        </ul>
-    </section>
+    <main>
+        <section>
+            <h2>1. Title Tag</h2>
+            <p>O título da página é a primeira informação que o motor de busca mostra ao usuário. Ele deve ser conciso, relevante e incluir palavras-chave principais. O ideal é manter entre 50 e 60 caracteres, incluindo espaços e pontuação.</p>
+            <ul>
+                <li>Evite repetir palavras-chave excessivamente.</li>
+                <li>Use o nome da marca se relevante, mas não como único foco.</li>
+                <li>Evite títulos muito longos ou com informações não essenciais.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>2. Meta Description</h2>
+            <p>A meta description é um resumo da página que aparece nos resultados de busca. Ela deve ser única, atrativa e incluir palavras-chave relevantes. O ideal é manter entre 155 e 160 caracteres.</p>
+            <ul>
+                <li>Evite duplicar a meta description em páginas diferentes.</li>
+                <li>Inclua um chamado à ação (CTA) para melhorar o CTR.</li>
+                <li>Evite usar palavras-chave de forma excessiva ou forçada.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>3. Headings (H1, H2, H3)</h2>
+            <p>Os headings ajudam na estrutura e na legibilidade do conteúdo. O H1 deve ser o título principal da página, enquanto os H2 e H3 são subseções. Use palavras-chave nas headings, mas sem excesso.</p>
+            <ul>
+                <li>Evite usar mais de um H1 por página.</li>
+                <li>Use H2 e H3 para organizar o conteúdo de forma lógica.</li>
+                <li>Evite usar H1 para títulos secundários ou subseções.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>4. Texto Alternativo (Alt Text)</h2>
+            <p>Todo elemento de imagem deve ter um texto alternativo descritivo e relevante. Isso ajuda os motores de busca a entenderem a imagem e também beneficia os usuários que utilizam leitores de tela.</p>
+            <ul>
+                <li>Evite usar frases como “imagem de [palavra]”.</li>
+                <li>Descreva o conteúdo e a função da imagem.</li>
+                <li>Evite repetir palavras-chave excessivamente.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>5. Velocidade de Carregamento</h2>
+            <p>A velocidade da página é um fator importante para o SEO e a experiência do usuário. Use ferramentas como Google PageSpeed Insights para otimizar imagens, scripts e recursos.</p>
+            <ul>
+                <li>Otimize imagens com ferramentas como TinyPNG.</li>
+                <li>Reduza o uso de scripts e carregamento de assets externos.</li>
+                <li>Use o modo de carregamento lazy para imagens.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>6. Links Internos</h2>
+            <p>Links internos ajudam a distribuir a autoridade da página e melhoram a navegação do usuário. Use links para páginas relevantes, como sobre, contato, blog, etc.</p>
+            <ul>
+                <li>Evite links internos que não levam a conteúdo relevante.</li>
+                <li>Use palavras-chave relevantes nos textos dos links.</li>
+                <li>Evite criar links que não funcionam.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>7. O Que NÃO Fazer</h2>
+            <p>Evite práticas que prejudicam o SEO e a experiência do usuário:</p>
+            <ul class="warning">
+                <li>Evite duplicar conteúdo em múltiplas páginas.</li>
+                <li>Evite usar meta tags duplicadas ou não relevantes.</li>
+                <li>Evite criar links que não levam a conteúdo útil.</li>
+                <li>Evite usar palavras-chave de forma excessiva ou forçada.</li>
+                <li>Evite ter páginas que não oferecem valor ao usuário.</li>
+            </ul>
+        </section>
+    </main>
     <footer>
-        <p>© 2025 Checklist SEO - Desenvolvido com foco em qualidade e performance.</p>
+        &copy; 2025 - Checklist SEO Básico para Landing Page
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
