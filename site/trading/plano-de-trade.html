@@ -11,61 +11,90 @@
             margin: 0;
             padding: 0;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
-            border-bottom: 1px solid #333;
         }
+
         h1 {
             margin: 0;
             font-size: 24px;
         }
-        section {
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
             padding: 20px;
-            margin: 20px 0;
-            background-color: #1a1a1a;
-            border-left: 4px solid #4caf50;
+            background-color: #1e1e1e;
+            border-radius: 8px;
         }
+
+        section {
+            margin-bottom: 40px;
+        }
+
         h2 {
-            color: #4caf50;
+            color: #ffcc00;
             margin-bottom: 10px;
         }
+
         p {
             line-height: 1.6;
         }
+
         ul {
-            list-style-type: none;
-            padding-left: 0;
+            padding-left: 20px;
         }
-        li {
-            padding: 5px 0;
-        }
+
         .checklist {
-            margin-top: 15px;
+            list-style-type: none;
+            padding: 0;
         }
+
         .checklist li {
-            margin-bottom: 5px;
+            margin-bottom: 10px;
         }
+
+        .checklist li::before {
+            content: "✅";
+            color: #00ff99;
+            margin-right: 10px;
+        }
+
+        .registro {
+            background-color: #2a2a2a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .registro h3 {
+            color: #ffcc00;
+            margin-bottom: 10px;
+        }
+
+        .registro p {
+            margin: 5px 0;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            border-top: 1px solid #333;
-            margin-top: 40px;
+            font-size: 14px;
+            color: #888;
         }
+
         .aviso {
-            font-style: italic;
-            margin-top: 20px;
-        }
-        .template {
             background-color: #2a2a2a;
             padding: 15px;
-            border-radius: 5px;
-            margin-top: 15px;
+            margin-top: 20px;
+            border-left: 5px solid #ffcc00;
         }
-        .template h3 {
-            margin-top: 0;
+
+        .aviso p {
+            margin: 0;
         }
     </style>
 </head>
@@ -73,57 +102,50 @@
     <header>
         <h1>Plano de Trade - Modelo para Operações</h1>
     </header>
-
-    <section>
-        <h2>Objetivos</h2>
-        <p>Defina claramente os objetivos do seu plano de trade, como o capital inicial, o tempo de operação, os objetivos de lucro e os limites de perdas. Exemplo: "Objetivo de lucro mensal de 10%, com limitação de perdas diárias de 2%."</p>
-    </section>
-
-    <section>
-        <h2>Mercados</h2>
-        <p>Selecione os mercados que você planeja operar, como ações, forex, criptomoedas, etc. Indique quais ativos específicos e os horários de operação. Exemplo: "Operar em ações do índice S&P 500, de segunda a sexta-feira, entre 09:00 e 15:00."</p>
-    </section>
-
-    <section>
-        < <h2>Horários</h2>
-        <p>Determine os horários em que você planeja realizar operações. Considere fatores como horários de liquidez, notícias econômicas e horários de operação do mercado. Exemplo: "Operar de 09:00 a 15:00, evitando horários de notícias importantes."</p>
-    </section>
-
-    <section>
-        <h2>Regras de Entrada e Saída</h2>
-        <p>Estabeleça regras claras para entrada e saída de operações, como níveis de suporte/resistência, indicadores técnicos, e condições de stop loss e take profit. Exemplo: "Entrar em compra quando a média móvel 50 cruza a média móvel 200 no sentido ascendente, com stop loss abaixo do suporte imediato."</p>
-    </section>
-
-    <section>
-        <h2>Limite de Perdas Diárias</h2>
-        <p>Defina o limite máximo de perdas que você está disposto a aceitar em um dia. Isso ajuda a proteger o capital. Exemplo: "Não permitir perdas diárias acima de 1,5% do capital total."</p>
-    </section>
-
-    <section>
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <ul>
-            <li>Verificar se o mercado está em tendência ou range.</li>
-            <li>Confirmar que todos os indicadores técnicos estão alinhados.</li>
-            <li>Verificar o volume de negociação.</li>
-            <li>Assegurar que o plano de trade está em conformidade com o objetivo do dia.</li>
-            <li>Confirmar que o stop loss e take profit estão configurados corretamente.</li>
-        </ul>
-    </section>
-
-    <section class="template">
-        <h3>Template de Registro de Operação</h3>
-        <p><strong>Data:</strong> [Data]<br>
-        <strong>Ativo:</strong> [Ativo]<br>
-        <strong>Entrada:</strong> [Preço e Horário]<br>
-        <strong>Stop Loss:</strong> [Preço]<br>
-        <strong>Take Profit:</strong> [Preço]<br>
-        <strong>Resultado:</strong> [Lucro ou Perda]%<br>
-        <strong>Avaliação:</strong> [Descrição ou Observação]</p>
-    </section>
-
-    <footer>
-        <p class="aviso">Este conteúdo é educacional e não é uma recomendação de investimento.</p>
-        <script src="/assets/visit.js" defer></script>
-    </footer>
+    <div class="container">
+        <section>
+            <h2>Objetivos</h2>
+            <p>Defina claramente os objetivos de cada operação, como o lucro esperado, o tempo de duração e o risco aceitável. Exemplo: "Alcance de 5% em 24 horas com risco máximo de 2%".</p>
+        </section>
+        <section>
+            <h2>Mercados</h2>
+            <p>Selecione os mercados que você planeja operar, como forex, criptomoedas ou ações. Especifique se será operar em pares específicos, por exemplo: EUR/USD, BTC/USD ou AAPL.</p>
+        </section>
+        <section>
+            <h2>Horários</h2>
+            <p>Defina o horário de operação, incluindo horários de entrada e saída. Exemplo: "Operar de 08:00 às 16:00, entrando entre 09:00 e 11:00 e saindo até 15:30".</p>
+        </section>
+        <section>
+            <h2>Regras de Entrada e Saída</h2>
+            <p>Estabeleça critérios claros para entrar e sair do mercado. Exemplo: "Entrar apenas em níveis de suporte com volume elevado e sair ao atingir o nível de resistência ou stop loss".</p>
+        </section>
+        <section>
+            <h2>Limite de Perdas Diárias</h2>
+            <p>Defina o limite máximo de perdas que você aceita em um dia. Exemplo: "Não perder mais de 2% do capital em operações diárias".</p>
+        </section>
+        <section>
+            <h2>Checklist Antes de Abrir Operação</h2>
+            <ul class="checklist">
+                <li>Verificar condições de mercado</li>
+                <li>Confirmar análise técnica e fundamentalista</li>
+                <li>Verificar níveis de suporte/resistência</li>
+                <li>Confirmar volume e liquidez</li>
+                <li>Verificar se o plano de trade está alinhado com o objetivo</li>
+            </ul>
+        </section>
+        <section class="registro">
+            <h3>Template de Registro</h3>
+            <p><strong>Data:</strong> 01/01/2025</p>
+            <p><strong>Mercado:</strong> EUR/USD</p>
+            <p><strong>Entrada:</strong> 09:15</p>
+            <p><strong>Saída:</strong> 15:45</p>
+            <p><strong>Resultado:</strong> +2.5%</p>
+            <p><strong>Observações:</strong> Operação bem-sucedida com confirmação de volume.</p>
+        </section>
+    </div>
+    <div class="aviso">
+        <p>Este conteúdo é apenas educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem riscos e podem resultar em perdas.</p>
+    </div>
+    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
