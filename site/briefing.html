@@ -1,138 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Como Escrever um Briefing Eficaz para Conteúdo</title>
+    <title>Como Escrever um Briefing Eficaz para Pedir Conteúdo</title>
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f4f4f4;
-            font-family: 'Arial', sans-serif;
+            color: #e0e0e0;
             margin: 0;
             padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            overflow: hidden;
         }
-        .content {
-            background-color: rgba(30, 30, 30, 0.9);
-            border-radius: 10px;
-            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
-            width: 80%;
-            max-width: 800px;
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
-            text-align: justify;
-            line-height: 1.6;
-        }
-        h1, h2, h3 {
-            color: #f8f8f8;
+            text-align: center;
         }
         h1 {
-            font-size: 2.5em;
+            color: #ffffff;
+        }
+        section {
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #8800ff;
         }
         h2 {
-            font-size: 1.8em;
-        }
-        h3 {
-            font-size: 1.4em;
+            color: #ffffff;
         }
         p {
-            font-size: 1.2em;
+            line-height: 1.6;
         }
-        ol, ul {
-            margin-left: 20px;
+        ul, ol {
+            margin: 10px 0;
         }
-        .example {
-            margin-top: 20px;
-            padding: 10px;
-            border: 2px solid #f8f8f8;
-            border-radius: 5px;
-            background-color: #212121;
-        }
-        .good-bad {
-            margin-top: 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+        code {
+            background-color: #1e1e1e;
+            padding: 2px 4px;
+            color: #8800ff;
         }
         .checklist {
-            margin-top: 40px;
-            list-style: none;
-            padding: 0;
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 4px solid #8800ff;
         }
         .checklist li {
-            margin-bottom: 10px;
-            font-size: 1.2em;
-            color: #f8f8f8;
+            margin: 5px 0;
         }
-        .checklist li::before {
-            content: "✓";
-            color: #4caf50;
-            margin-right: 10px;
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-top: 1px solid #333;
+        }
+        a {
+            color: #8800ff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <div class="content">
-        <h1>Como Escrever um Briefing Eficaz para Conteúdo</h1>
-        <p>Um briefing bem estruturado é fundamental para garantir que o conteúdo seja produzido exatamente como você imagina. Neste guia, aprenderemos a criar um briefing eficaz, incluindo o que deve ser incluído, exemplos de briefing bons e ruins, e um checklist final.</p>
-        <h2>O que Incluir em um Briefing</h2>
-        <p><strong>Público-alvo</strong>: Defina claramente quem será o público-alvo do conteúdo. Isso pode incluir informações demográficas, interesses, hábitos de consumo, etc.</p>
-        <p><strong>Tom</strong>: Especifique o tom que o conteúdo deve ter. Pode ser formal, informal, sério, humorístico, etc.</p>
-        <p><strong>Exemplos</strong>: Se possível, forneça exemplos de conteúdo que sejam semelhantes ao que você deseja. Isso pode incluir títulos, estruturas, linguagem, etc.</p>
-        <p><strong>Restrições</strong>: Liste quaisquer restrições que devem ser seguidas, como tamanho máximo do texto, uso de imagens, referências a marcas específicas, etc.</p>
-        <h2>Exemplo de Briefing Bom</h2>
-        <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio de Sucesso</p>
-        <p><strong>Público-alvo</strong>: Empreendedores iniciantes entre 25 e 40 anos, interessados em negócios de pequeno porte.</p>
-        <p><strong>Tom</strong>: Informal e inspirador.</p>
-        <p><strong>Exemplos</strong>: Artigos de blogs sobre empreendedorismo, vídeos de canais de YouTube sobre negócios.</p>
-        <p><strong>Restrições</strong>: Não mais de 2.000 palavras, uso de gráficos e infográficos, não mencionar marcas concorrentes.</p>
-        <h2>Exemplo de Briefing Ruim</h2>
-        <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio</p>
-        <p><strong>Público-alvo</strong>: Empreendedores iniciantes.</p>
-        <p><strong>Tom</strong>: Informal e inspirador.</p>
-        <p><strong>Restrições</strong>: Sem especificação de limite de palavras, sem exemplos, sem menção a marcas concorrentes.</p>
-        <h2>Exemplo de Briefing Bom</h2>
-        <div class="example">
-            <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio de Sucesso</p>
-            <p><strong>Público-alvo</strong>: Empreendedores iniciantes entre 25 e 40 anos, interessados em negócios de pequeno porte.</p>
-            <p><strong>Tom</strong>: Informal e inspirador.</p>
-            <p><strong>Exemplos</strong>: Artigos de blogs sobre empreendedorismo, vídeos de canais de YouTube sobre negócios.</p>
-            <p><strong>Restrições</strong>: Não mais de 2.000 palavras, uso de gráficos e infográficos, não mencionar marcas concorrentes.</p>
-        </div>
-        <h2>Exemplo de Briefing Ruim</h2>
-        <div class="example">
-            <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio</p>
-            <p><strong>Público-alvo</strong>: Empreendedores iniciantes.</p>
-            <p><strong>Tom</strong>: Informal e inspirador.</p>
-            <p><strong>Restrições</strong>: Sem especificação de limite de palavras, sem exemplos, sem menção a marcas concorrentes.</p>
-        </div>
-        <h2>Checklist Final</h2>
-        <ul class="checklist">
-            <li>Verifique se há clareza no público-alvo.</li>
-            <li>Confira se o tom é bem definido e consistente.</li>
-            <li>Inspecione se há exemplos relevantes.</li>
-            <li>Verifique se todas as restrições foram levadas em conta.</li>
+    <header>
+        <h1>Como Escrever um Briefing Eficaz para Pedir Conteúdo</h1>
+    </header>
+    <section>
+        <h2>Por que um briefing é importante?</h2>
+        <p>Um briefing é um documento que define o que você precisa do conteúdo. Ele ajuda a garantir que o resultado final atenda às expectativas e evita mal-entendidos. Um briefing bem estruturado permite que o criador do conteúdo entenda o propósito, o público-alvo e as diretrizes específicas.</p>
+    </section>
+    <section>
+        <h2>O que incluir no seu briefing?</h2>
+        <p>Para um briefing eficaz, inclua os seguintes pontos:</p>
+        <ul>
+            <li><strong>Público-alvo:</strong> Quem é o leitor? (ex: jovens, profissionais, pais)</li>
+            <li><strong>Tom da mensagem:</strong> Formal, informal, técnico, criativo, etc.</li>
+            <li><strong>Objetivo:</strong> O que você quer que o conteúdo faça? (ex: informar, persuadir, divertir)</li>
+            <li><strong>Exemplos de referência:</strong> Quais conteúdos você gosta ou não gosta?</li>
+            <li><strong>Restrições:</strong> Limites de palavras, formatos, palavras-chave, temas proibidos.</li>
         </ul>
-        <div class="good-bad">
-            <p>Exemplo de Briefing Bom</p>
-            <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio de Sucesso</p>
-            <p><strong>Público-alvo</strong>: Empreendedores iniciantes entre 25 e 40 anos, interessados em negócios de pequeno porte.</p>
-            <p><strong>Tom</strong>: Informal e inspirador.</p>
-            <p><strong>Exemplos</strong>: Artigos de blogs sobre empreendedorismo, vídeos de canais de YouTube sobre negócios.</p>
-            <p><strong>Restrições</strong>: Não mais de 2.000 palavras, uso de gráficos e infográficos, não mencionar marcas concorrentes.</p>
-        </div>
-        <p>Exemplo de Briefing Ruim</p>
-        <div class="example">
-            <p><strong>Título do Conteúdo</strong>: Dicas para Começar um Negócio</p>
-            <p><strong>Público-alvo</strong>: Empreendedores iniciantes.</p>
-            <p><strong>Tom</strong>: Informal e inspirador.</p>
-            <p><strong>Restrições</strong>: Sem especificação de limite de palavras, sem exemplos, sem menção a marcas concorrentes.</p>
-        </div>
-    </div>
+    </section>
+    <section>
+        <h2>Exemplo de briefing bom</h2>
+        <p><strong>Objetivo:</strong> Criar um artigo que informe os leitores sobre os benefícios do uso de energia solar em residências.</p>
+        <p><strong>Público:</strong> Donas de casa com renda média, de 25 a 45 anos.</p>
+        <p><strong>Tom:</strong> Informal, educativo, com dados concretos.</p>
+        <p><strong>Exemplos:</strong> Artigos semelhantes de sites como <a href="https://www.greenpeace.org" target="_blank">Greenpeace</a> e <a href="https://www.ecycle.com.br" target="_blank">ecycle</a>.</p>
+        <p><strong>Restrições:</strong> Não mencionar fabricantes, limitar a 800 palavras, usar linguagem acessível.</p>
+    </section>
+    <section>
+        <h2>Exemplo de briefing ruim</h2>
+        <p><strong>Objetivo:</strong> Fazer um artigo sobre energia solar.</p>
+        <p><strong>Público:</strong> Não definido.</p>
+        <p><strong>Tom:</strong> Não especificado.</p>
+        <p><strong>Exemplos:</strong> Não fornecidos.</p>
+        <p><strong>Restrições:</strong> Não informadas.</p>
+    </section>
+    <section class="checklist">
+        <h2>Checklist final</h2>
+        <ul>
+            <li>Definiu claramente o público-alvo.</li>
+            <li>Esclareceu o tom da mensagem.</li>
+            <li>Definiu o objetivo principal do conteúdo.</li>
+            <li>Forneceu exemplos de referência.</li>
+            <li>Definiu restrições e limites.</li>
+            <li>Revisou o briefing para garantir que tudo esteja claro.</li>
+        </ul>
+    </section>
+    <footer>
+        <p>Se você quiser, pode usar o <a href="/assets/visit.js" target="_blank">Visit.js</a> para rastrear visitas.</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
