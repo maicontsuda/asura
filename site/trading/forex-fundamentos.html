@@ -7,107 +7,51 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #ffffff;
             margin: 0;
             padding: 0;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
-            color: #ffffff;
+            margin: 0;
+            font-size: 2.5em;
         }
-
-        section {
-            padding: 20px;
+        .aviso {
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            padding: 15px;
             margin: 20px auto;
+            max-width: 800px;
+            text-align: center;
+            font-weight: bold;
+            color: #ff4d4d;
+        }
+        section {
             max-width: 1000px;
-            background-color: #1e1e1e;
-            border-radius: 8px;
+            margin: 0 auto;
+            padding: 20px;
         }
-
         h2 {
-            color: #ffffff;
-            margin-top: 30px;
+            color: #00ffcc;
         }
-
         p {
             line-height: 1.6;
         }
-
-        .aviso {
-            background-color: #2a2a2a;
-            border: 1px solid #555;
-            padding: 15px;
-            margin: 30px auto;
-            max-width: 800px;
-            border-radius: 6px;
+        ul {
+            margin-left: 20px;
         }
-
-        .aviso h3 {
-            color: #ff4d4d;
-        }
-
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
+            font-size: 0.9em;
             color: #aaa;
         }
-
-        a {
-            color: #00bfff;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .horarios {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
-
-        .horarios div {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 6px;
-        }
-
-        .horarios h4 {
-            color: #ffffff;
-        }
-
-        .horarios p {
-            color: #ccc;
-        }
-
-        .participantes {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
-
-        .participantes div {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 6px;
-        }
-
-        .participantes h4 {
-            color: #ffffff;
-        }
-
-        .participantes p {
-            color: #ccc;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -115,62 +59,34 @@
     <header>
         <h1>Fundamentos do Mercado Forex</h1>
     </header>
-
+    <div class="aviso">
+        Conteúdo educacional, não é recomendação de investimento.
+    </div>
     <section>
-        <h2>O que é o Forex?</h2>
-        <p>O mercado cambial ou Forex (sigla para Foreign Exchange) é o maior mercado financeiro do mundo, onde as moedas de diferentes países são compradas e vendidas. Ele é liquidado 24 horas por dia, cinco dias por semana, e envolve a troca de pares de moedas, como USD/EUR ou BRL/USD. O Forex é movido por fatores econômicos, políticos e sociais, e é acessível a investidores de todos os níveis.</p>
+        <h2>O que é o mercado forex?</h2>
+        <p>O mercado forex, ou mercado cambial, é o maior mercado financeiro do mundo em termos de volume de negociações diárias. Ele envolve a compra e venda de moedas, sendo o principal instrumento para a troca de valores entre países. A principal característica do forex é a liquidez e a operação 24 horas por dia, com operações que ocorrem em diferentes fusos horários.</p>
 
-        <h2>Pares de Moedas</h2>
-        <p>Os pares de moedas são combinações de duas moedas, como USD/JPY (Dólar Americano contra Iene Japonês) ou EUR/GBP (Euro contra Libra Esterlina). Os pares mais líquidos são chamados de "maiores" (major currencies), como USD, EUR, GBP e JPY. Além disso, existem pares "menores" (minor currencies) e "exóticos", que envolvem moedas de economias em desenvolvimento.</p>
+        <h2>Pares de moedas</h2>
+        <p>Os pares de moedas são combinações de duas moedas, como EUR/USD ou GBP/JPY. Cada par representa a relação de valor entre as duas moedas. O primeiro par é chamado de "moeda base" e o segundo é a "moeda contra".</p>
 
-        <h2>Pip, Lote e Alavancagem</h2>
-        <p>Um <strong>pip</strong> é a unidade mínima de movimento de uma cotação de moeda. O <strong>lote</strong> é a quantidade de moedas que o investidor compra ou vende, sendo o padrão de 1 lote = 100.000 unidades da moeda base. A <strong>alavancagem</strong> é o recurso que permite ao investidor controlar grandes posições com capital relativamente pequeno, mas aumenta o risco de perda.</p>
+        <h2>Pip</h2>
+        <p>O pip é a unidade de medida mínima de movimento de uma cotação no mercado forex. Geralmente representa 0,0001 em pares de moedas com decimal (como EUR/USD) e 0,001 em pares com três casas decimais (como USD/JPY).</p>
+
+        <h2>Lote</h2>
+        <p>Um lote é a unidade de negociação padrão no mercado forex. Um lote padrão equivale a 100.000 unidades da moeda base. Existem também lotes menores, como mini-lote (10.000 unidades) e micro-lote (1.000 unidades).</p>
+
+        <h2>Alavancagem</h2>
+        <p>A alavancagem permite que os investidores operem com montantes maiores do que o capital inicial, aumentando tanto os ganhos quanto os riscos. Geralmente é oferecida por corretoras em razões como 1:50, 1:100 ou até 1:500.</p>
 
         <h2>Spread</h2>
-        <p>O <strong>spread</strong> é a diferença entre a cotação de compra e venda de uma moeda, e é a principal forma de ganho do broker. Quanto menor o spread, maior a eficiência do mercado.</p>
+        <p>O spread é a diferença entre o preço de compra e venda de uma moeda. É o custo de transação para o investidor e varia conforme a liquidez do par e a corretora.</p>
 
-        <h2>Horários de Sessão</h2>
-        <div class="horarios">
-            <div>
-                <h4>Tóquio</h4>
-                <p>Aberto das 22:00 às 07:00 (horário do Brasil).</p>
-            </div>
-            <div>
-                <h4>Londres</h4>
-                <p>Aberto das 00:00 às 14:00 (horário do Brasil).</p>
-            </div>
-            <div>
-                <h4>Nova York</h4>
-                <p>Aberto das 13:00 às 22:00 (horário do Brasil).</p>
-            </div>
-        </div>
+        <h2>Horários de sessão</h2>
+        <p>O mercado forex opera em três sessões principais: Tóquio (22:00-05:00), Londres (00:00-14:00) e Nova York (14:00-22:00). A interseção dessas sessões é a hora de maior volatilidade e liquidez.</p>
 
-        <h2>Participantes do Mercado</h2>
-        <div class="participantes">
-            <div>
-                <h4>Bancos Centrais</h4>
-                <p>Regulam a política monetária e podem intervir no mercado para influenciar a taxa de câmbio.</p>
-            </div>
-            <div>
-                <h4>Bancos de Investimento</h4>
-                <p>Atuam como intermediários em transações e oferecem produtos derivativos.</p>
-            </div>
-            <div>
-                <h4>Investidores Institucionais</h4>
-                <p>Empresas e fundos que operam grandes volumes de moedas.</p>
-            </div>
-            <div>
-                <h4>Investidores Individuais</h4>
-                <p>Pessoas físicas que participam do mercado por meio de corretoras ou plataformas online.</p>
-            </div>
-        </div>
+        <h2>Participantes do mercado</h2>
+        <p>Os principais participantes são os bancos centrais, corretoras, investidores institucionais, traders profissionais e traders individuais. Cada um tem um papel específico na formação dos preços e na movimentação do mercado.</p>
     </section>
-
-    <div class="aviso">
-        <h3>⚠️ Aviso</h3>
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. O mercado forex é volátil e envolve riscos significativos. Antes de investir, consulte um profissional qualificado.</p>
-    </div>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
