@@ -2,69 +2,63 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Comparação: Asura, Freelancer e Agência</title>
+    <title>Comparação: Asura vs Freelancer vs Agência</title>
     <style>
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
         }
-
         section {
-            padding: 20px;
+            padding: 30px;
             margin: 20px auto;
             max-width: 1000px;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            background-color: #1e1e1e;
+            border-left: 4px solid #ff4081;
+            border-right: 4px solid #ff4081;
         }
-
         h2 {
-            color: #ffffff;
-            margin-top: 0;
+            color: #ff4081;
+            margin-bottom: 15px;
         }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
+        p {
+            font-size: 1.1em;
         }
-
-        th, td {
-            padding: 12px;
-            border: 1px solid #333;
-            text-align: left;
+        .option {
+            margin-bottom: 30px;
         }
-
-        th {
-            background-color: #2a2a2a;
+        .option h3 {
+            color: #ff4081;
+            margin-bottom: 10px;
         }
-
-        .descricao {
-            margin-top: 15px;
-            font-size: 0.95em;
-            color: #cccccc;
+        .option ul {
+            list-style-type: none;
+            padding: 0;
         }
-
+        .option li {
+            margin-bottom: 10px;
+        }
+        .option li::before {
+            content: "• ";
+            color: #ff4081;
+        }
         footer {
             text-align: center;
             padding: 20px;
             font-size: 0.9em;
             color: #888;
         }
-
         script {
             display: none;
         }
@@ -72,109 +66,44 @@
 </head>
 <body>
     <header>
-        <h1>Comparação: Asura, Freelancer e Agência</h1>
+        <h1>Comparação: Asura vs Freelancer vs Agência</h1>
     </header>
-
-    <section>
-        <h2>Preço Relativo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Preço Relativo</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Preço fixo e transparente, com custo de manutenção do projeto, ideal para projetos de médio a longo prazo.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Preço por hora ou por tarefa, com risco de custos variáveis e possíveis custos ocultos.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Custo elevado e geralmente por mês, com custos fixos e possíveis custos extras.</td>
-            </tr>
-        </table>
-        <div class="descricao">O custo varia conforme o escopo do projeto, a complexidade e o tempo de entrega.</div>
+    <section class="option">
+        <h3>Asura</h3>
+        <p>O Asura é uma plataforma de contratação de profissionais especializados em marketing digital, com foco em resultados e eficiência. Oferece acesso a profissionais qualificados, sem a necessidade de gerenciar processos de contratação ou gestão de equipe.</p>
+        <ul>
+            <li><strong>Preço relativo:</strong> Pode ser mais elevado que um freelancer, mas com maior valor agregado devido à experiência e ao resultado.</li>
+            <li><strong>Prazo:</strong> Geralmente mais rápido que uma agência, com escopo bem definido e entrega em tempo determinado.</li>
+            <li><de><strong>Processo:</strong> Contratação simplificada, com suporte de especialistas e gerenciamento de projetos.</li>
+            <li><strong>Vantagens:</strong> Resultados mensuráveis, suporte técnico e atendimento personalizado.</li>
+            <li><strong>Limitações:</strong> Menor flexibilidade em relação a customização e menor envolvimento direto com o projeto.</li>
+        </ul>
     </section>
-
-    <section>
-        <h2>Prazo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Prazo</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Prazo flexível, com possibilidade de ajustes conforme o progresso do projeto.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Prazo variável, dependendo da disponibilidade do profissional e da complexidade do trabalho.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Prazo fixo, geralmente com cronograma rígido e revisões programadas.</td>
-            </tr>
-        </table>
-        <div class="descricao">A eficiência e a disponibilidade do profissional influenciam diretamente o prazo.</div>
+    <section class="option">
+        <h3>Freelancer</h3>
+        <p>Um freelancer é um profissional autônomo que oferece serviços por projeto, sem vínculo empregatício. É uma opção popular por sua flexibilidade e custo operacional.</p>
+        <ul>
+            <li><strong>Preço relativo:</strong> Geralmente mais barato, mas varia conforme a experiência e a complexidade do projeto.</li>
+            <li><strong>Prazo:</strong> Pode ser mais variável, dependendo da disponibilidade e da carga de trabalho do profissional.</li>
+            <li><strong>Processo:</strong> Contratação direta, com menor suporte em gestão e monitoramento.</li>
+            <li><strong>Vantagens:</strong> Flexibilidade, custo reduzido e liberdade de escolha de profissional.</li>
+            <li><strong>Limitações:</strong> Menor garantia de resultados, risco de má gestão e dificuldade de escalar.</li>
+        </ul>
     </section>
-
-    <section>
-        <h2>Processo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Processo</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Processo ágil e transparente, com comunicação constante e entrega em fases.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Processo mais informal, com comunicação variável e entrega por etapas.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Processo estruturado, com reuniões regulares e revisões formais.</td>
-            </tr>
-        </table>
-        <div class="descricao">O processo pode ser ajustado conforme o tipo de projeto e as expectativas do cliente.</div>
+    <section class="option">
+        <h3>Agência</h3>
+        <p>Uma agência é uma empresa especializada em marketing digital, com equipe de profissionais e metodologias próprias. Oferece uma abordagem estruturada e integrada.</p>
+        <ul>
+            <li><strong>Preço relativo:</strong> Geralmente mais caro, mas com maior escala e recursos disponíveis.</li>
+            <li><strong>Prazo:</strong> Pode ser mais longo, com foco em estratégias de longo prazo e execução em etapas.</li>
+            <li><strong>Processo:</strong> Contratação formal, com gestão de projetos e relatórios detalhados.</li>
+            <li><strong>Vantagens:</strong> Estratégia integrada, suporte técnico e escala de operação.</li>
+            <li><strong>Limitações:</strong> Maior custo, menos flexibilidade e tempo de resposta mais longo.</li>
+        </ul>
     </section>
-
-    <section>
-        <h2>Vantagens e Limitações</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Vantagens</th>
-                <th>Limitações</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Preço fixo, comunicação direta, flexibilidade.</td>
-                <td>Requer gestão eficiente e compromisso do cliente.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Flexibilidade, custo variável, personalização.</td>
-                <td>Menor controle sobre o processo, risco de custos ocultos.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Profissionais especializados, processos padronizados, suporte contínuo.</td>
-                <td>Custo elevado, possíveis custos fixos e menor flexibilidade.</td>
-            </tr>
-        </table>
-        <div class="descricao">A escolha depende da complexidade do projeto, do orçamento e das expectativas do cliente.</div>
-    </section>
-
     <footer>
-        &copy; 2025 Comparação de Serviços Digitais. Todos os direitos reservados.
+        &copy; 2025 Comparação de Serviços. Todos os direitos reservados.
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
