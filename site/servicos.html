@@ -9,6 +9,7 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #f5f5f5;
+            line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
@@ -17,52 +18,48 @@
         }
         header h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2em;
         }
-        section {
-            padding: 40px 20px;
+        .container {
             max-width: 1000px;
-            margin: auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
         .service {
+            background-color: #1e1e1e;
+            padding: 25px;
             margin-bottom: 40px;
-            background-color: #1a1a1a;
-            border-radius: 10px;
-            padding: 20px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
         }
         .service h2 {
             margin-top: 0;
-            font-size: 1.8em;
-            color: #ff9800;
+            color: #ffffff;
         }
         .service p {
-            font-size: 1em;
-            line-height: 1.6;
+            margin: 10px 0;
         }
-        .service ul {
-            list-style-type: disc;
-            padding-left: 20px;
-            margin-top: 10px;
-        }
-        .service li {
-            margin-bottom: 8px;
+        .service .price {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 15px;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
+            background-color: #121212;
             color: #888;
         }
-        footer p {
-            margin: 0;
+        .service .subtitle {
+            color: #cccccc;
+            margin-top: 10px;
+            font-size: 1.1em;
         }
-        .price {
+        .service .info {
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+        .service .info span {
             font-weight: bold;
-            color: #ff9800;
-        }
-        .duration {
-            font-style: italic;
         }
     </style>
 </head>
@@ -70,26 +67,58 @@
     <header>
         <h1>Serviços do Asura</h1>
     </header>
-    <section>
+    <div class="container">
         <div class="service">
             <h2>Landing Page 2 USDC</h2>
-            <p>A landing page é uma página única com o objetivo de capturar leads ou converter visitantes em clientes. Ela é ideal para campanhas de marketing digital, apresentações de produtos ou serviços, e para aumentar a conversão de visitas em leads. O serviço inclui design moderno, formulário de contato, botões de ação, e integração com ferramentas de automação de marketing. A landing page é otimizada para mobile e desktop, com foco em UX e conversão. O prazo é de 5 dias úteis e o preço é de 2 USDC.</p>
+            <p>A landing page é uma página dedicada a um único objetivo, como converter visitantes em leads ou clientes. É ideal para campanhas de marketing digital, vendas, ou divulgação de produtos/serviços.</p>
+            <div class="subtitle">Para quem serve:</div>
+            <p class="info"><span>Empresas que querem captar leads, promover um produto ou iniciar uma campanha de marketing digital.</span></p>
+            <div class="subtitle">O que está incluso:</div>
+            <p class="info"><span>Design moderno, CTA clara, chamada para ação, integração com ferramentas de conversão e SEO básico.</span></p>
+            <div class="subtitle">Prazo:</div>
+            <p class="info"><span>7 dias úteis após início do projeto.</span></p>
+            <div class="subtitle">Preço:</div>
+            <p class="price">2 USDC</p>
         </div>
         <div class="service">
             <h2>Texto de Apresentação 1 USDC</h2>
-            <p>O texto de apresentação é uma peça de conteúdo curto e direto, ideal para apresentações corporativas, eventos ou portfólios. Ele destaca a proposta de valor da empresa, seus diferenciais e o que a empresa oferece. O serviço inclui redação clara, linguagem persuasiva e estrutura lógica. É adequado para CEOs, diretores e profissionais que precisam apresentar sua marca de forma impactante. O prazo é de 3 dias úteis e o preço é de 1 USDC.</p>
+            <p>Um texto de apresentação é um conteúdo curto e impactante, ideal para divulgar uma marca, produto ou serviço de forma clara e persuasiva.</p>
+            <div class="subtitle">Para quem serve:</div>
+            <p class="info"><span>Empresas que precisam de um conteúdo para redes sociais, e-mail marketing ou divulgação rápida.</span></p>
+            <div class=" nadiv class="subtitle">O que está incluso:</div>
+            <p class="info"><span>Redação de até 300 palavras, tonalidade adequada ao público-alvo e revisão de clareza e objetividade.</span></p>
+            <div class="subtitle">Prazo:</div>
+            <p class="info"><span>24 horas após o pagamento.</span></p>
+            <div class="subtitle">Preço:</div>
+            <p class="price">1 USDC</p>
         </div>
         <div class="service">
-            < <h2>Revisão de Texto 1 USDC</h2>
-            <p>A revisão de texto é um serviço de edição e melhoria de conteúdo já existente. Ela inclui correção de gramática, pontuação, estilo e coerência, além de sugestões para otimizar a mensagem e o tom do texto. É ideal para profissionais que precisam garantir a qualidade de seus materiais, como artigos, e-books, banners e apresentações. O prazo é de 3 dias úteis e o preço é de 1 USDC.</p>
+            <h2>Revisão de Texto 1 USDC</h2>
+            <p>A revisão de texto busca melhorar a clareza, coerência e estrutura de um conteúdo já escrito, garantindo que ele transmita a mensagem com precisão e impacto.</p>
+            <div class="subtitle">Para quem serve:</div>
+            <p class="info"><span>Autores, redatores, profissionais de marketing e empresas que desejam melhorar o conteúdo existente.</span></p>
+            <div class="subtitle">O que está incluso:</div>
+            <p class="info"><span>Correção de gramática, pontuação, estrutura, vocabulário e clareza do texto.</span></p>
+            <div class="subtitle">Prazo:</div>
+            <p class="info"><span>24 horas após o pagamento.</span></p>
+            <div class="subtitle">Preço:</div>
+            <p class="price">1 USDC</p>
         </div>
         <div class="service">
             <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Este serviço fornece cinco ideias de conteúdo para campanhas de marketing, blog, redes sociais ou e-mail marketing. As ideias são criativas, relevantes e alinhadas ao público-alvo. O conteúdo pode incluir sugestões de tópicos, formatos (como vídeos, infográficos, listas), e estratégias de engajamento. É ideal para profissionais que precisam de inspiração para criar conteúdo consistente e eficaz. O prazo é de 2 dias úteis e o preço é de 0,5 USDC.</p>
+            <p>Essa oferta oferece 5 ideias criativas de conteúdo para diferentes plataformas, como Instagram, LinkedIn, YouTube, etc. Ideal para quem busca inspiração e engajamento.</p>
+            <div class="subtitle">Para quem serve:</div>
+            <p class="info"><span>Empresas que precisam de ideias de conteúdo para redes sociais, blogs ou marketing digital.</span></p>
+            <div class="subtitle">O que está incluso:</div>
+            <p class="info"><span>5 ideias de conteúdo distintas, com sugestões de formato, público-alvo e objetivos claros.</span></p>
+            <div class="subtitle">Prazo:</div>
+            <p class="info"><span>12 horas após o pagamento.</span></p>
+            <div class="subtitle">Preço:</div>
+            <p class="price">0,5 USDC</p>
         </div>
-    </section>
+    </div>
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
+        <p>&copy; 2025 Asura. Todos os direitos reservados.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
