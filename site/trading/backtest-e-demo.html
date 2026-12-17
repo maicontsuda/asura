@@ -2,154 +2,88 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Como Testar uma Estratégia de Trading Sem Arriscar Dinheiro</title>
+    <title>Como Testar Estratégias de Trading sem Arriscar Dinheiro</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            line-height: 1.6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
         }
-
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-
         h1 {
             margin: 0;
-            font-size: 2.5em;
-            color: #ffffff;
+            font-size: 2em;
         }
-
         section {
-            padding: 30px;
-            max-width: 1000px;
-            margin: 0 auto;
+            margin: 20px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
         }
-
         h2 {
-            color: #ffffff;
-            margin-top: 40px;
+            color: #ff9800;
         }
-
         p {
-            font-size: 1em;
+            line-height: 1.6;
         }
-
         ul {
             padding-left: 20px;
         }
-
-        .metricas {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 20px;
-        }
-
-        .metricas h3 {
-            color: #ffffff;
-        }
-
-        .metricas p {
-            margin: 5px 0;
-        }
-
-        .diario {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 20px;
-        }
-
-        .diario h3 {
-            color: #ffffff;
-        }
-
-        .diario ul {
-            list-style-type: none;
-            padding: 0;
-        }
-
-        .diario li {
-            margin-bottom: 10px;
-        }
-
         .aviso {
-            background-color: #1e1e1e;
+            background-color: #2e2e2e;
             padding: 15px;
-            border-radius: 8px;
-            margin-top: 30px;
+            border-left: 5px solid #ff9800;
+            margin-top: 20px;
         }
-
-        .aviso h3 {
-            color: #ffffff;
-        }
-
-        .aviso p {
-            margin: 5px 0;
-        }
-
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #999;
+            margin-top: 40px;
+            font-size: 0.9em;
         }
-
-        script {
-            display: none;
+        a {
+            color: #ff9800;
+            text-decoration: none;
         }
-
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Como Testar uma Estratégia de Trading Sem Arriscar Dinheiro</h1>
+        <h1>Como Testar Estratégias de Trading sem Arriscar Dinheiro</h1>
     </header>
-
-    <section class="container">
-        <h2>Backtest, Forward Test e Conta Demo: Testando Estratégias com Segurança</h2>
-        <p>
-            Antes de aplicar uma estratégia de trading em contas reais, é fundamental testá-la em ambientes controlados. O <strong>backtest</strong> é o processo de validar uma estratégia com dados históricos, enquanto o <strong>forward test</strong> envolve aplicar a estratégia em dados recentes para simular o comportamento no mercado atual. A <strong>conta demo</strong> é uma ferramenta essencial que permite testar estratégias sem arriscar capital real. Combinando esses métodos, é possível obter uma visão mais precisa do potencial de uma estratégia.
-        </p>
-
-        <h2>Métricas para Avaliar uma Estratégia</h2>
-        <div class="metricas">
-            <h3>Indicadores-chave</h3>
-            <p><strong>Taxa de Acerto:</strong> Percentual de operações que resultaram em ganho.</p>
-            <p><strong>Payoff:</strong> Média de lucro por operação bem-sucedida.</p>
-            <p><strong>Drawdown:</strong> Perda máxima acumulada em um período de tempo.</p>
-        </div>
-
-        <h2>Diário de Operações</h2>
-        <div class="diario">
-            <h3>Exemplo de Registros</h3>
-            <ul>
-                <li><strong>Data:</strong> 2024-04-05 | <strong>Operação:</strong> Compra de BTC/USDT | <strong>Resultado:</strong> +5%</li>
-                <li><strong>Data:</strong> 2024-04-06 | <strong>Operação:</strong> Venda de ETH/USDT | <strong>Resultado:</strong> -2%</li>
-                <li><strong>Data:</strong> 2024-04-07 | <strong>Operação:</strong> Compra de LTC/USDT | <strong>Resultado:</strong> +3%</li>
-            </ul>
-        </div>
-
-        <h2>Passando da Conta Demo para o Real</h2>
-        <p>
-            Após validar a estratégia em contas demo, é importante analisar se ela é consistente, robusta e adaptável ao mercado. Critérios como taxa de acerto acima de 60%, drawdown controlado e resultados positivos em diferentes cenários são fundamentais para decidir se a estratégia é pronta para ser aplicada em contas reais.
-        </p>
-
+    <section>
+        <h2>Backtest, Forward Test e Conta Demo: O que são e como usar?</h2>
+        <p>Antes de investir dinheiro real em uma estratégia de trading, é essencial testá-la em ambientes simulados. Técnicas como <strong>backtest</strong>, <strong>forward test</strong> e <strong>conta demo</strong> ajudam a validar se uma estratégia é viável sem arriscar capital.</p>
+        <p>O <strong>backtest</strong> avalia uma estratégia com dados históricos, verificando se ela teria rendido em períodos passados. Já o <strong>forward test</strong> testa a estratégia em dados recentes, sem conhecimento prévio, simular uma situação real. A <strong>conta demo</strong> é um ambiente virtual onde é possível operar com dinheiro fictício, usando as mesmas condições de mercado.</p>
+        <p>Esses métodos permitem medir métricas essenciais como <strong>taxa de acerto</strong>, <strong>payoff</strong> (relação entre ganho e perda), e <strong>drawdown</strong> (perda máxima acumulada). Um diário de operações também é fundamental para acompanhar cada transação, registrando entradas, saídas, motivos e resultados.</p>
+    </section>
+    <section>
+        <h2>Critérios para Passar da Conta Demo para o Real</h2>
+        <p>Para migrar para operações reais, é necessário atingir certos critérios. Por exemplo:</p>
+        <ul>
+            <li>Resultado positivo em pelo menos 6 meses de backtest e forward test.</li>
+            <li>Métricas consistentes: taxa de acerto acima de 50%, payoff positivo e drawdown controlado.</li>
+            <li>Diário de operações com análise detalhada e decisões fundamentadas.</li>
+            <li>Teste de resistência em condições reais, sem influência de emoções ou vieses.</li>
+        </ul>
         <div class="aviso">
-            <h3>Importante!</h3>
-            <p>A conta demo não garante resultados reais. Ela é apenas um reflexo do comportamento do mercado, mas não considera fatores como custos de transação, slippage ou condições de mercado reais. Sempre que aplicar uma estratégia em contas reais, faça isso com responsabilidade e com um plano de gestão de risco sólido.</p>
+            <p><strong>Aviso:</strong> A conta demo não garante resultados reais. Mercados reais têm volatilidade, custos e riscos que não podem ser replicados em ambientes simulados.</p>
         </div>
     </section>
-
+    <footer>
+        <p>© 2025 - Guia Prático de Trading</p>
+        <p><a href="mailto:contato@tradingbr.com">contato@tradingbr.com</a></p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
