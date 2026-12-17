@@ -11,82 +11,66 @@
             margin: 0;
             padding: 0;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
             color: #ffffff;
         }
-
         section {
-            background-color: #1e1e1e;
             padding: 20px;
             margin: 20px 0;
+            background-color: #1a1a1a;
             border-radius: 8px;
         }
-
-        section h2 {
+        h2 {
             color: #ffffff;
             margin-top: 0;
         }
-
         p {
             line-height: 1.6;
         }
-
         ul {
-            list-style-type: disc;
             padding-left: 20px;
         }
-
         .checklist {
             background-color: #2a2a2a;
             padding: 15px;
             border-radius: 6px;
-            margin-top: 10px;
         }
-
-        .checklist h3 {
-            margin-top: 0;
+        .checklist p {
+            margin: 5px 0;
         }
-
-        .template {
+        .registro {
             background-color: #2a2a2a;
             padding: 15px;
             border-radius: 6px;
-            margin-top: 10px;
         }
-
-        .template h3 {
-            margin-top: 0;
+        .registro table {
+            width: 100%;
+            border-collapse: collapse;
         }
-
+        .registro th, .registro td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: center;
+        }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
             margin-top: 40px;
         }
-
         .aviso {
             background-color: #2a2a2a;
             padding: 15px;
             border-radius: 6px;
-            margin-top: 20px;
-            font-style: italic;
+            margin: 20px 0;
         }
-
-        a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
+        .aviso p {
+            margin: 5px 0;
         }
     </style>
 </head>
@@ -97,53 +81,67 @@
 
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente seus objetivos de curto, médio e longo prazo. Exemplo: ganhar 5% mensal, manter um risco de 1% por operação, ter uma margem de segurança de 20%.</p>
+        <p>Defina claramente seus objetivos de curto, médio e longo prazo. Por exemplo: "Obter uma renda mensal de R$2.000,00 com operações de curto prazo", "Aumentar o capital em 20% em 6 meses" ou "Aprender a gerenciar riscos com base em regras claras".</p>
     </section>
 
     <section>
         <h2>Mercados</h2>
-        <p>Selecione os mercados que você deseja operar: forex, ações, criptomoedas, índices, etc. Defina os pares de ativos e os horizontes de tempo (diário, semanal, etc).</p>
+        <p>Selecione os mercados que deseja operar. Exemplos: Forex (EUR/USD, GBP/USD), CFDs de ações (AAPL, TSLA), criptomoedas (BTC/USD, ETH/USD) ou índices (NASDAQ, DAX). Defina também o intervalo de tempo (diário, intra-dia, etc.).</p>
     </section>
 
     <section>
-        < <h2>Horários de Operação</h2>
-        <p>Defina os horários em que você planeja operar. Exemplo: 8h às 16h (horário de Brasília), ou 20h às 4h (horário de Nova York). Evite operar em horários de alta volatilidade ou quando não está focado.</p>
+        < <h2>Horários</h2>
+        <p>Defina os horários em que você planeja operar. Exemplo: "Operar de 8h às 16h no horário de Brasília, apenas em dias úteis".</p>
     </section>
 
     <section>
         <h2>Regras de Entrada e Saída</h2>
-        <p>Defina exatamente quando e como você entra e sai de uma operação. Use indicadores, níveis de suporte/resistência, ou estratégias específicas. Exemplo: entrar com stop loss em 50 pips e take profit em 150 pips.</p>
+        <p>Estabeleça critérios claros para abrir e fechar operações. Exemplo: "Entrar apenas quando a média móvel de 50 dias cruza a de 200 dias para cima e o RSI está entre 30 e 50".</p>
     </section>
 
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Determine o limite máximo de perdas que você está disposto a aceitar em um dia. Exemplo: não perder mais de 2% do capital diariamente. Isso ajuda a evitar perdas emocionais.</p>
+        <p>Defina o limite máximo de perda que você está disposto a aceitar por dia. Exemplo: "Não perder mais de 2% do capital em um único dia".</p>
     </section>
 
     <section class="checklist">
-        <h3>Checklist Antes de Abrir Operação</h3>
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <p>Verifique se todas as condições estão atendidas antes de entrar em uma operação:</p>
         <ul>
-            <li>Verificar o plano de trade.</li>
-            <li>Confirmar os níveis de entrada e saída.</li>
-            <li>Verificar se o mercado está em tendência ou range.</li>
-            <li>Confirmar se há condições técnicas ou fundamentais favoráveis.</li>
-            <li>Verificar se o capital disponível está dentro do limite estabelecido.</li>
+            <li>Condições técnicas e fundamentais estão alinhadas.</li>
+            <li>Capital disponível está dentro dos limites definidos.</li>
+            <li>Horário da operação está dentro do intervalo estabelecido.</li>
+            <li>Regras de entrada e saída foram cumpridas.</li>
+            <li>Existe um plano de gerenciamento de risco.</li>
         </ul>
     </section>
 
-    <section class="template">
-        <h3>Template de Registro de Operação</h3>
-        <p><strong>Data:</strong> [Data]<br>
-        <strong>Ativo:</strong> [Ativo]<br>
-        <strong>Entrada:</strong> [Preço de entrada]<br>
-        <strong>Stop Loss:</strong> [Preço de stop]<br>
-        <strong>Take Profit:</strong> [Preço de take profit]<br>
-        <strong>Resultado:</strong> [Lucro/perda]</p>
+    <section class="registro">
+        <h2>Template de Registro</h2>
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Operação</th>
+                <th>Preço de Entrada</th>
+                <th>Preço de Saída</th>
+                <th>Lucro/Prejuízo</th>
+                <th>Observações</th>
+            </tr>
+            <tr>
+                <td>01/04/2025</td>
+                <td>Compra de BTC/USD</td>
+                <td>30.000</td>
+                <td>32.500</td>
+                <td>+2.500</td>
+                <td>Entrada em nível de suporte, saída em tendência de alta.</td>
+            </tr>
+        </table>
     </section>
 
-    <div class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem riscos e você deve buscar orientação profissional antes de investir.</p>
-    </div>
+    <section class="aviso">
+        <h2>Aviso Legal</h2>
+        <p>Este conteúdo é apenas educacional e não constitui recomendação de investimento. Nenhum conteúdo deste site deve ser considerado como aconselhamento financeiro. O investimento em mercados financeiros envolve riscos e pode resultar em perdas.</p>
+    </section>
 
     <script src="/assets/visit.js" defer></script>
 </body>
