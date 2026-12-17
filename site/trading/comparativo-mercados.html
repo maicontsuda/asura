@@ -8,71 +8,65 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f0f0f0;
+            color: #f5f5f5;
+        }
+        header {
+            background-color: #1e1e1e;
             padding: 20px;
+            text-align: center;
         }
         h1 {
+            margin: 0;
             font-size: 2em;
-            margin-bottom: 20px;
         }
-        .container {
-            max-width: 1000px;
-            margin: auto;
-            background-color: #1e1e1e;
-            padding: 30px;
-            border-radius: 10px;
+        main {
+            padding: 20px;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-bottom: 40px;
+            margin-top: 20px;
         }
         th, td {
+            border: 1px solid #444;
             padding: 12px;
-            text-align: left;
-            border-bottom: 1px solid #444;
+            text-align: center;
         }
         th {
             background-color: #2a2a2a;
         }
-        tr:hover {
-            background-color: #222;
+        tr:nth-child(even) {
+            background-color: #1a1a1a;
         }
         .aviso {
             margin-top: 30px;
-            padding: 20px;
-            background-color: #2a2a2a;
-            border-left: 5px solid #ff4d4d;
-        }
-        .aviso p {
-            font-size: 1.1em;
-            font-weight: bold;
-        }
-        .aviso span {
-            color: #ff4d4d;
-        }
-        footer {
-            margin-top: 40px;
             font-size: 0.9em;
             color: #aaa;
+            background-color: #222;
+            padding: 15px;
+            border-left: 5px solid #ff4d4d;
         }
-        a {
-            color: #00bfff;
-            text-decoration: none;
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #888;
         }
-        a:hover {
-            text-decoration: underline;
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <header>
         <h1>Comparação entre Forex, Ações e Criptomoedas</h1>
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. Antes de investir, consulte um profissional qualificado.</p>
+    </header>
+    <main>
+        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As decisões de investimento devem ser tomadas com base em pesquisa própria e análise cuidadosa.</p>
         <table>
             <thead>
                 <tr>
-                    <th>Característica</th>
+                    <th></th>
                     <th>Forex</th>
                     <th>Ações</th>
                     <th>Criptomoedas</th>
@@ -81,21 +75,21 @@
             <tbody>
                 <tr>
                     <td><strong>Liquidez</strong></td>
-                    <td>Extremamente líquido, devido à alta volume de negociação global.</td>
-                    <td>Líquido, especialmente em ações de grandes empresas.</td>
-                    <td>Variável, dependendo da criptomoeda e da plataforma.</td>
+                    <td>Extremamente líquida, com volumes altos.</td>
+                    <td>Líquida, mas depende do mercado.</td>
+                    <td>Varia conforme a moeda e o par.</td>
                 </tr>
                 <tr>
                     <td><strong>Volatilidade</strong></td>
-                    <td>Alta, mas mais previsível em curto prazo.</td>
-                    <td>Média a alta, com variações diárias.</td>
-                    <td>Extremamente alta, com grandes movimentos de preço.</td>
+                    <td>Alta, mas geralmente mais previsível.</td>
+                    <td>Média a alta, dependendo do setor.</td>
+                    <td>Extremamente alta, com variações bruscas.</td>
                 </tr>
                 <tr>
-                    <td><strong>Horário de Negociação</strong></td>
-                    <td>24 horas por dia, 5 dias por semana.</td>
-                    <td>Horário de negociação de mercado (ex: 9h-16h).</td>
-                    <td>24 horas por dia, 7 dias por semana.</td>
+                    <td><strong>Horário</strong></td>
+                    <td>Disponível 24h por dia, 5 dias por semana.</td>
+                    <td>Disponível 24h por dia, 5 dias por semana.</td>
+                    <td>Disponível 24h por dia, 7 dias por semana.</td>
                 </tr>
                 <tr>
                     <td><strong>Alavancagem Típica</strong></td>
@@ -105,29 +99,28 @@
                 </tr>
                 <tr>
                     <td><strong>Riscos</strong></td>
-                    <td>Alta exposição a mudanças de câmbio e políticas.</td>
-                    <td>Risco de queda de valor e dividendos não garantidos.</td>
-                    <td>Extremamente volátil, com risco de perda total.</td>
+                    <td>Alto, devido à alavancagem e flutuações cambiais.</td>
+                    <td>Alto, com risco de mercado e liquidação.</td>
+                    <td>Extremamente alto, com volatilidade e risco de perda total.</td>
                 </tr>
                 <tr>
                     <td><strong>Regulamentação</strong></td>
-                    <td>Regulamentado por autoridades como BIS e CFTC.</td>
-                    <td>Regulado por comissões como SEC e CNPJ.</td>
+                    <td>Regulamentada por órgãos como B3, CVM e autoridades internacionais.</td>
+                    <td>Regulamentada por CVM e bolsas de valores.</td>
                     <td>Varia conforme o país e a plataforma.</td>
                 </tr>
                 <tr>
                     <td><strong>Perfil Adequado</strong></td>
-                    <td>Investidores com maior tolerância a risco e horizonte de médio a longo prazo.</td>
-                    <td>Investidores com horizonte de médio a longo prazo e tolerância moderada.</td>
-                    <td>Investidores com tolerância elevada a risco e horizonte curto a médio prazo.</td>
+                    <td>Investidores com experiência e tolerância a risco.</td>
+                    <td>Investidores com horizonte médio a longo prazo.</td>
+                    <td>Investidores com alto risco tolerância e conhecimento técnico.</td>
                 </tr>
             </tbody>
         </table>
         <div class="aviso">
-            <p><span>⚠️ Aviso de Risco:</span> O investimento em forex, ações e criptomoedas envolve riscos significativos, incluindo a possibilidade de perda total do capital. Este conteúdo não é uma recomendação de investimento, mas apenas uma informação educacional.</p>
-            <p>Consulte um profissional de investimentos antes de tomar qualquer decisão.</p>
+            A informação apresentada é apenas para fins educacionais. Nenhum conteúdo aqui constitui uma recomendação ou conselho financeiro. Investir em ativos como forex, ações e criptomoedas envolve riscos significativos e pode resultar em perdas. Consulte um profissional qualificado antes de tomar qualquer decisão de investimento.
         </div>
-    </div>
+    </main>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
