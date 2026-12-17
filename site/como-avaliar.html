@@ -6,56 +6,108 @@
     <style>
         body {
             background-color: #1e1e1e;
-            color: #f0f0f0;
+            color: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
         }
+
         header {
             background-color: #2a2a2a;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
             margin: 0;
-            font-size: 24px;
+            font-size: 2em;
         }
+
         main {
             padding: 20px;
         }
+
+        h2 {
+            margin-top: 30px;
+            font-size: 1.5em;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
             margin-top: 20px;
         }
+
         th, td {
-            border: 1px solid #555;
-            padding: 10px;
+            border: 1px solid #444;
+            padding: 12px;
             text-align: left;
         }
+
         th {
             background-color: #333;
         }
-        .criterio {
-            font-weight: bold;
+
+        tr:nth-child(even) {
+            background-color: #222;
         }
+
         .nota {
             font-weight: bold;
-            color: #ff6600;
+            color: #00ff88;
         }
-        .observacao {
-            color: #999;
-        }
+
         footer {
-            background-color: #2a2a2a;
             text-align: center;
-            padding: 15px;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+
+        .avaliacao {
             margin-top: 40px;
+            padding: 20px;
+            background-color: #2a2a2a;
+            border: 1px solid #444;
         }
-        footer p {
+
+        .avaliacao h3 {
+            margin-top: 0;
+        }
+
+        .avaliacao p {
+            margin: 10px 0;
+        }
+
+        .avaliacao ul {
             margin: 0;
-            font-size: 14px;
+            padding-left: 20px;
         }
+
+        .avaliacao li {
+            margin-bottom: 10px;
+        }
+
+        .avaliacao .nota {
+            font-weight: bold;
+            color: #00ff88;
+        }
+
+        .avaliacao .descricao {
+            color: #ccc;
+        }
+
+        .avaliacao .total {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .avaliacao .total .nota {
+            color: #00ff88;
+        }
+
+        .avali
     </style>
 </head>
 <body>
@@ -63,60 +115,68 @@
         <h1>Critérios para Avaliação de Conteúdo</h1>
     </header>
     <main>
-        <p>Esta página oferece critérios objetivos para que o cliente avalie o conteúdo recebido. Cada critério é avaliado com uma nota de 0 a 5, com base em fatores específicos. A tabela abaixo detalha cada critério e como ele deve ser avaliado.</p>
+        <h2>Introdução</h2>
+        <p>Avaliar conteúdo é uma tarefa essencial para garantir que a mensagem transmitida atenda aos objetivos estabelecidos. Este documento apresenta critérios objetivos para que o cliente possa analisar o conteúdo recebido com clareza e precisão, garantindo que ele atenda as expectativas.</p>
 
-        <p><strong>Clareza:</strong> O conteúdo deve ser compreensível, sem ambiguidades e com linguagem direta. O leitor deve conseguir entender o propósito e a mensagem principal sem dificuldade.</p>
-
-        <p><strong>Aderência ao Briefing:</strong> O conteúdo deve seguir rigorosamente os objetivos, diretrizes e informações fornecidas no briefing. Desvios relevantes impactam negativamente a pontuação.</p>
-
-        <p><s>Tom:</s> O tom do conteúdo deve ser apropriado ao público-alvo e ao contexto da comunicação. Ele deve ser consistente e alinhar-se ao propósito do conteúdo.</p>
-
-        <p><strong>Estrutura:</strong> O conteúdo deve ter uma organização lógica e clara, com introdução, desenvolvimento e conclusão. Parágrafos devem ser curtos e bem definidos.</p>
-
-        <p><strong>Erros de Português:</strong> O conteúdo deve ser gramaticalmente correto, com ortografia, pontuação e uso de termos adequados. Erros frequentes ou graves prejudicam a pontuação.</p>
-
-        <p><strong>Chamada para a Ação:</strong> O conteúdo deve incluir uma chamada para ação clara e direta, incentivando o leitor a agir de maneira específica.</p>
+        <h2>Critérios de Avaliação</h2>
+        <p>Os critérios abaixo são fundamentais para a avaliação de conteúdo, sendo avaliados de 0 a 5 pontos cada um.</p>
 
         <table>
-            <tr>
-                <th>Critério</th>
-                <th>Nota</th>
-                <th>Observação</th>
-            </tr>
-            <tr>
-                <td class="criterio">Clareza</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Avalie com base na compreensão do conteúdo.</td>
-            </tr>
-            <tr>
-                <td class="criterio">Aderência ao Briefing</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Verifique se o conteúdo segue as diretrizes fornecidas.</td>
-            </tr>
-            <tr>
-                <td class="criterio">Tom</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Avalie se o tom é adequado ao público e ao propósito.</td>
-            </tr>
-            <tr>
-                <td class="criterio">Estrutura</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Verifique a organização e a coesão do conteúdo.</td>
-            </tr>
-            <tr>
-                <td class="criterio">Erros de Português</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Conte os erros e avalie a correção do conteúdo.</td>
-            </tr>
-            <tr>
-                <td class="criterio">Chamada para a Ação</td>
-                <td><span class="nota">0 a 5</span></td>
-                <td class="observacao">Avalie se há uma chamada clara e direta.</td>
-            </tr>
+            <thead>
+                <tr>
+                    <th>Critério</th>
+                    <th>Descrição</th>
+                    <th>Nota</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Clareza</td>
+                    <td>O conteúdo é fácil de entender, com linguagem direta e sem ambiguidades.</td>
+                    <td class="nota">5</td>
+                </tr>
+                <tr>
+                    <td>Aderência ao briefing</td>
+                    <td>O conteúdo reflete exatamente os objetivos e requisitos definidos no briefing.</td>
+                    <td class="nota">5</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>O tom do conteúdo é adequado ao público-alvo e ao contexto da mensagem.</td>
+                    <td class="nota">5</td>
+                </tr>
+                <tr>
+                    <td>Estrutura</td>
+                    <td>O conteúdo está bem organizado, com introdução, desenvolvimento e conclusão lógicos.</td>
+                    <td class="nota">5</td>
+                </tr>
+                <tr>
+                    <td>Erros de português</td>
+                    <td>O conteúdo possui poucos ou nenhum erro gramatical, ortográfico ou de pontuação.</td>
+                    <td class="nota">5</td>
+                </tr>
+                <tr>
+                    <td>Chamada para ação</td>
+                    <td>O conteúdo inclui uma chamada para ação clara e direta, incentivando a interação do público.</td>
+                    <td class="nota">5</td>
+                </tr>
+            </tbody>
         </table>
+
+        <h2>Avaliação Final</h2>
+        <div class="avaliacao">
+            <h3>Total de Pontos</h3>
+            <p>Clareza: <span class="nota">5</span><span class="descricao"> - O conteúdo é fácil de entender.</span></p>
+            <p>Aderência ao briefing: <span class="nota">5</span><span class="descricao"> - O conteúdo reflete exatamente os objetivos definidos.</span></p>
+            <p>Tom: <span class="nota">5</span><span class="descricao"> - O tom é adequado ao público-alvo.</span></p>
+            <p>Estrutura: <span class="nota">5</span><span class="descricao"> - O conteúdo está bem organizado.</span></p>
+            <p>Erros de português: <span class="nota">5</span><span class="descricao"> - O conteúdo possui poucos erros.</span></p>
+            <p>Chamada para ação: <span class="nota">5</span><span class="descricao"> - A chamada para ação é clara e direta.</span></p>
+            <p class="total">Total: <span class="nota">25</span><span class="descricao"> - Conteúdo de alta qualidade.</span></p>
+        </div>
     </main>
     <footer>
-        <p>© 2025 - Todos os direitos reservados</p>
+        &copy; 2025 - Avaliação de Conteúdo
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
