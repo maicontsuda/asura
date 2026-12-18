@@ -13,44 +13,52 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
-            font-size: 2em;
-        }
-        main {
-            padding: 40px 20px;
-            max-width: 900px;
-            margin: auto;
-        }
-        section {
-            margin-bottom: 40px;
+            font-size: 2.5rem;
         }
         h2 {
-            color: #ff9800;
-            margin-bottom: 10px;
+            font-size: 1.8rem;
+            margin-top: 30px;
         }
         p {
-            font-size: 1em;
+            font-size: 1rem;
         }
-        ul {
-            margin-top: 15px;
-            padding-left: 20px;
+        .section {
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            margin-top: 0;
+        }
+        .section p {
+            margin-bottom: 15px;
         }
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 0.9em;
-            color: #aaa;
+            font-size: 0.9rem;
+            color: #888;
         }
         a {
-            color: #ff9800;
+            color: #00bcd4;
             text-decoration: none;
         }
         a:hover {
             text-decoration: underline;
+        }
+        .highlight {
+            background-color: #2e2e2e;
+            padding: 15px;
+            border-left: 4px solid #00bcd4;
+        }
+        .comparison {
+            background-color: #2e2e2e;
+            padding: 15px;
+            border-left: 4px solid #00bcd4;
         }
     </style>
 </head>
@@ -58,35 +66,33 @@
     <header>
         <h1>Lógica de Preços do Asura</h1>
     </header>
-    <main>
-        <section>
-            <h2>Por que 5 ideias custam 0,50 USDC?</h2>
-            <p>A lógica por trás do preço de 5 ideias é simples e eficiente. Cada ideia é uma proposta única, que pode ser desenvolvida em até 100 palavras. O custo de 0,50 USDC é baseado no tempo e na eficiência de geração de ideias, que são fundamentais para a criação de campanhas, produtos ou serviços. O custo é baixo porque as ideias são rapidamente geradas e não exigem uma carga de trabalho tão intensa quanto uma landing page ou um texto de qualidade.</p>
-        </section>
-        <section>
-            <h2>Texto de 1 USDC</h2>
-            <p>Um texto de 1 USDC é um conteúdo mais elaborado, com uma média de 500 a 1000 palavras, dependendo do objetivo. Ele é criado com atenção a clareza, estrutura e tom adequado para o público-alvo. Esse tipo de conteúdo é ideal para artigos, descrições de produtos, apresentações ou até para uso em campanhas de marketing. O custo reflete o tempo e a qualidade de revisão investidos na escrita.</p>
-        </section>
-        <section>
-            < <h2>Landing Page de 2 USDC</h2>
-            <p>Uma landing page é uma página web focada em um único objetivo, como converter visitantes em leads ou vendas. Ela inclui texto, design, botões de ação, formulários e elementos visuais que incentivam o usuário a tomar uma ação específica. O custo de 2 USDC reflete o tempo e a habilidade de desenvolver uma página que seja não apenas esteticamente agradável, mas também funcional e otimizada para conversão.</p>
-        </section>
-        <section>
-            <h2>O que está incluso?</h2>
-            <ul>
-                <li><strong>Ideias:</strong> 5 ideias criativas e concisas, em até 100 palavras cada.</li>
-                <li><strong>Texto:</strong> Conteúdo estruturado, revisado e alinhado ao público-alvo.</li>
-                <li><strong>Landing Page:</strong> Página web completa com design, texto, botões e formulário, otimizada para conversão.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Comparação com Freelancers</h2>
-            <p>Freelancers tradicionais, como copywriters ou designers, cobram por hora, o que pode levar a custos variáveis e muitas vezes mais altos. Por exemplo, um copywriter pode cobrar R$ 150 a R$ 500 por hora, dependendo da experiência e da região. Já o Asura oferece preços fixos e transparentes, sem custos ocultos. Isso permite que você saiba exatamente o que está pagando por cada serviço, sem ter que negociar ou esperar por prazos longos.</p>
-        </section>
-    </main>
+    <div class="section">
+        <h2>Por que 5 ideias custam 0,50 USDC?</h2>
+        <p>As 5 ideias são a base do modelo de preços do Asura. A ideia é a primeira etapa da criação de um produto ou serviço. Cada ideia é uma proposta de valor que pode evoluir em um texto ou landing page. Com 0,50 USDC, você obtém 5 ideias que podem ser refinadas, testadas e ajustadas. Essa estrutura permite que o criador explore várias direções antes de se comprometer com um projeto completo.</p>
+    </div>
+    <div class="section">
+        <h2>Por que o texto custa 1 USDC?</h2>
+        <p>O texto é a etapa de refinamento da ideia. Ele transforma uma proposta inicial em uma comunicação clara, persuasiva e estruturada. Com 1 USDC, você obtém um texto que pode ser usado para marketing, branding ou documentação. Esse valor reflete o esforço de traduzir uma ideia abstrata em uma mensagem concreta e impactante.</p>
+    </div>
+    <div class="section">
+        < <h2>Por que a landing page custa 2 USDC?</h2>
+        <p>A landing page é a etapa final de criação, onde a ideia e o texto são transformados em uma experiência completa. Ela inclui design, conteúdo, chamada para ação e elementos técnicos para capturar leads ou promover uma oferta. O custo de 2 USDC reflete o trabalho de integração, testes e otimização para garantir que a página funcione de forma eficaz.</p>
+    </div>
+    <div class="section">
+        <h2>O que está incluso?</h2>
+        <p>Todo serviço do Asura inclui revisão, ajuste e suporte básico. As ideias são desenvolvidas com base nas necessidades do cliente, o texto é revisado para clareza e impacto, e a landing page é otimizada para conversão. O modelo é modular, permitindo que o cliente escolha apenas o que precisa, sem comprometer a qualidade.</p>
+    </div>
+    <div class="section comparison">
+        <h2>Comparação com Freelancers</h2>
+        <p>Freelancers geralmente cobram entre 200 e 500 reais por hora, dependendo da especialidade. Um texto de 500 palavras pode custar entre 300 e 600 reais, enquanto uma landing page pode custar de 800 a 1.500 reais. O Asura oferece uma solução mais acessível e escalável, com preços que refletem o tempo e a expertise envolvidos, sem custos ocultos.</p>
+    </div>
+    <div class="section highlight">
+        <h2>Conclusão</h2>
+        <p>A lógica de preços do Asura é baseada na valorização do tempo, da qualidade e da escalabilidade. Cada etapa é pensada para oferecer valor real ao cliente, com preços que refletem o esforço e a expertise envolvidos. Com um modelo modular, é possível começar com ideias e ir se aprofundando conforme as necessidades aumentam.</p>
+    </div>
     <footer>
         <p>© 2025 Asura. Todos os direitos reservados.</p>
-        <p><a href="/assets/visit.js" target="_blank">Visite nossa página</a></p>
+        <p><a href="/assets/visit.js" target="_blank">Visite o site</a></p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
