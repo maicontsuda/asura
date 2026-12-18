@@ -11,54 +11,85 @@
             color: #f5f5f5;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 24px;
         }
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 20px;
-        }
+
         section {
-            margin-bottom: 40px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
         }
+
         h2 {
-            color: #ff9800;
-            margin-bottom: 10px;
+            color: #ffffff;
+            margin-top: 40px;
         }
+
         p {
-            font-size: 1em;
+            font-size: 16px;
         }
-        ul {
-            margin-left: 20px;
+
+        .price-box {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
         }
+
+        .price-box h3 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+        }
+
+        .price-box p {
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .comparison {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .comparison h3 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+        }
+
+        .comparison p {
+            font-size: 14px;
+            color: #ccc;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
-            font-size: 0.9em;
+            font-size: 14px;
+            color: #888;
         }
-        .price-box {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #ff9800;
-            margin-bottom: 20px;
+
+        a {
+            color: #00bfff;
+            text-decoration: none;
         }
-        .price-box h3 {
-            margin-top: 0;
-            margin-bottom: 10px;
+
+        a:hover {
+            text-decoration: underline;
         }
-        .price-box .price {
-            font-size: 1.2em;
-            font-weight: bold;
-            color: #ff9800;
+
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -66,48 +97,42 @@
     <header>
         <h1>Asura: Lógica de Preços</h1>
     </header>
-    <div class="container">
-        <section>
-            <p>Na Asura, a lógica de preços é baseada em uma proposta clara e transparente, que busca equilibrar a qualidade do serviço com a sustentabilidade do modelo. Cada item oferecido tem um custo que reflete o valor da expertise, tempo e recursos envolvidos. Abaixo, explicamos por que os preços são estruturados dessa forma.</p>
-        </section>
-        <section>
-            <div class="price-box">
-                <h3>5 Ideias: 0,50 USDC</h3>
-                <p class="price">0,50 USDC</p>
-                <p>Essas 5 ideias são desenvolvidas com base em uma breve análise do seu projeto, com foco em gerar inovação e alternativas criativas. Cada ideia é pensada com propósito, visando oferecer valor imediato e relevante para o seu negócio ou proposta.</p>
-            </div>
-        </section>
-        <section>
-            <div class="price-box">
-                <h3>Texto: 1 USDC</h3>
-                <p class="price">1 USDC</p>
-                <p>Um texto é um produto de pensamento e escrita, que leva tempo e habilidade para ser feito com clareza e impacto. Cada palavra é cuidadosamente escolhida para transmitir a mensagem correta, com o tom adequado e o conteúdo relevante.</p>
-            </div>
-        </section>
-        <section>
-            <div class="price-box">
-                <h3>Landing Page: 2 USDC</h3>
-                <p class="price">2 USDC</p>
-                <p>Uma landing page é uma peça estratégica que requer design, copywriting e otimização para conversão. Ela representa o primeiro contato do seu público com o seu produto ou serviço, e por isso exige atenção detalhada e profissionalismo.</p>
-            </div>
-        </section>
-        <section>
-            <h2>O que está incluso?</h2>
-            <ul>
-                <li><strong>5 Ideias:</strong> 5 ideias criativas e úteis, com base em uma análise rápida e direta.</li>
-                <li><strong>Texto:</strong> Um texto bem estruturado, com linguagem clara e objetiva, adaptado ao seu propósito.</li>
-                <li><strong>Landing Page:</strong> Um site completo, com design moderno, texto otimizado e chamada para ação clara.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Comparação com Freelancers</h2>
-            <p>Freelancers costumam cobrar por horas, o que pode levar a custos variáveis e menos previsíveis. Por exemplo, um texto de 500 palavras pode custar entre 20 a 50 USDC, dependendo da complexidade e da experiência do profissional. Já uma landing page pode custar de 100 a 300 USDC, dependendo da personalização e do tempo dedicado.</p>
-            <p>Com a Asura, você paga por resultado, não por tempo gasto. Isso garante que seu investimento seja direto e eficiente, focado em resultados reais.</p>
-        </section>
-    </div>
+    <section>
+        <h2>Por que 5 ideias custam 0,50 USDC?</h2>
+        <p>As 5 ideias são a base do processo de criação de valor no Asura. Cada ideia representa uma proposta única, original e potencialmente comercializável. O custo de 0,50 USDC reflete o valor do tempo, experiência e expertise investidos na geração de ideias únicas. Não é um valor aleatório, mas uma estratégia para garantir que cada ideia seja realmente inovadora e viável.</p>
+
+        <div class="price-box">
+            <h3>0,50 USDC – 5 Ideias</h3>
+            <p>5 ideias inovadoras, bem estruturadas e alinhadas com o mercado. Cada ideia é validada de forma básica, permitindo que você identifique o potencial de cada uma.</p>
+        </div>
+
+        <h2>Por que o texto custa 1 USDC?</h2>
+        <p>O texto é a base da comunicação da ideia. Ele precisa ser claro, persuasivo e alinhado com o público-alvo. Escrever um texto de qualidade envolve pesquisa, estruturação e clareza, o que justifica o custo de 1 USDC. Esse valor garante que o conteúdo seja de alta qualidade e capaz de atrair investidores ou clientes.</p>
+
+        <div class="price-box">
+            <h3>1 USDC – Texto</h3>
+            <p>Texto completo, com linguagem persuasiva, estrutura lógica e alinhamento com o público-alvo. Ideal para apresentações, pitches ou marketing.</p>
+        </div>
+
+        <h2>Por que a landing page custa 2 USDC?</h2>
+        <p>A landing page é o ponto de contato inicial com o público. Ela precisa ser profissional, direta e com convencionalidade. Criar uma landing page envolve design, copywriting e otimização para conversão. O custo de 2 USDC reflete o investimento necessário para garantir que a página funcione como um motor de conversão eficaz.</p>
+
+        <div class="price-box">
+            <h3>2 USDC – Landing Page</h3>
+            <p>Página de destino completa, com design moderno, copywriting persuasivo e elementos de conversão. Ideal para captar leads ou validar ideias no mercado.</p>
+        </div>
+
+        <h2>Comparações honestas com freelancers</h2>
+        <div class="comparison">
+            <h3>Freelancers</h3>
+            <p>Freelancers podem cobrar de 50 a 300 reais por ideia, dependendo da experiência e da complexidade. O texto pode custar entre 100 e 500 reais, enquanto uma landing page pode variar de 500 a 2.000 reais. Esses valores variam conforme o mercado e a demanda.</p>
+        </div>
+
+        <p>Com o Asura, você obtém qualidade, consistência e escala, sem precisar pagar por horas de trabalho manuais. O modelo é pensado para ser transparente, eficiente e alinhado com o valor real do seu tempo e do seu potencial.</p>
+    </section>
     <footer>
         <p>© 2025 Asura. Todos os direitos reservados.</p>
-        <script src="/assets/visit.js" defer></script>
     </footer>
+    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
