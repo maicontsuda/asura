@@ -7,56 +7,68 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
+            background-color: #0d0d0d;
             color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
-            background-color: #1e1e1e;
+            background-color: #1a1a1a;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
             color: #ffffff;
-        }
-        .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-radius: 10px;
-        }
-        h2 {
-            color: #ffffff;
-            margin-top: 30px;
-        }
-        p {
-            margin-bottom: 15px;
-        }
-        ul {
-            margin-bottom: 20px;
-        }
-        .aviso {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-left: 5px solid #ff4d4d;
-            margin-top: 30px;
-        }
-        .aviso p {
             margin: 0;
         }
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #ffffff;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #4caf50;
+            padding: 15px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
-            color: #999;
-            font-size: 0.9em;
+            color: #888;
+            font-size: 14px;
         }
+
         a {
-            color: #00bcd4;
+            color: #4caf50;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
+        }
+
+        .script {
+            display: none;
         }
     </style>
 </head>
@@ -64,29 +76,34 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <div class="container">
+    <main>
+        <p>A gestão de risco é um dos pilares fundamentais para a sobrevivência de um operador no mercado financeiro. A maioria dos traders perde dinheiro não por falta de habilidade, mas por não aplicar corretamente as regras de risco. Aprenda a controlar suas operações e proteger seu capital.</p>
+
         <h2>Risco por Operação</h2>
-        <p>Em operações de mercado, é fundamental limitar o risco de cada operação a um pequeno percentual do capital total. Geralmente, o risco por operação deve estar entre 1% e 2% do capital. Isso significa que, em caso de perda, o impacto sobre o capital total será mínimo, permitindo que o investidor continue operando com segurança.</p>
+        <p>Todo operador deve limitar o risco por operação a 1–2% do seu capital. Isso significa que, em caso de perda, o impacto no seu patrimônio será mínimo. Por exemplo, se você tem R$100.000, não deve arriscar mais de R$1.000 a R$2.000 por operação.</p>
 
         <h2>Stop Loss e Take Profit</h2>
-        <p>O stop loss é um limite de perda pré-definido para proteger o capital. Já o take profit é o ponto de venda que garante um lucro esperado. Esses limites ajudam a manter a disciplina e evitar emoções durante o mercado.</p>
+        <p>O stop loss é um limite de perda que você define para proteger seu capital. Já o take profit é o ponto onde você decide encerrar a operação com lucro. Esses limites ajudam a evitar emoções e mantêm a disciplina.</p>
 
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que o investidor entra em cada operação. Ele deve ser calculado com base no risco aceitável e no potencial de recompensa. Isso evita que um único erro de previsão cause grandes perdas.</p>
+        <p>O position sizing refere-se ao tamanho da posição que você entra no mercado. Ele deve ser calculado com base no risco por operação e na volatilidade do ativo. Isso garante que você não fique exposto a riscos excessivos.</p>
 
         <h2>Risco/Retorno</h2>
-        <p>O risco/retorno é a relação entre o potencial de perda e o potencial de lucro. Para operações serem viáveis, esse ratio deve ser favorável, geralmente acima de 1:2, o que significa que o lucro potencial é duas vezes maior que o risco assumido.</p>
+        <p>A relação entre risco e retorno é essencial para medir a qualidade de uma operação. Um bom trade deve ter um risco/retorno de 1:2 ou maior, ou seja, por cada R$1 que você arrisca, deve haver potencial de ganhar R$2 ou mais.</p>
 
         <h2>Drawdown</h2>
-        <p>O drawdown é a perda máxima acumulada de um investimento em um determinado período. Ele mede a volatilidade e o risco real de uma estratégia. Um drawdown baixo indica que a estratégia é mais estável e controlada.</p>
-
-        <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por falta de gestão de risco, emocionalidade, falta de disciplina e operações sem planejamento. A maioria não segue regras claras, não define limites de perda e não se mantém consistente com suas estratégias.</p>
+        <p>O drawdown é a perda acumulada do capital em um determinado período. Ele mostra quão longe você pode cair em uma sequência de operações perdedoras. Um drawdown elevado pode indicar falta de gestão de risco.</p>
 
         <div class="aviso">
-            <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação financeira. Invista com responsabilidade e consulte um profissional antes de operar.</p>
+            <p><strong>AVISO:</strong> Este conteúdo é educacional e não é uma recomendação de investimento. As operações no mercado financeiro envolvem risco de perda de capital.</p>
         </div>
-    </div>
+
+        <h2>Por Que a Maioria Perde Dinheiro</h2>
+        <p>Muitos traders perdem dinheiro porque não seguem regras de risco, emocionam-se com as operações e não mantêm a disciplina. Além disso, muitos não têm um plano de negociação claro e se expõem a riscos excessivos.</p>
+    </main>
+    <footer>
+        <p>© 2025 - Educação Financeira</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
