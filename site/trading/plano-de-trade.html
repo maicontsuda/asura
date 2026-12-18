@@ -2,153 +2,126 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações de Investimento</title>
+    <title>Plano de Trade - Modelo de Estratégia</title>
     <style>
         body {
+            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
-            margin: 0;
-            padding: 0;
+            color: #e0e0e0;
+            line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 1rem;
+            padding: 20px;
             text-align: center;
         }
         h1 {
-            color: #ffffff;
+            color: #ff9800;
         }
         section {
-            margin: 1.5rem;
-            padding: 1rem;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            padding: 20px;
+            border-bottom: 1px solid #333;
+        }
+        section:last-child {
+            border-bottom: none;
         }
         h2 {
-            color: #ffffff;
-            margin-top: 0;
+            color: #ffeb3b;
         }
         p {
-            line-height: 1.6;
+            margin: 10px 0;
         }
         ul {
-            list-style-type: disc;
-            padding-left: 1.5rem;
+            margin: 10px 0;
+            padding-left: 20px;
         }
         .checklist {
-            background-color: #2a2a2a;
-            padding: 1rem;
-            border-radius: 6px;
-            margin-top: 1rem;
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #ffeb3b;
+            margin-top: 15px;
         }
         .checklist h3 {
-            color: #ffffff;
+            color: #ffeb3b;
         }
         .checklist li {
-            background-color: #333;
-            padding: 0.5rem;
-            margin-bottom: 0.5rem;
-            border-radius: 4px;
+            margin: 5px 0;
         }
         .registro {
-            background-color: #2a2a2a;
-            padding: 1rem;
-            border-radius: 6px;
-            margin-top: 1rem;
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid #00c853;
         }
         .registro h3 {
-            color: #ffffff;
-        }
-        .registro table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        .registro th, .registro td {
-            border: 1px solid #444;
-            padding: 0.5rem;
-            text-align: center;
-        }
-        .aviso {
-            background-color: #1a1a1a;
-            padding: 1rem;
-            border-radius: 6px;
-            margin-top: 1rem;
-            font-style: italic;
+            color: #00c853;
         }
         footer {
+            background-color: #1e1e1e;
+            padding: 15px;
             text-align: center;
-            margin-top: 2rem;
-            font-size: 0.9rem;
+            font-size: 0.9em;
             color: #999;
+        }
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid #d32f2f;
+        }
+        .aviso h3 {
+            color: #d32f2f;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
+        <h1>Plano de Trade - Modelo de Estratégia</h1>
     </header>
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente o propósito do seu plano de trade. Exemplo: "Obter retorno mensal de 5% com risco máximo de 2% por operação".</p>
+        <p>Objetivo principal: obter lucro consistente com base em estratégias testadas e regras claras. Alcançar uma taxa de acerto de 60% em operações de médio prazo. Mantenha a disciplina e evite emoções que possam comprometer o plano.</p>
     </section>
     <section>
         <h2>Mercados</h2>
-        <p>Selecione os ativos que serão analisados e operados. Exemplo: "Ações do Brasil (B3), forex (USD/BRL), criptomoedas (BTC/USDT)".</p>
+        <p>Operações serão realizadas no mercado de ações, com foco em empresas de tecnologia de médio a grande porte. O foco será em ações listadas na B3 (Bolsa de Valores de São Paulo) e em mercados internacionais, como NYSE e NASDAQ.</p>
     </section>
     <section>
         <h2>Horários</h2>
-        <p>Defina as horas em que você será ativo no mercado. Exemplo: "Operações de 7h às 15h, monitoramento 24h, revisão diária às 19h".</p>
+        <p>Operações serão abertas entre 09:00 e 12:00 e fechadas entre 14:00 e 17:00, de segunda a sexta-feira. Não serão feitas operações no final de semana ou em dias de feriado.</p>
     </section>
     <section>
         <h2>Regras de Entrada e Saída</h2>
-        <p>Estabeleça condições claras para abrir e fechar operações. Exemplo: "Entrada em níveis de suporte com candle de confirmação, saída em lucro de 3% ou perda de 2%".</p>
+        <ul>
+            <li>Entrada: quando a média móvel de 50 dias cruza a de 200 dias para cima (sinal de compra).</li>
+            <li>Saída: quando a média móvel de 50 dias cruza a de 200 dias para baixo ou quando o preço atinge o nível de resistência.</li>
+            <li>Stop Loss: 2% do valor investido.</li>
+            <li>Take Profit: 5% do valor investido.</li>
+        </ul>
     </section>
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Determine o valor máximo que você está disposto a perder em um dia. Exemplo: "Perda diária máxima de 1% do capital total".</p>
+        <p>Não se permite perder mais de 1% do capital em uma única operação. Caso isso aconteça, a operação é encerrada imediatamente e o plano é revisado.</p>
     </section>
     <section class="checklist">
         <h3>Checklist Antes de Abrir Operação</h3>
         <ul>
-            <li>Verificar se as condições de entrada estão atendidas.</li>
-            <li>Confirmar a análise técnica e fundamentalista.</li>
-            <li>Verificar o nível de risco em relação ao capital.</li>
-            <li>Assegurar que há espaço de stop loss e take profit.</li>
-            <li>Confirmar que o mercado está em tendência ou em fase de reversão.</li>
+            <li>Verificar se a estratégia está alinhada com o plano.</li>
+            <li>Confirmar que o sinal técnico está alinhado com o plano.</li>
+            <li>Verificar se o stop loss está definido.</li>
+            <li>Confirmar que o capital disponível está dentro do limite.</li>
+            <li>Revisar os parâmetros de entrada e saída.</li>
         </ul>
     </section>
     <section class="registro">
         <h3>Template de Registro</h3>
-        <table>
-            <thead>
-                <tr>
-                    <th>Data/Hora</th>
-                    <th>Ativo</th>
-                    <th>Entrada</th>
-                    <th>Stop Loss</th>
-                    <th>Take Profit</th>
-                    <th>Resultado</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>05/10/2025 09:30</td>
-                    <td>USD/BRL</td>
-                    <td>5.25</td>
-                    <td>5.15</td>
-                    <td>5.35</td>
-                    <td>+1.5%</td>
-                </tr>
-            </tbody>
-        </table>
+        <p>Data: [Insira data] | Ação: [Insira código] | Sinal: [Compra/Venda] | Preço de entrada: [Insira valor] | Stop Loss: [Insira valor] | Take Profit: [Insira valor] | Resultado: [Lucro/Prejuízo] | Observações: [Insira observações]</p>
     </section>
     <section class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento. As operações no mercado financeiro envolvem riscos e podem resultar em perdas.</p>
+        <h3>Aviso Legal</h3>
+        <p>Este conteúdo é apenas educacional e não constitui recomendação de investimento. O trade envolve riscos e pode resultar em perdas financeiras. Consulte um profissional antes de investir.</p>
     </section>
-    <footer>
-        &copy; 2025 - Plano de Trade - Modelo para Operações de Investimento
-    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
