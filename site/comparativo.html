@@ -1,96 +1,152 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Comparações de Contratação</title>
+    <title>Comparação: Asura vs Freelancer vs Agência</title>
     <style>
         body {
-            background-color: #1a1a1a;
-            color: #ffffff;
-            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-        h1, p, ul, li {
-            color: #ffffff;
-        }
-        h1 {
-            font-size: 2.5em;
-            margin-bottom: 20px;
-        }
-        p {
-            font-size: 1.2em;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
             line-height: 1.6;
-            margin-bottom: 20px;
         }
-        ul {
-            list-style: none;
-            padding: 0;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .container {
-            width: 80%;
-            max-width: 800px;
+        header {
+            background-color: #1e1e1e;
+            padding: 20px;
             text-align: center;
         }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
         .section {
-            margin-bottom: 50px;
+            padding: 30px;
+            background-color: #1a1a1a;
+            border-bottom: 1px solid #2a2a2a;
         }
-        .section h1 {
-            margin-bottom: 20px;
-        }
-        .section p {
+        .section h2 {
+            margin-top: 0;
+            font-size: 1.5em;
             margin-bottom: 15px;
         }
-        .section ul {
-            margin-bottom: 20px;
+        .section p {
+            font-size: 1em;
         }
-        .section li {
+        .section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #121212;
+            border-top: 1px solid #2a2a2a;
+        }
+        .highlight {
+            background-color: #2e2e2e;
+            padding: 10px;
+            border-left: 4px solid #ff4081;
+            margin-bottom: 15px;
+        }
+        .highlight h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        .highlight p {
+            font-size: 0.95em;
+        }
+        .comparison {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .option {
+            background-color: #1a1a1a;
+            border: 1px solid #2a2a2a;
+            padding: 15px;
+            width: 30%;
+            border-radius: 5px;
+        }
+        .option h3 {
+            margin-top: 0;
             margin-bottom: 10px;
         }
-        .section pre {
-            background-color: #222222;
-            color: #ffffff;
-            padding: 10px;
-            border-radius: 5px;
+        .option ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .option li {
+            margin-bottom: 8px;
+        }
+        .option li span {
+            font-weight: bold;
+        }
+        .option li::before {
+            content: "• ";
+            color: #ff4081;
+        }
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Comparação de Contratação: Asura, Freelancer e Agência</h1>
-        <div class="section">
-            <h1>Asura</h1>
-            <p>Preço relativo: É geralmente mais caro do que contratar um freelancer, mas pode ser vantajoso se você precisar de um serviço completo e de alta qualidade.</p>
-            <p>Prazo: Os prazos podem ser flexíveis, mas dependem do tamanho do projeto e da disponibilidade do Asura.</p>
-            <p>Processo: O processo é direto e transparente, com um atendimento personalizado e suporte contínuo.</p>
-            <p>Vantagens: Qualidade superior, suporte contínuo, experiência especializada.</p>
-            <p>Limitações: Pode ser mais caro, prazos dependentes da disponibilidade do Asura.</p>
-        </div>
-        <div class="section">
-            <h1>Freelancer</h1>
-            <p>Preço relativo: Geralmente mais barato do que a contratação de uma agência, mas pode variar muito dependendo da qualificação do profissional.</p>
-            <p>Prazo: Os prazos podem variar muito, dependendo do nível de dedicação do freelancer e do tamanho do projeto.</p>
-            <p>Processo: O processo pode ser menos formal, mas muitos freelancers oferecem um bom suporte e comunicação.</p>
-            <p>Vantagens: Flexibilidade de preço, capacidade de escolher profissional, prazo flexível.</p>
-            <p>Limitações: Qualidade pode variar, suporte pode ser limitado, prazos podem ser incertos.</p>
-        </div>
-        <div class="section">
-            <h1>Agência</h1>
-            <p>Preço relativo: Geralmente mais caro do que contratar um freelancer, mas pode oferecer um serviço completo e especializado.</p>
-            <p>Prazo: Os prazos são geralmente mais previsíveis e estruturados, com equipes dedicadas a cada projeto.</p>
-            <p>Processo: O processo pode ser mais formal e estruturado, com várias etapas e revisões.</p>
-            <p>Vantagens: Serviço completo, suporte contínuo, experiência especializada e estruturada.</p>
-            <p>Limitações: Pode ser mais caro, processo mais formal e estruturado, prazos pré-estabelecidos.</p>
+    <header>
+        <h1>Comparação: Asura vs Freelancer vs Agência</h1>
+    </header>
+    <div class="section">
+        <h2>Preço Relativo</h2>
+        <p>Contratar um Asura é geralmente mais acessível do que uma agência, mas mais caro do que um freelancer. As agências cobram por hora ou por projeto com custos fixos, enquanto freelancers trabalham por hora ou por tarefa. O Asura pode oferecer preços flexíveis, dependendo da demanda e do tempo de entrega.</p>
+    </div>
+    <div class="section">
+        <h2>Prazo</h2>
+        <p>O Asura costuma entregar em prazos mais curtos do que uma agência, mas pode ter variações. Freelancers podem ter prazos flexíveis, mas podem levar mais tempo para concluir grandes projetos. As agências geralmente têm prazos predefinidos e processos mais estruturados.</p>
+    </div>
+    <div class="section">
+        < <h2>Processo</h2>
+        <p>O processo com um Asura é mais simples e direto, sem burocracia excessiva. Freelancers podem exigir mais comunicação e supervisão. As agências têm processos mais formais, com etapas de briefing, revisão e validação.</p>
+    </div>
+    <div class="section">
+        <h2>Vantagens e Limitações</h2>
+        <div class="comparison">
+            <div class="option">
+                <h3>Asura</h3>
+                <ul>
+                    <li><span>Preço</span>: Flexível e acessível</li>
+                    <li><span>Tempo</span>: Entrega mais rápida</li>
+                    <li><span>Processo</span>: Simples e direto</li>
+                    <li><span>Vantagens</span>: Custo-benefício, agilidade</li>
+                    <li><span>Limitações</span>: Menor suporte em projetos complexos</li>
+                </ul>
+            </div>
+            <div class="option">
+                <h3>Freelancer</h3>
+                <ul>
+                    <li><span>Preço</span>: Variável, depende do profissional</li>
+                    <li><span>Tempo</span>: Prazos flexíveis, mas pode ser lento</li>
+                    <li><span>Processo</span>: Requer mais supervisão</li>
+                    <li><span>Vantagens</span>: Personalização, flexibilidade</li>
+                    <li><span>Limitações</span>: Menor garantia de qualidade</li>
+                </ul>
+            </div>
+            <div class="option">
+                <h3>Agência</h3>
+                <ul>
+                    <li><span>Preço</span>: Maior, mas com custos fixos</li>
+                    <li><span>Tempo</span>: Prazos predefinidos e estruturados</li>
+                    <li><span>Processo</span>: Formal e detalhado</li>
+                    <li><span>Vantagens</span>: Suporte completo, qualidade garantida</li>
+                    <li><span>Limitações</span>: Maior custo e menos flexibilidade</li>
+                </ul>
+            </div>
         </div>
     </div>
-    <script src="/assets/visit.js" defer></script>
+    <div class="script">
+        <script src="/assets/visit.js" defer></script>
+    </div>
 </body>
 </html>
