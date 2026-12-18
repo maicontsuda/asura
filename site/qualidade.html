@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
@@ -16,119 +16,108 @@
             padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
             font-size: 2.5em;
         }
-        main {
-            padding: 20px;
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 30px;
             max-width: 1000px;
             margin: auto;
+            border-left: 4px solid #00bcd4;
+            border-right: 4px solid #00bcd4;
         }
         h2 {
-            border-bottom: 2px solid #6f4e37;
-            padding-bottom: 5px;
+            color: #00bcd4;
             margin-bottom: 15px;
         }
         ul {
-            padding-left: 20px;
+            list-style-type: none;
+            padding: 0;
         }
         li {
             margin-bottom: 10px;
         }
-        .section {
-            margin-bottom: 40px;
+        .error {
+            color: #ff4d4d;
         }
-        .section h3 {
-            margin-top: 20px;
-        }
-        .section p {
-            margin-bottom: 10px;
+        .note {
+            color: #888;
+            font-style: italic;
         }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            border-top: 1px solid #444;
+            color: #999;
         }
-        .btn {
-            display: inline-block;
-            background-color: #6f4e37;
-            color: #ffffff;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 20px;
-        }
-        .btn:hover {
-            background-color: #5a3d2a;
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
+        <nav>
+            <a href="#landing">Landing Page</a>
+            <a href="#apresentacao">Texto de Apresentação</a>
+            <a href="#revisao">Revisão de Texto</a>
+            <a href="#conteudo">5 Ideias de Conteúdo</a>
+        </nav>
     </header>
-    <main>
-        <section class="section">
-            <h2>Landing Page</h2>
-            <p>Para garantir que a landing page atenda aos critérios de qualidade, verifique os seguintes itens:</p>
-            <ul>
-                <li>Objetivo claro e direcionado ao público-alvo.</li>
-                <li>Formulário de contato ou CTA bem destacado e intuitivo.</li>
-                <li>Imagens de alta qualidade e relevantes ao conteúdo.</li>
-                <li>Texto conciso, sem palavras desnecessárias.</li>
-                <li>Velocidade de carregamento otimizada.</li>
-            </ul>
-            <p><strong>Erros comuns:</strong> Texto muito longo, falta de foco, imagens de baixa qualidade, formulário mal estruturado.</p>
-            <p><strong>Como revisar:</strong> Verifique se o CTA é visível, o conteúdo é claro e se a landing page é responsiva.</p>
-        </section>
-
-        <section class="section">
-            <h2>Texto de Apresentação</h2>
-            <p>Para um texto de apresentação eficaz, é essencial que ele tenha um tom profissional e envolvente:</p>
-            <ul>
-                <li>Clareza na proposta de valor e diferenciais.</li>
-                <li>Uso de linguagem simples e direta.</li>
-                <li>Estilo coeso e coerente com a identidade da marca.</li>
-                <li>Palavras-chave estratégicas para SEO.</li>
-                <li>Comprimento adequado ao público-alvo.</li>
-            </ul>
-            <p><strong>Erros comuns:</strong> Redundâncias, linguagem complexa, falta de foco no público-alvo, ausência de palavras-chave.</p>
-            <p><strong>Como revisar:</strong> Verifique a clareza, o tom e a coerência com a marca. Realize uma revisão de SEO e gramatical.</p>
-        </section>
-
-        <section class="section">
-            <h2>Revisão de Texto</h2>
-            <p>A revisão de texto deve garantir que o conteúdo esteja livre de erros e alinhado com as expectativas do cliente:</p>
-            <ul>
-                <li>Correção de erros gramaticais e ortográficos.</li>
-                <li>Verificação de coerência e consistência.</li>
-                <li>Revisão de estrutura e fluxo do conteúdo.</li>
-                <li>Verificação de palavras-chave e SEO.</li>
-                <li>Revisão de clareza e objetividade.</li>
-            </ul>
-            <p><strong>Erros comuns:</strong> Erros de gramática, falta de coerência, excesso de informações, ausência de SEO.</p>
-            <p><strong>Como revisar:</strong> Utilize ferramentas de revisão, leia o texto em voz alta e verifique a clareza.</p>
-        </section>
-
-        <section class="section">
-            <h2>5 Ideias de Conteúdo</h2>
-            <p>Para garantir que as ideias de conteúdo sejam eficazes, siga os critérios abaixo:</p>
-            <ul>
-                <li>Relevância ao público-alvo.</li>
-                <li>Originalidade e valor informativo.</li>
-                <li>Estilo consistente com a marca.</li>
-                <li>Palavras-chave estratégicas.</li>
-                <li>Formato adequado ao canal de divulgação.</li>
-            </ul>
-            <p><strong>Erros comuns:</strong> Conteúdo genérico, falta de valor informativo, desalinhamento com a marca, ausência de palavras-chave.</p>
-            <p><strong>Como revisar:</strong> Verifique a relevância, o valor informativo e a consistência com a marca. Realize uma revisão de SEO e gramatical.</p>
-        </section>
-    </main>
+    <section id="landing">
+        <h2>Landing Page</h2>
+        <p>Para uma landing page ser eficaz, é essencial que ela seja clara, direta e orientada para conversão. Confira os critérios abaixo:</p>
+        <ul>
+            <li><strong>Critérios de aceite:</strong> Objetivo claro, chamada para ação (CTA) visível, conteúdo relevante, design limpo e responsivo.</li>
+            <li><strong>Erros comuns a evitar:</strong> Texto longo sem foco, falta de CTA, uso excessivo de imagens ou elementos desconexos.</li>
+            <li><strong>Como revisar:</strong> Verifique se o CTA está visível, se o conteúdo é direto e se a landing page está alinhada com o público-alvo.</li>
+        </ul>
+    </section>
+    <section id="apresentacao">
+        <h2>Texto de Apresentação</h2>
+        <p>O texto de apresentação deve transmitir valor, propósito e diferencial do serviço. Confira os critérios abaixo:</p>
+        <ul>
+            <li><strong>Critérios de aceite:</strong> Linguagem clara, objetiva e persuasiva, uso de palavras-chave relevantes, tom adequado ao público.</li>
+            <li><strong>Erros comuns a evitar:</strong> Frases ambíguas, uso excessivo de jargão, falta de estrutura lógica.</li>
+            <li><strong>Como revisar:</strong> Verifique a coerência, a clareza e a consistência do tom. Certifique-se de que o texto responde às perguntas do público.</li>
+        </ul>
+    </section>
+    <section id="revisao">
+        <h2>Revisão de Texto</h2>
+        <p>A revisão de texto é fundamental para garantir que o conteúdo esteja livre de erros e alinhado com as expectativas do cliente.</p>
+        <ul>
+            <li><strong>Critérios de aceite:</strong> Texto gramaticalmente correto, coerente, com tom adequado e estrutura lógica.</li>
+            <li><strong>Erros comuns a evitar:</strong> Erros de ortografia, frases repetitivas, uso inadequado de termos técnicos.</li>
+            <li><strong>Como revisar:</strong> Faça uma leitura silenciosa, verifique a gramática e a clareza, e confirme que o texto atende aos objetivos do cliente.</li>
+        </ul>
+    </section>
+    <section id="conteudo">
+        <h2>5 Ideias de Conteúdo</h2>
+        <p>Veja algumas sugestões de conteúdo que podem ser desenvolvidas com base no serviço do Asura:</p>
+        <ul>
+            <li><strong>Guia para criar landing pages eficazes:</strong> Explique como estruturar uma landing page para maximizar conversões.</li>
+            <li><strong>Dicas para revisão de textos:</strong> Dê sugestões práticas para revisar textos de forma eficiente.</li>
+            <li><strong>Como elaborar um texto de apresentação:</strong> Mostre passo a passo como criar um texto persuasivo e claro.</li>
+            <li><strong>5 erros comuns na revisão de conteúdo:</strong> Liste os principais erros que podem comprometer a qualidade de um texto.</li>
+            <li><strong>Como otimizar conteúdo para SEO:</strong> Dê dicas para melhorar a visibilidade de um texto em motores de busca.</li>
+        </ul>
+    </section>
     <footer>
-        <p>© 2025 Asura. Todos os direitos reservados.</p>
-        <a href="#" class="btn">Contato</a>
+        <p>© 2025 Asura - Todos os direitos reservados</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
