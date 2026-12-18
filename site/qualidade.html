@@ -5,54 +5,74 @@
     <title>Checklist de Qualidade para Serviços do Asura</title>
     <style>
         body {
-            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
+            background-color: #0d0d0d;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
         }
         header {
-            background-color: #1e1e1e;
-            padding: 20px 0;
+            background-color: #1a1a1a;
+            padding: 20px;
             text-align: center;
         }
         header h1 {
-            margin: 0;
-            font-size: 2.5em;
+            color: #ffffff;
+            font-size: 2em;
         }
-        section {
-            padding: 30px 20px;
+        .container {
             max-width: 1000px;
-            margin: auto;
-            border-bottom: 1px solid #333;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
         }
-        h2 {
-            color: #ff9800;
-            margin-bottom: 15px;
+        .section {
+            margin-bottom: 40px;
         }
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-        li {
+        .section h2 {
+            color: #ffffff;
+            font-size: 1.5em;
             margin-bottom: 10px;
         }
-        .critérios {
-            color: #ffeb3b;
-            font-weight: bold;
+        .section p {
+            font-size: 1em;
+            line-height: 1.6;
         }
-        .erros {
-            color: #d32f2f;
+        .checklist {
+            margin-top: 20px;
+        }
+        .checklist ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .checklist li {
+            padding: 8px 0;
+            border-bottom: 1px solid #333;
+        }
+        .checklist li span {
             font-weight: bold;
+            color: #00ffcc;
+        }
+        .checklist li .error {
+            color: #ff4d4d;
+        }
+        .checklist li .review {
+            color: #00ffcc;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #121212;
+            background-color: #1a1a1a;
+            font-size: 0.9em;
             color: #888;
         }
-        script {
-            display: none;
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -60,58 +80,68 @@
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
-    <section>
-        <h2>Landing Page</h2>
-        <p>Para garantir que a landing page atenda aos padrões de qualidade, é essencial seguir os critérios abaixo:</p>
-        <ul>
-            <li><span class="critérios">Clareza do objetivo</span>: O texto deve ser direto e explicar claramente o que o serviço oferece.</li>
-            <li><span class="critérios">Destaque do benefício</span>: Destaque os benefícios do serviço, como tempo economizado, melhor resultado, etc.</li>
-            <li><span class="critérios">Chamada para ação (CTA)</span>: A CTA deve ser evidente e orientar o usuário para a próxima etapa.</li>
-            <li><span class="critérios">Design visual</span>: A página deve ter um layout limpo, com cores que contraste com o fundo escuro e fontes legíveis.</li>
-            <li><span class="erros">Falta de foco</span>: Evite texto excessivo ou informações irrelevantes que desviem a atenção do público-alvo.</li>
-            <li><span class="erros">CTA vago</span>: Evite frases como “Entre em contato” sem direcionar para um formulário ou link específico.</li>
-            <li><span class="erros">Falta de SEO</span>: Certifique-se de que a página tenha palavras-chave relevantes e meta descrições adequadas.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Texto de Apresentação</h2>
-        <p>O texto de apresentação é a primeira impressão do seu serviço. Por isso, é fundamental que ele seja bem estruturado e envolvente:</p>
-        <ul>
-            <li><span class="critérios">Conexão com o público</span>: O texto deve se alinhar ao público-alvo, usando linguagem que ressoe com ele.</li>
-            <li><span class="critérios">Estrutura clara</span>: Divida o conteúdo em parágrafos curtos, com tópicos que ajudem na leitura.</li>
-            <li><span class="critérios">Vocabulário adequado</span>: Use termos técnicos apenas quando necessário e evite jargões excessivos.</li>
-            <li><span class="erros">Falta de objetivo</span>: Evite textos que não informem o que o serviço oferece ou como ele pode ajudar.</li>
-            <li><span class="erros">Falta de tom</span>: Evite textos monótonos ou com tom inadequado para o público-alvo.</li>
-            <li><span class="erros">Redundâncias</span>: Elimine frases repetitivas que não acrescentam valor ao texto.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Revisão de Texto</h2>
-        <p>Revisar um texto é um processo que exige atenção aos detalhes e ao propósito do conteúdo:</p>
-        <ul>
-            <li><span class="critérios">Coerência e coesão</span>: Verifique se o texto segue um fluxo lógico e que cada parágrafo se conecta com o anterior.</li>
-            <li><span class="critérios">Correção gramatical</span>: Acesse erros de ortografia, concordância e regência.</li>
-            <li><span class="critérios">Clareza e precisão</span>: Certifique-se de que o texto seja compreensível e que as ideias sejam bem definidas.</li>
-            <li><span class="erros">Falta de revisão final</span>: Evite entregar um texto sem passar por uma revisão completa, mesmo que seja feita por outro profissional.</li>
-            <li><span class="erros">Ignorar o público</span>: Evite textos que não considerem o nível de conhecimento do público-alvo.</li>
-            <li><span class="erros">Falta de tom adequado</span>: Evite textos que não sejam alinhados com o tom do serviço, como formal ou informal.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>5 Ideias de Conteúdo</h2>
-        <p>Para criar conteúdo eficaz, é importante ter ideias que sejam relevantes, úteis e alinhadas ao público-alvo:</p>
-        <ul>
-            <li><span class="critérios">Artigos de opinião</span>: Ofereça insights e opiniões sobre temas relevantes para o público.</li>
-            <li><span class="critérios">Listas e guias</span>: Crie listas de dicas, passo a passo ou guias práticos para resolver problemas.</li>
-            <li><span class="critérios">Casos reais e testemunhos</span>: Relate histórias reais de clientes que utilizaram o serviço com sucesso.</li>
-            <li><span class="critérios">Webinars e tutoriais</span>: Ofereça conteúdo interativo que engaje o público e promova a aprendizagem.</li>
-            <li><span class="critérios">Dicas e truques</span>: Compartilhe dicas práticas que ajudem o público a melhorar em algum aspecto.</li>
-            <li><span class="erros">Conteúdo genérico</span>: Evite criar conteúdos que não sejam específicos para o público-alvo.</li>
-            <li><span class="erros">Falta de valor agregado</span>: Evite criar conteúdos que não ofereçam informações úteis ou que não sejam alinhados com o propósito do serviço.</li>
-        </ul>
-    </section>
+    <div class="container">
+        <div class="section">
+            <h2>Landing Page</h2>
+            <p>Uma landing page bem estruturada deve conter um objetivo claro, chamada para ação (CTA) visível e informações relevantes. Confira os critérios de aceite:</p>
+            <div class="checklist">
+                <ul>
+                    <li><span>Objetivo claro:</span> Deve conter uma única mensagem principal e direcionar o visitante para uma ação específica.</li>
+                    <li><span>CTA visível:</span> Botão de ação destacado, com texto direto e claramente visível.</li>
+                    <li><de><span>Formulário de contato:</span> Se houver, deve ser simples, com campos mínimos e validação de dados.</li>
+                    <li><span>Imagens relevantes:</span> Deve conter imagem de fundo ou ilustrativa que reforce o conceito da página.</li>
+                    <li><span>Layout responsivo:</span> A página deve ser compatível com dispositivos móveis e desktop.</li>
+                </ul>
+            </div>
+            <p><span class="error">Erros comuns:</span> Texto confuso, CTA oculto, formulário complexo, imagens irrelevantes ou não otimizadas.</p>
+            <p><span class="review">Como revisar:</span> Teste a usabilidade, verifique a velocidade de carregamento e garanta que todos os links funcionem corretamente.</p>
+        </div>
+        <div class="section">
+            <h2>Texto de Apresentação</h2>
+            <p>O texto de apresentação deve ser conciso, direto e transmitir valor. Confira os critérios de aceite:</p>
+            <div class="checklist">
+                <ul>
+                    <li><span>Clareza:</span> O texto deve ser fácil de entender e transmitir a mensagem principal de forma direta.</li>
+                    <li><span>Conciso:</span> Evite excesso de palavras. Mantenha o texto breve e informativo.</li>
+                    <li><span>Vocabulário adequado:</span> Use linguagem de qualidade, com termos técnicos ou comerciais apropriados ao público-alvo.</li>
+                    <li><span>Tom adequado:</span> Adapte o tom ao público (formal, informal, técnico, etc.) e ao propósito do texto.</li>
+                </ul>
+            </div>
+            <p><span class="error">Erros comuns:</span> Redundância, frases longas, uso de jargões sem contexto ou linguagem confusa.</p>
+            <p><span class="review">Como revisar:</span> Leia o texto em voz alta, elimine repetições e verifique se o tom está alinhado com a intenção do conteúdo.</p>
+        </div>
+        <div class="section">
+            <h2>Revisão de Texto</h2>
+            <p>A revisão de texto deve garantir qualidade, clareza e coesão. Confira os critérios de aceite:</p>
+            <div class="checklist">
+                <ul>
+                    <li><span>Gramática e ortografia:</span> Verifique todas as palavras, verbos e frases para erros gramaticais.</li>
+                    <li><span>Coerência e coesão:</span> As ideias devem fluir de forma lógica e sem lacunas.</li>
+                    <li><span>Estilo e tom:</span> O texto deve manter um tom consistente e adequado ao público-alvo.</li>
+                    <li><span>Formatação:</span> Use parágrafos curtos, títulos de seções e listas quando apropriado.</li>
+                </ul>
+            </div>
+            <p><span class="error">Erros comuns:</span> Frases mal construídas, erros de concordância, uso incorreto de pontuação.</p>
+            <p><span class="review">Como revisar:</span> Leia o texto várias vezes, use ferramentas de revisão e peça feedback de terceiros.</p>
+        </div>
+        <div class="section">
+            <h2>5 Ideias de Conteúdo</h2>
+            <p>Selecione as ideias de conteúdo que melhor atendem ao público-alvo e ao propósito da marca:</p>
+            <div class="checklist">
+                <ul>
+                    <li><span>Blog sobre tendências do setor:</span> Compartilhe insights e análises relevantes para o público.</li>
+                    <li><span>Guia prático para iniciantes:</span> Ofereça conteúdo educativo e de fácil compreensão.</li>
+                    <li><span>Case de sucesso:</span> Conte a história de um cliente que teve resultados positivos com o serviço.</li>
+                    <li><span>Webinar ou vídeo tutorial:</span> Ofereça conteúdo interativo e envolvente para o público.</li>
+                    <li><span>Artigo de opinião:</span> Compartilhe uma visão crítica ou uma análise de um tema relevante.</li>
+                </ul>
+            </div>
+            <p><span class="error">Erros comuns:</span> Conteúdo genérico, não alinhado ao público ou com falta de valor agregado.</p>
+            <p><span class="review">Como revisar:</span> Teste o conteúdo com o público-alvo, peça feedback e ajuste conforme necessário.</p>
+        </div>
+    </div>
     <footer>
-        <p>© 2025 Asura - Todos os direitos reservados</p>
+        <p>© 2025 Asura. Todos os direitos reservados.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
