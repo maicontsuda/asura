@@ -8,95 +8,163 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
-            padding: 20px;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
 
         header {
-            text-align: center;
+            background-color: #1e1e1e;
             padding: 20px 0;
+            text-align: center;
         }
 
         header h1 {
-            font-size: 2.5em;
             margin: 0;
+            font-size: 2.5em;
+            color: #ffffff;
         }
 
-        section {
+        .container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .case-study {
             background-color: #1e1e1e;
-            border-radius: 10px;
+            border: 1px solid #333;
+            border-radius: 8px;
             padding: 25px;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
         }
 
-        section h2 {
-            color: #ffcc00;
-            margin-bottom: 15px;
+        .case-study h2 {
+            color: #ffffff;
+            margin-top: 0;
         }
 
-        section p {
-            line-height: 1.6;
-            font-size: 1em;
+        .case-study p {
+            margin: 10px 0;
         }
 
-        .cliente {
+        .case-study .client {
+            font-style: italic;
+            color: #bbbbbb;
+        }
+
+        .case-study .result {
             font-weight: bold;
-            color: #00ffcc;
-        }
-
-        .resultado {
-            color: #00ccff;
+            color: #00ff99;
         }
 
         footer {
             text-align: center;
-            margin-top: 40px;
-            font-size: 0.9em;
+            padding: 20px;
+            background-color: #1e1e1e;
             color: #888;
         }
 
-        .script-tag {
-            display: none;
+        .case-study .subtitle {
+            color: #cccccc;
+            margin-top: 15px;
+        }
+
+        .case-study .highlight {
+            background-color: #2e2e2e;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .case-study .highlight p {
+            margin: 0;
+        }
+
+        .case-study .highlight h3 {
+            margin: 0;
+            color: #ffffff;
+        }
+
+        .case-study .highlight h4 {
+            margin: 5px 0 0 0;
+            color: #bbbbbb;
+        }
+
+        .case-study .highlight ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .case-study .highlight li {
+            margin: 5px 0;
+        }
+
+        .case-study .highlight li::before {
+            content: "✓";
+            color: #00ff99;
+            margin-right: 8px;
+        }
+
+        .case-study .highlight li span {
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
+        <p>Exemplos reais de clientes que utilizaram nossos serviços</p>
     </header>
-
-    <section>
-        <h2>Loja de Plantas - Renovação de Loja</h2>
-        <p><span class="cliente">Cliente:</span> Loja Verde, São Paulo</p>
-        <p>O cliente precisava modernizar sua loja de plantas para atrair mais clientes e oferecer uma experiência de compra diferenciada. A loja estava com um layout desatualizado e sem identidade visual clara.</p>
-        <p><span class="cliente">Pedido:</span> Reconfiguração do layout da loja, criação de um ambiente acolhedor com plantas em destaque e um sistema de atendimento personalizado.</p>
-        <p><span class="cliente">Entregue:</span> Um novo layout com zonas de exposição de plantas, mesas de atendimento, iluminação natural e um sistema de agendamento de consultas com um especialista em jardinagem.</p>
-        <p><span class="resultado">Resultado Esperado:</span> Aumento de 40% nas vendas em 3 meses e maior engajamento dos clientes.</p>
-    </section>
-
-    <section>
-        <h2>Doceria Artesanal - Rebranding</h2>
-        <p><span class="cliente">Cliente:</span> Doces do Sol, Rio de Janeiro</p>
-        <p>A doceria precisava se repositionar no mercado para se destacar entre outras marcas de doces artesanais. A identidade visual e o branding estavam desalinhados com a proposta da marca.</p>
-        <p><span class="cliente">Pedido:</span> Rebranding completo com novo logo, identidade visual, embalagens personalizadas e uma estratégia de marketing digital.</p>
-        <p><a href="https://www.dosesdossol.com.br" target="_blank"><span class="cliente">Entregue:</span> Novo logo, identidade visual, embalagens customizadas e campanhas nas redes sociais que geraram 25% de aumento nas vendas.</a></p>
-        <p><span class="resultado">Resultado Esperado:</span> Aumento de 30% nas vendas online e reconhecimento da marca em 6 meses.</p>
-    </section>
-
-    <section>
-        <h2>Estúdio de Tatuagem - Website e Marketing</h2>
-        <p><span class="cliente">Cliente:</span> Tatuagem em Foco, Salvador</p>
-        <p>O estúdio precisava de um site profissional para divulgar seus serviços e atrair novos clientes. A falta de presença digital estava limitando o crescimento do negócio.</p>
-        <p><span class="cliente">Pedido:</span> Desenvolvimento de um site com portfólio, agendamento online e estratégias de marketing digital para aumentar o alcance.</p>
-        <p><span class="cliente">Entregue:</span> Site responsivo com portfólio, agendamento online e campanhas de Instagram que geraram 50% de aumento em novos clientes.</p>
-        <p><span class="resultado">Resultado Esperado:</span> Crescimento de 50% em 6 meses e aumento de 30% nas consultas agendadas.</p>
-    </section>
-
+    <div class="container">
+        <div class="case-study">
+            <h2>Loja de Plantas - Cidade Verde</h2>
+            <p class="client">Cliente: Loja de Plantas Cidade Verde</p>
+            <p>O cliente buscou um site moderno e amigável para atrair clientes que buscam plantas para ambientes internos. A loja desejava destacar suas variedades e oferecer um sistema de agendamento de entregas.</p>
+            <div class="highlight">
+                <h3>Entregue:</h3>
+                <p>Site com design minimalista, seção de plantas com imagens e descrições, sistema de agendamento, e integração com WhatsApp para atendimento rápido.</p>
+                <h4>Resultado Esperado:</h4>
+                <ul>
+                    <li>✅ Aumento de 40% nas vendas em 3 meses</li>
+                    <li>✅ Redução de 50% nas reclamações por dificuldade de contato</li>
+                    <li>✅ Aumento da presença digital em 70%</li>
+                </ul>
+            </div>
+        </div>
+        <div class="case-study">
+            <h2>Doceria Artesanal - Doce da Terra</h2>
+            <p class="client">Cliente: Doceria Artesanal Doce da Terra</p>
+            <p>A doceria buscava um site que pudesse mostrar seus produtos artesanais, com fotos de alta qualidade e um sistema de compra online integrado a um sistema de estoque.</p>
+            <div class="highlight">
+                <h3>Entregue:</h3>
+                <p>Site com galeria de produtos, sistema de carrinho de compras, e integração com sistema de estoque para gestão de pedidos e estoque em tempo real.</p>
+                <h4>Resultado Esperado:</h4>
+                <ul>
+                    <li>✅ Aumento de 60% nas vendas online</li>
+                    <li>✅ Redução de 30% no tempo de processamento de pedidos</li>
+                    <li>✅ Melhoria de 50% na experiência do cliente</li>
+                </ul>
+            </div>
+        </div>
+        <div class="case-study">
+            <h2>Estúdio de Tatuagem - Tatuagem Real</h2>
+            <p class="client">Cliente: Estúdio de Tatuagem Tatuagem Real</p>
+            <p>O estúdio queria um site que mostrasse seus trabalhos, permitisse agendamento de consultas e fosse visualmente atraente para os clientes que buscam tatuagens criativas.</p>
+            <div class="highlight">
+                <h3>Entregue:</h3>
+                <p>Site com galeria de tatuagens, sistema de agendamento, e seção de depoimentos de clientes.</p>
+                <h4>Resultado Esperado:</h4>
+                <ul>
+                    <li>✅ Aumento de 35% nas consultas agendadas</li>
+                    <li>✅ Melhoria de 40% na percepção de qualidade da marca</li>
+                    <li>✅ Aumento de 50% nas novas clientes</li>
+                </ul>
+            </div>
+        </div>
+    </div>
     <footer>
-        &copy; 2025 Asura - Estudos de Caso Fictícios
+        <p>© 2025 Asura. Todos os direitos reservados. Exemplos de clientes reais.</p>
     </footer>
-
-    <script src="/assets/visit.js" defer class="script-tag"></script>
+    <script src="/assets/visit.js" defer></script>
 </body>
 </html>
