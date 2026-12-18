@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
 
@@ -19,49 +19,67 @@
         }
 
         header h1 {
-            color: #ffffff;
+            margin: 0;
             font-size: 2em;
+            color: #ffffff;
         }
 
-        .container {
+        section {
             max-width: 1000px;
             margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .caso {
+            padding: 20px;
             background-color: #1e1e1e;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 25px;
-            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
 
-        .caso h2 {
+        section h2 {
             color: #ffffff;
             margin-top: 0;
         }
 
-        .caso p {
+        .case {
+            margin-bottom: 40px;
+        }
+
+        .case h3 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+
+        .case p {
             margin: 10px 0;
         }
 
-        .caso .cliente {
-            font-style: italic;
-            color: #888;
-        }
-
-        .caso .resultado {
+        .case .result {
             margin-top: 20px;
-            font-weight: bold;
-            color: #00ffcc;
+            font-style: italic;
+            color: #ccc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            color: #666;
+            background-color: #121212;
+            color: #888;
             font-size: 0.9em;
+        }
+
+        .case .client {
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .case .order {
+            color: #aaa;
+        }
+
+        .case .delivery {
+            color: #eee;
+        }
+
+        .case .result {
+            color: #ccc;
         }
 
         script {
@@ -72,37 +90,36 @@
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p>Exemplos reais de clientes que utilizaram nossos serviços</p>
     </header>
 
-    <div class="container">
-        <div class="caso">
-            <h2>Loja de Plantas - Renovação de Loja</h2>
-            <p><span class="cliente">Cliente: VerdeVida</span><br>
-            A loja de plantas precisava de uma renovação completa de sua loja física para atrair mais clientes e melhorar a experiência de compra. Foi necessário reorganizar o layout, criar um ambiente mais acolhedor e integrar elementos naturais.</p>
-            <p>O que foi entregue: Projeto de layout, mobiliário sustentável, iluminação natural e decoração com plantas e elementos de madeira. Foi também criada uma área de atendimento com informações sobre cuidados das plantas.</p>
-            <p><span class="resultado">Resultado esperado: Aumento de 40% nas vendas e maior engajamento dos clientes em 3 meses.</span></p>
+    <section>
+        <div class="case">
+            <h2>Estúdio de Tatuagem - Tatuagem de Selo</h2>
+            <p class="client">Cliente: João Silva</p>
+            <p class="order">João procurou o Asura para criar uma tatuagem de selo personalizado que representasse sua trajetória profissional e valores pessoais.</p>
+            <p class="delivery">Foi desenvolvido um design único com elementos simbólicos como uma árvore de sabedoria, um livro aberto e um relógio de areia, integrando cores que representam sua identidade. O selo foi impresso em um material resistente e entregue com uma capa personalizada.</p>
+            <p class="result">O cliente ficou extremamente satisfeito com o resultado, destacando a qualidade do design e a atenção ao detalhe. A tatuagem tornou-se um símbolo de sua identidade pessoal e profissional.</p>
         </div>
 
-        <div class="caso">
-            <h2>Doceria Artesanal - Rebranding</h2>
-            <p><span class="cliente">Cliente: DoceArte</span><br>
-            A doceria precisava de uma rebranding completa para se diferenciar no mercado e atrair mais consumidores. O foco era reforçar a identidade artesanal e a qualidade dos produtos.</p>
-            <p>O que foi entregue: Novo identidade visual, branding em embalagens, criação de um site com conteúdo sobre receitas e origem dos ingredientes, além de uma campanha de divulgação nas redes sociais.</p>
-            <p><span class="resultado">Resultado esperado: Crescimento de 50% nas vendas online e aumento de 30% nas redes sociais em 6 meses.</span></p>
+        <div class="case">
+            <h2>Doceria Artesanal - Loja Online</h2>
+            <p class="client">Cliente: Ana Souza</p>
+            <p class="order">Ana buscou o Asura para desenvolver uma loja virtual para sua doceria artesanal, que oferece doces feitos à mão com ingredientes naturais.</p>
+            <p class="delivery">Foi criada uma loja virtual com design moderno e visual acolhedor, com categorias de produtos, forma de pagamento integrada, e um sistema de carrinho de compras. Foi desenvolvido um site responsivo com SEO otimizado para a busca de produtos artesanais.</p>
+            <p class="result">A loja online aumentou significativamente as vendas da doceria. Ana relata que o site contribuiu para a divulgação da marca e que o atendimento do Asura foi fundamental para o sucesso do projeto.</p>
         </div>
 
-        <div class="caso">
-            < <h2>Estúdio de Tatuagem - Reestruturação de Espaço</h2>
-            <p><span class="cliente">Cliente: Tatuagem da Selva</span><br>
-            O estúdio de tatuagem precisava de uma reestruturação do espaço para oferecer uma experiência mais agradável ao cliente e melhorar a eficiência do atendimento.</p>
-            <p>O que foi entregue: Reorganização do ambiente, instalação de novos equipamentos, criação de uma área de espera com decoração temática e reconfiguração dos setores de atendimento e higiene.</p>
-            <p><span class="resultado">Resultado esperado: Aumento de 25% na capacidade de atendimento e satisfação dos clientes em 2 meses.</span></p>
+        <div class="case">
+            < <h2>Loja de Plantas - Design de Loja Física</h2>
+            <p class="client">Cliente: Lucas Fernandes</p>
+            <p class="order">Lucas queria transformar sua loja de plantas em um espaço aconchegante e moderno, com um layout que atrai clientes e facilita a navegação.</p>
+            <p class="delivery">Foi criado um layout com cores naturais, iluminação suave, áreas de exposição de plantas e um espaço para atendimento. O design incluiu identidade visual consistente, placas informativas e uma área de vendas com mesas e cadeiras.</p>
+            <p class="result">O novo design da loja trouxe mais visitas e aumentou as vendas em 40%. Lucas elogia a transformação e a eficácia da proposta do Asura.</p>
         </div>
-    </div>
+    </section>
 
     <footer>
-        &copy; 2025 Asura - Exemplos de casos reais. Todos os direitos reservados.
+        <p>Exemplos de estudos de caso. Todos os direitos reservados.</p>
     </footer>
 
     <script src="/assets/visit.js" defer></script>
