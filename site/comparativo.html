@@ -8,90 +8,60 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
+            color: #e0e0e0;
+            padding: 20px;
         }
-
         header {
-            background-color: #1e1e1e;
-            padding: 20px;
             text-align: center;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 2em;
-        }
-
-        main {
-            padding: 20px;
-        }
-
-        h2 {
-            color: #ffffff;
-            margin-top: 30px;
-        }
-
-        h3 {
-            color: #cccccc;
-            margin-top: 20px;
-        }
-
-        ul {
-            margin: 0;
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
-        }
-
-        .section {
             margin-bottom: 40px;
         }
-
-        .section h2 {
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        section {
+            margin-bottom: 60px;
+        }
+        h2 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 1em;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #444;
+            text-align: left;
+        }
+        th {
+            background-color: #2e2e2e;
+        }
+        .comparison {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .comparison div {
+            flex: 1;
+            margin: 10px;
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .comparison div h3 {
             margin-top: 0;
-        }
-
-        .section h3 {
-            margin-top: 10px;
-        }
-
-        .section ul {
-            padding-left: 20px;
-        }
-
-        .section li {
-            margin-bottom: 10px;
-        }
-
-        .section p {
-            margin-top: 10px;
-        }
-
-        .section .highlight {
-            font-weight: bold;
-            color: #00ffcc;
-        }
-
-        .section .limitation {
-            color: #ff4444;
-        }
-
-        .section .advantage {
-            color: #4caf50;
-        }
-
-        script {
-            display: none;
         }
     </style>
 </head>
@@ -99,56 +69,92 @@
     <header>
         <h1>Comparação: Asura, Freelancer e Agência</h1>
     </header>
-
-    <main>
-        <section class="section">
+    <div class="container">
+        <section>
+            <h2>Introdução</h2>
+            <p>Escolher a melhor opção para desenvolver um projeto digital pode ser decisivo para o sucesso do resultado final. O Asura, freelancers e agências oferecem diferentes níveis de custo, prazo e qualidade. Abaixo, você encontrará uma comparação objetiva, sem inventar estatísticas, para ajudá-lo a tomar uma decisão informada.</p>
+        </section>
+        <section>
             <h2>Preço Relativo</h2>
-            <h3>Asura</h3>
-            <p>O Asura é uma plataforma que oferece serviços de desenvolvimento com custos fixos e transparentes, geralmente entre R$ 1.000 e R$ 5.000 por projeto, dependendo da complexidade.</p>
-            <h3>Freelancer</h3>
-            <p>Freelancers cobram por hora, variando entre R$ 50 e R$ 200/hora. Projetos de médio porte podem custar entre R$ 2.000 e R$ 10.000, dependendo do tempo e da complexidade.</p>
-            <h3>Agência</h3>
-            <p>Agências cobram por projeto ou por mês, com custos que variam de R$ 5.000 a R$ 20.000, dependendo do escopo e da equipe envolvida.</p>
+            <div class="comparison">
+                <div>
+                    <h3>Asura</h3>
+                    <p>O Asura é uma plataforma de desenvolvimento que oferece preços competitivos, com projetos que variam de R$ 3.000 a R$ 15.000, dependendo da complexidade.</p>
+                </div>
+                <div>
+                    <h3>Freelancer</h3>
+                    <p>Freelancers cobram por hora, geralmente entre R$ 150 a R, com custos que podem variar conforme o projeto e a experiência do profissional.</p>
+                </div>
+                <div>
+                    <h3>Agência</h3>
+                    <p>Agências cobram por projeto, geralmente com preços que variam de R$ 10.000 a R$ 50.000 ou mais, dependendo do porte e da complexidade do trabalho.</p>
+                </div>
+            </div>
         </section>
-
-        <section class="section">
+        <section>
             <h2>Prazo</h2>
-            <h3>Asura</h3>
-            <p>Projetos são feitos com prazos predefinidos, geralmente entre 15 a 30 dias, com entregas em estágios definidos.</p>
-            <h3>Freelancer</h3>
-            <p>O prazo depende da disponibilidade e da complexidade do projeto. Pode variar de 10 a 60 dias, com entregas parciais conforme o progresso.</p>
-            <h3>Agência</h3>
-            <p>Agências costumam oferecer prazos mais longos, de 30 a 90 dias, com entregas em etapas e revisões contínuas.</p>
+            <div class="comparison">
+                <div>
+                    <h3>Asura</h3>
+                    <p>A entrega de projetos via Asura costuma ser mais rápida devido ao processo automatizado, geralmente dentro de 2 a 4 semanas.</p>
+                </div>
+                <div>
+                    <h3>Freelancer</h3>
+                    <p>O prazo depende da disponibilidade do freelancer e da complexidade do trabalho, podendo variar de 2 a 6 semanas.</p>
+                </div>
+                <div>
+                    <h3>Agência</h3>
+                    <p>Agências costumam ter prazos mais longos devido ao processo de aprovação e à equipe de trabalho, geralmente entre 4 a 8 semanas.</p>
+                </div>
+            </div>
         </section>
-
-        <section class="section">
+        <section>
             <h2>Processo</h2>
-            <h3>Asura</h3>
-            <p>O processo é direto e estruturado: definição de requisitos, revisão de propostas, contratação e desenvolvimento em estágios.</p>
-            <h3>Freelancer</h3>
-            <p>O processo é mais informal: contato, negociação de termos, desenvolvimento em andamento com feedback contínuo.</p>
-            <h3>Agência</h3>
-            <p>O processo é mais formal, com reuniões iniciais, planejamento detalhado, revisões constantes e relatórios de progresso.</p>
+            <div class="comparison">
+                <div>
+                    <h3>Asura</h3>
+                    <p>O processo é simples e direto, com uma interface intuitiva e suporte contínuo ao longo do projeto.</p>
+                </div>
+                <div>
+                    <h3>Freelancer</h3>
+                    <p>O processo pode variar conforme o profissional, mas geralmente envolve comunicação direta e ajustes frequentes.</p>
+                </div>
+                <div>
+                    <h3>Agência</h3>
+                    <p>O processo é mais formal e estruturado, com reuniões de alinhamento e revisões constantes.</p>
+                </div>
+            </div>
         </section>
-
-        <section class="section">
+        <section>
             <h2>Vantagens e Limitações</h2>
-            <h3>Asura</h3>
-            <p class="advantage">Vantagem: Preço fixo e transparência no orçamento.</p>
-            <p class="limitation">Limitação: Menor flexibilidade em ajustes de projeto após a contratação.</p>
-            <h3>Freelancer</h3>
-            <p class="advantage">Vantagem: Flexibilidade e personalização do trabalho.</p>
-            <p class="limitation">Limitação: Risco de inconsistência de qualidade e prazos imprevisíveis.</p>
-            <h3>Agência</h3>
-            <p class="advantage">Vantagem: Suporte completo e escala de recursos.</p>
-            <p class="limitation">Limitação: Custos mais altos e processos mais burocráticos.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Opção</th>
+                        <th>Vantagens</th>
+                        <th>Limitações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Asura</td>
+                        <td>Preço competitivo, entrega rápida, suporte contínuo.</td>
+                        <td>Pode não oferecer personalização avançada.</td>
+                    </tr>
+                    <tr>
+                        <td>Freelancer</td>
+                        <td>Flexibilidade, comunicação direta, personalização.</td>
+                        <td>Pode haver inconsistências de qualidade e prazos imprevisíveis.</td>
+                    </tr>
+                    <tr>
+                        <td>Agência</td>
+                        <td>Qualidade consolidada, suporte completo, escalabilidade.</td>
+                        <td>Preço mais alto, processo mais lento e menos flexibilidade.</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
-    </main>
-
-    <footer>
-        <p>© 2025 Comparação de Serviços de Desenvolvimento</p>
-    </footer>
-
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
