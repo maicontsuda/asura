@@ -8,137 +8,79 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
-            padding: 20px;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
             padding: 20px;
-            border-bottom: 1px solid #333;
-        }
-
-        h1 {
-            color: #ffffff;
             text-align: center;
+            font-size: 24px;
+            font-weight: bold;
         }
-
-        main {
+        .faq {
             max-width: 900px;
-            margin: 0 auto;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 10px;
         }
-
-        h2 {
-            color: #ffffff;
-            margin-top: 40px;
-        }
-
-        ul {
-            list-style-type: disc;
-            padding-left: 20px;
-        }
-
-        li {
+        .faq h2 {
+            font-size: 20px;
             margin-bottom: 10px;
         }
-
-        a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            margin-top: 60px;
-            text-align: center;
-            font-size: 0.9em;
-            color: #777;
-        }
-
-        .faq-item {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-radius: 8px;
+        .faq p {
+            font-size: 16px;
             margin-bottom: 15px;
         }
-
-        .faq-title {
-            cursor: pointer;
-            color: #ffffff;
-            font-size: 1.2em;
+        .faq ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .faq li {
             margin-bottom: 10px;
         }
-
-        .faq-content {
-            display: none;
-            color: #e0e0e0;
+        .faq a {
+            color: #00bcd4;
+            text-decoration: none;
         }
-
-        .faq-content.show {
-            display: block;
+        .faq a:hover {
+            text-decoration: underline;
         }
-
-        .script-tag {
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #999;
+        }
+        .script {
             display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Perguntas Frequentes sobre o Asura</h1>
+        Perguntas Frequentes - Asura
     </header>
-    <main>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(0)">Como pagar com USDC na Base?</div>
-            <div class="faq-content show">Para pagar com USDC na Base, utilize uma carteira compatível com a rede Base, como a Wallet Connect ou a Base Wallet. Conecte-a ao contrato de pagamento do Asura, selecione USDC como moeda e envie a quantia solicitada. A transação será confirmada na rede Base e o pagamento será processado em até 15 minutos.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(1)">Como pagar com ETH na Base?</div>
-            <div class="faq-content">Para pagar com ETH na Base, conecte sua carteira compatível à rede Base, selecione ETH como moeda e envie a quantia solicitada. A transação será confirmada na rede Base e o pagamento será processado em até 15 minutos. Certifique-se de que a carteira suporta transações na rede Base.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(2)">Como pagar com ETH na Mainnet?</div>
-            <div class="faq-content">Para pagar com ETH na Mainnet, conecte sua carteira compatível com a rede Ethereum, como MetaMask. Selecione ETH como moeda e envie a quantia solicitada. A transação será confirmada na rede Ethereum e o pagamento será processado em até 30 minutos. Verifique a taxa de gás antes de enviar.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(3)">Quais são os prazos de pagamento?</div>
-            <div class="faq-content">Os prazos de pagamento variam conforme o método escolhido. Pagamentos via USDC ou ETH na Base são processados em até 15 minutos. Pagamentos via ETH na Mainnet levam até 30 minutos. Em caso de falha, entre em contato com o suporte para resolver.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(4)">O que acontece se o pagamento falhar?</div>
-            <div class="faq-content">Se o pagamento falhar, o sistema notifica automaticamente o cliente e o provedor. Você receberá um e-mail ou notificação dentro da plataforma com detalhes do erro. Em casos de falha de rede ou transação, o pagamento será reprocessado automaticamente em até 1 hora. Caso persista, entre em contato com o suporte.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(5)">Como recebo o entregável?</div>
-            <div class="faq-content">O entregável será enviado para a sua carteira ou endereço de destino configurado no sistema, conforme acordado no contrato. Após a confirmação do pagamento, o entregável é liberado automaticamente. Você pode acompanhar o status na área do cliente.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(6)">Qual é a identidade on-chain ERC-8004 #1149100?</div>
-            <div class="faq-content">A identidade on-chain ERC-8004 #1149100 é um token que representa a identidade digital do provedor do Asura. É utilizado para verificar a credibilidade e a integridade do provedor. É possível verificar o status do token na blockchain ou através da plataforma do Asura.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-title" onclick="toggleFAQ(7)">Qual é o processo de reembolso?</div>
-            <div class="faq-content">O reembolso é processado em até 48 horas após a solicitação, desde que o pagamento tenha sido confirmado e o provedor tenha sido notificado. Para solicitar o reembolso, entre em contato com o suporte e forneça o número da transação e o motivo do cancelamento. O reembolso será realizado na mesma moeda usada para o pagamento.</div>
-        </div>
-    </main>
-    <footer>
-        © 2025 Asura. Todos os direitos reservados.
-    </footer>
-    <script>
-        function toggleFAQ(index) {
-            const faqItems = document.querySelectorAll('.faq-content');
-            faqItems.forEach((item, i) => {
-                if (i === index) {
-                    item.classList.toggle('show');
-                } else {
-                    item.classList.remove('show');
-                }
-            });
-        }
-    </script>
+    <div class="faq">
+        <h2>Como pagar o contrato Asura?</h2>
+        <p>O pagamento do contrato Asura pode ser feito com USDC na rede Base ou com ETH na rede Base. Para pagamentos com ETH na rede Mainnet, é necessário realizar a transação em uma rede compatível, como BscScan ou Etherscan.</p>
+
+        <h2>Quais são os prazos para conclusão do contrato?</h2>
+        <p>O prazo para conclusão do contrato Asura varia de acordo com o tipo de serviço contratado. Geralmente, o prazo é de 30 dias úteis, mas pode ser ajustado conforme acordado. É importante confirmar os prazos no momento da assinatura do contrato.</p>
+
+        <h2>O que acontece se o pagamento falhar?</h2>
+        <p>Se o pagamento falhar, o contrato Asura entra em um estado de falha e não será processado. Nesse caso, o cliente deve verificar o motivo da falha e tentar reenviar o pagamento. Se o problema persistir, entre em contato com o suporte para resolver a situação.</p>
+
+        <h2>Como recebo o entregável do contrato?</h2>
+        <p>O entregável será liberado após a conclusão bem-sucedida do contrato. O entregável pode ser um documento, um código ou outro tipo de material, conforme acordado. Após a conclusão, o entregável será enviado via blockchain ou por meio de um canal seguro, conforme definido no contrato.</p>
+
+        <h2>Qual é a identidade on-chain do contrato Asura?</h2>
+        <p>A identidade on-chain do contrato Asura é ERC-8004 #1149100. Essa identidade é usada para verificar a autenticidade e o status do contrato na rede blockchain.</p>
+
+        <h2>Como solicitar um reembolso?</h2>
+        <p>Para solicitar um reembolso, o cliente deve entrar em contato com o suporte da Asura com os detalhes do contrato e o motivo da solicitação. O reembolso será processado conforme os termos acordados e a disponibilidade de recursos.</p>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
