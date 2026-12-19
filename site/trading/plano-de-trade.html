@@ -6,14 +6,14 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1e1e1e;
-            color: #f5f5f5;
+            background-color: #121212;
+            color: #e0e0e0;
             margin: 0;
             padding: 0;
         }
 
         header {
-            background-color: #2a2a2a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
@@ -23,10 +23,11 @@
         }
 
         section {
-            margin: 20px;
+            margin: 30px auto;
+            max-width: 900px;
             padding: 20px;
-            background-color: #2a2a2a;
-            border-radius: 8px;
+            background-color: #1e1e1e;
+            border-left: 4px solid #4caf50;
         }
 
         h2 {
@@ -34,66 +35,61 @@
             margin-top: 0;
         }
 
-        ul {
-            list-style-type: none;
-            padding: 0;
+        p {
+            line-height: 1.6;
         }
 
-        li {
-            margin: 8px 0;
+        ul {
+            padding-left: 20px;
         }
 
         .checklist {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-top: 10px;
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 4px solid #f44336;
         }
 
-        .checklist input[type="checkbox"] {
-            margin-right: 10px;
+        .checklist p {
+            margin: 5px 0;
         }
 
         .registro {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-top: 20px;
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 4px solid #2196f3;
         }
 
-        .registro label {
-            font-weight: bold;
-        }
-
-        .registro input, .registro textarea {
-            background-color: #3a3a3a;
-            color: #f5f5f5;
-            padding: 10px;
-            border: 1px solid #444;
-            border-radius: 4px;
+        .registro table {
             width: 100%;
-            font-size: 14px;
+            border-collapse: collapse;
+        }
+
+        .registro th, .registro td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .registro th {
+            background-color: #333;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            margin-top: 40px;
-            font-size: 12px;
+            font-size: 0.9em;
             color: #888;
         }
 
         .aviso {
-            background-color: #1e1e1e;
+            background-color: #2a2a2a;
             padding: 15px;
-            border-left: 4px solid #ff4d4d;
+            border-left: 4px solid #f44336;
             margin-top: 20px;
         }
 
         .aviso p {
-            font-size: 14px;
-            color: #ff4d4d;
+            margin: 0;
         }
     </style>
 </head>
@@ -104,68 +100,53 @@
 
     <section>
         <h2>Objetivos</h2>
-        <ul>
-            <li>Alcançar uma renda mensal de R$ 5.000,00 com base em operações de 10 a 15 dias.</li>
-            <li>Minimizar riscos e manter um índice de perdas controlado.</li>
-            <li>Desenvolver hábitos de planejamento e disciplina no mercado financeiro.</li>
-        </ul>
-    </section>
+        <p>Defina claramente os objetivos do seu plano de trade, como o montante a ser investido, o tempo de operação e o retorno esperado. Por exemplo: "Investir R$5.000 mensalmente em ações de empresas sólidas com alvo de 10% de retorno mensal."</p>
 
-    <section>
         <h2>Mercados</h2>
-        <ul>
-            <li>Forex (EUR/USD, USD/JPY, GBP/USD)</li>
-            <li>Índices (Dow Jones, S&P 500, Nifty 50)</li>
-            <li>Criptomoedas (Bitcoin, Ethereum, Binance Coin)</li>
-        </ul>
-    </section>
+        <p>Escolha os mercados em que você deseja operar, como ações, forex, criptomoedas ou índices. Exemplo: "Foco em ações de empresas de tecnologia no mercado brasileiro (B3)."</p>
 
-    <section>
-        <h2>Horários</h2>
-        <ul>
-            <li>Operações no horário de 08:00 às 15:00 (horário de Brasília)</li>
-            <li>Revisão de planos e análise de tendências às 18:00</li>
-        </ul>
-    </section>
+        <h2>Horários de Operação</h2>
+        <p>Defina os horários em que você planeja realizar operações. Exemplo: "Operações de compra entre 9h e 11h, com venda entre 14h e 16h, em dias úteis."</p>
 
-    <section>
-        <h2>Regras de Entrada/Saída</h2>
-        <ul>
-            <li>Entrada apenas em níveis de suporte ou resistência com confirmação de candle.</li>
-            <li>Saída com stop loss de 1% e take profit de 2%.</li>
-            <li>Regra de 2:1 (2 pips de ganho para 1 pips de perda).</li>
-        </ul>
-    </section>
+        <h2>Regras de Entrada e Saída</h2>
+        <p>Estabeleça regras claras para entrada e saída de operações. Exemplo: "Entrada apenas em níveis de suporte com volume de negociação acima da média 20 dias. Saída em níveis de resistência ou com stop-loss ativo."</p>
 
-    <section>
         <h2>Limite de Perdas Diárias</h2>
-        <ul>
-            <li>Perdas máximas diárias: 1,5% do capital investido.</li>
-            <li>Reequilíbrio de posição em caso de perda superior a 0,5%.</li>
-        </ul>
-    </section>
+        <p>Defina o limite máximo de perdas diárias para proteger seu capital. Exemplo: "Não investir mais de 2% do capital total por dia em operações de risco."</p>
 
-    <section class="checklist">
-        <h2>Checklist Antes de Abrir Operação</h2>
-        <label><input type="checkbox"> Verificar condições de mercado</label>
-        <label><input type="checkbox"> Confirmar indicadores técnicos</label>
-        <label><input type="checkbox"> Verificar nível de risco</label>
-        <label><input type="checkbox"> Confirmar capital disponível</label>
-        <label><input type="checkbox"> Revisar regras de saída</label>
-    </section>
+        <div class="checklist">
+            <h2>Checklist Antes de Abrir Operação</h2>
+            <p>Verificar se todos os fundamentos técnicos e fundamentais estão alinhados com o plano.</p>
+            <p>Confirmar que o stop-loss e take-profit estão definidos e alinhados com o objetivo.</p>
+            <p>Verificar se há condições de mercado favoráveis e não há fatores externos de risco.</p>
+            <p>Confirmar que o capital disponível não ultrapassa o limite estabelecido.</p>
+        </div>
 
-    <section class="registro">
-        <h2>Template de Registro</h2>
-        <label>Data:</label><input type="text" placeholder="DD/MM/AAAA">
-        <label>Ativo:</label><input type="text" placeholder="EUR/USD">
-        <label>Entrada:</label><input type="text" placeholder="1,2000">
-        <label>Stop Loss:</label><input type="text" placeholder="1,1950">
-        <label>Take Profit:</label><input type="text" placeholder="1,2100">
-        <label>Resultado:</label><textarea rows="4" cols="50"></textarea>
+        <div class="registro">
+            <h2>Template de Registro</h2>
+            <table>
+                <tr>
+                    <th>Data</th>
+                    <th>Ativo</th>
+                    <th>Entrada</th>
+                    <th>Saída</th>
+                    <th>Resultado</th>
+                    <th>Comentário</th>
+                </tr>
+                <tr>
+                    <td>01/04/2025</td>
+                    <td>ITUB4</td>
+                    <td>R$25,00</td>
+                    <td>R$27,50</td>
+                    <td>+10%</td>
+                    <td>Operação bem-sucedida com confirmação de volume.</td>
+                </tr>
+            </table>
+        </div>
     </section>
 
     <div class="aviso">
-        <p>Este conteúdo é educacional e não é uma recomendação de investimento. O trading envolve riscos e pode resultar em perdas financeiras.</p>
+        <p><strong>Aviso:</strong> Este conteúdo é educacional e não é uma recomendação de investimento. As operações de mercado envolvem riscos e devem ser feitas com responsabilidade e conhecimento adequado.</p>
     </div>
 
     <script src="/assets/visit.js" defer></script>
