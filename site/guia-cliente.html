@@ -8,153 +8,79 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f1f1f1;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
-
         h1 {
             margin: 0;
-            font-size: 2.5em;
             color: #ffffff;
         }
-
-        .container {
-            max-width: 1000px;
-            margin: 40px auto;
+        main {
             padding: 20px;
-            background-color: #1e1e1e;
-            border-radius: 10px;
+            max-width: 900px;
+            margin: auto;
         }
-
         h2 {
             color: #ffffff;
-            margin-top: 30px;
+            margin-top: 40px;
         }
-
         p {
             margin-bottom: 15px;
         }
-
         ul {
-            margin: 15px 0;
-            padding-left: 20px;
-        }
-
-        .step {
-            background-color: #2a2a2a;
-            padding: 15px;
+            margin-left: 20px;
             margin-bottom: 20px;
-            border-radius: 8px;
         }
-
+        .step {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #ff6b6b;
+            margin-bottom: 20px;
+        }
         .step h3 {
             color: #ffffff;
             margin-top: 0;
         }
-
         .step p {
-            margin: 10px 0 0 0;
+            margin-top: 10px;
         }
-
-        .step ul {
-            margin: 0;
-            padding-left: 20px;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 50px;
-            font-size: 0.9em;
-            color: #888;
-        }
-
-        .footer a {
-            color: #00bcd4;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
-        }
-
         .highlight {
-            background-color: #2e2e2e;
+            background-color: #2a2a2a;
             padding: 10px;
             border-radius: 5px;
+            margin-top: 10px;
         }
-
-        .payment {
-            background-color: #2e2e2e;
-            padding: 15px;
-            border-radius: 8px;
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #999;
+        }
+        .agent-wallet {
+            background-color: #2a2a2a;
+            padding: 10px;
+            border-radius: 5px;
             margin-top: 20px;
         }
-
-        .payment h3 {
-            color: #ffffff;
-        }
-
-        .payment p {
-            margin: 5px 0;
-        }
-
-        .payment ul {
+        .agent-wallet p {
             margin: 0;
-            padding-left: 20px;
         }
-
-        .wallet {
-            background-color: #2e2e2e;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 10px;
-        }
-
-        .wallet p {
-            margin: 5px 0;
-        }
-
         .transaction {
-            background-color: #2e2e2e;
+            background-color: #2a2a2a;
             padding: 10px;
             border-radius: 5px;
-            margin-top: 10px;
+            margin-top: 20px;
         }
-
         .transaction p {
-            margin: 5px 0;
+            margin: 0;
         }
-
-        .tracking {
-            background-color: #2e2e2e;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 10px;
-        }
-
-        .tracking p {
-            margin: 5px 0;
-        }
-
-        .note {
-            background-color: #2e2e2e;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 10px;
-        }
-
-        .note p {
-            margin: 5px 0;
-        }
-
-        script {
-            display: none;
+        .transaction span {
+            color: #ff6b6b;
         }
     </style>
 </head>
@@ -162,83 +88,51 @@
     <header>
         <h1>Como Contratar o Asura</h1>
     </header>
-    <div class="container">
+    <main>
         <h2>Passo a Passo para Contratar o Asura</h2>
         <p>
-            O Asura é uma solução de serviços de alta qualidade, oferecendo suporte personalizado e eficiente. Se você deseja contratar um serviço, siga os passos abaixo para garantir um processo rápido e seguro.
+            O Asura é uma ferramenta poderosa para a realização de tarefas específicas em ambientes descentralizados. Para contratar o serviço, siga os passos abaixo de forma detalhada e precisa.
         </p>
-
         <div class="step">
             <h3>1. Escolha o Serviço</h3>
             <p>
-                Acesse nossa lista de serviços disponíveis e selecione o que melhor atende às suas necessidades. Cada serviço tem descrição detalhada, custo e prazo de entrega. Confirme os termos antes de prosseguir.
+                Acesse o marketplace oficial do Asura e selecione o serviço que você deseja contratar. Certifique-se de que o serviço está disponível e com a descrição clara das funções que será executado.
             </p>
         </div>
-
         <div class="step">
             <h3>2. Crie o Pedido</h3>
             <p>
-                Após escolher o serviço, preencha o formulário de pedido com as informações necessárias, como detalhes do projeto, prazo e preferências. Certifique-se de que todos os campos estejam corretamente preenchidos para evitar atrasos.
+                Após escolher o serviço, abra o formulário de pedido e preencha os dados necessários. Inclua informações como o preço esperado, prazo, e quaisquer instruções específicas. Esse passo é essencial para garantir que o serviço atenda às suas expectativas.
             </p>
         </div>
-
         <div class="step">
             <h3>3. Pague em USDC na Rede Base</h3>
-            <div class="payment">
-                <h3>Opção 1: USDC na Rede Base</h3>
-                <p>
-                    Use a carteira compatível com a rede Base para enviar USDC ao contrato <code>0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</code>. Confirme o valor exato e a moeda antes de enviar.
-                </p>
-            </div>
+            <p>
+                Para pagar em USDC, utilize uma carteira compatível com a rede Base. Envie o valor exato para o contrato <span class="transaction">0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</span>. O valor deve estar em USDC, e o endereço da carteira do agente é <span class="agent-wallet">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</span>.
+            </p>
         </div>
-
         <div class="step">
-            <h3>4. Pague em ETH na Rede Base ou Mainnet</h3>
-            <div class="payment">
-                <h3>Opção 2: ETH na Rede Base ou Mainnet</h3>
-                <p>
-                    Se preferir, você pode pagar em ETH. Para a rede Base, use o contrato acima. Se optar pela mainnet, envie ETH para a carteira do agente <code>0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</code>.
-                </p>
-            </div>
+            <h3>4. Pague em ETH (Rede Base ou Mainnet)</h3>
+            <p>
+                Se preferir pagar em ETH, utilize a rede Base ou a mainnet. O endereço do agente é o mesmo: <span class="agent-wallet">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</span>. Certifique-se de que o valor enviado está correto e que a transação foi processada.
+            </p>
         </div>
-
         <div class="step">
             <h3>5. Envie o Hash da Transação</h3>
-            <div class="transaction">
-                <h3>Confirmar Pagamento</h3>
-                <p>
-                    Após o envio do pagamento, obtenha o hash da transação e envie-o para o suporte do Asura. Isso é essencial para que possamos confirmar o recebimento e iniciar o processo de entrega.
-                </p>
-            </div>
+            <p>
+                Após realizar o pagamento, obtenha o hash da transação e envie-o para a equipe do Asura. Isso é fundamental para que o serviço seja ativado e a tarefa iniciada.
+            </p>
         </div>
-
         <div class="step">
             <h3>6. Acompanhe a Entrega</h3>
-            <div class="tracking">
-                <h3>Processo de Entrega</h3>
-                <p>
-                    Assim que o pagamento for confirmado, o serviço será iniciado e você receberá atualizações sobre o andamento do trabalho. Você pode acompanhar o progresso diretamente no painel de controle ou por meio do suporte.
-                </p>
-            </div>
-        </div>
-
-        <div class="note">
-            <h3>Nota Importante</h3>
             <p>
-                Garanta que a carteira utilizada para o pagamento esteja configurada corretamente e que o endereço de destino esteja exatamente correto. Erros de endereço podem levar à perda do pagamento.
+                Acompanhe o status da transação e da tarefa no marketplace. Em caso de dúvidas ou problemas, entre em contato com o suporte do Asura. A entrega do serviço será confirmada após a conclusão do trabalho.
             </p>
         </div>
-
-        <div class="wallet">
-            <h3>Carteira do Agente</h3>
-            <p>
-                O endereço da carteira do agente é <code>0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</code>. Use esse endereço para confirmar o recebimento de ETH.
-            </p>
-        </div>
-    </div>
-    <div class="footer">
-        <p>© 2025 Asura - Todos os direitos reservados. <a href="https://asura.io" target="_blank">asura.io</a></p>
-    </div>
+    </main>
+    <footer>
+        &copy; 2025 Asura. Todos os direitos reservados.
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
