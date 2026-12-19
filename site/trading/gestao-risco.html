@@ -18,44 +18,49 @@
         }
         h1 {
             margin: 0;
-            color: #ffffff;
+            font-size: 2.5em;
+            color: #00ffcc;
         }
         section {
-            padding: 20px;
+            padding: 30px;
             max-width: 1000px;
             margin: auto;
+            background-color: #1e1e1e;
+            border-left: 4px solid #00ffcc;
         }
         h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #4caf50;
-            padding-bottom: 5px;
+            color: #00ffcc;
+            margin-top: 40px;
         }
         p {
-            margin: 10px 0;
+            font-size: 1.1em;
         }
         ul {
-            margin: 10px 0;
+            margin-top: 15px;
             padding-left: 20px;
         }
-        a {
-            color: #4caf50;
-            text-decoration: none;
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #00ffcc;
+            padding: 20px;
+            margin-top: 40px;
+            border-left: 4px solid #00ffcc;
         }
-        a:hover {
-            text-decoration: underline;
+        .aviso p {
+            font-style: italic;
         }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #888;
-            font-size: 0.9em;
+            border-top: 1px solid #00ffcc;
         }
-        .aviso {
-            background-color: #2e2e2e;
-            padding: 15px;
-            border-left: 4px solid #4caf50;
-            margin: 20px 0;
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -64,32 +69,34 @@
         <h1>Gestão de Risco em Operações</h1>
     </header>
     <section>
-        <p>A gestão de risco é um dos pilares fundamentais da operação em mercados financeiros. Ela envolve a identificação, avaliação e controle de riscos para garantir que o capital seja protegido e que as operações sejam sustentáveis ao longo do tempo.</p>
-        
-        <div class="aviso">
-            <strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As operações financeiras envolvem riscos e podem resultar em perdas.
-        </div>
-
         <h2>Risco por Operação</h2>
-        <p>É comum que operadores definam um risco máximo por operação, geralmente entre 1% e 2% do capital total. Isso evita que uma única operação comprometa significativamente o patrimônio.</p>
+        <p>Em operações de mercado, é fundamental limitar o risco de cada operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso garante que, mesmo em operações que resultem em perdas, o impacto sobre o capital não seja excessivo.</p>
+        <p>Esse limite ajuda a proteger o capital e a manter a disciplina no mercado, evitando que um único erro ou perda acabe comprometendo o patrimônio.</p>
 
         <h2>Stop Loss e Take Profit</h2>
-        <p>O stop loss é uma ordem que limita as perdas em uma operação, enquanto o take profit define o ponto de venda para maximizar os ganhos. Ambos são ferramentas essenciais para manter a disciplina operacional.</p>
+        <p>O stop loss é uma ordem que limita as perdas ao fechar a posição em um determinado ponto, enquanto o take profit é usado para definir o objetivo de lucro. Esses limites ajudam a manter a consistência nas decisões de entrada e saída.</p>
+        <ul>
+            <li>Stop loss: protege contra perdas inesperadas.</li>
+            <li>Take profit: garante que o lucro seja capturado.</li>
+        </ul>
 
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que será aberta em cada operação. Ele deve ser calculado com base no risco aceitável e no potencial de recompensa.</p>
+        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco permitido, garantindo que o capital não seja comprometido de forma excessiva.</p>
 
-        <h2>Risco/Retorno (R/R)</h2>
-        <p>O risco/retorno é a proporção entre o risco assumido e o potencial ganho. Uma relação ideal é de 1:2 ou maior, o que indica uma estratégia mais equilibrada.</p>
+        <h2>Risco/Retorno</h2>
+        <p>O risco/retorno é uma métrica que compara o potencial de lucro com o risco assumido. Operações com um risco/retorno de 1:2 ou superior são consideradas mais equilibradas e sustentáveis.</p>
 
         <h2>Drawdown</h2>
-        <p>O drawdown é a perda máxima acumulada de um investimento em um determinado período. Ele é um indicador importante da volatilidade e da resiliência de uma estratégia.</p>
+        <p>O drawdown é a maior perda acumulada desde o último pico de capital. Ele é um indicador importante para entender a volatilidade e a capacidade de recuperação de um sistema de operações.</p>
 
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos operadores perdem dinheiro por falta de disciplina, gestão de risco inadequada, emoção e falta de conhecimento técnico e psicológico. A maioria não segue uma estratégia consistente e se submete a operações impulsivas.</p>
+        <p>Muitos traders perdem dinheiro por falta de disciplina, gestão de risco inadequada, emoções e falta de planejamento. Sem estrutura, é fácil se expor a riscos excessivos e não proteger o capital.</p>
     </section>
+    <div class="aviso">
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As estratégias apresentadas são ilustrativas e não garantem resultados.</p>
+    </div>
     <footer>
-        &copy; 2025 - Conteúdo Educacional sobre Gestão de Risco
+        <p>© 2025 Gestão de Risco em Operações</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
