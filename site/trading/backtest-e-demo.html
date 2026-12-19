@@ -2,143 +2,110 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Como Testar uma Estratégia de Trading</title>
+    <title>Teste de Estratégias: Backtest, Forward Test e Conta Demo</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
-            line-height: 1.6;
+            color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
         }
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
+            color: #ffffff;
             margin: 0;
-            font-size: 2em;
         }
         section {
             padding: 20px;
             margin: 20px auto;
-            max-width: 1000px;
+            max-width: 900px;
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 8px;
         }
         h2 {
-            color: #ff9800;
+            color: #ffffff;
+            margin-top: 0;
         }
         p {
-            font-size: 1.1em;
+            line-height: 1.6;
         }
         ul {
             padding-left: 20px;
         }
-        .metrica {
-            background-color: #1e1e1e;
-            padding: 10px;
-            margin: 15px 0;
-            border-left: 5px solid #ff9800;
+        .metricas {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 6px;
         }
-        .metrica h3 {
-            margin: 0;
-            color: #ffeb3b;
+        .metricas h3 {
+            color: #ffffff;
         }
-        .metrica p {
-            margin: 5px 0 0 0;
+        .metricas p {
+            color: #bbbbbb;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 6px;
+            font-weight: bold;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #121212;
+            background-color: #1e1e1e;
+            margin-top: 40px;
+        }
+        footer p {
             color: #888;
-            font-size: 0.9em;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            padding: 15px;
-            margin: 25px 0;
-            border-left: 5px solid #f44336;
-        }
-        .aviso h3 {
-            margin: 0;
-            color: #f44336;
-        }
-        .aviso p {
-            margin: 5px 0 0 0;
-        }
-        .diario {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #4caf50;
-        }
-        .diario h3 {
-            margin: 0;
-            color: #4caf50;
-        }
-        .diario ul {
-            padding-left: 20px;
-        }
-        .diario li {
-            margin: 10px 0;
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Como Testar uma Estratégia de Trading</h1>
+        <h1>Como Testar uma Estratégia Sem Arriscar Dinheiro</h1>
     </header>
     <section>
-        <p>O trading é uma atividade que exige planejamento, análise e testes rigorosos antes de investir dinheiro real. Para garantir que uma estratégia funcione de forma consistente, é fundamental utilizar ferramentas como <strong>backtest</strong>, <strong>forward test</strong> e <strong>conta demo</strong>. Esses métodos permitem testar estratégias de forma segura, sem arriscar capital.</p>
-        <h2>Backtest: Testando na História</h2>
-        <p>O backtest é o processo de simular uma estratégia com dados históricos para verificar se ela seria lucrativa no passado. Esse método ajuda a identificar padrões, desempenho e ajustes necessários. É essencial usar dados reais e considerar custos, spreads e taxas de transação.</p>
-        <h2>Forward Test: Testando na Vida Real</h2>
-        <p>Após o backtest, o forward test é realizado com dinheiro virtual, mas com o mesmo ambiente de mercado. Esse teste é crucial para validar a eficácia da estratégia em condições reais, incluindo volatilidade e comportamento dos mercados.</p>
-        <h2>Conta Demo: A Segurança do Teste</h2>
-        <p>As contas demo oferecem um ambiente virtual onde você pode praticar operações sem risco. Essas contas replicam condições reais, incluindo spreads e limites de ordem, permitindo que traders aprendam e ajustem suas estratégias.</p>
-    </section>
-    <section>
-        <h2>Métricas para Avaliar uma Estratégia</h2>
-        <div class="metrica">
+        <h2>Backtest, Forward Test e Conta Demo: Testando sua Estratégia</h2>
+        <p>Antes de investir com dinheiro real, é essencial testar sua estratégia em ambientes simulados. O <strong>backtest</strong> é o processo de aplicar uma estratégia a dados históricos para verificar seu desempenho. Já o <strong>forward test</strong> consiste em testar a estratégia em mercados reais, mas com limites de capital e sem riscos reais. A <strong>conta demo</strong> é um ambiente virtual onde você pode operar com dinheiro simulado, aprendendo a gerenciar riscos e a seguir sua estratégia.</p>
+        
+        <h2>Métricas de Desempenho</h2>
+        <div class="metricas">
             <h3>Taxa de Acerto</h3>
-            <p>Quantidade de operações corretas em relação ao total de operações. Embora importante, não é o único indicador de sucesso.</p>
-        </div>
-        <div class="metrica">
+            <p>Quantidade de operações bem-sucedidas em relação ao total de operações realizadas.</p>
             <h3>Payoff</h3>
-            <p>Relação entre ganhos e perdas. Uma estratégia com bom payoff pode ser lucrativa mesmo com baixa taxa de acerto.</p>
-        </div>
-        <div class="metrica">
+            <p>Relação entre ganhos e perdas, indicando a eficiência da estratégia.</p>
             <h3>Drawdown</h3>
-            <p>Perda máxima acumulada em um período. Um drawdown baixo indica maior estabilidade na estratégia.</p>
+            <p>Perda máxima acumulada em um período, mostrando o risco máximo assumido.</p>
         </div>
-    </section>
-    <section>
+        
         <h2>Diário de Operações</h2>
-        <div class="diario">
-            <h3>Exemplo de Registro</h3>
-            <ul>
-                <li><strong>Data:</strong> 2023-10-05</li>
-                <li><strong>Ativo:</strong> EUR/USD</li>
-                <li><strong>Operação:</strong> Compra a 1.0820</li>
-                <li><strong>Stop Loss:</strong> 1.0780</li>
-                <li><strong>Ticket:</strong> 10.000</li>
-                <li><strong>Resultado:</strong> Lucro de 40 pips</li>
-            </ul>
-        </div>
-    </section>
-    <section>
+        <p>Um diário de operações é essencial para acompanhar cada operação, registrando entrada, saída, motivo, resultado e lições aprendidas. Isso ajuda a identificar padrões e a corrigir erros.</p>
+        
         <h2>Critérios para Passar da Demo para o Real</h2>
         <ul>
             <li>Consistência de resultados em pelo menos 3 meses de teste.</li>
-            <li>Desempenho acima da média do mercado em condições reais.</li>
-            <li>Confiança total na estratégia e em seus parâmetros.</li>
-            <li>Pronto para gerenciar riscos e emocionalmente preparado para a realidade do mercado.</li>
+            <li>Taxa de acerto acima de 50% em condições reais.</li>
+            <li>Drawdown máximo inferior a 20%.</li>
+            <li>Capacidade de gerenciar emoções e seguir a estratégia.</li>
         </ul>
     </section>
     <div class="aviso">
-        <h3>Importante!</h3>
-        <p>A conta demo não garante resultados reais. Mesmo com desempenho positivo, o mercado é imprevisível e o risco de perda é sempre presente. Teste com responsabilidade e nunca invista mais do que pode perder.</p>
+        <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado financeiro é volátil e envolve riscos. Este conteúdo é educacional e não constitui conselho financeiro.</p>
     </div>
+    <footer>
+        <p>© 2025 - Educação Financeira</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
