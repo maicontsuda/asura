@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
@@ -17,56 +17,45 @@
             text-align: center;
         }
         h1 {
-            margin: 0;
             color: #ffffff;
         }
-        .aviso {
-            background-color: #2e2e2e;
-            border: 1px solid #555;
-            padding: 15px;
-            margin: 20px auto;
-            max-width: 800px;
-            text-align: center;
-            font-style: italic;
-        }
         section {
-            max-width: 900px;
-            margin: 20px auto;
             padding: 20px;
-            background-color: #1e1e1e;
-            border: 1px solid #444;
+            max-width: 1000px;
+            margin: auto;
+            border: 1px solid #333;
             border-radius: 8px;
+            background-color: #1e1e1e;
         }
         h2 {
             color: #ffffff;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 5px;
         }
         p {
-            margin: 10px 0;
+            color: #cccccc;
         }
         ul {
-            padding-left: 20px;
-        }
-        .horarios {
-            background-color: #2e2e2e;
-            padding: 15px;
-            border: 1px solid #555;
-            margin: 20px auto;
-            max-width: 800px;
-        }
-        .horarios h3 {
             color: #ffffff;
         }
-        .horarios p {
-            color: #ccc;
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff4d4d;
+        }
+        .aviso p {
+            font-weight: bold;
         }
         footer {
             text-align: center;
             padding: 20px;
-            font-size: 0.9em;
+            background-color: #1e1e1e;
             color: #888;
         }
-        script {
-            display: none;
+        footer a {
+            color: #ffffff;
+            text-decoration: none;
         }
     </style>
 </head>
@@ -76,38 +65,30 @@
     </header>
     <section>
         <h2>O que é o Forex?</h2>
-        <p>O Forex (sigla para Foreign Exchange) é o mercado de câmbio de moedas, onde os traders compram e vendem moedas em diferentes moedas estrangeiras. É o maior mercado financeiro do mundo, com liquidez e volume de transações elevados. O mercado opera 24 horas por dia, 5 dias por semana, permitindo que traders de diferentes fusos horários participem.</p>
+        <p>O Forex, ou mercado cambial, é o maior mercado financeiro do mundo, onde as moedas são compradas e vendidas em tempo real. Diferente dos mercados de ações, o Forex é composto por pares de moedas, como USD/EUR ou BRL/USD, e opera 24 horas por dia, 5 dias por semana.</p>
         
         <h2>Pares de Moedas</h2>
-        <p>Os pares de moedas são combinações de duas moedas, como EUR/USD (Euro contra Dólar Americano) ou GBP/JPY (Libra Esterlina contra Iene Japonês). Cada par representa a relação de troca entre duas moedas e é o ponto de partida para a maioria das operações no mercado.</p>
+        <p>Os pares de moedas são combinações de duas moedas, como USD/EUR (dólar americano contra euro) ou BRL/USD (real brasileiro contra dólar americano). Eles são classificados em major, minor e exotic, baseado na liquidez e no volume de negociações.</p>
         
-        <h2>Pip</h2>
-        <p>Um pip (point in percentage) é a unidade de medida mais comum para variações de preços no mercado forex. Representa uma mudança de 0,0001 em uma cotação, exceto para pares com moeda JPY, onde representa 0,001.</p>
+        <h2>Pip e Lote</h2>
+        <p>Um pip é a unidade de movimento de preços em um par de moedas, geralmente representando 0,0001 da cotação. Já um lote é a unidade de negociação padrão, sendo 1 lote = 100.000 unidades da moeda base.</p>
         
-        <h2>Lote</h2>
-        <p>Um lote é a unidade de negociação padrão no mercado forex. Um lote padrão é igual a 100.000 unidades da moeda base. Além disso, existem lotes menores, como mini (10.000) e micro (1.000), que permitem operações com menor capital.</p>
-        
-        <h2>Alavancagem</h2>
-        <p>A alavancagem é uma ferramenta que permite aos traders aumentar o potencial de ganhos (e perdas) ao usar um capital menor. Por exemplo, uma alavancagem de 1:100 significa que o trader pode controlar um valor de 100.000 unidades com apenas 1.000.</p>
-        
-        <h2>Spread</h2>
-        <p>O spread é a diferença entre o preço de compra e venda de um par de moedas. É o custo de transação para o trader e é geralmente expresso em pips. O spread pode ser fixo ou variável, dependendo do provedor de liquidez.</p>
+        <h2>Alavancagem e Spread</h2>
+        <p>A alavancagem permite que os traders operem com capital menor, ampliando os ganhos e os riscos. O spread é a diferença entre o preço de compra e venda de um par de moedas, representando o custo de transação.</p>
         
         <h2>Horários de Sessão</h2>
-        <div class="horarios">
-            <h3>Horários de Sessão</h3>
-            <p><strong>Tóquio:</strong> 22:00 - 06:00 (Horário do Brasil)</p>
-            <p><strong>Londres:</strong> 00:00 - 12:00 (Horário do Brasil)</p>
-            <p><strong>Nova York:</strong> 12:00 - 20:00 (Horário do Brasil)</p>
-            <p>As sessões se sobrepõem, permitindo que o mercado esteja aberto 24 horas por dia, exceto nos fins de semana.</p>
-        </div>
+        <p>O mercado forex opera em três principais zonas horárias: Tóquio (abre às 10h), Londres (abre às 15h) e Nova York (abre às 19h). As zonas se sobrepõem, permitindo negociações contínuas.</p>
         
         <h2>Participantes do Mercado</h2>
-        <p>Os principais participantes do mercado forex incluem bancos centrais, instituições financeiras, corretores, investidores institucionais, traders profissionais e traders individuais. Cada um desempenha um papel específico na formação das cotações e na liquidez do mercado.</p>
+        <p>Os principais participantes são os bancos centrais, instituições financeiras, corretoras, traders profissionais e investidores particulares. Eles influenciam os preços e a volatilidade do mercado.</p>
     </section>
     <div class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento.</p>
+        <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. Negociações no mercado forex envolvem riscos consideráveis.</p>
     </div>
+    <footer>
+        <p>© 2025 - Educação Financeira</p>
+        <p><a href="https://example.com" target="_blank">Sobre</a> | <a href="https://example.com/politica-de-privacidade" target="_blank">Política de Privacidade</a></p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
