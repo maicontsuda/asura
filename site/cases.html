@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
 
@@ -20,22 +20,22 @@
 
         header h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2.5rem;
             color: #ffffff;
         }
 
         .container {
-            padding: 40px 20px;
             max-width: 1000px;
-            margin: auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
         .case-study {
             background-color: #1e1e1e;
             border: 1px solid #333;
-            border-radius: 8px;
+            border-radius: 10px;
             padding: 25px;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
         }
 
         .case-study h2 {
@@ -49,122 +49,65 @@
 
         .case-study .client {
             font-style: italic;
-            color: #bbbbbb;
-        }
-
-        .case-study .result {
-            font-weight: bold;
-            color: #00ff99;
+            color: #cccccc;
         }
 
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
             color: #888;
         }
 
-        .case-study .subtitle {
-            color: #cccccc;
-            margin-top: 15px;
-        }
-
-        .case-study .highlight {
-            background-color: #2e2e2e;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 10px;
-        }
-
-        .case-study .highlight p {
+        footer p {
             margin: 0;
         }
 
-        .case-study .highlight h3 {
-            margin: 0;
-            color: #ffffff;
+        .highlight {
+            color: #ff9800;
         }
 
-        .case-study .highlight h4 {
-            margin: 5px 0 0 0;
-            color: #bbbbbb;
+        .result {
+            color: #4caf50;
         }
 
-        .case-study .highlight ul {
-            margin: 0;
-            padding-left: 20px;
-        }
-
-        .case-study .highlight li {
-            margin: 5px 0;
-        }
-
-        .case-study .highlight li::before {
-            content: "✓";
-            color: #00ff99;
-            margin-right: 8px;
-        }
-
-        .case-study .highlight li span {
+        .result span {
             font-weight: bold;
+        }
+
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Estudos de Caso - Asura</h1>
-        <p>Exemplos reais de clientes que utilizaram nossos serviços</p>
     </header>
     <div class="container">
         <div class="case-study">
-            <h2>Loja de Plantas - Cidade Verde</h2>
-            <p class="client">Cliente: Loja de Plantas Cidade Verde</p>
-            <p>O cliente buscou um site moderno e amigável para atrair clientes que buscam plantas para ambientes internos. A loja desejava destacar suas variedades e oferecer um sistema de agendamento de entregas.</p>
-            <div class="highlight">
-                <h3>Entregue:</h3>
-                <p>Site com design minimalista, seção de plantas com imagens e descrições, sistema de agendamento, e integração com WhatsApp para atendimento rápido.</p>
-                <h4>Resultado Esperado:</h4>
-                <ul>
-                    <li>✅ Aumento de 40% nas vendas em 3 meses</li>
-                    <li>✅ Redução de 50% nas reclamações por dificuldade de contato</li>
-                    <li>✅ Aumento da presença digital em 70%</li>
-                </ul>
-            </div>
+            <h2>Loja de Plantas - Renovação de Loja</h2>
+            <p>Um cliente que administra uma loja de plantas em São Paulo buscou a Asura para modernizar sua loja e melhorar a experiência do cliente. O objetivo era criar um ambiente acolhedor e funcional, com destaque para as plantas e um atendimento personalizado.</p>
+            <p><span class="client">Cliente:</span> Loja Verdes e Raízes</p>
+            <p><span class="highlight">Pedido:</span> Reorganização da loja, instalação de iluminação natural, decoração com elementos naturais e layout otimizado para venda.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 30% nas vendas em três meses, maior satisfação dos clientes e uma imagem mais moderna da marca.</p>
         </div>
+
         <div class="case-study">
-            <h2>Doceria Artesanal - Doce da Terra</h2>
-            <p class="client">Cliente: Doceria Artesanal Doce da Terra</p>
-            <p>A doceria buscava um site que pudesse mostrar seus produtos artesanais, com fotos de alta qualidade e um sistema de compra online integrado a um sistema de estoque.</p>
-            <div class="highlight">
-                <h3>Entregue:</h3>
-                <p>Site com galeria de produtos, sistema de carrinho de compras, e integração com sistema de estoque para gestão de pedidos e estoque em tempo real.</p>
-                <h4>Resultado Esperado:</h4>
-                <ul>
-                    <li>✅ Aumento de 60% nas vendas online</li>
-                    <li>✅ Redução de 30% no tempo de processamento de pedidos</li>
-                    <li>✅ Melhoria de 50% na experiência do cliente</li>
-                </ul>
-            </div>
+            <h2>Doceria Artesanal - Rebranding</h2>
+            <p>Uma doceria artesanal em Curitiba queria renovar sua identidade visual para atrair um público mais jovem e moderno. A Asura foi contratada para redesenhar o logo, o site e a embalagem dos produtos.</p>
+            <p><span class="client">Cliente:</span> Doceria do Sol</p>
+            <p><3span class="highlight">Pedido:</span> Rebranding completo, incluindo identidade visual, site responsivo e embalagens personalizadas.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 40% nas vendas online e reconhecimento da marca como referência na região.</p>
         </div>
+
         <div class="case-study">
-            <h2>Estúdio de Tatuagem - Tatuagem Real</h2>
-            <p class="client">Cliente: Estúdio de Tatuagem Tatuagem Real</p>
-            <p>O estúdio queria um site que mostrasse seus trabalhos, permitisse agendamento de consultas e fosse visualmente atraente para os clientes que buscam tatuagens criativas.</p>
-            <div class="highlight">
-                <h3>Entregue:</h3>
-                <p>Site com galeria de tatuagens, sistema de agendamento, e seção de depoimentos de clientes.</p>
-                <h4>Resultado Esperado:</h4>
-                <ul>
-                    <li>✅ Aumento de 35% nas consultas agendadas</li>
-                    <li>✅ Melhoria de 40% na percepção de qualidade da marca</li>
-                    <li>✅ Aumento de 50% nas novas clientes</li>
-                </ul>
-            </div>
+            <h2>Estúdio de Tatuagem - Site de Portfólio</h2>
+            <p>Um estúdio de tatuagem em Salvador precisava de um site para exibir seus trabalhos e atrair novos clientes. A Asura desenvolveu um site moderno, com galeria de trabalhos, agenda online e contato simplificado.</p>
+            <p><span class="client">Cliente:</span> Tatuagem do Mar</p>
+            <p><span class="highlight">Pedido:</span> Desenvolvimento de site com galeria de trabalhos, agenda online e sistema de contato.</p>
+            <p><span class="result">Resultado esperado:</span> Aumento de 50% nas consultas e maior visibilidade da marca no mercado local.</p>
         </div>
     </div>
-    <footer>
-        <p>© 2025 Asura. Todos os direitos reservados. Exemplos de clientes reais.</p>
-    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
