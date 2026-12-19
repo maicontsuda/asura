@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #f1f1f1;
             line-height: 1.6;
         }
         header {
@@ -18,33 +18,40 @@
         }
         h1 {
             margin: 0;
-            font-size: 2em;
+            font-size: 2.5em;
+        }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff4d4d;
+            font-weight: bold;
         }
         section {
             padding: 20px;
             max-width: 1000px;
             margin: auto;
-            border-left: 4px solid #00b8d4;
-            border-right: 4px solid #00b8d4;
+            border: 1px solid #333;
+            border-radius: 8px;
+            background-color: #1a1a1a;
         }
         h2 {
-            color: #00b8d4;
-            margin-top: 30px;
-        }
-        p {
-            font-size: 1.1em;
+            color: #00e676;
         }
         ul {
-            margin-top: 10px;
             padding-left: 20px;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            border-top: 4px solid #00b8d4;
+        .sessoes {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .sessoes div {
+            background-color: #222;
             padding: 15px;
-            margin: 30px 0;
-            font-weight: bold;
-            text-align: center;
+            border-radius: 6px;
+            margin: 10px;
+            width: 30%;
         }
         footer {
             text-align: center;
@@ -62,47 +69,30 @@
         <h1>Fundamentos do Mercado Forex</h1>
     </header>
     <section>
-        <h2>O que é o Forex?</h2>
-        <p>O Forex, ou mercado cambial, é o maior mercado financeiro do mundo, onde as moedas são compradas e vendidas. Ele é composto por um conjunto de participantes, incluindo bancos centrais, corretoras, investidores e instituições financeiras. A operação ocorre 24 horas por dia, cinco dias por semana, e envolve a compra e venda de pares de moedas.</p>
+        <p>O mercado forex, também conhecido como mercado cambial, é o maior mercado financeiro do mundo em termos de volume de negociação diário. Ele envolve a compra e venda de moedas em pares, como USD/JPY ou EUR/USD, e opera 24 horas por dia, 5 dias por semana. A liquidez e a volatilidade do forex tornam-no uma opção popular para investidores e traders.</p>
         
-        <h2>Pares de Moedas</h2>
-        <p>Os pares de moedas são as combinações de duas moedas que são negociadas no mercado. O primeiro componente é a moeda base, e o segundo é a moeda contraída. Exemplos comuns incluem EUR/USD, USD/JPY e GBP/USD.</p>
+        <div class="aviso">
+            <strong>Este conteúdo é educacional e não constitui recomendação de investimento.</strong>
+        </div>
 
-        <h2>Pip</h2>
-        <p>O pip é a unidade de medida mais comum no Forex, representando uma pequena mudança no valor da moeda. Geralmente, um pip equivale a 0,0001 em pares de moedas, como USD/JPY, ou 0,00001 em pares com moedas de alta volatilidade.</p>
+        <h2>O que é um par de moedas?</h2>
+        <p>Os pares de moedas são combinações de duas moedas que são negociadas simultaneamente. O primeiro moeda é chamada de "moeda base", e o segundo é chamado de "moeda contra". Exemplos comuns incluem USD/JPY (Dólar Americano contra Iene Japonês) e EUR/USD (Euro contra Dólar Americano).</p>
 
-        <h2>Lote</h2>
-        <p>Um lote é a unidade de negociação padrão no Forex. Um lote padrão é composto por 100.000 unidades da moeda base. Existem também lotes menores, como mini e micro, que representam frações de um lote padrão.</p>
+        <h2>Pip, Lote e Alavancagem</h2>
+        <p>Um <strong>pip</strong> é a unidade de movimento mínima de um par de moedas, geralmente representada como 0,0001 para pares como USD/JPY e 0,001 para pares como EUR/USD. Um <strong>lote</strong> é a quantidade de moedas negociada, onde 1 lote equivale a 100.000 unidades da moeda base. A <strong>alavancagem</strong> é um recurso que permite ao trader investir em quantidades maiores do que o capital disponível, aumentando tanto os ganhos quanto os riscos.</p>
 
-        <h2>Alavancagem</h2>
-        <p>A alavancagem permite que os traders abram posições com um capital menor, aumentando o potencial de ganho e perda. Geralmente, a alavancagem varia entre 1:50 e 1:1000, dependendo do broker e do país.</p>
-
-        <h2>Spread</h2>
-        <p>O spread é a diferença entre o preço de compra e venda de uma moeda, expressa em pips. Ele é cobrado pela corretora e representa o custo de transação para o trader.</p>
+        <h2>Spread e Participantes do Mercado</h2>
+        <p>O <strong>spread</strong> é a diferença entre o preço de compra e venda de um par de moedas, e é cobrado pela corretora. Os principais participantes do mercado forex incluem bancos centrais, investidores institucionais, traders profissionais, corretoras e traders individuais.</p>
 
         <h2>Horários de Sessão</h2>
-        <p>As sessões do Forex ocorrem em diferentes horários, conforme as zonas geográficas:</p>
-        <ul>
-            <li><strong>Sessão de Tóquio:</strong> 22:00 – 07:00 (horário de Brasília)</li>
-            <li><strong>Sessão de Londres:</strong> 00:00 – 13:00 (horário de Brasília)</li>
-            <li><strong>Sessão de Nova York:</strong> 13:00 – 22:00 (horário de Brasília)</li>
-        </ul>
-
-        <h2>Participantes do Mercado Forex</h2>
-        <p>Os principais participantes incluem:</p>
-        <ul>
-            <li>Bancos Centrais</li>
-            <li>Corretoras</li>
-            <li>Investidores Institucionais</li>
-            <li>Investidores Individuais</li>
-            <li>Bancos de Investimento</li>
-        </ul>
+        <div class="sessoes">
+            <div><strong>Tóquio</strong><br>Abre às 10h (horário do Brasil) e fecha às 18h.</div>
+            <div><strong>Londres</strong><br>Abre às 14h (horário do Brasil) e fecha às 22h.</div>
+            <div><strong>Nova York</strong><br>Abre às 18h (horário do Brasil) e fecha às 02h do dia seguinte.</div>
+        </div>
     </section>
-    <div class="aviso">
-        <p>Este conteúdo é educacional e não constitui recomendação de investimento.</p>
-    </div>
     <footer>
-        &copy; 2025 - Fundamentos do Mercado Forex
+        &copy; 2025 - Conteúdo educacional sobre mercado forex
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
