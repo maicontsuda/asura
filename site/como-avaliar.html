@@ -5,70 +5,69 @@
     <title>Critérios para Avaliação de Conteúdo</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1e1e2f;
+            color: #f5f5f5;
             margin: 0;
             padding: 0;
         }
-
         header {
-            background-color: #2c2c2c;
+            background-color: #2a2a40;
             padding: 20px;
             text-align: center;
         }
-
-        h1 {
+        header h1 {
+            margin: 0;
+            font-size: 24px;
             color: #ffffff;
         }
-
-        section {
+        main {
             padding: 20px;
+            max-width: 1000px;
+            margin: auto;
         }
-
         h2 {
             color: #ffffff;
             margin-top: 30px;
         }
-
-        p {
-            line-height: 1.6;
-        }
-
         table {
             width: 100%;
             border-collapse: collapse;
             margin-top: 20px;
         }
-
-        th, td {
-            border: 1px solid #444;
+        table th, table td {
+            border: 1px solid #555;
             padding: 12px;
             text-align: center;
+            font-size: 14px;
         }
-
-        th {
-            background-color: #333;
+        table th {
+            background-color: #3a3a5a;
+            color: #ffffff;
         }
-
-        tr:nth-child(even) {
-            background-color: #222;
+        table td {
+            background-color: #2a2a40;
         }
-
         .nota {
             font-weight: bold;
             color: #ff6600;
         }
-
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #2c2c2c;
+            background-color: #2a2a40;
+            margin-top: 40px;
+            color: #888;
+        }
+        .avaliacao {
             margin-top: 40px;
         }
-
-        .script {
-            display: none;
+        .avaliacao p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .avaliacao h3 {
+            color: #ff6600;
         }
     </style>
 </head>
@@ -76,67 +75,65 @@
     <header>
         <h1>Critérios para Avaliação de Conteúdo</h1>
     </header>
+    <main>
+        <h2>Objetivo</h2>
+        <p>Abaixo estão os critérios objetivos para que o cliente avalie um conteúdo recebido com base em fatores como clareza, aderência ao briefing, tom, estrutura, erros de português e chamada para ação. Esses critérios são baseados em parâmetros de qualidade que garantem a eficácia da comunicação.</p>
 
-    <section>
-        <h2>Introdução</h2>
-        <p>A avaliação de conteúdo é um processo fundamental para garantir que a informação entregue ao público seja clara, precisa e alinhada com os objetivos da campanha. Para facilitar essa avaliação, apresentamos os critérios objetivos que o cliente deve utilizar para analisar o conteúdo recebido.</p>
-    </section>
-
-    <section>
         <h2>Critérios de Avaliação</h2>
-        <p>Os critérios abaixo são fundamentais para a qualidade e eficácia do conteúdo:</p>
-        <ul>
-            <li><strong>Clareza:</strong> O conteúdo deve ser fácil de entender, sem ambiguidades ou termos técnicos não explicados.</li>
-            <li><strong>Aderência ao Briefing:</strong> O conteúdo deve seguir estritamente os objetivos, público-alvo e diretrizes definidos no briefing.</li>
-            <li><strong>Tom:</strong> O tom deve ser adequado ao público-alvo e à finalidade do conteúdo, mantendo coerência com a marca e o contexto.</li>
-            <li><strong>Estrutura:</strong> O conteúdo deve ter uma organização lógica, com introdução, desenvolvimento e conclusão claramente definidos.</li>
-            <li><strong>Erros de Português:</strong> O conteúdo deve ser gramaticalmente correto, com uso adequado de concordância, regência e pontuação.</li>
-            <li><strong>Chamada para a Ação:</strong> O conteúdo deve conter um convite claro para ação, incentivando o público a interagir, comprar, compartilhar ou visitar um link.</li>
-        </ul>
-    </section>
+        <p>Os critérios a seguir são utilizados para avaliar o conteúdo com base em notas de 0 a 10, onde 10 é o máximo e 0 o mínimo.</p>
 
-    <section>
-        <h2>Tabela de Notas</h2>
         <table>
             <thead>
                 <tr>
                     <th>Critério</th>
-                    <th>Nota (0-10)</th>
+                    <th>Descrição</th>
+                    <th>Nota</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td>Clareza</td>
-                    <td class="nota">8</td>
+                    <td>O conteúdo é compreensível, direto e evita ambiguidades.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
                 <tr>
-                    <td>Aderência ao Briefing</td>
-                    <td class="nota">9</td>
+                    <td>Aderência ao briefing</td>
+                    <td>O conteúdo segue todas as diretrizes e objetivos definidos no briefing.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
                 <tr>
-                    <td>Tom</td>
-                    <td class="nota">7</td>
+                    < <td>Tom</td>
+                    <td>O tom do conteúdo é adequado ao público-alvo e ao propósito da comunicação.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
                 <tr>
                     <td>Estrutura</td>
-                    <td class="nota">8</td>
+                    <td>O conteúdo é bem organizado, com introdução, desenvolvimento e conclusão claros.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
                 <tr>
-                    <td>Erros de Português</td>
-                    <td class="nota">9</td>
+                    <td>Erros de português</td>
+                    <td>Foram identificados erros gramaticais, ortográficos ou de pontuação.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
                 <tr>
-                    <td>Chamada para a Ação</td>
-                    <td class="nota">7</td>
+                    <td>Chamada para a ação</td>
+                    <td>O conteúdo inclui uma chamada para a ação clara e direcionada.</td>
+                    <td class="nota">0 a 10</td>
                 </tr>
             </tbody>
         </table>
-    </section>
 
+        <h2>Avaliação Final</h2>
+        <div class="avaliacao">
+            <p>Após a avaliação dos critérios acima, a pontuação final do conteúdo será calculada com base na média das notas atribuídas a cada item.</p>
+            <h3>Média Final</h3>
+            <p>Após a soma das notas e a divisão por 6, o resultado será a média final, que indicará o nível de qualidade do conteúdo.</p>
+        </div>
+    </main>
     <footer>
-        <p>Este documento é uma ferramenta de avaliação para garantir a qualidade e eficácia do conteúdo entregue ao cliente.</p>
+        <p>© 2025 Todos os direitos reservados. Avaliação de conteúdo - Critérios objetivos.</p>
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
