@@ -8,61 +8,73 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #ffffff;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px 40px;
             text-align: center;
         }
         header h1 {
             margin: 0;
             font-size: 2em;
-            color: #ffffff;
+            color: #ff9800;
         }
-        .container {
+        main {
+            padding: 40px 40px 60px;
             max-width: 1000px;
-            margin: 20px auto;
-            padding: 0 20px;
-        }
-        section {
-            margin-bottom: 40px;
+            margin: auto;
         }
         h2 {
             color: #ff9800;
-            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            color: #ffffff;
+            margin-bottom: 5px;
         }
         ul {
-            list-style-type: none;
-            padding-left: 0;
+            padding-left: 20px;
         }
         li {
             margin-bottom: 10px;
         }
-        .criterios {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-radius: 8px;
+        .section {
+            margin-bottom: 40px;
         }
-        .erros {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 8px;
+        .section:last-child {
+            margin-bottom: 0;
         }
-        .como-revisar {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 8px;
+        .section h2 {
+            border-bottom: 2px solid #ff9800;
+            padding-bottom: 5px;
+        }
+        .section p {
+            margin-bottom: 15px;
         }
         footer {
             text-align: center;
-            padding: 20px 0;
+            padding: 20px;
+            background-color: #121212;
+            color: #888;
             font-size: 0.9em;
-            color: #bbbbbb;
         }
-        script {
-            display: none;
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff9800;
+            color: #121212;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: #e68900;
+        }
+        .error {
+            color: #ff4d4d;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -70,130 +82,106 @@
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
-    <div class="container">
-        <section>
+    <main>
+        <div class="section">
             <h2>Landing Page</h2>
-            <div class="criterios">
-                <h3>Critérios de Aceite</h3>
-                <ul>
-                    <li>Destaque claro do produto ou serviço.</li>
-                    <li>Chamada para ação (CTA) visível e direta.</li>
-                    <li>Informações relevantes e bem organizadas.</li>
-                    <li>Design responsivo e compatível com dispositivos móveis.</li>
-                </ul>
-            </div>
-            <div class="erros">
-                <h3>Erros Comuns</h3>
-                <ul>
-                    <li>Textos confusos ou excessivamente longos.</li>
-                    <li>CTA não destacado ou mal posicionado.</li>
-                    <li>Imagens não relevantes ou não otimizadas.</li>
-                    <li>Links quebrados ou mal direcionados.</li>
-                </ul>
-            </div>
-            <div class="como-revisar">
-                <h3>Como Revisar</h3>
-                <ul>
-                    <li>Verifique a clareza e o impacto da mensagem.</li>
-                    <li>Teste a navegação e o funcionamento dos links.</li>
-                    <li>Confirme se o CTA está alinhado com o objetivo da página.</li>
-                    <li>Avalie a usabilidade em dispositivos móveis.</li>
-                </ul>
-            </div>
-        </section>
-        <section>
+            <h3>Critérios de Aceite</h3>
+            <ul>
+                <li>Destaque claro da oferta principal com CTA (Call to Action) visível.</li>
+                <li>Informações relevantes sobre o serviço ou produto, sem excesso de dados.</li>
+                <li>Design limpo e alinhado com a identidade visual da marca.</li>
+                <li>Responsividade em todos os dispositivos (desktop, tablet, mobile).</li>
+            </ul>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Texto longo sem destaque ou organização clara.</li>
+                <li>Imagens não otimizadas ou irrelevantes para o conteúdo.</li>
+                <li>CTA ausente ou não direcionado corretamente.</li>
+                <li>Erro de formatação ou layout desalinhado.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Verifique se todos os links e botões funcionam corretamente.</li>
+                <li>Confirme a legibilidade do texto e o alinhamento visual.</li>
+                <li>Teste a experiência do usuário em diferentes dispositivos.</li>
+                <li>Verifique o tempo de carregamento da página.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>Texto de Apresentação</h2>
-            <div class="criterios">
-                <h3>Critérios de Aceite</h3>
-                <ul>
-                    <li>Clareza na comunicação do valor proposto.</li>
-                    <li>Tom de voz consistente com a marca.</li>
-                    <li>Informações relevantes e bem estruturadas.</li>
-                    <li>Redação gramaticalmente correta e fluida.</li>
-                </ul>
-            </div>
-            <div class="erros">
-                <h3>Erros Comuns</h3>
-                <ul>
-                    <li>Redação com erros gramaticais ou de concordância.</li>
-                    <li>Excesso de jargão ou linguagem técnica sem contextualização.</li>
-                    <li>Texto sem foco ou com informações redundantes.</li>
-                    <li>Falta de tom de voz adequado ao público-alvo.</li>
-                </ul>
-            </div>
-            <div class="como-revisar">
-                <h3>Como Revisar</h3>
-                <ul>
-                    <li>Leia o texto em voz alta para identificar falhas de fluidez.</li>
-                    <li>Verifique a coerência e a consistência do tom.</li>
-                    <li>Confirme que todas as informações são relevantes e úteis.</li>
-                    <li>Releia com atenção para corrigir erros gramaticais.</li>
-                </ul>
-            </div>
-        </section>
-        <section>
+            <h3>Critérios de Aceite</h3>
+            <ul>
+                <li>Clareza e objetividade na comunicação da mensagem principal.</li>
+                <li>Uso de linguagem adequada ao público-alvo.</li>
+                <li>Conexão emocional ou informativa, dependendo do objetivo.</li>
+                <li>Concordância entre o tom e o público alvo.</li>
+            </ul>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Redundâncias ou uso excessivo de palavras repetidas.</li>
+                <li>Frases ambíguas ou com falta de clareza.</li>
+                <li>Erros de gramática ou de pontuação.</li>
+                <li>Desconexão entre o conteúdo e o objetivo da comunicação.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Leia o texto em voz alta para identificar falhas de clareza.</li>
+                <li>Verifique a coerência entre o tom e o público-alvo.</li>
+                <li>Releia para identificar erros de gramática e pontuação.</li>
+                <li>Teste a mensagem com um leitor externo para validação.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>Revisão de Texto</h2>
-            <div class="criterios">
-                <h3>Critérios de Aceite</h3>
-                <ul>
-                    <li>Texto revisado com base em critérios de clareza e coerência.</li>
-                    <li>Erros gramaticais, ortográficos e de pontuação corrigidos.</li>
-                    <li>Reestruturação de parágrafos para maior legibilidade.</li>
-                    <li>Tom de voz consistente e alinhado ao público-alvo.</li>
-                </ul>
-            </div>
-            <div class="erros">
-                <h3>Erros Comuns</h3>
-                <ul>
-                    <li>Erros de concordância ou regência.</li>
-                    <li>Repetição de ideias ou uso excessivo de palavras.</li>
-                    <li>Textos sem estrutura clara ou com parágrafos muito longos.</li>
-                    <li>Falta de revisão de pontuação e formatação.</li>
-                </ul>
-            </div>
-            <div class="como-revisar">
-                <h3>Como Revisar</h3>
-                <ul>
-                    <li>Realize uma leitura detalhada para identificar erros.</li>
-                    <li>Reorganize o conteúdo para maior clareza e fluidez.</li>
-                    <li>Verifique a coerência e a consistência do tom.</li>
-                    <li>Use ferramentas de revisão ou leia em voz alta para melhorar a qualidade.</li>
-                </ul>
-            </div>
-        </section>
-        <section>
+            <h3>Critérios de Aceite</h3>
+            <ul>
+                <li>Texto revisado com base em critérios de clareza, coerência e coesão.</li>
+                <li>Revisão gramatical, ortográfica e de pontuação concluída.</li>
+                <li>Revisão de consistência de estilo e tom.</li>
+                <li>Revisão de concordância e uso correto de termos técnicos.</li>
+            </ul>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Erros de concordância ou regência.</li>
+                <li>Uso inapropriado de termos técnicos ou jargões.</li>
+                <li>Erros de pontuação ou formatação.</li>
+                <li>Texto com falta de coesão ou lógica.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Releia o texto com atenção para identificar falhas gramaticais.</li>
+                <li>Verifique a consistência de estilo e tom.</li>
+                <li>Use ferramentas de revisão ou consulte um revisor profissional.</li>
+                <li>Releia o texto com o objetivo de entender o que o autor quer comunicar.</li>
+            </ul>
+        </div>
+        <div class="section">
             <h2>5 Ideias de Conteúdo</h2>
-            <div class="criterios">
-                <h3>Critérios de Aceite</h3>
-                <ul>
-                    <li>Conteúdo original e alinhado com o público-alvo.</li>
-                    <li>Informações úteis, relevantes e bem estruturadas.</li>
-                    <li>Tom de voz consistente com a marca e o público.</li>
-                    <li>Formato adequado ao tipo de conteúdo (artigo, blog, infográfico).</li>
-                </ul>
-            </div>
-            <div class="erros">
-                <h3>Erros Comuns</h3>
-                <ul>
-                    <li>Conteúdo genérico ou sem foco específico.</li>
-                    <li>Excesso de informações irrelevantes ou repetitivas.</li>
-                    <li>Formato inadequado para o tipo de conteúdo.</li>
-                    <li>Tom de voz inapropriado para o público-alvo.</li>
-                </ul>
-            </div>
-            <div class="como-revisar">
-                <h3>Como Revisar</h3>
-                <ul>
-                    <li>Verifique a relevância e o foco do conteúdo.</li>
-                    <li>Confirme que o tom de voz é adequado ao público-alvo.</li>
-                    <li>Avalie a estrutura e a clareza da informação.</li>
-                    <li>Verifique a coerência do conteúdo com o objetivo da publicação.</li>
-                </ul>
-            </div>
-        </section>
-    </div>
+            <h3>Critérios de Aceite</h3>
+            <ul>
+                <li>Ideias alinhadas com os objetivos do público-alvo.</li>
+                <li>Conteúdo relevante e atualizado.</li>
+                <li>Estilo de escrita coerente e direcionado para o público.</li>
+                <li>Propostas criativas e envolventes.</li>
+            </ul>
+            <h3>Erros Comuns</h3>
+            <ul>
+                <li>Ideias genéricas ou sem propósito claro.</li>
+                <li>Conteúdo que não se alinha com o público-alvo.</li>
+                <li>Falta de originalidade ou inovação.</li>
+                <li>Texto com excesso de informações ou falta de foco.</li>
+            </ul>
+            <h3>Como Revisar</h3>
+            <ul>
+                <li>Verifique se as ideias atendem aos objetivos do conteúdo.</li>
+                <li>Teste a ideia com o público-alvo para validação.</li>
+                <li>Reavalie a originalidade e a relevância de cada proposta.</li>
+                <li>Verifique se o conteúdo é claro, direto e envolvente.</li>
+            </ul>
+        </div>
+    </main>
     <footer>
-        &copy; 2025 Asura - Todos os direitos reservados
+        &copy; 2025 Asura. Todos os direitos reservados.
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
