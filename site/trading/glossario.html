@@ -13,39 +13,34 @@
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 1rem;
             text-align: center;
         }
         h1 {
-            color: #ffffff;
             margin: 0;
+            font-size: 2rem;
         }
-        .glossario {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 20px;
-            padding: 20px;
+        main {
+            padding: 2rem;
         }
-        .termo {
-            background-color: #1a1a1a;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 15px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        .term {
+            margin-bottom: 1.5rem;
         }
-        .termo h2 {
-            margin: 0 0 10px 0;
-            color: #ffffff;
+        .term h2 {
+            margin-top: 0;
+            color: #ff9800;
+            font-size: 1.2rem;
         }
-        .termo p {
-            margin: 0;
-            font-size: 0.95em;
+        .term p {
+            font-size: 1rem;
+            line-height: 1.5;
         }
         footer {
             background-color: #1e1e1e;
+            padding: 1rem;
             text-align: center;
-            padding: 15px;
-            margin-top: 30px;
+            margin-top: 2rem;
+            font-size: 0.9rem;
             color: #888;
         }
         script {
@@ -57,29 +52,86 @@
     <header>
         <h1>Glossário de Termos de Mercado</h1>
     </header>
-    <div class="glossario">
-        <div class="termo"><h2>Pip</h2><p>Unidade de medida de variação de preços em mercados financeiros. Exemplo: Uma variação de 1 pip em EUR/USD é 0,0001.</p></div>
-        <div class="termo"><h2>Spread</h2><p>Diferença entre o preço de compra e venda de uma moeda. Exemplo: O spread de EUR/USD é 1,5 pips.</p></div>
-        <div class="termo"><h2>Lote</h2><p>Unidade de trading, geralmente 10.000 unidades da moeda base. Exemplo: Um lote de EUR/USD é 10.000 euros.</p></div>
-        <div class="termo"><h2>Alavancagem</h2><p>Capacidade de aumentar o capital disponível para operar. Exemplo: Alavancagem de 1:100 permite operar com 100x o capital.</p></div>
-        <div class="termo"><h2>Margem</h2><p>Capital garantido pelo broker para operar com alavancagem. Exemplo: Margem de 10.000 USD permite operar com 100x.</p></div>
-        <div class="termo"><h2>Stop</h2><p>Ordem que encerra uma posição quando o preço atinge um nível específico. Exemplo: Stop em 1,1000 para proteger ganhos.</p></div>
-        <div class="termo"><h2>Take Profit</h2><p>Ordem que encerra uma posição ao atingir um objetivo de lucro. Exemplo: Take Profit em 1,1200 para maximizar ganhos.</p></div>
-        <div class="termo"><h2>Long</h2><p>Posição comprada com expectativa de aumento de preço. Exemplo: Comprar EUR/USD com expectativa de alta.</p></div>
-        <div class="termo"><h2>Short</h2><p>Posição vendida com expectativa de queda de preço. Exemplo: Vender EUR/USD com expectativa de baixa.</p></div>
-        <div class="termo"><h2>Gap</h2><p>Variação brusca de preço entre fechamento e abertura. Exemplo: Gap para cima em abertura de mercado.</p></div>
-        <div class="termo"><h2>Volume</h2><p>Quantidade de negociações em um período. Exemplo: Volume alto indica maior participação no mercado.</p></div>
-        <div class="termo"><h2>RSI</h2><p>Índice de Força Relativa que mede a força de uma tendência. Exemplo: RSI acima de 70 indica sobrecompra.</p></div>
-        <div class="termo"><h2>MACD</h2><p>Indicador que compara médias móveis para identificar tendências. Exemplo: MACD cruzando a linha zero indica mudança de tendência.</p></div>
-        <div class="termo"><h2>Suporte</h2><p>Nível de preço onde o ativo tende a encontrar resistência à queda. Exemplo: Suporte em 1,1000.</p></div>
-        <div class="termo"><h2>Resistência</h2><p>Nível de preço onde o ativo tende a encontrar resistência ao aumento. Exemplo: Resistência em 1,1200.</p></div>
-        <div class="termo"><h2>Drawdown</h2><p>Perda acumulada de capital em uma estratégia. Exemplo: Drawdown de 20% em um ano.</p></div>
-        <div class="termo"><h2>Equity</h2><p>Valor total do conta, incluindo ganhos e perdas. Exemplo: Equity de 50.000 USD.</p></div>
-        <div class="termo"><h2>Margem Livre</h2><p>Quantidade de capital disponível para operar. Exemplo: Margem livre de 10.000 USD.</p></div>
-        <div class="termo"><h2>Ordem Limitada</h2><p>Ordem para comprar ou vender a um preço específico. Exemplo: Comprar EUR/USD a 1,1000.</p></div>
-    </div>
+    <main>
+        <div class="term">
+            <h2>Pip</h2>
+            <p>Unidade de variação de preços em mercados financeiros. Ex: EUR/USD varia de 1.1200 para 1.1201, um pip.</p>
+        </div>
+        <div class="term">
+            <h2>Spread</h2>
+            <p>Diferença entre o preço de compra e venda de um ativo. Ex: spread de EUR/USD de 1.5 pips.</p>
+        </div>
+        <div class="term">
+            <h2>Lote</h2>
+            <p>Unidade de negociação padrão. 1 lote = 100.000 unidades da moeda base.</p>
+        </div>
+        <div class="term">
+            <h2>Alavancagem</h2>
+            <p>Capacidade de operar com capital maior que o disponível. Ex: alavancagem de 1:100.</p>
+        </div>
+        <div class="term">
+            <h2>Margem</h2>
+            <p>Capital garantido para operações com alavancagem. Ex: margem de $10.000 para operar com $100.</p>
+        </div>
+        <div class="term">
+            <h2>Stop</h2>
+            <p>Ordem que limita perdas ao fechar uma posição. Ex: stop em 1.1100 para EUR/USD.</p>
+        </div>
+        <div class="term">
+            <h2>Take Profit</h2>
+            <p>Ordem que limita ganhos ao fechar uma posição. Ex: take profit em 1.1300 para EUR/USD.</p>
+        </div>
+        <div class="term">
+            <h2>Long</h2>
+            <p>Operação de compra com expectativa de aumento de preços. Ex: comprar EUR/USD.</p>
+        </div>
+        <div class="term">
+            <h2>Short</h2>
+            <p>Operação de venda com expectativa de queda de preços. Ex: vender EUR/USD.</p>
+        </div>
+        <div class="term">
+            <h2>Gap</h2>
+            <p>Variação brusca de preços entre fechamento e abertura de mercado. Ex: gap positivo em 1.1200.</p>
+        </div>
+        <div class="term">
+            <h2>Volume</h2>
+            <p>Quantidade de negócios realizados em um ativo. Ex: volume de 100.000 lotes.</p>
+        </div>
+        <div class="term">
+            <h2>RSI</h2>
+            <p>Índice de Força Relativa que mede sobrecompra/sobreavaliação. Ex: RSI de 70 indica sobrecompra.</p>
+        </div>
+        <div class="term">
+            <h2>MACD</h2>
+            <p>Indicador que compara médias móveis para identificar tendências. Ex: MACD positivo indica tendência de alta.</p>
+        </div>
+        <div class="term">
+            <h2>Suporte</h2>
+            <p>Nível de preços onde o ativo tende a encontrar demanda. Ex: suporte em 1.1100.</p>
+        </div>
+        <div class="term">
+            <h2>Resistência</h2>
+            <p>Nível de preços onde o ativo tende a encontrar oferta. Ex: resistência em 1.1300.</p>
+        </div>
+        <div class="term">
+            <h2>Drawdown</h2>
+            <p>Perda acumulada em relação ao valor inicial de um portfólio. Ex: drawdown de 20%.</p>
+        </div>
+        <div class="term">
+            <h2>Equity</h2>
+            <p>Valor total do portfólio, incluindo ganhos e perdas. Ex: equity de $10.000.</p>
+        </div>
+        <div class="term">
+            <h2>Margem Livre</h2>
+            <p>Quantidade de capital disponível para novas operações. Ex: margem livre de $5.000.</p>
+        </div>
+        <div class="term">
+            <h2>Ordem Limitada</h2>
+            <p>Ordem que é executada apenas a um preço específico. Ex: comprar EUR/USD a 1.1200.</p>
+        </div>
+    </main>
     <footer>
-        © 2025 Glossário de Mercado
+        &copy; 2025 Glossário de Mercado
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
