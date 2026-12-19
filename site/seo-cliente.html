@@ -2,12 +2,12 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Checklist de SEO Básico para Landing Page</title>
+    <title>Checklist de SEO Básico para Landing Pages</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             margin: 0;
             padding: 0;
         }
@@ -16,86 +16,80 @@
             padding: 20px 0;
             text-align: center;
         }
-        header h1 {
+        h1 {
             font-size: 2em;
             margin: 0;
         }
-        main {
-            padding: 30px;
+        section {
+            padding: 30px 20px;
             max-width: 1000px;
             margin: auto;
+            border: 1px solid #333;
+            border-radius: 8px;
+            background-color: #1a1a1a;
         }
         h2 {
-            color: #ffffff;
-            border-bottom: 2px solid #888888;
-            padding-bottom: 5px;
-            margin-bottom: 20px;
+            font-size: 1.5em;
+            margin-top: 20px;
+            color: #ff9800;
         }
         ul {
             list-style-type: none;
             padding-left: 0;
         }
         li {
-            margin-bottom: 15px;
+            padding: 10px 0;
+            border-bottom: 1px solid #444;
         }
-        li::before {
-            content: "✅ ";
-            color: #00ff99;
-        }
-        .alert {
-            background-color: #1e1e1e;
-            border-left: 5px solid #ff4444;
-            padding: 10px;
-            margin-bottom: 20px;
-        }
-        .alert h3 {
-            color: #ff4444;
+        li:last-child {
+            border-bottom: none;
         }
         footer {
             text-align: center;
             padding: 20px 0;
             font-size: 0.9em;
-            color: #888888;
+            color: #aaa;
         }
-        script {
-            display: none;
+        .warning {
+            color: #ff4081;
+            font-weight: bold;
+        }
+        .note {
+            color: #00bcd4;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Checklist de SEO Básico para uma Landing Page</h1>
+        <h1>Checklist de SEO Básico para Landing Pages</h1>
     </header>
-    <main>
-        <h2>1. Title Tag</h2>
-        <p>O título da página (<strong>title</strong>) é o primeiro elemento que o motor de busca mostra ao usuário. Ele deve ser conciso, descritivo e incluir palavras-chave relevantes. Exemplo: “Melhor Cursos Online em 2025 – Inscrições Abertas”.</p>
+    <section>
+        <h2>1. Title (Título da Página)</h2>
+        <p>O título da página é o primeiro dado que aparece nos resultados de busca. Ele deve ser conciso, incluir palavras-chave relevantes e ser atrativo para o usuário. Exemplo: "Como Criar uma Landing Page Eficaz - Guia Completo".</p>
 
         <h2>2. Meta Description</h2>
-        <p>A <strong>meta description</strong> é uma breve descrição da página, que aparece nos resultados de busca. Deve ter entre 155 e 160 caracteres e convidar o usuário a clicar. Exemplo: “Descubra os melhores cursos online com certificação em 2025. Inscrições abertas e conteúdo de alta qualidade.”</p>
+        <p>A meta description é a descrição da página que aparece nos resultados de busca. Deve ter entre 155 e 160 caracteres, ser única e incluir palavras-chave. Exemplo: "Aprenda a criar uma landing page com SEO eficaz e aumente suas conversões com este guia completo.".</p>
 
         <h2>3. Headings (H1, H2, H3)</h2>
-        <p>Use as tags <strong>H1</strong>, <strong>H2</strong> e <strong>H3</strong> para estruturar o conteúdo. O H1 deve ser único e representar o tema principal da página, enquanto os H2 e H3 ajudam a organizar a informação.</p>
+        <p>Os headings ajudam na navegação do conteúdo e na indexação do Google. O H1 deve ser único e incluir a palavra-chave principal. Os H2 e H3 devem organizar o conteúdo de forma lógica e clara.</p>
 
         <h2>4. Texto Alternativo (Alt Text)</h2>
-        <p>Todo imagem deve ter um <strong>alt text</strong> descritivo e relevante. Isso ajuda o motor de busca a entender o conteúdo da imagem e também melhora a acessibilidade.</p>
+        <p>Todo imagem deve ter texto alternativo descritivo e incluir palavras-chave relevantes. Isso melhora a acessibilidade e a indexação. Exemplo: "Gráfico mostrando o aumento de conversões após a otimização da landing page".</p>
 
         <h2>5. Velocidade de Carregamento</h2>
-        <p>Um site lento afeta a experiência do usuário e o posicionamento nos motores de busca. Use ferramentas como Google PageSpeed Insights para otimizar imagens, scripts e CSS.</p>
+        <p>Um site lento afeta a experiência do usuário e a classificação do Google. Use ferramentas como Google PageSpeed Insights para otimizar imagens, scripts e carregamento de páginas.</p>
 
         <h2>6. Links Internos</h2>
-        <p>Os <strong>links internos</strong> ajudam a navegação e distribuem a autoridade da página. Conecte artigos relacionados e páginas de destaque para melhorar o SEO e a experiência do usuário.</p>
+        <p>Links internos ajudam o Google a entender a estrutura do site e melhoram a experiência do usuário. Conecte páginas relacionadas com links relevantes e úteis.</p>
 
-        <div class="alert">
-            <h3>7. O que NÃO Fazer</h3>
-            <ul>
-                <li>Evite duplicar conteúdo ou usar textos embaçados (cloaking).</li>
-                <li>Não use tags meta description com palavras-chave repetidas ou irrelevantes.</li>
-                <li>Evite usar H1 em excesso ou em múltiplas páginas.</li>
-                <li>Evite colocar links internos em páginas que não se relacionam com o conteúdo.</li>
-                <li>Evite carregar imagens grandes sem otimização.</li>
-            </ul>
-        </div>
-    </main>
+        <h2>7. O Que NÃO Fazer</h2>
+        <p><span class="warning">Evite duplicar conteúdo, usar palavras-chave de forma excessiva (keyword stuffing), ou usar meta tags falsas.</span> Também evite fazer links para sites de baixa qualidade ou usar técnicas de spam.</p>
+
+        <p><span class="note">Mantenha o conteúdo relevante, atualizado e com valor para o usuário. Isso fortalece a presença online e contribui para o sucesso da landing page.</span></p>
+    </section>
+    <footer>
+        &copy; 2025 SEO Checklist - Todos os direitos reservados.
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
