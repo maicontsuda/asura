@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
@@ -18,49 +18,43 @@
         }
         h1 {
             margin: 0;
-            font-size: 2.5em;
-            color: #00ffcc;
+            font-size: 2em;
         }
-        section {
-            padding: 30px;
-            max-width: 1000px;
-            margin: auto;
-            background-color: #1e1e1e;
-            border-left: 4px solid #00ffcc;
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 8px;
         }
         h2 {
-            color: #00ffcc;
-            margin-top: 40px;
+            color: #ffffff;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 5px;
         }
         p {
-            font-size: 1.1em;
+            font-size: 1em;
         }
         ul {
-            margin-top: 15px;
             padding-left: 20px;
         }
         .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #00ffcc;
-            padding: 20px;
-            margin-top: 40px;
-            border-left: 4px solid #00ffcc;
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff4d4d;
         }
         .aviso p {
-            font-style: italic;
+            font-weight: bold;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            border-top: 1px solid #00ffcc;
+            font-size: 0.9em;
+            color: #888;
         }
-        a {
-            color: #00ffcc;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -68,36 +62,29 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <section>
+    <div class="container">
         <h2>Risco por Operação</h2>
-        <p>Em operações de mercado, é fundamental limitar o risco de cada operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso garante que, mesmo em operações que resultem em perdas, o impacto sobre o capital não seja excessivo.</p>
-        <p>Esse limite ajuda a proteger o capital e a manter a disciplina no mercado, evitando que um único erro ou perda acabe comprometendo o patrimônio.</p>
+        <p>Em operações de mercado, é fundamental limitar o risco de cada operação a um pequeno percentual do capital total. Geralmente, o risco por operação deve ser entre 1% e 2% do capital investido. Isso significa que, em caso de perda, o impacto sobre o capital será mínimo e não comprometerá a continuidade do investimento.</p>
 
         <h2>Stop Loss e Take Profit</h2>
-        <p>O stop loss é uma ordem que limita as perdas ao fechar a posição em um determinado ponto, enquanto o take profit é usado para definir o objetivo de lucro. Esses limites ajudam a manter a consistência nas decisões de entrada e saída.</p>
-        <ul>
-            <li>Stop loss: protege contra perdas inesperadas.</li>
-            <li>Take profit: garante que o lucro seja capturado.</li>
-        </ul>
+        <p>Esses são ferramentas essenciais para controlar o risco e maximizar os ganhos. O <strong>stop loss</strong> define o ponto em que a operação será encerrada para evitar perdas excessivas, enquanto o <strong>take profit</strong> define o nível de lucro desejado, garantindo que o investidor saia da operação com benefícios.</p>
 
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco permitido, garantindo que o capital não seja comprometido de forma excessiva.</p>
+        <p>O <strong>position sizing</strong> refere-se ao tamanho da posição que será aberta em cada operação. Ele deve ser calculado com base no risco por operação e no stop loss, garantindo que o capital investido seja proporcional ao risco assumido.</p>
 
         <h2>Risco/Retorno</h2>
-        <p>O risco/retorno é uma métrica que compara o potencial de lucro com o risco assumido. Operações com um risco/retorno de 1:2 ou superior são consideradas mais equilibradas e sustentáveis.</p>
+        <p>A relação entre risco e retorno é fundamental para avaliar a viabilidade de uma operação. Por exemplo, se um investidor está disposto a assumir um risco de 2%, ele deve buscar um retorno esperado de pelo menos 3% para que a operação seja lucrativa.</p>
 
         <h2>Drawdown</h2>
-        <p>O drawdown é a maior perda acumulada desde o último pico de capital. Ele é um indicador importante para entender a volatilidade e a capacidade de recuperação de um sistema de operações.</p>
+        <p>O <strong>drawdown</strong> é a perda acumulada em relação ao valor máximo atingido. É importante monitorá-lo para avaliar a volatilidade do portfólio e garantir que ele não esteja em risco de liquidação.</p>
 
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por falta de disciplina, gestão de risco inadequada, emoções e falta de planejamento. Sem estrutura, é fácil se expor a riscos excessivos e não proteger o capital.</p>
-    </section>
-    <div class="aviso">
-        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As estratégias apresentadas são ilustrativas e não garantem resultados.</p>
+        <p>Muitos traders perdem dinheiro por não seguir uma estratégia de gestão de risco. Fazem operações com risco excessivo, ignoram o stop loss e não controlam o tamanho das posições. Além disso, a falta de disciplina e o emocionalismo levam à tomada de decisões irracional.</p>
+
+        <div class="aviso">
+            <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação de investimento. As operações de mercado carregam riscos e devem ser feitas com cuidado e conhecimento.</p>
+        </div>
     </div>
-    <footer>
-        <p>© 2025 Gestão de Risco em Operações</p>
-    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
