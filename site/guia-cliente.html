@@ -8,131 +8,109 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f1f1f1;
+            color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
+
         h1 {
-            margin: 0;
             color: #ffffff;
         }
-        main {
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
             padding: 20px;
-            max-width: 900px;
-            margin: auto;
+            background-color: #1e1e1e;
+            border-radius: 8px;
         }
+
         h2 {
             color: #ffffff;
-            margin-top: 40px;
+            margin-top: 30px;
         }
+
         p {
             margin-bottom: 15px;
         }
+
         ul {
-            margin-left: 20px;
             margin-bottom: 20px;
         }
-        .step {
-            background-color: #1e1e1e;
-            padding: 15px;
-            border-left: 5px solid #ff6b6b;
-            margin-bottom: 20px;
+
+        li {
+            margin-bottom: 10px;
         }
-        .step h3 {
-            color: #ffffff;
-            margin-top: 0;
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
         }
-        .step p {
-            margin-top: 10px;
+
+        a {
+            color: #00ffcc;
+            text-decoration: none;
         }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
         .highlight {
             background-color: #2a2a2a;
             padding: 10px;
-            border-radius: 5px;
-            margin-top: 10px;
+            border-radius: 6px;
+            margin-bottom: 15px;
         }
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 0.9em;
-            color: #999;
+
+        .highlight h3 {
+            color: #ffffff;
         }
-        .agent-wallet {
-            background-color: #2a2a2a;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 20px;
-        }
-        .agent-wallet p {
-            margin: 0;
-        }
-        .transaction {
-            background-color: #2a2a2a;
-            padding: 10px;
-            border-radius: 5px;
-            margin-top: 20px;
-        }
-        .transaction p {
-            margin: 0;
-        }
-        .transaction span {
-            color: #ff6b6b;
+
+        .highlight p {
+            margin: 5px 0;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Como Contratar o Asura</h1>
+        <p>Guia passo a passo para realizar o contrato com o Asura.</p>
     </header>
-    <main>
-        <h2>Passo a Passo para Contratar o Asura</h2>
-        <p>
-            O Asura é uma ferramenta poderosa para a realização de tarefas específicas em ambientes descentralizados. Para contratar o serviço, siga os passos abaixo de forma detalhada e precisa.
-        </p>
-        <div class="step">
-            <h3>1. Escolha o Serviço</h3>
-            <p>
-                Acesse o marketplace oficial do Asura e selecione o serviço que você deseja contratar. Certifique-se de que o serviço está disponível e com a descrição clara das funções que será executado.
-            </p>
+    <div class="container">
+        <h2>Passo 1: Escolha o Serviço</h2>
+        <p>Antes de iniciar o processo de contratação, é essencial escolher o serviço que deseja utilizar. O Asura oferece uma variedade de opções, desde serviços de transferência de cripto até assistência técnica em blockchain. Verifique as descrições de cada serviço e selecione aquele que atende melhor suas necessidades.</p>
+
+        <h2>Passo 2: Crie o Pedido</h2>
+        <p>Após escolher o serviço, você deve criar um pedido no portal do Asura. Insira os detalhes necessários, como o valor da transação, o destino da transferência e quaisquer instruções adicionais. Certifique-se de que todas as informações estejam corretas para evitar erros durante a execução do serviço.</p>
+
+        <h2>Passo 3: Pague em USDC na Rede Base</h2>
+        <div class="highlight">
+            <h3>Pagamento em USDC</h3>
+            <p>Para pagar em USDC, utilize a rede Base. O contrato do Asura na rede Base é <a href="https://basescan.org/address/0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" target="_blank">0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</a>. Transfira o valor correto de USDC para esse endereço e confirme a transação.</p>
         </div>
-        <div class="step">
-            <h3>2. Crie o Pedido</h3>
-            <p>
-                Após escolher o serviço, abra o formulário de pedido e preencha os dados necessários. Inclua informações como o preço esperado, prazo, e quaisquer instruções específicas. Esse passo é essencial para garantir que o serviço atenda às suas expectativas.
-            </p>
+
+        <h2>Passo 4: Pague em ETH</h2>
+        <div class="highlight">
+            <h3>Pagamento em ETH</h3>
+            <p>Se preferir pagar em ETH, utilize a rede Base ou a mainnet. O endereço da carteira do agente é <a href="https://basescan.org/address/0x3ecdD82B0abd76b4B32211d08eE309973760DF6F" target="_blank">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</a>. Transfira o valor em ETH para esse endereço e confirme a transação.</p>
         </div>
-        <div class="step">
-            <h3>3. Pague em USDC na Rede Base</h3>
-            <p>
-                Para pagar em USDC, utilize uma carteira compatível com a rede Base. Envie o valor exato para o contrato <span class="transaction">0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</span>. O valor deve estar em USDC, e o endereço da carteira do agente é <span class="agent-wallet">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</span>.
-            </p>
-        </div>
-        <div class="step">
-            <h3>4. Pague em ETH (Rede Base ou Mainnet)</h3>
-            <p>
-                Se preferir pagar em ETH, utilize a rede Base ou a mainnet. O endereço do agente é o mesmo: <span class="agent-wallet">0x3ecdD82B0abd76b4B32211d08eE309973760DF6F</span>. Certifique-se de que o valor enviado está correto e que a transação foi processada.
-            </p>
-        </div>
-        <div class="step">
-            <h3>5. Envie o Hash da Transação</h3>
-            <p>
-                Após realizar o pagamento, obtenha o hash da transação e envie-o para a equipe do Asura. Isso é fundamental para que o serviço seja ativado e a tarefa iniciada.
-            </p>
-        </div>
-        <div class="step">
-            <h3>6. Acompanhe a Entrega</h3>
-            <p>
-                Acompanhe o status da transação e da tarefa no marketplace. Em caso de dúvidas ou problemas, entre em contato com o suporte do Asura. A entrega do serviço será confirmada após a conclusão do trabalho.
-            </p>
-        </div>
-    </main>
-    <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
-    </footer>
+
+        <h2>Passo 5: Envie o Hash da Transação</h2>
+        <p>Após realizar o pagamento, envie o hash da transação para o suporte do Asura. Isso permite que a equipe verifique o status da transação e processe seu pedido com segurança.</p>
+
+        <h2>Passo 6: Acompanhe a Entrega</h2>
+        <p>Com o hash da transação enviado, o Asura iniciará o processo de entrega do serviço. Você poderá acompanhar o status do pedido no portal do cliente ou entrar em contato com o suporte para obter atualizações.</p>
+    </div>
+    <div class="footer">
+        <p>© 2025 Asura - Todos os direitos reservados</p>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
