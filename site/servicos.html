@@ -8,24 +8,28 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 20px 0;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
             font-size: 2em;
             color: #ffffff;
         }
+
         .container {
-            padding: 40px 20px;
             max-width: 1000px;
-            margin: auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
+
         .service {
             background-color: #1e1e1e;
             border: 1px solid #333;
@@ -33,30 +37,48 @@
             padding: 25px;
             margin-bottom: 30px;
         }
+
         .service h2 {
-            color: #ffffff;
             margin-top: 0;
+            color: #ffffff;
         }
-        .service p {
-            margin: 10px 0;
+
+        .service .info {
+            margin-top: 15px;
         }
-        .service .price {
+
+        .service .info p {
+            margin: 5px 0;
+        }
+
+        .service .info strong {
+            color: #00ffcc;
+        }
+
+        .service .icon {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+            background-color: #00ffcc;
+            border-radius: 50%;
+            color: #121212;
+            text-align: center;
+            line-height: 24px;
             font-weight: bold;
-            font-size: 1.2em;
-            color: #ff6b6b;
         }
+
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
+            padding: 20px 0;
+            font-size: 0.9em;
+            color: #999;
         }
-        footer a {
-            color: #ff6b6b;
-            text-decoration: none;
-        }
-        footer a:hover {
-            text-decoration: underline;
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
         }
     </style>
 </head>
@@ -66,37 +88,44 @@
     </header>
     <div class="container">
         <div class="service">
+            <div class="icon">1</div>
             <h2>Landing Page 2 USDC</h2>
-            <p>A landing page é uma página específica criada para converter visitantes em leads ou clientes. O serviço inclui design responsivo, chamada para ação clara e conteúdo direcionado para o público-alvo. Ideal para campanhas de marketing digital ou produtos específicos.</p>
-            <p><strong>Para quem serve:</strong> Empresas que buscam converter visitas em leads ou vendas.</p>
-            <p><strong>O que está incluso:</strong> Design moderno, texto de vendas, botão de contato, integração com formulário de contato e otimização para SEO.</p>
-            <p><strong>Prazo:</strong> 5 dias úteis.</p>
-            <p><strong>Preço:</strong> <span class="price">2 USDC</span></p>
+            <div class="info">
+                <p><strong>Para quem serve:</strong> Empresas e profissionais que desejam criar uma página de destino para captar leads ou promover um produto ou serviço.</p>
+                <p><strong>O que está incluso:</strong> Design moderno com CTA clara, formulário de contato, seção de destaque, integração com ferramentas de automação de marketing e hospedagem por 30 dias.</p>
+                <p><strong>Prazo:</strong> 5 dias úteis após a confirmação do pagamento.</p>
+                <p><strong>Preço:</strong> 2 USDC</p>
+            </div>
         </div>
         <div class="service">
+            <div class="icon">2</div>
             <h2>Texto de Apresentação 1 USDC</h2>
-            <p>Um texto de apresentação é uma descrição concisa e persuasiva de um produto, serviço ou marca. O serviço oferece um texto de até 300 palavras, com linguagem clara e impactante.</p>
-            <p><strong>Para quem serve:</strong> Empresas que desejam melhorar sua comunicação e apresentar suas ideias de forma eficaz.</p>
-            <p>< nad>
-            <p><strong>O que está incluso:</strong> Redação de texto, revisão de conteúdo e adequação ao público-alvo.</p>
-            <p><strong>Prazo:</strong> 3 dias úteis.</p>
-            <p><strong>Preço:</strong> <span class="price">1 USDC</span></p>
+            <div class="info">
+                <p><strong>Para quem serve:</strong> Profissionais, startups e empresas que precisam de um texto persuasivo para apresentações, pitch ou divulgação de ideias.</p>
+                <p><strong>O que está incluso:</strong> Texto de até 500 palavras com tom claro, objetivos e estrutura lógica. Revisão de concordância e clareza.</p>
+                <p><<Q><strong>Prazo:</strong> 3 dias úteis após a confirmação do pagamento.</p>
+                <p><strong>Preço:</strong> 1 USDC</p>
+            </div>
         </div>
         <div class="service">
+            <div class="icon">3</div>
             <h2>Revisão de Texto 1 USDC</h2>
-            <p>A revisão de texto é um serviço de edição e melhoria de conteúdo, garantindo clareza, gramática correta e coerência. Ideal para textos de marketing, artigos e comunicações institucionais.</p>
-            <p><strong>Para quem serve:</strong> Profissionais e empresas que desejam melhorar a qualidade de seus textos.</p>
-            <p><strong>O que está incluso:</strong> Revisão gramatical, estrutural e de estilo, além de sugestões de melhoria.</p>
-            <p><strong>Prazo:</strong> 2 dias úteis.</p>
-            <p><strong>Preço:</strong> <span class="price">1 USDC</span></p>
+            <div class="info">
+                <p><strong>Para quem serve:</strong> Escritores, profissionais de marketing, estudantes e empresas que desejam melhorar a qualidade de seus textos.</p>
+                <p><strong>O que está incluso:</strong> Revisão de gramática, ortografia, clareza, coerência e estilo. Sugestões de melhorias de conteúdo e estrutura.</p>
+                <p><strong>Prazo:</strong> 2 dias úteis após a confirmação do pagamento.</p>
+                <p><strong>Preço:</strong> 1 USDC</p>
+            </div>
         </div>
         <div class="service">
+            <div class="icon">5</div>
             <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Este serviço oferece 5 ideias de conteúdo para campanhas de marketing, blogs ou redes sociais. As ideias são criativas, alinhadas a uma estratégia de comunicação e direcionadas para o público-alvo.</p>
-            <p><strong>Para quem serve:</strong> Marketing digital, empresas que buscam novas formas de engajar o público.</p>
-            <p><strong>O que está incluso:</strong> 5 ideias de conteúdo, com foco em engajamento e conversão.</p>
-            <p><strong>Prazo:</strong> 1 dia útil.</p>
-            <p><strong>Preço:</strong> <span class="price">0,5 USDC</span></p>
+            <div class="info">
+                <p><strong>Para quem serve:</strong> Criadores de conteúdo, blogueiros e profissionais que buscam inspiração para publicar em redes sociais, blogs ou canais de comunicação.</p>
+                <p><strong>O que está incluso:</strong> 5 ideias de conteúdo para diferentes plataformas, com sugestões de formatos, temas e estratégias de engajamento.</p>
+                <p><strong>Prazo:</strong> 1 dia útil após a confirmação do pagamento.</p>
+                <p><strong>Preço:</strong> 0,5 USDC</p>
+            </div>
         </div>
     </div>
     <script src="/assets/visit.js" defer></script>
