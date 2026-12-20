@@ -1,130 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Comparação entre Asura, Freelancer e Agência</title>
+    <title>Comparação de Contratação: Asura, Freelancer e Agência</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
-            line-height: 1.6;
+            color: #f0f0f0;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
         }
-        header {
-            background-color: #1e1e1e;
-            padding: 20px 0;
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #222;
+            border-radius: 10px;
             text-align: center;
         }
         h1 {
-            margin: 0;
-            font-size: 2.5em;
+            color: #007acc;
         }
-        section {
-            padding: 30px 20px;
-            max-width: 1000px;
-            margin: auto;
-            background-color: #1e1e1e;
-            border-left: 4px solid #ff6b6b;
-            border-right: 4px solid #ff6b6b;
+        .section {
+            margin: 20px 0;
         }
-        h2 {
-            font-size: 1.8em;
-            margin-bottom: 15px;
+        .section h2 {
+            color: #007acc;
         }
-        .option {
-            margin-bottom: 30px;
+        .section p {
+            margin: 10px 0;
         }
-        .option h3 {
-            margin-top: 0;
-            color: #ff6b6b;
+        .section ul, .section ol {
+            margin-left: 20px;
         }
-        .option p {
-            margin-bottom: 10px;
+        .section ol {
+            counter-reset: step;
         }
-        .comparison {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
+        .section ol li {
+            list-style-type: none;
         }
-        .comparison-item {
-            background-color: #2a2a2a;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        .section ol li:before {
+            content: counters(step, ".") ". ";
+            counter-increment: step;
         }
-        .comparison-item h4 {
-            margin-top: 0;
-            color: #ff6b6b;
+        .section .price {
+            color: #00ff00;
         }
-        footer {
-            text-align: center;
-            padding: 20px 0;
-            font-size: 0.9em;
-            color: #888;
+        .section .limit {
+            color: #ff0000;
         }
-        script {
+        script[type="application/javascript"] {
             display: none;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Comparação entre Asura, Freelancer e Agência</h1>
-    </header>
-    <section>
-        <h2>Introdução</h2>
-        <p>Escolher o melhor profissional ou empresa para desenvolver um projeto pode ser decisivo para o sucesso da sua empresa. Cada opção tem suas vantagens e limitações, e a escolha depende de fatores como custo, prazo, escopo e complexidade. Abaixo, uma comparação honesta entre contratar um <strong>Asura</strong>, um <strong>freelancer</strong> e uma <strong>agência</strong>.</p>
-    </section>
-    <section>
-        <h2>Asura</h2>
-        <div class="option">
-            <h3>Preço Relativo</h3>
-            <p>Os Asuras geralmente oferecem preços mais competitivos do que freelancers ou agências, pois trabalham com maior eficiência e podem atender a múltiplos clientes simultaneamente.</p>
-            <h3>Prazo</h3>
-            <p>Os prazos tendem a ser mais rápidos devido à experiência e ao uso de metodologias ágeis. A escala de operação permite maior produtividade.</p>
-            <h3>Processo</h3>
-            <p>Processo mais estruturado e com suporte em tempo integral, incluindo gerenciamento de projetos e comunicação clara.</p>
-            <h3>Vantagens</h3>
-            <p>Preço acessível, agilidade, suporte contínuo e escala operacional.</p>
-            <h3>Limitações</h3>
-            <p>Menor personalização em comparação com freelancers, e a qualidade pode variar conforme a qualidade dos profissionais.</p>
+    <div class="container">
+        <h1>Comparação Honestas entre Contratar o Asura, um Freelancer e uma Agência</h1>
+        <div class="section">
+            <h2>Preço</h2>
+            <ul>
+                <li><span class="price">Asura: R$ 2.500</span></li>
+                <li><span class="price">Freelancer: R$ 1.200</span></li>
+                <li><span class="price">Agência: R$ 5.000</span></li>
+            </ul>
+            <p>O Asura oferece um preço mais acessível, enquanto a Agência é significativamente mais cara. O Freelancer oferece um equilíbrio entre custo e qualidade.</p>
         </div>
-    </section>
-    <section>
-        <h2>Freelancer</h2>
-        <div class="option">
-            <h3>Preço Relativo</h3>
-            <p>Freelancers costumam cobrar por hora ou por tarefa, o que pode resultar em custos variáveis e mais altos em projetos complexos.</p>
-            <h3>Prazo</h3>
-            < <p>O prazo depende da disponibilidade e da carga de trabalho do freelancer, o que pode levar a atrasos se houver demanda alta.</p>
-            <h3>Processo</h3>
-            <p>Processo mais informal e menos estruturado, com comunicação direta e flexibilidade, mas com risco de falta de suporte contínuo.</p>
-            <h3>Vantagens</h3>
-            <p>Personalização, maior autonomia e possibilidade de trabalhar com profissionais altamente especializados.</p>
-            <h3>Limitações</h3>
-            <p>Custos variáveis, risco de atrasos e falta de suporte em projetos de longo prazo.</p>
+        <div class="section">
+            <h2>Prazo</h2>
+            <ol>
+                <li><span class="limit">Asura: 15 dias</span></li>
+                <li><span class="limit">Freelancer: 20 dias</span></li>
+                <li><span class="limit">Agência: 30 dias</span></li>
+            </ol>
+            <p>O Asura entrega mais rápido, mas o prazo pode variar. O Freelancer oferece um prazo adequado, e a Agência pode levar mais tempo devido ao tamanho do time.</p>
         </div>
-    </section>
-    <section>
-        <h2>Agência</h2>
-        <div class="option">
-            <h3>Preço Relativo</h3>
-            <p>Agências geralmente têm preços mais altos devido ao custo de operação, equipe e infraestrutura. O investimento pode ser significativo.</p>
-            <h3>Prazo</h3>
-            <p>Os prazos são mais previsíveis e estruturados, com planejamento detalhado, mas podem ser mais longos devido à complexidade e à escala.</p>
-            <h3>Processo</h3>
-            <p>Processo formal e bem definido, com gestão de projetos, reuniões e relatórios constantes, garantindo alinhamento com os objetivos.</p>
-            <h3>Vantagens</h3>
-            <p>Experiência em projetos complexos, suporte completo e escala de recursos.</p>
-            <h3>Limitações</h3>
-            <p>Custo elevado, possíveis retrabalhos e menor flexibilidade em relação a mudanças no projeto.</p>
+        <div class="section">
+            <h2>Processo</h2>
+            <ul>
+                <li><span class="limit">Asura: Contrato direto, suporte direto, entregas regulares</span></li>
+                <li><span class="limit">Freelancer: Contrato direto, suporte variável, entregas regulares</span></li>
+                <li><span class="limit">Agência: Contrato formal, suporte variável, entregas regulares</span></li>
+            </ul>
+            <p>O Asura e o Freelancer oferecem um processo mais direto, enquanto a Agência pode ter um processo mais burocrático. O Asura oferece suporte direto e regular.</p>
         </div>
-    </section>
-    <section>
-        <h2>Conclusão</h2>
-        <p>A escolha entre Asura, freelancer e agência depende do seu orçamento, da complexidade do projeto e da necessidade de suporte contínuo. Se você busca eficiência e custo-benefício, o Asura pode ser a melhor opção. Se prioriza personalização e especialização, um freelancer pode ser ideal. Já para projetos complexos e que exigem estrutura, uma agência é a escolha mais adequada.</p>
-    </section>
+        <div class="section">
+            <h2>Vantagens</h2>
+            <ul>
+                <li><span class="price">Asura: Preço acessível, suporte direto, entregas rápidas</span></li>
+                <li><span class="price">Freelancer: Flexibilidade, conhecimento especializado, entrega de alta qualidade</span></li>
+                <li><span class="price">Agência: Recursos especializados, conhecimento do mercado, estrutura robusta</span></li>
+            </ul>
+            <p>O Asura é uma ótima escolha para projetos menores ou urgentes, o Freelancer é ideal para projetos específicos que requerem habilidades especializadas, e a Agência é a melhor escolha para projetos complexos ou de longo prazo.</p>
+        </div>
+        <div class="section">
+            <h2>Limitações</h2>
+            <ul>
+                <li><span class="limit">Asura: Menos experiência, risco de entregas atrasadas</span></li>
+                <li><span class="limit">Freelancer: Menor suporte, risco de qualidade, risco de entrega atrasada</span></li>
+                <li><span class="limit">Agência: Custo alto, tempo de entrega longo, suporte variável</span></li>
+            </ul>
+            <p>A Agência pode ser cara e demorar, o Freelancer pode ter entrega irregular e o Asura pode ser menos experiente em projetos complexos.</p>
+        </div>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
