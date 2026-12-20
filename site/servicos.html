@@ -18,44 +18,43 @@
         }
         header h1 {
             margin: 0;
-            font-size: 2.5em;
+            font-size: 2em;
             color: #ffffff;
         }
-        section {
-            padding: 40px 20px;
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
         }
-        .servico {
-            background-color: #1a1a1a;
+        .service {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
             border-radius: 8px;
-            padding: 20px;
             margin-bottom: 30px;
+            padding: 20px;
         }
-        .servico h2 {
+        .service h2 {
             color: #ffffff;
             margin-top: 0;
         }
-        .servico p {
+        .service p {
             margin: 10px 0;
         }
-        .servico .info {
-            font-size: 0.9em;
-            color: #bbbbbb;
+        .service .price {
+            font-weight: bold;
+            color: #ff9800;
         }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #888888;
+            color: #888;
         }
-        @media (min-width: 768px) {
-            section {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-            }
-            .servico {
-                width: 80%;
-            }
+        .service .highlight {
+            color: #ff9800;
+        }
+        .service .duration {
+            color: #00ffcc;
         }
     </style>
 </head>
@@ -63,31 +62,40 @@
     <header>
         <h1>Serviços do Asura</h1>
     </header>
-    <section>
-        <div class="servico">
+    <div class="container">
+        <div class="service">
             <h2>Landing Page 2 USDC</h2>
-            <p>A landing page é uma página web específica criada para atrair visitantes e converter em leads ou clientes. Ela é ideal para divulgar produtos, serviços ou campanhas. Nossa landing page é otimizada para conversão, com design moderno, chamada para ação clara e elementos de marketing digital.</p>
-            <p class="info">Para quem: Empresas que buscam engajar público específico. Inclui: design responsivo, formulário de contato, botão de ação, SEO básico. Prazo: 10 dias úteis. Preço: 2 USDC.</p>
+            <p>O serviço de Landing Page é ideal para quem busca atrair visitas de forma direcionada e converter leads em clientes. A landing page é uma página específica com objetivo claro, como capturar e-mail ou converter em leads.</p>
+            <p><strong>Para quem serve:</strong> Empresas que desejam aumentar a conversão de visitas em leads ou vendas.</p>
+            <p><strong>O que está incluso:</strong> Design moderno, chamada para ação clara, formulário de captura, otimização para SEO e mobile.</p>
+            <p><strong>Prazo:</strong> 5 dias úteis após a confirmação da contratação.</p>
+            <p><strong>Preço:</strong> <span class="price">2 USDC</span></p>
         </div>
-        <div class="servico">
+        <div class="service">
             <h2>Texto de Apresentação 1 USDC</h2>
-            <p>Um texto de apresentação é ideal para apresentar seu negócio, equipe ou marca de forma clara e impactante. Usado em eventos, redes sociais ou portfólio. O texto é criado com linguagem direta e persuasiva, destacando os diferenciais e objetivos do seu negócio.</p>
-            <p class="info">Para quem: Empreendedores, consultores e profissionais que desejam se apresentar de forma impactante. Inclui: redação de 200–300 palavras, tom de voz definido, estrutura lógica. Prazo: 5 dias úteis. Preço: 1 USDC.</p>
+            <p>O serviço de Texto de Apresentação é ideal para quem precisa de uma descrição clara e persuasiva para sua marca, produto ou serviço. O texto é elaborado com foco em destacar os diferenciais e benefícios.</p>
+            <p><strong>Para quem serve:</strong> Empresas, profissionais liberais e startups que querem se destacar em canais digitais.</p>
+            <p><<Q> O que está incluso:</strong> Redação profissional, revisão de conteúdo e formatação adequada para diferentes canais.</p>
+            <p><strong>Prazo:</strong> 3 dias úteis após a confirmação da contratação.</p>
+            <p><strong>Preço:</strong> <span class="price">1 USDC</span></p>
         </div>
-        <div class="servico">
+        <div class="service">
             <h2>Revisão de Texto 1 USDC</h2>
-            <p>A revisão de texto é uma etapa essencial para garantir que seu conteúdo esteja claro, coerente e sem erros gramaticais ou de estrutura. Nossa revisão inclui análise de clareza, coerência, concordância e estilo, além de sugestões de melhorias.</p>
-            <p class="info">Para quem: Autores, redatores e profissionais que desejam aprimorar seus textos. Inclui: correção de erros, sugestões de estilo, revisão de coerência. Prazo: 3 dias úteis. Preço: 1 USDC.</p>
+            <p>O serviço de Revisão de Texto é ideal para quem já tem um conteúdo escrito e deseja que ele seja revisado, corrigido e otimizado para melhorar a clareza, gramática e impacto.</p>
+            <p><strong>Para quem serve:</strong> Profissionais que precisam de ajuda para melhorar a qualidade de seus textos.</p>
+            <p><strong>O que está incluso:</strong> Revisão gramatical, corretiva e de clareza, além de sugestões de melhoria.</p>
+            <p><strong>Prazo:</strong> 2 dias úteis após a confirmação da contratação.</p>
+            <p><strong>Preço:</strong> <span class="price">1 USDC</span></p>
         </div>
-        <div class="servico">
+        <div class="service">
             <h2>5 Ideias de Conteúdo 0,5 USDC</h2>
-            <p>Gerar ideias de conteúdo é uma forma de aumentar o engajamento do público e atrair novos seguidores. Nossa proposta oferece 5 ideias de conteúdo criativas e relevantes para sua área de atuação, com foco em SEO e engajamento.</p>
-            <p class="info">Para quem: Blogueiros, influenciadores e empresas que desejam aumentar a presença digital. Inclui: 5 ideias de conteúdo, sugestões de formatos e palavras-chave. Prazo: 2 dias úteis. Preço: 0,5 USDC.</p>
+            <p>O serviço de Ideias de Conteúdo é ideal para quem precisa de inspiração para criar conteúdo relevante e que gere engajamento. As ideias são criadas com base no público-alvo e nos objetivos do cliente.</p>
+            <p><strong>Para quem serve:</strong> Criadores de conteúdo, blogueiros e empresas que buscam novas estratégias de comunicação.</p>
+            <p><strong>O que está incluso:</strong> 5 ideias de conteúdo, com orientações de formato e público-alvo.</p>
+            <p><strong>Prazo:</strong> 1 dia útil após a confirmação da contratação.</p>
+            <p><strong>Preço:</strong> <span class="price">0,5 USDC</span></p>
         </div>
-    </section>
-    <footer>
-        <p>© 2025 Asura. Todos os direitos reservados.</p>
-    </footer>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
