@@ -8,93 +8,106 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
-            font-size: 24px;
+            font-size: 2em;
             color: #ffffff;
         }
-        .cases {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-around;
-            padding: 40px 20px;
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
         }
-        .case {
+
+        .case-study {
             background-color: #1e1e1e;
             border: 1px solid #333;
             border-radius: 8px;
-            padding: 20px;
-            width: 300px;
-            margin: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            margin-bottom: 40px;
+            padding: 25px;
         }
-        .case h2 {
-            margin-top: 0;
+
+        .case-study h2 {
             color: #ffffff;
+            margin-top: 0;
         }
-        .case p {
+
+        .case-study p {
             margin: 10px 0;
         }
-        .case .client {
+
+        .case-study .client {
+            font-style: italic;
+            color: #cccccc;
+        }
+
+        .case-study .result {
             font-weight: bold;
-            color: #ff9800;
+            color: #00ff88;
         }
-        .case .delivery {
-            color: #4caf50;
-        }
-        .case .result {
-            color: #9c27b0;
-        }
+
         footer {
             text-align: center;
-            padding: 20px;
-            font-size: 12px;
+            padding: 20px 0;
+            font-size: 0.9em;
             color: #888;
         }
-        footer a {
-            color: #ff9800;
-            text-decoration: none;
+
+        script {
+            display: none;
         }
-        footer a:hover {
-            text-decoration: underline;
+
+        .case-study::after {
+            content: "Este é um exemplo fictício, mas realista.";
+            display: block;
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            color: #666;
+            font-size: 0.85em;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Estudos de Caso Fictícios - Asura</h1>
+        <h1>Estudos de Caso - Asura</h1>
     </header>
-    <div class="cases">
-        <div class="case">
-            <h2>Loja de Plantas - Reforma de Site</h2>
-            <p><span class="client">Cliente:</span> Loja Verde, uma loja de plantas e hortas orgânicas.</p>
-            <p><span class="delivery">Entregue:</span> Um site responsivo com galeria de plantas, calendário de plantio, e integração com sistema de pedidos.</p>
-            <p><span class="result">Resultado Esperado:</span> Aumento de 40% nas vendas e maior engajamento com os clientes.</p>
+    <div class="container">
+        <div class="case-study">
+            <h2>Loja de Plantas - Renovação de Loja</h2>
+            <p>Cliente: João Silva, dono de uma loja de plantas em São Paulo.</p>
+            <p>O cliente precisava modernizar a loja para atrair mais clientes e oferecer uma experiência de compra mais agradável. Buscava um ambiente acolhedor, com cores suaves e elementos naturais que se integrassem à sua identidade.</p>
+            <p>Entregue: Reforma completa da loja com piso de madeira, decoração com plantas em vasos de cerâmica, iluminação led com cores quentes e um vitrine especial para produtos de jardinagem.</p>
+            <p class="result">Resultado esperado: Aumento de 30% nas vendas em 3 meses e maior satisfação dos clientes.</p>
         </div>
-        <div class="case">
-            <h2>Doceria Artesanal - E-commerce</h2>
-            <p><span class="client">Cliente:</span> Doce de Amor, uma doceria que queria vender seus produtos online.</p>
-            <p><<br><span class="delivery">Entregue:</span> Plataforma de e-commerce com carrinho de compras, checkout seguro e página de contato.</p>
-            <p><span class="result">Resultado Esperado:</span> Expansão do público para outras cidades e aumento de 30% nas vendas em 6 meses.</p>
+
+        <div class="case-study">
+            <h2>Doceria Artesanal - Rebranding</h2>
+            <p>Cliente: Ana Oliveira, fundadora de uma doceria artesanal em Curitiba.</p>
+            <p>A doceria precisava se modernizar sua identidade visual para se alinhar a uma nova fase de crescimento. Buscava uma imagem mais sofisticada, com um estilo minimalista e tons quentes que refletissem a qualidade dos produtos.</p>
+            <p>Entregue: Rebranding completo com identidade visual nova, embalagens personalizadas, reconfiguração do site e material de divulgação para redes sociais.</p>
+            <p class="result">Resultado esperado: Aumento de 40% nas vendas online e maior reconhecimento da marca.</p>
         </div>
-        <div class="case">
-            <h2>Estúdio de Tatuagem - Agendamento Online</h2>
-            <p><span class="client">Cliente:</span> Tatuagem da Vida, um estúdio que queria facilitar o agendamento de clientes.</p>
-            <p><span class="delivery">Entregue:</span> Sistema de agendamento com disponibilidade de horários, notificações e área de contato.</p>
-            <p><span class="result">Resultado Esperado:</span> Redução de 50% no tempo de espera para agendamento e aumento de 25% nas consultas.</p>
+
+        <div class="case-study">
+            < <h2>Estúdio de Tatuagem - Reforço de Branding</h2>
+            <p>Cliente: Lucas Fernandes, fundador de um estúdio de tatuagem em Salvador.</p>
+            <p>O estúdio precisava reforçar sua imagem de profissionalismo e criatividade. Buscava um ambiente moderno, com uma identidade visual coesa que transmitisse confiança e qualidade.</p>
+            <p>Entregue: Design de identidade visual, reorganização do espaço, criação de materiais de divulgação e treinamento do atendimento ao cliente.</p>
+            <p class="result">Resultado esperado: Aumento de 25% na demanda de clientes e maior satisfação com o atendimento.</p>
         </div>
     </div>
-    <footer>
-        <p>Os estudos de caso acima são exemplos fictícios. <a href="#">Saiba mais sobre a Asura</a>.</p>
-    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
