@@ -8,70 +8,50 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #ffffff;
             line-height: 1.6;
         }
-
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
-
-        h1 {
-            color: #ffffff;
+        header h1 {
+            margin: 0;
+            font-size: 2em;
         }
-
-        .faq {
+        main {
+            padding: 30px;
             max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-radius: 10px;
+            margin: auto;
         }
-
-        .faq h2 {
-            color: #ffffff;
-            margin-bottom: 10px;
-        }
-
-        .faq ul {
-            list-style-type: none;
-            padding: 0;
-        }
-
-        .faq li {
-            margin-bottom: 15px;
-        }
-
-        .faq h3 {
-            color: #ffffff;
-            margin-top: 15px;
-        }
-
-        .faq p {
-            margin-bottom: 10px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1e1e1e;
-            color: #888;
+        h2 {
+            color: #ff9800;
             margin-top: 40px;
         }
-
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 15px;
+        }
+        li::before {
+            content: "• ";
+            color: #ff9800;
+        }
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+            color: #aaaaaa;
+        }
         a {
-            color: #00ffcc;
+            color: #ff9800;
             text-decoration: none;
         }
-
         a:hover {
             text-decoration: underline;
-        }
-
-        .script {
-            display: none;
         }
     </style>
 </head>
@@ -79,46 +59,31 @@
     <header>
         <h1>Perguntas Frequentes - Asura</h1>
     </header>
-    <div class="faq">
+    <main>
         <h2>Como pagar com USDC na Base?</h2>
-        <ul>
-            <li>Para pagar com USDC na Base, você deve usar um provedor de carteira compatível com a rede Base e transferir os USDC para o endereço fornecido pelo Asura.</li>
-            <li>Verifique o saldo da carteira e a taxa de transferência antes de realizar o pagamento.</li>
-            <li>O pagamento será confirmado em até 10 minutos após a transação.</li>
-        </ul>
+        <p>Para pagar com USDC na Base, você deve usar um wallet compatível com a rede Base, como MetaMask. Após conectar o wallet, acesse o contrato do Asura e envie USDC para a conta do serviço. Certifique-se de que o token está em conformidade com o padrão ERC-20 e que a transação é aprovada.</p>
 
         <h2>Como pagar com ETH na Base?</h2>
-        <ul>
-            <li>Para pagar com ETH na Base, use um provedor de carteira compatível com a rede Base e envie ETH para o endereço do Asura.</li>
-            <li>Confirme o endereço e a quantidade antes da transferência.</li>
-            <li>A confirmação da transação pode levar até 15 minutos.</li>
-        </ul>
+        <p>Para pagar com ETH na Base, conecte seu wallet compatível e envie ETH diretamente para a conta do Asura. A rede Base suporta transações com ETH, então você pode realizar o pagamento sem problemas, desde que o wallet esteja configurado corretamente.</p>
 
         <h2>Como pagar com ETH na Mainnet?</h2>
-        <ul>
-            <li>Para pagar com ETH na Mainnet, envie ETH para o endereço fornecido pelo Asura, usando uma carteira compatível com a rede Ethereum.</li>
-            <li>Verifique a taxa de gas e o endereço antes da transferência.</li>
-            <li>O tempo de confirmação varia conforme a carga da rede.</li>
-        </ul>
+        <p>Para pagar com ETH na Mainnet, use um wallet compatível com a rede Ethereum. Após conectar o wallet, envie ETH para a conta do Asura. A transação será processada na rede Ethereum, e você receberá uma confirmação assim que a transação for finalizada.</p>
 
-        <h2>Quais são os prazos?</h2>
-        <p>O prazo para pagamento é de 24 horas após a confirmação da transação. Caso o pagamento não seja confirmado dentro desse período, o contrato será encerrado.</p>
+        <h2>Qual é o prazo para o pagamento?</h2>
+        <p>O prazo para pagamento varia conforme o tipo de serviço contratado. Geralmente, o pagamento deve ser realizado dentro de 7 dias após a confirmação do contrato. Caso haja atraso, entre em contato com o suporte para evitar interrupções no processo.</p>
 
         <h2>O que acontece se o pagamento falhar?</h2>
-        <p>Se o pagamento falhar, o contrato será cancelado e os fundos serão devolvidos para a carteira de origem, desde que não haja confirmação de transação. Caso contrário, os fundos serão bloqueados até a resolução do problema.</p>
+        <p>Se o pagamento falhar, o contrato do Asura não será ativado, e você não receberá o entregável. Recomendamos verificar a transação em um explorador de blocos e, caso haja erro, reenviar o pagamento com a mesma quantidade ou entrar em contato com o suporte para resolver o problema.</p>
 
         <h2>Como recebo o entregável?</h2>
-        <p>Após o pagamento ser confirmado, o entregável será liberado para sua carteira em até 48 horas. Confirme o endereço e a quantidade antes de receber.</p>
+        <p>O entregável será liberado automaticamente após o pagamento ser confirmado e o contrato ser ativado. Você receberá uma notificação via email ou por meio do seu wallet, com um link para acesso ao entregável.</p>
 
         <h2>Qual é a identidade on-chain ERC-8004 #1149100?</h2>
-        <p>A identidade on-chain ERC-8004 #1149100 é um identificador único vinculado à sua conta no Asura. Ele é usado para rastrear e validar suas transações e interações com o sistema.</p>
+        <p>A identidade on-chain ERC-8004 #1149100 é um identificador único associado ao contrato do Asura. Ele permite a verificação da identidade do usuário na rede blockchain, garantindo segurança e transparência em todas as transações.</p>
 
         <h2>Como solicitar reembolso?</h2>
-        <p>Para solicitar reembolso, entre em contato com o suporte do Asura por meio do chat ou e-mail. Forneça detalhes da transação e o motivo do reembolso. O reembolso será processado em até 7 dias úteis.</p>
-    </div>
-    <footer>
-        <p>© 2025 Asura. Todos os direitos reservados.</p>
-    </footer>
+        <p>Para solicitar reembolso, entre em contato com o suporte por meio do formulário de contato ou via email. Envie detalhes da transação, incluindo o hash da transação e o motivo do reembolso. O reembolso será processado conforme as políticas do Asura.</p>
+    </main>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
