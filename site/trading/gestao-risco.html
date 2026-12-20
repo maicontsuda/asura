@@ -5,11 +5,11 @@
     <title>Gestão de Risco em Operações</title>
     <style>
         body {
+            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
-            margin: 0;
-            padding: 0;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
@@ -17,44 +17,46 @@
             text-align: center;
         }
         h1 {
-            color: #ffcc00;
+            margin: 0;
+            font-size: 2em;
         }
         main {
             padding: 20px;
+            max-width: 1000px;
+            margin: auto;
         }
         h2 {
-            color: #ffcc00;
-            margin-top: 30px;
+            border-bottom: 2px solid #6a1b9a;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
         }
         p {
-            line-height: 1.6;
+            margin-bottom: 15px;
         }
         ul {
-            margin-left: 20px;
+            margin-bottom: 15px;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #555;
-            padding: 15px;
-            margin: 30px 0;
-            border-radius: 8px;
+        a {
+            color: #6a1b9a;
+            text-decoration: none;
         }
-        .aviso p {
-            font-style: italic;
+        a:hover {
+            text-decoration: underline;
         }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #999;
-            margin-top: 40px;
+            border-top: 1px solid #333;
         }
-        a {
-            color: #ffcc00;
-            text-decoration: none;
+        .aviso {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-left: 5px solid #6a1b9a;
+            margin-top: 30px;
         }
-        a:hover {
-            text-decoration: underline;
+        .aviso p {
+            font-style: italic;
         }
     </style>
 </head>
@@ -64,30 +66,27 @@
     </header>
     <main>
         <h2>Risco por Operação</h2>
-        <p>Na gestão de risco, é fundamental limitar o risco por operação. O ideal é que cada operação represente no máximo 1 a 2% do seu capital total. Isso evita que uma única perda cause um impacto significativo em sua carteira, garantindo maior resiliência em longo prazo.</p>
+        <p>Em operações de negociação, é essencial limitar o risco por operação a um máximo de 1–2% do capital total. Isso significa que, em cada operação, você deve estar disposto a perder até 1–2% do seu capital, caso a estratégia não funcione conforme o planejado. Esse limite ajuda a proteger o capital e a manter a consistência nas operações.</p>
 
         <h2>Stop Loss e Take Profit</h2>
-        <p>O stop loss é um limite de venda automática que protege contra perdas excessivas, enquanto o take profit é o ponto de venda que define o lucro esperado. Esses limites ajudam a manter a disciplina emocional e a evitar decisões impulsivas.</p>
+        <p>O stop loss é uma ordem que limita as perdas ao definir um ponto de venda automática em caso de movimento negativo. Já o take profit é o ponto de venda definido para garantir lucros quando a operação atinge o objetivo estabelecido. Ambos são ferramentas fundamentais para a gestão de risco e a disciplina operacional.</p>
 
         <h2>Position Sizing</h2>
-        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco tolerável e no potencial de recompensa, assegurando que o capital não seja comprometido de forma irracional.</p>
+        <p>O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco por operação e no stop loss definido. Isso garante que, mesmo em operações que não saem conforme o planejado, o impacto no capital seja controlado.</p>
 
         <h2>Risco/Retorno</h2>
-        <p>A relação risco/retorno é um indicador essencial. Para uma operação ser viável, o retorno esperado deve ser significativamente maior que o risco assumido. Por exemplo, se você está disposto a perder 1%, o lucro esperado deve ser pelo menos 3 a 5 vezes maior.</p>
+        <p>O risco/retorno é a relação entre o risco assumido e o potencial de lucro. Para operações sólidas, essa relação deve ser favorável, ou seja, o lucro potencial deve ser maior que o risco assumido. Isso cria um ambiente onde a estratégia é sustentável a longo prazo.</p>
 
         <h2>Drawdown</h2>
-        <p>O drawdown é a perda acumulada de capital em um período. É importante monitorar esse indicador para avaliar a volatilidade e o impacto de perdas consecutivas. Um drawdown controlado é sinal de gestão de risco eficaz.</p>
+        <p>O drawdown é a perda máxima acumulada de capital em um período. É importante monitorar e entender o drawdown de sua estratégia, pois ele pode indicar momentos de forte volatilidade ou falhas na gestão de risco.</p>
 
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>Muitos traders perdem dinheiro por não seguir regras de gestão de risco. A falta de disciplina, a emoção, o excesso de operações e o não respeito aos limites de risco são fatores comuns. A educação e a prática constante são fundamentais para mudar esse cenário.</p>
+        <p>Muitos traders perdem dinheiro porque não seguem uma estratégia bem definida, ignoram o risco e não respeitam as regras de posição. Além disso, a falta de disciplina, o emocional excessivo e o uso inadequado de alavancagem podem levar a decisões arriscadas e irreversíveis.</p>
 
         <div class="aviso">
-            <p>Este conteúdo é educacional e não constitui recomendação de investimento.</p>
+            <p><strong>AVISO:</strong> Este conteúdo é educacional e não constitui recomendação ou conselho financeiro. Negociação envolve riscos e pode resultar em perdas.</p>
         </div>
     </main>
-    <footer>
-        &copy; 2025 - Educação Financeira
-    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
