@@ -8,12 +8,12 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
         h1 {
@@ -24,26 +24,28 @@
             background-color: #2a2a2a;
             padding: 15px;
             margin: 20px 0;
-            border-left: 5px solid #ff4081;
-            font-weight: bold;
+            border-left: 5px solid #ff4d4d;
         }
         section {
             padding: 20px;
             max-width: 1000px;
             margin: auto;
+            border: 1px solid #444;
+            border-radius: 8px;
+            background-color: #1e1e1e;
         }
         h2 {
-            color: #ff4081;
-            margin-top: 30px;
+            color: #ffcc00;
         }
         p {
-            margin-bottom: 15px;
+            margin: 10px 0;
         }
         ul {
             margin: 10px 0;
+            padding-left: 20px;
         }
         a {
-            color: #ff4081;
+            color: #00ffff;
             text-decoration: none;
         }
         a:hover {
@@ -53,7 +55,10 @@
             text-align: center;
             padding: 20px;
             font-size: 0.9em;
-            color: #888;
+            color: #aaa;
+        }
+        script {
+            display: none;
         }
     </style>
 </head>
@@ -61,23 +66,49 @@
     <header>
         <h1>Fundamentos do Mercado Forex</h1>
     </header>
+    <div class="aviso">
+        <strong>Este conteúdo é educacional e não é uma recomendação de investimento.</strong>
+    </div>
     <section>
-        <div class="aviso">
-            Este conteúdo é educacional e não constitui recomendação de investimento.
-        </div>
-        <p>O mercado Forex, ou mercado cambial, é o maior e mais líquido mercado financeiro do mundo. Ele envolve a compra e venda de moedas em pares, como USD/BRL, EUR/USD e GBP/JPY. A principal característica é a liquidez elevada e a operação 24 horas por dia, com sessões de negociação em diferentes zonas horárias.</p>
+        <h2>O que é o Forex?</h2>
+        <p>O mercado de câmbio (Forex) é o maior mercado financeiro do mundo, onde as moedas são compradas e vendidas. Ele funciona 24 horas por dia, 5 dias por semana, e envolve a troca de pares de moedas, como USD/EUR ou BRL/USD.</p>
+
         <h2>Pares de Moedas</h2>
-        <p>Os pares de moedas são compostos por duas moedas, sendo uma base e outra cotada. Exemplos comuns incluem USD/JPY (dólar americano contra iene japonês), EUR/GBP (euro contra libra esterlina) e AUD/USD (dólar australiano contra dólar americano).</p>
-        <h2>Pip, Lote e Alavancagem</h2>
-        <p>O <strong>pip</strong> é a unidade de medida de movimento de preços no Forex. Um pip representa 0,0001 em pares que não envolvem o JPY. O <strong>lote</strong> é a quantidade de moedas negociada, sendo o padrão 100.000 unidades. A <strong>alavancagem</strong> permite que os investidores operem com capital menor, mas aumenta o risco.</p>
-        <h2>Spread e Participantes</h2>
-        <p>O <strong>spread</strong> é a diferença entre a cotação de compra e venda de uma moeda, geralmente expressa em pips. Os principais participantes do mercado são bancos centrais, instituições financeiras, grandes investidores e traders individuais.</p>
+        <p>Os pares de moedas são combinações de duas moedas, como USD/EUR (Dólar Americano contra Euro). O primeiro moeda é chamada de "moeda base", e a segunda é a "moeda contra".</p>
+
+        <h2>Pip</h2>
+        <p>Um pip é a unidade de medida mais pequena de variação de um par de moedas. Por exemplo, se o USD/EUR aumenta de 1.1200 para 1.1201, houve um movimento de 1 pip.</p>
+
+        <h2>Lote</h2>
+        <p>Um lote é a unidade padrão de negociação no Forex. Um lote padrão é de 100.000 unidades da moeda base. Existem também lotes menores, como mini e micro lotes.</p>
+
+        <h2>Alavancagem</h2>
+        <p>A alavancagem permite que traders negociem grandes quantidades com um capital menor. Por exemplo, com uma alavancagem de 1:100, um investidor pode controlar 100.000 USD com apenas 1.000 USD.</p>
+
+        <h2>Spread</h2>
+        <p>O spread é a diferença entre o preço de compra e venda de uma moeda. Ele representa a "taxa de comissão" do mercado e varia conforme o par de moedas e a plataforma de negociação.</p>
+
         <h2>Horários de Sessão</h2>
-        <p>O mercado Forex opera em três sessões principais: <strong>Tóquio</strong> (18h-15h), <strong>Londres</strong> (8h-15h) e <strong>Nova York</strong> (12h-21h). A sobreposição dessas sessões cria períodos de alta liquidez, especialmente entre Tóquio e Londres, e entre Londres e Nova York.</p>
-        <p>Compreender esses fundamentos é essencial para quem deseja investir ou operar no mercado Forex de forma consciente e informada.</p>
+        <p>
+            <ul>
+                <li><strong>Sessão de Tóquio:</strong> 22:00 – 08:00 (Horário do Brasil)</li>
+                <li><strong>Sessão de Londres:</strong> 00:00 – 12:00 (Horário do Brasil)</li>
+                <li><strong>Sessão de Nova York:</strong> 12:00 – 20:00 (Horário do Brasil)</li>
+            </ul>
+        </p>
+
+        <h2>Participantes do Mercado Forex</h2>
+        <p>
+            <ul>
+                <li><strong>Bancos Centrais:</strong> Regulam a moeda e a taxa de juros.</li>
+                <li><strong>Bancos comerciais:</strong> Operam grandes volumes de moedas.</li>
+                <li><strong>Corretoras:</strong> Facilitam a negociação para investidores.</li>
+                <li><strong>Investidores institucionais:</strong> Fundos, hedge funds e investidores particulares.</li>
+            </ul>
+        </p>
     </section>
     <footer>
-        &copy; 2025 - Conteúdo educacional sobre Forex
+        © 2025 - Conteúdo educacional sobre Forex
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
