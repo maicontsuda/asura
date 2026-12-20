@@ -7,10 +7,9 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #e0e0e0;
+            color: #ffffff;
             margin: 0;
             padding: 0;
-            line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
@@ -18,19 +17,18 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
             font-size: 2.5em;
             margin: 0;
         }
-        section {
-            padding: 30px 20px;
+        .container {
             max-width: 1000px;
-            margin: auto;
-            border-bottom: 1px solid #333;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 8px;
         }
         h2 {
-            color: #ffffff;
-            font-size: 1.8em;
+            color: #ff9800;
             margin-top: 40px;
         }
         ul {
@@ -38,17 +36,33 @@
             padding-left: 0;
         }
         li {
-            margin-bottom: 15px;
+            background-color: #2a2a2a;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 6px;
         }
-        .highlight {
-            color: #ff4081;
-            font-weight: bold;
+        .alert {
+            background-color: #2e2e2e;
+            padding: 15px;
+            border-left: 5px solid #ff9800;
+            margin-top: 20px;
+        }
+        .alert h3 {
+            margin-top: 0;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #aaa;
+            margin-top: 60px;
+            font-size: 0.9em;
+            color: #bbbbbb;
+        }
+        a {
+            color: #ff9800;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -56,36 +70,61 @@
     <header>
         <h1>Checklist de SEO Básico para Landing Page</h1>
     </header>
-    <section>
-        <h2>1. Título da Página (<title>)</h2>
-        <p>O título da página é o primeiro elemento que os motores de busca mostram. Deve ser conciso, relevante e incluir palavras-chave principais. Exemplo: "Serviços de Marketing Digital em São Paulo – Resultados Comprovados". Evite usar títulos longos ou repetitivos.</p>
+    <div class="container">
+        <h2>1. Title Tag</h2>
+        <ul>
+            <li>Use um título curto e descritivo, com até 60 caracteres.</li>
+            <li>Inclua a palavra-chave principal no início do título.</li>
+            <li>Evite títulos repetitivos ou genéricos.</li>
+        </ul>
 
         <h2>2. Meta Description</h2>
-        <p>A meta description é a descrição da página que aparece nos resultados de busca. Ela deve ser única, atraente e incluir palavras-chave. Máximo de 160 caracteres. Exemplo: "Descubra soluções de marketing digital eficazes para aumentar suas vendas em São Paulo. Consultoria especializada em estratégias online que trazem resultados reais."</p>
+        <ul>
+            <li>Crie uma descrição única e atraente, com até 160 caracteres.</li>
+            <li>Destaque o valor da landing page para o usuário.</li>
+            <li>Evite repetir o título ou usar palavras-chave excessivas.</li>
+        </ul>
 
         <h2>3. Headings (H1, H2, H3)</h2>
-        <p>Use os headings para estruturar o conteúdo e facilitar a leitura. O H1 deve ser único e refletir o tema da página. Os H2 e H3 devem organizar os tópicos de forma lógica, ajudando os motores de busca a entender a estrutura do conteúdo.</p>
+        <ul>
+            <li>Use H1 apenas uma vez no início da página.</li>
+            <li>Use H2, H3 e H4 para estruturar o conteúdo de forma lógica.</li>
+            <li>Evite usar H1 para títulos secundários ou subseções.</li>
+        </ul>
 
         <h2>4. Texto Alternativo (Alt Text)</h2>
-        <p>Todo imagem deve ter um texto alternativo descritivo e relevante. Isso ajuda os motores de busca a entender o conteúdo visual da página e também beneficia os usuários que usam leitores de tela.</p>
+        <ul>
+            <li>Descrição clara e concisa para cada imagem.</li>
+            <li>Inclua palavras-chave relevantes, mas sem forçar.</li>
+            <li>Evite repetir o mesmo texto alternativo em múltiplas imagens.</li>
+        </ul>
 
         <h2>5. Velocidade de Carregamento</h2>
-        <p>A velocidade da página é um fator crucial para o SEO. Use imagens otimizadas, minimize o uso de scripts e evite excesso de elementos que podem atrapalhar o desempenho. Ferramentas como Google PageSpeed Insights podem ajudar a identificar áreas de melhoria.</p>
+        <ul>
+            <li>Use imagens otimizadas com compressão e formatos adequados.</li>
+            <li>Evite scripts e arquivos desnecessários.</li>
+            <li>Use ferramentas como Google PageSpeed Insights para monitorar.</li>
+        </ul>
 
         <h2>6. Links Internos</h2>
-        <p>Os links internos ajudam a navegação e melhoram a experiência do usuário. Conecte páginas relevantes dentro do site para aumentar o tempo de sessão e a taxa de retenção de visitantes.</p>
-
-        <h2>7. O Que NÃO Fazer</h2>
         <ul>
-            <li>Evite palavras-chave forçadas ou spam.</li>
-            <li>Não use meta tags duplicadas ou irrelevantes.</li>
-            <li>Evite conteúdo duplicado ou copiado de outras páginas.</li>
-            <li>Não ignore o mobile-first. A página deve ser responsiva.</li>
-            <li>Não use imagens sem texto alternativo.</li>
+            <li>Conecte páginas relacionadas para melhorar a navegação.</li>
+            <li>Use links internos para páginas principais do site.</li>
+            <li>Evite links que não contribuem para a experiência do usuário.</li>
         </ul>
-    </section>
+
+        <div class="alert">
+            <h3>7. O Que NÃO Fazer</h3>
+            <ul>
+                <li>Não use palavras-chave de forma excessiva (keyword stuffing).</li>
+                <li>Não repita o mesmo conteúdo em múltiplas páginas.</li>
+                <li>Não use meta tags duplicadas ou inválidas.</li>
+                <li>Não ignore a experiência do usuário em prol do SEO.</li>
+            </ul>
+        </div>
+    </div>
     <footer>
-        <p>© 2025 Checklist de SEO - Todos os direitos reservados.</p>
+        &copy; 2025 - Checklist de SEO Básico para Landing Page. Todos os direitos reservados.
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
