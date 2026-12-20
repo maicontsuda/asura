@@ -5,10 +5,11 @@
     <title>Análise de Nichos de Pequenos Negócios</title>
     <style>
         body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
         }
         header {
             background-color: #1e1e1e;
@@ -19,25 +20,28 @@
             color: #ffffff;
         }
         section {
-            padding: 30px;
-            margin: 20px 0;
+            margin: 30px auto;
+            max-width: 1000px;
+            padding: 20px;
             background-color: #1e1e1e;
-            border-radius: 8px;
+            border-left: 4px solid #ff6b6b;
+            border-right: 4px solid #ff6b6b;
         }
         h2 {
             color: #ffffff;
-            margin-bottom: 15px;
+            margin-top: 0;
         }
         p {
             line-height: 1.6;
         }
-        .error {
-            color: #ff4d4d;
-            font-weight: bold;
+        .erro, .sugestao {
+            margin-top: 15px;
         }
-        .suggestion {
-            color: #4caf50;
-            font-weight: bold;
+        .erro {
+            color: #ff4d4d;
+        }
+        .sugestao {
+            color: #7cfc00;
         }
         footer {
             text-align: center;
@@ -45,10 +49,21 @@
             background-color: #1e1e1e;
             margin-top: 40px;
         }
-        footer p {
-            margin: 0;
+        .container {
+            padding: 20px;
         }
-        script {
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .subtitle {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .text {
+            font-size: 16px;
+        }
+        .script {
             display: none;
         }
     </style>
@@ -57,42 +72,63 @@
     <header>
         <h1>Análise de Nichos de Pequenos Negócios</h1>
     </header>
-    <section>
-        <h2>Cafeterias</h2>
-        <p>Conteúdo necessário: receitas, histórias do empreendedor, diferenciais de qualidade, horários de funcionamento, promoções. Erros comuns: falta de identidade visual, não destacar diferencial. Sugestão de pacote: blog com receitas, calendário de eventos, e-mail marketing com promoções.</p>
-    </section>
-    <section>
-        <h2>Docerias</h2>
-        <p>Conteúdo necessário: fotos de produtos, receitas, histórias da fundação, informações de ingredientes. Erros comuns: falta de transparência sobre ingredientes, não divulgar promoções. Sugestão de pacote: galeria de produtos, conteúdo educativo sobre confeitaria, e-mail marketing com novidades.</p>
-    </section>
-    <section>
-        <
-        <h2>Floriculturas</h2>
-        <p>Conteúdo necessário: fotos de flores, dicas de arranjos, informações sobre origem das flores, promoções de eventos. Erros comuns: não destacar variedade, falta de conteúdo educativo. Sugestão de pacote: galeria de produtos, conteúdo sobre decoração com flores, e-mail marketing com eventos.</p>
-    </section>
-    <section>
-        <h2>Estúdios de Tatuagem</h2>
-        <p>Conteúdo necessário: fotos de tatuagens, descrição de estilos, informações sobre artistas, promoções de sessões. Erros comuns: falta de identidade visual, não destacar habilidade do artista. Sugestão de pacote: galeria de tatuagens, conteúdo educativo sobre estilos, e-mail marketing com ofertas.</p>
-    </section>
-    <section>
-        <h2>Barbearias</h2>
-        <p>Conteúdo necessário: fotos de cortes, dicas de cuidados com o cabelo, promoções de serviços, histórias do empreendedor. Erros comuns: não destacar diferencial de qualidade, falta de conteúdo educativo. Sugestão de pacote: galeria de cortes, conteúdo sobre cuidados com o cabelo, e-mail marketing com ofertas.</p>
-    </section>
-    <section>
-        <h2>Petshops</h2>
-        <p>Conteúdo necessário: fotos de pets, dicas de cuidados, informações sobre produtos, promoções de serviços. Erros comuns: falta de conteúdo sobre bem-estar animal, não destacar variedade de produtos. Sugestão de pacote: galeria de produtos, conteúdo educativo sobre cuidados com animais, e-mail marketing com promoções.</p>
-    </section>
-    <section>
-        <h2>Personal Trainers</h2>
-        <p>Conteúdo necessário: fotos de treinos, dicas de exercícios, histórias de clientes, promoções de aulas. Erros comuns: falta de conteúdo educativo, não destacar resultados. Sugestão de pacote: galeria de treinos, conteúdo com dicas de exercícios, e-mail marketing com ofertas.</p>
-    </section>
-    <section>
-        <h2>Lojas Vintage</h2>
-        <p>Conteúdo necessário: fotos de produtos, histórias sobre peças, dicas de styling, promoções. Erros comuns: falta de identidade visual, não destacar história das peças. Sugestão de pacote: galeria de produtos, conteúdo educativo sobre moda vintage, e-mail marketing com novidades.</p>
-    </section>
-    <footer>
-        <p>© 2025 - Análise de Nichos de Pequenos Negócios</p>
-    </footer>
-    <script src="/assets/visit.js" defer></script>
+    <div class="container">
+        <section>
+            <h2 class="title">Cafeterias</h2>
+            <p class="text">Uma cafeteria precisa de conteúdo que destaque os ingredientes frescos, a experiência de consumo e a atmosfera acolhedora. É importante destacar os horários de funcionamento, promoções e opções de delivery.</p>
+            <p class="erro">Erro comum: Focar apenas em preços, ignorando a experiência do cliente.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo de apresentação do cardápio, vídeos de preparo de drinks, depoimentos de clientes e cronograma de horários.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Docerias</h2>
+            <p class="text">A doceria precisa de conteúdo que ressalte a qualidade dos produtos, a origem dos ingredientes e a criatividade nas receitas. É essencial incluir informações sobre os sabores e as opções de embalagem.</p>
+            <p class="erro">Erro comum: Não destacar a frescor dos produtos.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre ingredientes, receitas exclusivas, depoimentos de clientes e como fazer o pedido online.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Floriculturas</h2>
+            <p class="text">A floricultura precisa de conteúdo que mostre a beleza e o significado das flores. É importante incluir informações sobre os tipos de flores, como cuidar das plantas e as opções de entrega.</p>
+            <p class="erro">Erro comum: Focar apenas em preços, ignorando a história por trás de cada flor.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre significados das flores, como montar arranjos e promoções de entrega.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Estúdios de Tatuagem</h2>
+            <p class="text">O estúdio de tatuagem precisa de conteúdo que mostre a arte, a experiência de ser tatuado e os cuidados pós-tatuagem. É essencial incluir informações sobre o processo de design e os materiais utilizados.</p>
+            <p class="erro">Erro comum: Não explicar os cuidados pós-tatuagem.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre o processo de design, depoimentos de clientes e cuidados com a tatuagem.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Barbearias</h2>
+            <p class="text">A barbearia precisa de conteúdo que mostre a qualidade dos serviços, os produtos utilizados e a experiência do cliente. É importante incluir informações sobre os serviços oferecidos e as opções de agendamento.</p>
+            <p class="erro">Erro comum: Ignorar a importância da experiência do cliente.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre os serviços oferecidos, depoimentos de clientes e como agendar uma sessão.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Petshops</h2>
+            <p class="text">O petshop precisa de conteúdo que mostre a qualidade dos produtos, os cuidados com os animais e as opções de serviços. É essencial incluir informações sobre os produtos e os serviços oferecidos.</p>
+            <p class="erro">Erro comum: Não explicar os cuidados com os animais.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre os produtos oferecidos, depoimentos de clientes e como agendar serviços.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Personal Trainers</h2>
+            <p class="text">O personal trainer precisa de conteúdo que mostre a experiência de treino, os resultados obtidos e os planos de treino personalizados. É importante incluir informações sobre os objetivos e as opções de agendamento.</p>
+            <p class="erro">Erro comum: Focar apenas em resultados, ignorando a experiência do cliente.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre os planos de treino, depoimentos de clientes e como agendar uma sessão.</p>
+        </section>
+
+        <section>
+            <h2 class="title">Lojas Vintage</h2>
+            <p class="text">A loja vintage precisa de conteúdo que mostre a história dos itens, a qualidade e a experiência de compra. É essencial incluir informações sobre os produtos, as origens e as opções de compra.</p>
+            <p class="erro">Erro comum: Não destacar a história dos itens.</p>
+            <p class="sugestao">Sugestão de pacote: Conteúdo sobre os produtos, depoimentos de clientes e como fazer compras online.</p>
+        </section>
+    </div>
+    <script class="script" src="/assets/visit.js" defer></script>
 </body>
 </html>
