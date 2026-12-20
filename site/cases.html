@@ -8,7 +8,7 @@
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #e0e0e0;
             line-height: 1.6;
         }
         header {
@@ -16,76 +16,85 @@
             padding: 20px;
             text-align: center;
         }
-        h1 {
+        header h1 {
             margin: 0;
-            font-size: 2rem;
-            color: #00ffcc;
+            font-size: 24px;
+            color: #ffffff;
         }
-        section {
-            margin: 40px auto;
-            max-width: 900px;
+        .cases {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 40px 20px;
+        }
+        .case {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 8px;
             padding: 20px;
-            background-color: #1a1a1a;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            width: 300px;
+            margin: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
         }
-        h2 {
-            color: #00ffcc;
+        .case h2 {
             margin-top: 0;
+            color: #ffffff;
         }
-        p {
+        .case p {
             margin: 10px 0;
         }
-        .cliente {
+        .case .client {
             font-weight: bold;
-            color: #00ffcc;
+            color: #ff9800;
         }
-        .resultado {
-            font-style: italic;
-            color: #cccccc;
+        .case .delivery {
+            color: #4caf50;
+        }
+        .case .result {
+            color: #9c27b0;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #1e1e1e;
-            color: #888888;
-            font-size: 0.9rem;
+            font-size: 12px;
+            color: #888;
         }
-        script {
-            display: none;
+        footer a {
+            color: #ff9800;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Estudos de Caso - Asura</h1>
+        <h1>Estudos de Caso Fictícios - Asura</h1>
     </header>
-
-    <section>
-        <h2>Estudo de Caso 1</h2>
-        <p><span class="cliente">Joana Silva</span> é dona de uma loja de plantas em São Paulo. Ela buscou um novo layout para o site, com a finalidade de aumentar a conversão de vendas e melhorar a experiência do cliente.</p>
-        <p>O pedido incluiu um site responsivo, com galeria de plantas, categorias e um sistema de carrinho de compras integrado. A entrega incluiu uma interface moderna, otimizada para mobile, com imagens de alta qualidade e descrições detalhadas.</p>
-        <p><span class="resultado">O resultado esperado é aumentar as vendas em até 30% nos primeiros 3 meses, com uma melhor experiência de navegação e maior engajamento dos visitantes.</span></p>
-    </section>
-
-    <section>
-        <h2>Estudo de Caso 2</h2>
-        <p><span class="cliente">Lucas Mendes</span> é proprietário de uma doceria artesanal em Curitiba. Ele precisava de um site que destacasse os produtos, com foco em qualidade e sabor, para atrair clientes locais e online.</p>
-        <p>O projeto incluiu um site com fotos profissionais dos doces, informações sobre ingredientes e um menu interativo com opções de pedidos. O site também foi integrado a um sistema de agendamento de entregas.</p>
-        <p><span class="resultado">O resultado esperado é aumentar a visibilidade da marca, melhorar a retenção de clientes e expandir o público alvo para além da região.</span></p>
-    </section>
-
-    <section>
-        <h2>Estudo de Caso 3</h2>
-        <p><span class="cliente">Thiago Almeida</span> é tatuador profissional em Belo Horizonte. Ele precisava de um site para mostrar seu portfólio, explicar o processo de tatuar e agendar consultas online.</p>
-        <p>O site foi desenvolvido com uma interface moderna, galeria de tatuagens, informações sobre estilos e um sistema de agendamento. Foi incluído também um blog com dicas de cuidados com a pele e história da tatuagem.</p>
-        <p><span class="resultado">O resultado esperado é aumentar a demanda por serviços, melhorar a imagem profissional e facilitar o agendamento de clientes.</span></p>
-    </section>
-
+    <div class="cases">
+        <div class="case">
+            <h2>Loja de Plantas - Reforma de Site</h2>
+            <p><span class="client">Cliente:</span> Loja Verde, uma loja de plantas e hortas orgânicas.</p>
+            <p><span class="delivery">Entregue:</span> Um site responsivo com galeria de plantas, calendário de plantio, e integração com sistema de pedidos.</p>
+            <p><span class="result">Resultado Esperado:</span> Aumento de 40% nas vendas e maior engajamento com os clientes.</p>
+        </div>
+        <div class="case">
+            <h2>Doceria Artesanal - E-commerce</h2>
+            <p><span class="client">Cliente:</span> Doce de Amor, uma doceria que queria vender seus produtos online.</p>
+            <p><<br><span class="delivery">Entregue:</span> Plataforma de e-commerce com carrinho de compras, checkout seguro e página de contato.</p>
+            <p><span class="result">Resultado Esperado:</span> Expansão do público para outras cidades e aumento de 30% nas vendas em 6 meses.</p>
+        </div>
+        <div class="case">
+            <h2>Estúdio de Tatuagem - Agendamento Online</h2>
+            <p><span class="client">Cliente:</span> Tatuagem da Vida, um estúdio que queria facilitar o agendamento de clientes.</p>
+            <p><span class="delivery">Entregue:</span> Sistema de agendamento com disponibilidade de horários, notificações e área de contato.</p>
+            <p><span class="result">Resultado Esperado:</span> Redução de 50% no tempo de espera para agendamento e aumento de 25% nas consultas.</p>
+        </div>
+    </div>
     <footer>
-        <p>© 2025 Asura. Todos os direitos reservados. Exemplos de estudos de caso.</p>
+        <p>Os estudos de caso acima são exemplos fictícios. <a href="#">Saiba mais sobre a Asura</a>.</p>
     </footer>
-
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
