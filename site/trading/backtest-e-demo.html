@@ -5,14 +5,14 @@
     <title>Como Testar Estratégias de Investimento Sem Arriscar Dinheiro</title>
     <style>
         body {
-            background-color: #1e1e1e;
-            color: #f0f0f0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
-            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.6;
         }
         header {
-            background-color: #2a2a2a;
+            background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
@@ -20,45 +20,46 @@
             margin: 0;
             font-size: 2em;
         }
-        section {
+        .section {
             padding: 20px;
             margin: 20px auto;
             max-width: 900px;
+            background-color: #1e1e1e;
+            border-left: 4px solid #00d4ff;
+            border-right: 4px solid #00d4ff;
         }
         h2 {
-            color: #00ffcc;
-            margin-top: 30px;
+            color: #00d4ff;
+            margin-top: 0;
         }
         p {
-            line-height: 1.6;
+            margin: 10px 0;
         }
         ul {
+            margin: 10px 0;
             padding-left: 20px;
         }
-        .metrica {
+        .metricas {
             background-color: #2a2a2a;
             padding: 15px;
-            border-left: 5px solid #00ffcc;
-            margin: 20px 0;
+            border: 1px solid #444;
+            margin-top: 10px;
         }
-        .metrica h3 {
-            margin-top: 0;
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border: 1px solid #ff4d4d;
+            margin-top: 20px;
+            color: #ff4d4d;
         }
         footer {
             text-align: center;
             padding: 20px;
-            background-color: #2a2a2a;
+            background-color: #1e1e1e;
             margin-top: 40px;
-            font-size: 0.9em;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            border: 1px solid #00ffcc;
-            padding: 15px;
-            margin: 20px 0;
-        }
-        .aviso h3 {
-            color: #00ffcc;
+        footer p {
+            margin: 0;
         }
     </style>
 </head>
@@ -66,27 +67,38 @@
     <header>
         <h1>Como Testar Estratégias de Investimento Sem Arriscar Dinheiro</h1>
     </header>
-    <section>
-        <h2>Backtest, Forward Test e Conta Demo: O que são e como usar</h2>
-        <p>Antes de aplicar uma estratégia de investimento em contas reais, é essencial testá-la em ambientes controlados. O <strong>backtest</strong> é a análise de uma estratégia com dados históricos, enquanto o <strong>forward test</strong> é a aplicação da estratégia em contas de demo com dinheiro virtual. Ambos são ferramentas fundamentais para entender o comportamento da estratégia sem arriscar capital.</p>
-        <p>As contas de demo permitem simular operações com valores fictícios, permitindo que traders pratiquem a gestão de risco, análise de mercado e tomada de decisões sem expor seu patrimônio. Esses testes ajudam a identificar pontos fracos da estratégia e a ajustá-la antes de entrar no mercado real.</p>
-        <div class="metrica">
-            <h3>Métricas para Avaliação de Estratégias</h3>
+    <div class="section">
+        <h2>Backtest: Testando Estratégias no Passado</h2>
+        <p>O <strong>backtest</strong> é o processo de simular uma estratégia de investimento usando dados históricos. Ele permite verificar se uma estratégia teria gerado lucro ou prejuízo ao longo do tempo, sem envolver riscos reais. É um passo essencial para entender o comportamento de uma estratégia antes de aplicá-la no mercado real.</p>
+        <p>Para realizar um backtest, é necessário definir regras claras, como horários de entrada e saída, condições de stop loss e take profit. Após a simulação, é possível calcular métricas como taxa de acerto, payoff e drawdown, que ajudam a avaliar o desempenho da estratégia.</p>
+    </div>
+    <div class="section">
+        <h2>Forward Test: Teste no Tempo Real</h2>
+        <p>O <strong>forward test</strong> é uma etapa que vem após o backtest. Nela, a estratégia é testada em condições reais, sem investir dinheiro, mas sim com dados de mercado em tempo real. Isso ajuda a identificar falhas ou inconsistências que o backtest não revelou.</p>
+        <p>Essa fase é crucial para validar a robustez da estratégia, pois simula a realidade do mercado, incluindo volatilidade, slippage e custos de transação. Durante o forward test, é importante manter um diário de operações para acompanhar cada decisão e seu desempenho.</p>
+    </div>
+    <div class="section">
+        <h2>Conta Demo: Praticar sem Riscos</h2>
+        <p>Uma <strong>conta demo</strong> é uma conta de prática oferecida por corretoras, onde os investidores podem operar com dinheiro virtual. É a melhor forma de testar estratégias, pois permite simular operações reais, sem correr o risco de perder capital.</p>
+        <div class="metricas">
+            <h3>Métricas Importantes</h3>
             <ul>
-                <li><strong>Taxa de Acerto:</strong> Porcentagem de operações que resultaram em lucro.</li>
-                <li><strong>Payoff:</strong> Relação entre ganho e perda esperada.</li>
-                <li><strong>Drawdown:</strong> Perda máxima acumulada em um período de tempo.</li>
+                <li><strong>Taxa de acerto</strong>: Porcentagem de operações que resultaram em lucro.</li>
+                <li><strong>Payoff</strong>: Relação entre lucro e perda em operações.</li>
+                <li><strong>Drawdown</strong>: Perda máxima acumulada em um período.</li>
             </ul>
         </div>
-        <p>Um diário de operações é essencial para acompanhar cada transação, incluindo entrada, saída, motivo e resultados. Ele ajuda a identificar padrões, evoluir a estratégia e melhorar a consistência.</p>
+        <p>Um diário de operações deve incluir: data da operação, ativo, direção, entrada, saída, motivo da operação e resultado financeiro.</p>
+    </div>
+    <div class="section">
+        <h2>Passando da Demo para o Real</h2>
+        <p>Para passar da conta demo para o mercado real, é necessário atingir certos critérios, como: taxa de acerto acima de 50%, drawdown razoável, e consistência nas operações. É importante lembrar que a demo não garante resultados reais, pois não replica condições reais como emoções e custos.</p>
         <div class="aviso">
-            <h3>Importante</h3>
-            <p>A conta de demo não garante resultados reais. O mercado é imprevisível e fatores externos podem impactar resultados. Testes de demo são ferramentas educativas, não substituem a experiência prática.</p>
+            <p><strong>Aviso:</strong> A conta demo não garante resultados reais. O mercado financeiro envolve riscos e não é recomendado investir sem entender as implicações.</p>
         </div>
-        <p>Para passar da conta de demo para o mercado real, é necessário atingir critérios como taxa de acerto acima de 50%, drawdown controlado e resultados consistentes em diferentes condições de mercado. É fundamental ter confiança na estratégia e entender os riscos envolvidos.</p>
-    </section>
+    </div>
     <footer>
-        &copy; 2025 - Guia de Teste de Estratégias de Investimento
+        <p>© 2025 - Guia de Teste de Estratégias de Investimento</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
