@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo de Estratégia</title>
+    <title>Plano de Trade - Modelo para Estratégias de Investimento</title>
     <style>
         body {
             background-color: #121212;
@@ -17,12 +17,8 @@
             text-align: center;
         }
         h1 {
-            color: #ffffff;
             margin: 0;
-        }
-        h2 {
-            color: #ffffff;
-            margin-top: 30px;
+            font-size: 24px;
         }
         section {
             background-color: #1e1e1e;
@@ -30,113 +26,114 @@
             margin: 20px 0;
             border-radius: 8px;
         }
-        ul, ol {
+        h2 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+        p {
+            line-height: 1.6;
+        }
+        ul {
             padding-left: 20px;
         }
-        li {
-            margin-bottom: 10px;
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 5px solid #ff4081;
+            margin: 20px 0;
+        }
+        .aviso p {
+            font-weight: bold;
         }
         .checklist {
-            list-style-type: none;
-        }
-        .checklist li::before {
-            content: "✓";
-            color: #4caf50;
-            margin-right: 10px;
-        }
-        .aviso {
-            background-color: #2e2e2e;
+            background-color: #2a2a2a;
             padding: 15px;
-            border-left: 5px solid #ff9800;
-            margin-top: 30px;
+            border-left: 5px solid #4caf50;
+            margin: 20px 0;
+        }
+        .checklist p {
+            margin: 5px 0;
+        }
+        .template {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 5px solid #2196f3;
+            margin: 20px 0;
+        }
+        .template pre {
+            background-color: #121212;
+            padding: 10px;
+            border-radius: 5px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
         }
         footer {
             text-align: center;
             padding: 20px;
+            font-size: 12px;
             color: #888;
-            font-size: 0.9em;
-            margin-top: 40px;
         }
-        .template {
-            background-color: #2e2e2e;
-            padding: 15px;
-            margin-top: 20px;
-            border-radius: 8px;
-        }
-        .template h3 {
-            color: #ffffff;
+        script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo de Estratégia</h1>
+        <h1>Plano de Trade - Modelo para Estratégias de Investimento</h1>
     </header>
     <section>
         <h2>Objetivos</h2>
-        <ul>
-            <li>Obter lucro consistente com base em estratégias bem definidas.</li>
-            <li>Gerenciar riscos de forma controlada e previsível.</li>
-            <li>Manter disciplina e seguir regras estabelecidas.</li>
-        </ul>
+        <p>Defina claramente os objetivos do seu plano de trade, como: proteger o capital, gerar rendimento consistente, minimizar riscos, ou atingir uma meta específica de rentabilidade em um prazo definido.</p>
     </section>
     <section>
         <h2>Mercados</h2>
-        <ul>
-            <li>Forex: EUR/USD, GBP/USD, USD/JPY.</li>
-            <li>Índices: S&P 500, DAX, NIKKEI 225.</li>
-            <li>Metais: Ouro, Prata.</li>
-        </ul>
+        <p>Selecione os mercados em que você pretende operar, como forex, ações, criptomoedas, ou outros. Defina o horizonte de tempo (curto, médio ou longo prazo) e os fatores que influenciarão suas decisões, como volatilidade, liquidez e tendências.</p>
     </section>
     <section>
-        <h2>Horários de Operação</h2>
-        <ul>
-            <li>Segunda a sexta-feira, das 07:00 às 15:00 (Horário de Brasília).</li>
-            <li>Regras de entrada e saída aplicadas apenas durante a sessão de negociação.</li>
-        </ul>
+        <h2>Horários</h2>
+        <p>Defina os horários em que você será ativo no mercado. Exemplo: operar apenas entre 08:00 e 12:00, ou em horários de alta volatilidade, como no início ou final do dia. Evite operar em horários de alta volatilidade sem uma estratégia clara.</p>
     </section>
     <section>
         <h2>Regras de Entrada e Saída</h2>
         <ul>
-            <li>Entrada apenas em níveis de suporte ou resistência com confirmação de candle.</li>
-            <li>Saída com alvo de 50-100 pips ou stop loss de 20-30 pips.</li>
-            <li>Regra de 3: 3 regras de entrada, 3 regras de saída, 3 regras de gestão de risco.</li>
+            <li>Entrada: Compre em níveis de suporte ou em pullbacks, com confirmação de tendência.</li>
+            <li>Saída: Venda em níveis de resistência ou com stop loss em 2-5% de perda.</li>
+            <li>Regra de 10%: Não investir mais do que 10% do capital em uma única operação.</li>
         </ul>
     </section>
     <section>
         <h2>Limite de Perdas Diárias</h2>
-        <ul>
-            <li>Perda máxima diária: 1% do capital.</li>
-            <li>Se atingido, parar as operações do dia e revisar estratégia.</li>
-        </ul>
+        <p>Estabeleça um limite máximo de perdas por dia, como 2% do capital. Evite operar com mais de 2-3 operações por dia para não sobrecarregar o risco.</p>
     </section>
-    <section>
+    <section class="checklist">
         <h2>Checklist Antes de Abrir Operação</h2>
-        <ul class="checklist">
-            <li>Verificar condições de mercado (volatilidade, tendências).</li>
-            <li>Confirmar regras de entrada e saída.</li>
-            <li>Verificar capital disponível e risco assumido.</li>
-            <li>Avaliar alvo e stop loss.</li>
-            <li>Revisar análise técnica e fundamental.</li>
+        <p>Verifique se todos os seguintes itens estão atendidos antes de abrir uma operação:</p>
+        <ul>
+            <li>Confirmação do padrão técnico ou fundamental.</li>
+            <li>Verificação do nível de risco em relação ao capital.</li>
+            <li>Confirmar que o mercado está alinhado com a estratégia.</li>
+            <li>Verificar se o plano de trade está atualizado.</li>
         </ul>
     </section>
     <section class="template">
-        <h3>Template de Registro</h3>
-        <ul>
-            <li>Data e Hora</li>
-            <li>Par Negociado</li>
-            <li>Entrada</li>
-            <li>Alvo</li>
-            <li>Stop Loss</li>
-            <li>Resultado (Lucro/Prejuízo)</li>
-            <li>Observações</li>
-        </ul>
+        <h2>Template de Registro de Operações</h2>
+        <pre>
+Data: 01/01/2025
+Mercado: EUR/USD
+Tendência: Alta
+Entrada: 1.0800 (compra)
+Stop Loss: 1.0750 (-0.46%)
+Take Profit: 1.0900 (+0.93%)
+Resultado: +0.93%
+Observações: Operação bem-sucedida, confirmação de tendência.
+</pre>
     </section>
-    <div class="aviso">
-        <p><strong>Aviso Legal:</strong> O conteúdo apresentado é apenas educacional e não constitui recomendação de investimento. A negociação de forex, índices e metais envolve risco significativo de perda de capital. Antes de investir, consulte um profissional qualificado.</p>
-    </div>
+    <section class="aviso">
+        <p><strong>Aviso Legal:</strong> O conteúdo aqui apresentado é apenas educacional e não constitui recomendação ou conselho financeiro. Investir em mercados financeiros envolve riscos e pode resultar em perdas. Consulte um profissional antes de investir.</p>
+    </section>
     <footer>
-        © 2025 Plano de Trade - Modelo de Estratégia
+        © 2025 - Plano de Trade - Modelo para Estratégias de Investimento
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
