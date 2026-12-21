@@ -9,51 +9,49 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #e0e0e0;
-            line-height: 1.6;
         }
         header {
             background-color: #1e1e1e;
             padding: 20px;
             text-align: center;
         }
-        header h1 {
+        h1 {
             margin: 0;
             font-size: 2em;
         }
-        main {
-            padding: 20px;
-            max-width: 900px;
-            margin: auto;
-        }
         h2 {
-            color: #ffffff;
+            font-size: 1.5em;
             margin-top: 30px;
         }
         p {
+            font-size: 1em;
+            line-height: 1.6;
             margin-bottom: 15px;
         }
-        ul {
-            margin: 10px 0;
-            padding-left: 20px;
+        .section {
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-left: 4px solid #ff6f61;
         }
-        .aviso {
-            background-color: #1e1e1e;
-            border: 1px solid #444;
-            padding: 15px;
-            margin-top: 30px;
-            border-radius: 8px;
-        }
-        .aviso p {
-            font-style: italic;
+        .section h2 {
+            margin-top: 0;
         }
         footer {
             text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
             margin-top: 40px;
             font-size: 0.9em;
             color: #888;
         }
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #ff6f61;
+        }
         a {
-            color: #00ffcc;
+            color: #ff6f61;
             text-decoration: none;
         }
         a:hover {
@@ -65,43 +63,33 @@
     <header>
         <h1>Gestão de Risco em Operações</h1>
     </header>
-    <main>
-        <h2>Risco por Operação (1–2% do Capital)</h2>
-        <p>
-            Um dos pilares da gestão de risco é limitar o risco por operação a um máximo de 1 a 2% do seu capital. Isso significa que, em caso de perda, o impacto no seu patrimônio será mínimo e você terá mais flexibilidade para continuar operando. Esse limite ajuda a evitar perdas significativas e mantém a consistência nas decisões de entrada.
-        </p>
-
+    <div class="section">
+        <h2>Risco por Operação</h2>
+        <p>Em operações de mercado, é fundamental limitar o risco por operação a um pequeno percentual do capital total, geralmente entre 1% e 2%. Isso significa que, em cada operação, você deve estar disposto a perder no máximo 1% ou 2% do seu capital, caso a previsão não seja confirmada. Esse limite protege contra perdas significativas em operações que não saem conforme o planejado.</p>
+    </div>
+    <div class="section">
         <h2>Stop Loss e Take Profit</h2>
-        <p>
-            O stop loss é um limite de perda pré-definido que protege o investidor contra perdas excessivas. Já o take profit é o ponto onde você decide encerrar a operação com lucro. Ambos são ferramentas essenciais para disciplina e evitar emoções durante o mercado.
-        </p>
-
+        <p>O stop loss é uma ordem que limita as perdas ao fechar a posição quando o preço atinge um nível específico. Já o take profit é a ordem que define o ponto de lucro desejado, garantindo que você saia da operação com o resultado esperado. Essas ferramentas são essenciais para manter a disciplina e proteger o capital.</p>
+    </div>
+    <div class="section">
         <h2>Position Sizing</h2>
-        <p>
-            O position sizing refere-se ao tamanho da posição que você entra em cada operação. Ele deve ser calculado com base no risco por operação e no stop loss. Isso evita que você entre com posições muito grandes e fique exposto a perdas maiores do que o planejado.
-        </p>
-
+        <p>O position sizing refere-se ao tamanho da posição que você entra no mercado. Ele deve ser calculado com base no risco por operação e no stop loss. Por exemplo, se você tem um capital de R$100.000 e quer risco de 1%, com um stop loss de 50 pontos, você deve determinar o valor da posição que corresponda a essa regra, evitando exposição excessiva.</p>
+    </div>
+    <div class="section">
         <h2>Risco/Retorno</h2>
-        <p>
-            A proporção entre risco e retorno é uma métrica importante para avaliar a qualidade de uma operação. Um risco/retorno de 1:2 significa que você está disposto a perder 1 unidade para ganhar 2. Esse equilíbrio é vital para garantir que suas operações sejam sustentáveis a longo prazo.
-        </p>
-
+        <p>O risco/retorno é a relação entre o potencial de perda e o potencial de lucro de uma operação. Uma boa estratégia busca um risco/retorno de 1:2 ou maior, ou seja, para cada risco de 1 unidade, o retorno esperado é de 2 unidades. Isso aumenta a probabilidade de sucesso a longo prazo.</p>
+    </div>
+    <div class="section">
         <h2>Drawdown</h2>
-        <p>
-            O drawdown é a perda acumulada de capital em um período específico. Ele mede a volatilidade e o risco de uma estratégia. Um drawdown excessivo pode indicar que a estratégia não é robusta ou que a gestão de risco está inadequada.
-        </p>
-
+        <p>O drawdown é a perda acumulada de capital em um período, geralmente expressa como um percentual. Ele é uma medida da volatilidade e da exposição ao risco. Um drawdown controlado indica uma gestão de risco eficaz, enquanto um drawdown elevado pode indicar falta de disciplina.</p>
+    </div>
+    <div class="section">
         <h2>Por Que a Maioria Perde Dinheiro</h2>
-        <p>
-            A maioria dos traders perde dinheiro por falta de disciplina, falta de gestão de risco e emoção no mercado. Muitos entram com posições muito grandes, não definem stop loss ou take profit e não respeitam o risco por operação. Isso leva a perdas emocionais e ao colapso do capital.
-        </p>
-
-        <div class="aviso">
-            <p>
-                Este conteúdo é educacional e não constitui recomendação ou conselhos de investimento. As operações financeiras envolvem riscos e você deve buscar orientação profissional antes de investir.
-            </p>
-        </div>
-    </main>
+        <p>Muitos traders perdem dinheiro por falta de disciplina, emocionalidade e ausência de um plano de gestão de risco. A maioria entra no mercado sem definir limites de risco, sem planejar o stop loss ou o take profit, e sem controlar o tamanho das posições. Isso leva a perdas aceleradas e à falência de contas.</p>
+    </div>
+    <div class="aviso">
+        <p><strong>Aviso:</strong> Este conteúdo é educacional e não constitui recomendação ou conselho financeiro. As operações de mercado envolvem riscos e você deve buscar orientação profissional antes de investir.</p>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
