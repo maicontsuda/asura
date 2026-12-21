@@ -5,18 +5,20 @@
     <title>Análise de Nichos de Pequenos Negócios</title>
     <style>
         body {
-            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
             color: #f5f5f5;
+            margin: 0;
+            padding: 0;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px;
+            padding: 20px 0;
             text-align: center;
         }
-        h1 {
-            color: #ff9800;
+        header h1 {
+            color: #ffffff;
+            font-size: 2em;
         }
         main {
             padding: 20px;
@@ -25,23 +27,32 @@
             margin-bottom: 40px;
         }
         section h2 {
-            color: #ff9800;
-            margin-bottom: 10px;
+            color: #ffffff;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 5px;
         }
         section p {
             line-height: 1.6;
+        }
+        .content {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
         }
         footer {
             text-align: center;
             padding: 20px;
             background-color: #1e1e1e;
-            color: #aaa;
+            color: #888;
         }
         .error {
-            color: #e53935;
+            color: #ff4d4d;
         }
         .suggestion {
-            color: #4caf50;
+            color: #00ff88;
+        }
+        .script {
+            display: none;
         }
     </style>
 </head>
@@ -51,41 +62,57 @@
     </header>
     <main>
         <section>
-            <h2>Cafeterias</h2>
-            <p>Conteúdo necessário: histórias sobre o café, receitas, eventos, origem dos grãos, e diferenciais em relação a outras cafeterias. Erros comuns: falta de personalidade, excesso de informações técnicas, e ausência de engajamento com o público. Sugestão de pacote: conteúdo sobre cafés especiais, workshops de degustação, e stories sobre o dia a dia do empreendedor.</p>
+            <div class="content">
+                <h2>Cafeterias</h2>
+                <p>As cafeterias precisam de conteúdo que destaque a qualidade do café, a experiência do cliente e a atmosfera do ambiente. É importante destacar os ingredientes, a origem dos grãos e as opções de acompanhamentos. Erros comuns incluem falta de informações sobre o processo de preparo e não valorizar a experiência do cliente. Uma sugestão de pacote é incluir conteúdo sobre especialidades, receitas, e o impacto social do negócio.</p>
+            </div>
         </section>
         <section>
-            <h2>Docerias</h2>
-            <p>Conteúdo necessário: receitas exclusivas, histórias por trás dos doces, eventos temáticos, e diferenciais em relação a outras docerias. Erros comuns: excesso de foco em ingredientes e pouca interação com o cliente. Sugestão de pacote: conteúdo sobre ingredientes artesanais, tutoriais de confeitaria, e encontros com os clientes.</p>
+            <div class="content">
+                <h2>Docerias</h2>
+                <p>As docerias devem se concentrar em ingredientes naturais, receitas tradicionais e o processo de fabricação. Erros comuns incluem não destacar a frescor dos produtos e não explicar a origem dos ingredientes. Uma sugestão de pacote é incluir conteúdo sobre receitas exclusivas, ingredientes artesanais e a experiência de degustação.</p>
+            </div>
         </section>
         <section>
-            <h2>Floriculturas</h2>
-            <p>Conteúdo necessário: histórias sobre as flores, como escolher flores para diferentes ocasiões, eventos de plantas, e diferenciais em relação a outras floriculturas. Erros comuns: falta de foco em ocasiões específicas, e conteúdo genérico. Sugestão de pacote: conteúdo sobre ocasiões especiais, tutoriais de jardinagem, e stories sobre o dia a dia da floricultura.</p>
+            <div class="content">
+                <h2>Floriculturas</h2>
+                <p>As floriculturas precisam de conteúdo que explore a beleza e o significado das flores, além de destacar os serviços de decoração e presente. Erros comuns incluem não explicar a origem das flores e não valorizar a personalização. Uma sugestão de pacote é incluir conteúdo sobre decorações de eventos, significados florais e serviços personalizados.</p>
+            </div>
         </section>
         <section>
-            <h2>Estúdios de Tatuagem</h2>
-            <p>Conteúdo necessário: histórias sobre os clientes, artes e estilos, processos de tatuagem, e diferenciais em relação a outros estúdios. Erros comuns: falta de transparência sobre o processo, e excesso de foco em imagens. Sugestão de pacote: conteúdo sobre artes, tutoriais de cuidados com tatuagens, e stories sobre clientes.</p>
+            <div class="content">
+                <h2>Estúdios de Tatuagem</h2>
+                <p>Os estúdios de tatuagem devem se concentrar em artes, estilo e a história das tatuagens. Erros comuns incluem não explicar o processo de tatuar e não destacar a experiência do cliente. Uma sugestão de pacote é incluir conteúdo sobre estilos de tatuagem, técnicas e a importância da personalização.</p>
+            </div>
         </section>
         <section>
-            <h2>Barbearias</h2>
-            <p>Conteúdo necessário: histórias sobre os clientes, técnicas de corte, produtos usados, e diferenciais em relação a outras barbearias. Erros comuns: falta de engajamento com o público e conteúdo genérico. Sugestão de pacote: conteúdo sobre estilos de cabelo, tutoriais de cuidados com barba, e stories sobre o dia a dia da barbearia.</p>
+            <div class="content">
+                <h2>Barbearias</h2>
+                <p>As barbearias devem oferecer conteúdo sobre produtos, técnicas de corte e experiência do cliente. Erros comuns incluem não explicar os produtos usados e não valorizar o serviço de cuidados. Uma sugestão de pacote é incluir conteúdo sobre produtos premium, técnicas de corte e a importância da experiência de barbearia.</p>
+            </div>
         </section>
         <section>
-            <h2>Petshops</h2>
-            <p>Conteúdo necessário: histórias sobre os pets, cuidados com animais, eventos para donos, e diferenciais em relação a outros petshops. Erros comuns: falta de foco em bem-estar animal, e conteúdo excessivamente técnico. Sugestão de pacote: conteúdo sobre saúde dos animais, tutoriais de treinamento, e stories sobre os pets da loja.</p>
+            <div class="content">
+                <h2>Petshops</h2>
+                <p>Os petshops devem se concentrar em bem-estar animal, produtos e serviços de cuidado. Erros comuns incluem não explicar os benefícios dos produtos e não valorizar a experiência do pet. Uma sugestão de pacote é incluir conteúdo sobre produtos naturais, cuidados com pets e a importância da saúde animal.</p>
+            </div>
         </section>
         <section>
-            <h2>Personal Trainers</h2>
-            <p>Conteúdo necessário: histórias sobre clientes, treinos personalizados, alimentação, e diferenciais em relação a outros treinadores. Erros comuns: excesso de foco em exercícios e pouca atenção à alimentação. Sugestão de pacote: conteúdo sobre planos de treino, tutoriais de alimentação, e stories sobre o progresso dos clientes.</p>
+            <div class="content">
+                <h2>Personal Trainers</h2>
+                <p>Os personal trainers devem se concentrar em resultados, planos personalizados e saúde. Erros comuns incluem não explicar os benefícios dos treinos e não destacar a experiência do cliente. Uma sugestão de pacote é incluir conteúdo sobre planos personalizados, resultados reais e a importância da motivação.</p>
+            </div>
         </section>
         <section>
-            <h2>Lojas Vintage</h2>
-            <p>Conteúdo necessário: histórias sobre os itens, origens dos objetos, eventos de troca, e diferenciais em relação a outras lojas. Erros comuns: falta de personalidade, e conteúdo genérico. Sugestão de pacote: conteúdo sobre história dos itens, tutoriais de cuidado com peças vintage, e stories sobre os clientes.</p>
+            <div class="content">
+                <h2>Lojas Vintage</h2>
+                <p>As lojas vintage precisam de conteúdo que explore a história dos produtos, a autenticidade e a experiência de compra. Erros comuns incluem não explicar a origem dos itens e não valorizar a narrativa do produto. Uma sugestão de pacote é incluir conteúdo sobre história dos itens, autenticidade e a experiência de compra.</p>
+            </div>
         </section>
     </main>
     <footer>
         <p>© 2025 - Todos os direitos reservados</p>
     </footer>
-    <script src="/assets/visit.js" defer></script>
+    <script src="/assets/visit.js" defer class="script"></script>
 </body>
 </html>
