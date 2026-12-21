@@ -6,7 +6,7 @@
     <style>
         body {
             background-color: #121212;
-            color: #f0f0f0;
+            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
@@ -17,24 +17,23 @@
             text-align: center;
         }
         h1 {
-            margin: 0;
+            color: #ffffff;
             font-size: 2em;
         }
-        .aviso {
-            background-color: #2a2a2a;
-            border: 1px solid #555;
-            padding: 15px;
-            margin: 20px 0;
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #1e1e1e;
             border-radius: 8px;
-            font-style: italic;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin: 30px 0;
+            margin-bottom: 30px;
         }
         th, td {
-            border: 1px solid #444;
+            border: 1px solid #555;
             padding: 12px;
             text-align: center;
         }
@@ -42,17 +41,25 @@
             background-color: #2a2a2a;
         }
         tr:nth-child(even) {
-            background-color: #1a1a1a;
+            background-color: #2a2a2a;
         }
-        .descricao {
-            margin: 20px 0;
+        .aviso {
+            background-color: #1e1e1e;
+            border: 1px solid #555;
+            padding: 15px;
+            margin-top: 30px;
+            border-left: 5px solid #ff4d4d;
+            border-radius: 6px;
+        }
+        .aviso p {
             font-size: 1.1em;
+            margin: 0;
         }
         footer {
             text-align: center;
             padding: 20px;
             font-size: 0.9em;
-            color: #aaa;
+            color: #888;
         }
         script {
             display: none;
@@ -63,71 +70,70 @@
     <header>
         <h1>Comparação entre Forex, Ações e Cripto</h1>
     </header>
-    <div class="aviso">
-        Este conteúdo é educacional e não constitui recomendação de investimento. Consulte um profissional antes de tomar decisões financeiras.
-    </div>
-    <div class="descricao">
-        A comparação entre Forex, Ações e Cripto é fundamental para investidores que buscam entender os diferentes mercados financeiros. Cada um apresenta características únicas em termos de liquidez, volatilidade, horário de negociação, alavancagem, riscos e regulamentação.
-    </div>
-    <table>
-        <thead>
-            <tr>
-                <th>Característica</th>
-                <th>Forex</th>
-                <th>Ações</th>
-                <th>Cripto</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Liquidez</td>
-                <td>Extremamente líquido, com grandes volumes de negociação</td>
-                <td>Líquido, mas depende do mercado e da empresa</td>
-                <td>Variável, geralmente menor que o Forex</td>
-            </tr>
-            <tr>
-                <td>Volatilidade</td>
-                <td>Alta, influenciada por fatores macroeconômicos</td>
-                <td>Média, depende da empresa e do setor</td>
-                <td>Extremamente alta, com variações bruscas</td>
-            </tr>
-            <tr>
-                <td>Horário de Negociação</td>
-                <td>24 horas por dia, 5 dias por semana</td>
-                <td>Segunda à sexta, 9h às 17h (horário de Nova York)</td>
-                <td>24 horas por dia, 7 dias por semana</td>
-            </tr>
-            <tr>
-                <td>Alavancagem Típica</td>
-                <td>1:50 a 1:100</td>
-                <td>1:5 a 1:10</td>
-                <td>1:20 a 1:100 (variável conforme regulador)</td>
-            </tr>
-            <tr>
-                <td>Riscos</td>
-                <td>Alto, devido à volatilidade e alavancagem</td>
-                <td>Médio, dependendo do setor e da empresa</td>
-                <td>Extremamente alto, com risco de perda total</td>
-            </tr>
-            <tr>
-                <td>Regulamentação</td>
-                <td>Global, regulada por bancos centrais e autoridades financeiras</td>
-                <td>Regulada por comissões de valores mobiliários</td>
-                <td>Variável, com reguladores regionais e de cripto</td>
-            </tr>
-            <tr>
-                <td>Perfil Adequado</td>
-                <td>Investidores com experiência e tolerância a risco</td>
-                <td>Investidores com horizonte médio a longo</td>
-                <td>Investidores com alto risco tolerância e diversificação</td>
-            </tr>
-        </tbody>
-    </table>
-    <div class="descricao">
-        Cada mercado oferece oportunidades e riscos distintos. A escolha depende do perfil do investidor, objetivos e tolerância ao risco. É essencial realizar uma análise cuidadosa e buscar orientação profissional.
+    <div class="container">
+        <p>Os mercados financeiros oferecem diversas oportunidades de investimento, cada um com características distintas. A seguir, uma comparação entre Forex, Ações e Cripto com base em critérios como liquidez, volatilidade, horário, alavancagem típica, riscos, regulamentação e perfil adequado.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Forex</th>
+                    <th>Ações</th>
+                    <th>Cripto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Liquidez</strong></td>
+                    <td>Alta, devido à alta demanda global.</td>
+                    <td>Alta, especialmente em grandes bolsas.</td>
+                    <td>Média a alta, dependendo da moeda.</td>
+                </tr>
+                <tr>
+                    <td><strong>Volatilidade</strong></td>
+                    <td>Média a alta, influenciada por notícias geopolíticas.</td>
+                    <td>Média, varia conforme ações e setor.</td>
+                    <td>Alta, especialmente em curto prazo.</td>
+                </tr>
+                <tr>
+                    <td><strong>Horário</strong></td>
+                    <td>24 horas por dia, 5 dias por semana.</td>
+                    <td>Horário de mercado das bolsas (ex: NYSE, B3).</td>
+                    <td>24 horas por dia, 7 dias por semana.</td>
+                </tr>
+                <tr>
+                    <td><strong>Alavancagem Típica</strong></td>
+                    <td>1:100 a 1:500.</td>
+                    <td>1:10 a 1:50.</td>
+                    <td>1:10 a 1:100.</td>
+                </tr>
+                <tr>
+                    <td><strong>Riscos</strong></td>
+                    <td>Altos devido à alavancagem e fatores macroeconômicos.</td>
+                    <td>Médios, dependendo da empresa e setor.</td>
+                    <td>Altos, especialmente em curto prazo.</td>
+                </tr>
+                <tr>
+                    <td><strong>Regulamentação</strong></td>
+                    <td>Regulamentada por bancos centrais e autoridades financeiras.</td>
+                    <td>Regulamentada por bolsas e órgãos de proteção de investidores.</td>
+                    <td>Varia conforme o país e exchanges, muitas vezes menos regulamentadas.</td>
+                </tr>
+                <tr>
+                    <td><strong>Perfil Adequado</strong></td>
+                    <td>Investidores com maior tolerância ao risco e horizonte de médio a longo prazo.</td>
+                    <td>Investidores que buscam crescimento contínuo e diversificação.</td>
+                    <td>Investidores com alto conhecimento e tolerância ao risco, geralmente de curto prazo.</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="aviso">
+            <p><strong>Aviso:</strong> O conteúdo aqui apresentado é educacional e não constitui recomendação de investimento. As decisões de investimento devem ser tomadas com base em pesquisa própria e orientação profissional.</p>
+        </div>
     </div>
     <footer>
-        © 2025 - Informações educacionais. Não é recomendação de investimento.
+        &copy; 2025 - Conteúdo Educacional
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
