@@ -1,136 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Glossário de Termos de Mercado</title>
+    <title>Glossário de Mercado</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f1f1f1;
+            color: #FFFFFF;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
-        header {
-            background-color: #1e1e1e;
+        .container {
+            max-width: 800px;
+            width: 100%;
             padding: 20px;
-            text-align: center;
+            background-color: #222222;
+            border-radius: 8px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
         }
         h1 {
-            margin: 0;
-            font-size: 2em;
+            text-align: center;
+            margin-bottom: 20px;
         }
-        main {
-            padding: 20px;
+        .glossario-item {
+            margin-bottom: 20px;
         }
-        .termo {
-            margin-bottom: 25px;
-        }
-        .termo h2 {
-            font-size: 1.2em;
+        .glossario-item h2 {
+            font-size: 18px;
             margin-bottom: 5px;
         }
-        .termo p {
-            font-size: 1em;
-            line-height: 1.6;
+        .glossario-item p {
+            font-size: 14px;
+            margin-bottom: 5px;
         }
-        footer {
-            background-color: #1e1e1e;
-            padding: 15px;
-            text-align: center;
-            font-size: 0.9em;
-            color: #aaa;
-        }
-        script {
-            display: none;
+        .glossario-item span {
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Glossário de Termos de Mercado</h1>
-    </header>
-    <main>
-        <div class="termo">
-            <h2>Pip</h2>
-            <p>Unidade de medida de movimento de preços em forex. Representa 0,0001 em pares como EUR/USD. Exemplo: EUR/USD move de 1,1200 para 1,1205 = 5 pips.</p>
+    <div class="container">
+        <h1>Glossário de Mercado</h1>
+        <div class="glossario-item">
+            <h2><span>pip</span></h2>
+            <p>Pequena unidade de mudança no valor de um par de moedas. Por exemplo, 1 pip é igual a 0,0001 no par de moedas USD/JPY.</p>
         </div>
-        <div class="termo">
-            <h2>Spread</h2>
-            <p>Diferença entre o preço de compra e venda de uma moeda. Exemplo: EUR/USD com spread de 1,5 pip significa que o comprador paga 1,5 pip a mais.</p>
+        <div class="glossario-item">
+            <h2><span>spread</span></h2>
+            <p>A diferença entre o preço de compra e venda de uma moeda. Também chamado de margem de comércio.</p>
         </div>
-        <div class="term"">
-            <h2>Lote</h2>
-            <p>Unidade de trading. 1 lote = 100.000 unidades da moeda base. Exemplo: comprar 1 lote de EUR/USD = 100.000 EUR.</p>
+        <div class="glossario-item">
+            <h2><span>lote</span></h2>
+            <p>A quantidade mínima de moedas que pode ser negociada em uma transação.</p>
         </div>
-        <div class="termo">
-            <h2>Alavancagem</h2>
-            <p>Multiplicador que permite investir com capital menor. Exemplo: alavancagem de 1:100 significa que o investidor pode controlar 100 vezes o valor do capital.</p>
+        <div class="glossario-item">
+            <h2><span>alavancagem</span></h2>
+            <p>O uso de empréstimos para aumentar o tamanho do investimento. Por exemplo, 1:100 alavancagem significa que o investimento real é 1% do tamanho total do comércio.</p>
         </div>
-        <div class="termo">
-            <h2>Margem</h2>
-            <p>Capital que o trader deposita como garantia para operações. Exemplo: para 1 lote com alavancagem 1:100, a margem necessária é de 1.000 USD.</p>
+        <div class="glossario-item">
+            <h2><span>margin</span></h2>
+            <p>O depósito exigido para abrir uma posição em um comércio.</p>
         </div>
-        <div class="termo">
-            <h2>Stop</h2>
-            <p>Ordem que limita perdas ao definir um preço de venda automática. Exemplo: se o preço cai para 1,1200, o stop vende automaticamente.</p>
+        <div class="glossario-item">
+            <h2><span>stop</span></h2>
+            <p>Uma ordem para fechar uma posição se o preço atingir um determinado nível.</p>
         </div>
-        <div class="termo">
-            <h2>Take Profit</h2>
-            <p>Ordem que limita ganhos ao definir um preço de venda automática. Exemplo: se o preço sobe para 1,1300, o take profit vende automaticamente.</p>
+        <div class="glossario-item">
+            <h2><span>take profit</span></h2>
+            <p>Uma ordem para fechar uma posição se o preço atingir um determinado nível de lucro.</p>
         </div>
-        <div class="termo">
-            <h2>Long</h2>
-            <p>Operação de compra para aproveitar uma tendência de alta. Exemplo: comprar EUR/USD se acredita que o preço vai subir.</p>
+        <div class="glossario-item">
+            <h2><span>long</span></h2>
+            <p>Uma posição que espera que o preço suba.</p>
         </div>
-        <div class="termo">
-            <h2>Short</h2>
-            <p>Operação de venda para aproveitar uma tendência de baixa. Exemplo: vender EUR/USD se acredita que o preço vai cair.</p>
+        <div class="glossario-item">
+            <h2><span>short</span></h2>
+            <p>Uma posição que espera que o preço caia.</p>
         </div>
-        <div class="termo">
-            <h2>Gap</h2>
-            <p>Salto brusco de preços entre fechamento de uma sessão e abertura da próxima. Exemplo: EUR/USD abre em 1,1250 após fechar em 1,1200.</p>
+        <div class="glossario-item">
+            <h2><span>gap</span></h2>
+            <p>Uma diferença de preço entre o fechamento de um dia e o abertura do próximo, geralmente causada por eventos imprevistos.</p>
         </div>
-        <div class="termo">
-            <h2>Volume</h2>
-            <p>Quantidade de negociações em um determinado período. Exemplo: volume elevado em EUR/USD pode indicar forte movimento de preços.</p>
+        <div class="glossario-item">
+            <h2><span>volume</span></h2>
+            <p>A quantidade total de moedas negociadas em um período de tempo.</p>
         </div>
-        <div class="termo">
-            <h2>RSI</h2>
-            <p>Índice de Força Relativa que mede a força de uma tendência. Exemplo: RSI acima de 70 indica sobrecompra.</p>
+        <div class="glossario-item">
+            <h2><span>RSI</span></h2>
+            <p>O indicador RSI (Índice de Força Relativa) é usado para identificar o momento de compra ou venda.</p>
         </div>
-        <div class="termo">
-            <h2>MACD</h2>
-            <p>Indicador que compara médias móveis para identificar tendências. Exemplo: MACD cruzando a linha zero pode indicar reversão.</p>
+        <div class="glossario-item">
+            <h2><span>MACD</span></h2>
+            <p>O MACD (Movimento Médio Convergência Divergência) é usado para identificar tendências de mercado.</p>
         </div>
-        <div class="termo">
-            <h2>Suporte</h2>
-            <p>Nível de preço onde o mercado tende a encontrar demanda. Exemplo: preço cai até 1,1200 e inicia uma tendência de alta.</p>
+        <div class="glossario-item">
+            <h2><span>suporte</span></h2>
+            <p>O nível de preço abaixo do qual o preço é menos provável de cair.</p>
         </div>
-        <div class="termo">
-            <h2>Resistência</h2>
-            <p>Nível de preço onde o mercado tende a encontrar oferta. Exemplo: preço sobe até 1,1300 e inicia uma tendência de baixa.</p>
+        <div class="glossario-item">
+            <h2><span>resistência</span></h2>
+            <p>O nível de preço acima do qual o preço é menos provável de subir.</p>
         </div>
-        <div class="termo">
-            <h2>Drawdown</h2>
-            <p>Perda percentual de capital em relação ao valor máximo atingido. Exemplo: drawdown de 20% significa que o capital caiu 20% de seu pico.</p>
+        <div class="glossario-item">
+            <h2><span>drawdown</span></h2>
+            <p>A diminuição contínua do valor de uma posição ou carteira.</p>
         </div>
-        <div class="termo">
-            <h2>Equity</h2>
-            <p>Valor total do portfólio, incluindo lucros e perdas. Exemplo: equity de 10.000 USD significa que o trader tem 10.000 USD no total.</p>
+        <div class="glossario-item">
+            <h2><span>equity</span></h2>
+            <p>O valor total da conta, incluindo depósitos, lucros e perdas.</p>
         </div>
-        <div class="termo">
-            <h2>Margem Livre</h2>
-            <p>Valor disponível para novas operações. Exemplo: margem livre de 5.000 USD significa que o trader pode usar esse valor para novas operações.</p>
+        <div class="glossario-item">
+            <h2><span>margin livre</span></h2>
+            <p>O valor da conta disponível para novas posições.</p>
         </div>
-        <div class="termo">
-            <h2>Ordem Limitada</h2>
-            <p>Ordem que é executada apenas a um preço específico. Exemplo: comprar EUR/USD a 1,1200 se o preço atingir esse nível.</p>
+        <div class="glossario-item">
+            <h2><span>ordem limitada</span></h2>
+            <p>Uma ordem para entrar no mercado a um preço específico ou melhor.</p>
         </div>
-    </main>
-    <footer>
-        &copy; 2025 Glossário de Mercado
-    </footer>
+        <div class="glossario-item">
+            <h2><span>spread</span></h2>
+            <p>A diferença entre o preço de compra e venda de uma moeda. Também chamado de margem de comércio.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing trade</span></h2>
+            <p>Uma estratégia de comércio a curto prazo que visa lucros com movimentos de curto prazo.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing high</span></h2>
+            <p>O maior nível de preço atingido em um período de tempo.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing low</span></h2>
+            <p>O menor nível de preço atingido em um período de tempo.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>forex</span></h2>
+            <p>O mercado de câmbio global, onde moedas são negociadas.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>spread betting</span></h2>
+            <p>O comércio de preços de mercado sem posse real das moedas.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>day trade</span></h2>
+            <p>Uma estratégia de comércio a curto prazo que envolve a abertura e fechamento de posições no mesmo dia.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing trade</span></h2>
+            <p>Uma estratégia de comércio a curto prazo que visa lucros com movimentos de curto prazo.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing high</span></h2>
+            <p>O maior nível de preço atingido em um período de tempo.</p>
+        </div>
+        <div class="glossario-item">
+            <h2><span>swing low</span></h2>
+            <p>O menor nível de preço atingido em um período de tempo.</p>
+        </div>
+    </div>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
