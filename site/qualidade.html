@@ -6,9 +6,9 @@
     <style>
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #f5f5f5;
             line-height: 1.6;
         }
         header {
@@ -18,44 +18,58 @@
         }
         header h1 {
             margin: 0;
-            font-size: 2em;
-        }
-        main {
-            padding: 20px;
-            max-width: 1000px;
-            margin: auto;
+            font-size: 2.5em;
+            color: #ffffff;
         }
         section {
-            margin-bottom: 40px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+            border-bottom: 1px solid #333;
         }
         h2 {
             color: #ffffff;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
         }
         h3 {
             color: #cccccc;
-            margin-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 10px;
         }
         ul {
+            list-style-type: disc;
             padding-left: 20px;
         }
         li {
-            margin-bottom: 8px;
-        }
-        .erro {
-            color: #ff4d4d;
-        }
-        .revisao {
-            color: #00ff88;
+            margin-bottom: 10px;
         }
         footer {
             text-align: center;
             padding: 20px 0;
-            font-size: 0.9em;
+            background-color: #1e1e1e;
             color: #888;
         }
-        script {
-            display: none;
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .checklist {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .checklist h3 {
+            color: #ffffff;
+        }
+        .checklist ul {
+            padding-left: 20px;
+        }
+        .checklist li {
+            margin-bottom: 10px;
         }
     </style>
 </head>
@@ -63,93 +77,63 @@
     <header>
         <h1>Checklist de Qualidade para Serviços do Asura</h1>
     </header>
-    <main>
-        <section>
-            <h2>Landing Page</h2>
-            <h3>Critérios de Aceite</h3>
+    <section>
+        <h2>Checklist de Qualidade para Cada Serviço do Asura</h2>
+        <p>Para garantir que os serviços do Asura sejam entregues com a máxima qualidade, é essencial seguir um checklist rigoroso. Abaixo estão os critérios de aceite, erros comuns e orientações para revisão de cada serviço.</p>
+        
+        <div class="checklist">
+            <h3>Landing Page</h3>
             <ul>
-                <li>Clareza na proposta do serviço e chamada para ação.</li>
-                <li>Design responsivo e compatível com todos os dispositivos.</li>
-                <li>Conteúdo otimizado para SEO e conversão.</li>
-                <li>Links internos e externos funcionais.</li>
-                <li>Imagens de alta qualidade e relevantes.</li>
+                <li>Conteúdo claro e direto, com foco no objetivo do visitante.</li>
+                <li>Chamada para ação (CTA) visível e bem posicionada.</li>
+                <li>Elementos visuais alinhados com a identidade da marca.</li>
+                <li>Formulário de contato ou cadastro com campos relevantes.</li>
+                <li>Responsividade para todos os dispositivos.</li>
+                <li>Erros comuns: texto excessivo, CTA pouco destacada, falta de imagens ou vídeos.</li>
+                <li>Revisar: legibilidade, coerência, velocidade de carregamento e experiência do usuário.</li>
             </ul>
-            <h3>Erros Comuns a Evitar</h3>
+        </div>
+        
+        <div class="checklist">
+            <h3>Texto de Apresentação</h3>
             <ul>
-                <li>Texto muito longo sem parágrafos.</li>
-                <li>Elementos visuais sem propósito.</li>
-                <li>Falta de CTA claro e direcionado.</li>
-                <li>Erros de formatação e inconsistências de estilo.</li>
+                <li>Objetivo claro, direcionado ao público-alvo.</li>
+                <li>Tom de linguagem adequado ao público (formal, informal, técnico, etc.).</li>
+                <li>Construção do personagem ou produto com clareza e impacto.</li>
+                <li>Uso de palavras-chave estratégicas.</li>
+                <li>Erros comuns: linguagem ambígua, falta de foco, excesso de informações.</li>
+                <li>Revisar: coerência, clareza, tom adequado e impacto emocional.</li>
             </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li>Verifique a usabilidade e navegação.</li>
-                <li>Teste todos os links e formulários.</li>
-                <li>Confirme a compatibilidade com navegadores.</li>
-                <li>Reveja o conteúdo para clareza e coerência.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Texto de Apresentação</h2>
-            <h3>Critérios de Aceite</h3>
-            <ul>
-                <li>Clareza, objetividade e linguagem direta.</li>
-                <li>Tom profissional e alinhado ao público-alvo.</li>
-                <li>Conteúdo estruturado com introdução, corpo e conclusão.</li>
-                <li>Evita jargões excessivos ou linguagem informal.</li>
-            </ul>
-            <h3>Erros Comuns a Evitar</h3>
-            <ul>
-                <li>Frases ambíguas ou repetitivas.</li>
-                <li>Erros gramaticais ou de pontuação.</li>
-                <li>Falta de foco e desorganização do conteúdo.</li>
-                <li>Uso excessivo de palavras técnicas sem explicação.</li>
-            </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li>Leia o texto em voz alta para identificar falhas.</li>
-                <li>Verifique a coesão e a lógica do conteúdo.</li>
-                <li>Reveja a gramática e a pontuação.</li>
-                <li>Confirme que o tom está alinhado ao público-alvo.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Revisão de Texto</h2>
-            <h3>Critérios de Aceite</h3>
+        </div>
+        
+        <div class="checklist">
+            <h3>Revisão de Texto</h3>
             <ul>
                 <li>Correção de erros gramaticais, ortográficos e de pontuação.</li>
-                <li>Ajuste de estrutura e coesão do conteúdo.</li>
-                <li>Revisão de tom, estilo e clareza.</li>
-                <li>Revisão de termos técnicos e uso adequado de palavras.</li>
+                <li>Verificação de consistência de termos e estilo.</li>
+                <li>Revisão de estrutura e fluxo do texto.</li>
+                <li>Adaptação do tom e estilo conforme o contexto.</li>
+                <li>Erros comuns: inconsistências, erros de gramática, falta de coerência.</li>
+                <li>Revisar: rascunho, revisão em voz alta, verificação de concordância e clareza.</li>
             </ul>
-            <h3>Erros Comuns a Evitar</h3>
+        </div>
+        
+        <div class="checklist">
+            <h3>5 Ideias de Conteúdo</h3>
             <ul>
-                <li>Revisão superficial sem análise do contexto.</li>
-                <li>Ignorar a necessidade de alinhamento com a marca.</li>
-                <li>Erros de formatação e estilo inconsistente.</li>
-                <li>Revisão sem compreensão do público-alvo.</li>
+                <li>Artigo informativo com dados e estatísticas relevantes.</li>
+                <li>Guia prático para um público específico (ex: iniciantes em marketing digital).</li>
+                <li>Case de sucesso com resultados mensuráveis.</li>
+                <li>Comparativo entre produtos ou serviços.</li>
+                <li>Conteúdo educativo com dicas e tutoriais.</li>
+                <li>Erros comuns: falta de originalidade, dados desatualizados, falta de foco.</li>
+                <li>Revisar: relevância, originalidade, qualidade dos dados e engajamento do leitor.</li>
             </ul>
-            <h3>Como Revisar Antes de Entregar</h3>
-            <ul>
-                <li>Realize uma revisão de estilo e tom.</li>
-                <li>Verifique a coerência e a lógica do conteúdo.</li>
-                <li>Confirme que o texto atende aos objetivos do cliente.</li>
-                <li>Reveja todas as formatações e elementos visuais.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>5 Ideias de Conteúdo</h2>
-            <ul>
-                <li><strong>Blog de Dicas de Marketing Digital</strong> – Conteúdo educativo e prático.</li>
-                <li><strong>Guia de Como Criar uma Landing Page</strong> – Conteúdo informativo e orientado para iniciantes.</li>
-                <li><strong>Case de Sucesso de Campanha Digital</strong> – Conteúdo com impacto e storytelling.</li>
-                <li><strong>Artigo sobre Tendências de Marketing em 2024</strong> – Conteúdo estratégico e atualizado.</li>
-                <li><strong>Webinar sobre Como Melhorar o Engajamento do Público</strong> – Conteúdo interativo e envolvente.</li>
-            </ul>
-        </section>
-    </main>
+        </div>
+    </section>
     <footer>
-        &copy; 2025 Asura. Todos os direitos reservados.
+        <p>© 2025 Asura - Todos os direitos reservados.</p>
+        <p><a href="#">Política de Privacidade</a> | <a href="#">Termos de Serviço</a></p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
