@@ -7,49 +7,63 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #ffffff;
+            color: #e0e0e0;
             margin: 0;
             padding: 0;
         }
         header {
             background-color: #1e1e1e;
-            padding: 20px 0;
+            padding: 20px;
             text-align: center;
         }
         h1 {
-            font-size: 2.5rem;
-            margin: 0;
+            color: #ffffff;
+            font-size: 2.5em;
         }
-        main {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
+        section {
+            margin: 30px auto;
+            max-width: 900px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
         }
         h2 {
-            font-size: 1.5rem;
-            margin-top: 40px;
-        }
-        p {
-            font-size: 1rem;
-            line-height: 1.6;
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-top: 30px;
         }
         ul {
-            margin: 20px 0;
-            padding-left: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
         li {
-            margin-bottom: 10px;
+            margin-bottom: 15px;
         }
-        .highlight {
+        li::before {
+            content: "✓";
+            color: #4caf50;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .alert {
             background-color: #2e2e2e;
-            padding: 10px;
+            border-left: 5px solid #ff4081;
+            padding: 15px;
+            margin: 25px 0;
             border-radius: 8px;
+        }
+        .alert h3 {
+            color: #ff4081;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            font-size: 0.9rem;
+            margin-top: 50px;
+            font-size: 0.9em;
             color: #888;
+        }
+        .highlight {
+            color: #ff4081;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -57,35 +71,42 @@
     <header>
         <h1>Checklist de SEO Básico para Landing Page</h1>
     </header>
-    <main>
+
+    <section>
         <h2>1. Title Tag</h2>
-        <p>O título da página é o primeiro elemento que aparece nos resultados de busca. Ele deve ser conciso, incluir palavras-chave relevantes e atrair o usuário. Exemplo: "Serviços de Marketing Digital - Crie sua Landing Page"</p>
+        <p>O título da página deve ser curto, direto e incluir palavras-chave relevantes. Ele aparece no resultado de busca e influencia a taxa de clique. Exemplo: "Melhor Plano de Marketing Digital em 2025 | [Seu Nome]"</p>
 
         <h2>2. Meta Description</h2>
-        <p>A meta description é um resumo da página e aparece abaixo do título nos resultados de busca. Deve ser única, estar entre 155 e 160 caracteres e conter palavras-chave. Exemplo: "Descubra como criar uma landing page eficaz com SEO otimizado. Saiba quais são os passos essenciais para aumentar o tráfego e converter visitantes."</p>
+        <p>A meta description é um resumo do conteúdo da página. Deve ter entre 155 e 160 caracteres e conter palavras-chave. Exemplo: "Descubra o melhor plano de marketing digital em 2025 com estratégias comprovadas e resultados reais. Saiba como começar hoje."</p>
 
-        <h2>3. Headings</h2>
-        <p>Use headings de H1 a H6 de forma hierárquica. O H1 deve ser único e estar relacionado ao conteúdo da página. Headings devem conter palavras-chave e ser usados para melhorar a legibilidade.</p>
+        <h2>3. Headings (H1, H2, H3)</h2>
+        <p>Use H1 para o título principal e H2, H3 para seções. Evite repetir palavras-chave e mantenha a estrutura hierárquica clara e lógica.</p>
 
-        <h2>4. Texto Alternativo</h2>
-        <p>Todo imagem deve ter texto alternativo descritivo. Isso ajuda o motor de busca a entender o conteúdo da imagem e também beneficia os usuários com acessibilidade. Exemplo: "Foto de um site de marketing digital com banner de destaque."</p>
+        <h2>4. Texto Alternativo (Alt Text)</h2>
+        <p>Todo imagem deve ter texto alternativo descritivo e relevante. Isso melhora a acessibilidade e ajuda os motores de busca a entender o conteúdo da imagem.</p>
 
         <h2>5. Velocidade de Carregamento</h2>
-        <p>O tempo de carregamento da página é um fator importante para o SEO. Use imagens otimizadas, minimize o uso de scripts e evite o excesso de elementos. Ferramentas como Google PageSpeed Insights podem ajudar a medir e melhorar a velocidade.</p>
+        <p>Optimize imagens, use CDNs e minimize código para garantir que a página carregue em menos de 3 segundos. Ferramentas como Google PageSpeed Insights ajudam a identificar gargalos.</p>
 
         <h2>6. Links Internos</h2>
-        <p>Links internos ajudam a navegação do usuário e distribuem a autoridade da página. Use-os para conectar conteúdo relevante e melhorar a experiência do usuário. Exemplo: "Saiba mais sobre SEO na nossa página de dicas."</p>
+        <p>Conecte páginas relevantes dentro do site para melhorar a navegação e a autoridade do conteúdo. Por exemplo, vincule a seção de "Benefícios" para a página de "Planos" se for relevante.</p>
 
-        <h2>7. O que NÃO Fazer</h2>
-        <p>Evite o uso de palavras-chave em excesso, conhecido como "keyword stuffing". Não utilize meta tags duplicadas, evite conteúdo duplicado e não coloque links de afiliados sem contexto relevante.</p>
-
-        <div class="highlight">
-            <p>Um bom SEO não é apenas sobre otimizar para motores de busca, mas também sobre melhorar a experiência do usuário. Sempre mantenha o conteúdo relevante, claro e útil.</p>
+        <div class="alert">
+            <h3>⚠️ O que NÃO fazer</h3>
+            <ul>
+                <li>Não use palavras-chave de forma excessiva (keyword stuffing).</li>
+                <li>Não duplique conteúdo ou meta tags.</li>
+                <li>Não deixe a página carregar demais; evite imagens não otimizadas.</li>
+                <li>Não ignore a acessibilidade; sempre inclua texto alternativo.</li>
+                <li>Não crie links internos sem propósito ou relevância.</li>
+            </ul>
         </div>
-    </main>
+    </section>
+
     <footer>
-        &copy; 2025 - Checklist de SEO Básico para Landing Page
+        &copy; 2025 - Checklist SEO Básico para Landing Page. Todos os direitos reservados.
     </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
