@@ -2,167 +2,208 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Glossário de Mercado</title>
+    <title>Glossário de Termos de Mercado</title>
     <style>
         body {
             background-color: #121212;
-            color: #FFFFFF;
+            color: #ffffff;
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
         }
-        .container {
-            max-width: 800px;
-            width: 100%;
-            padding: 20px;
-            background-color: #222222;
-            border-radius: 8px;
-            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+        header {
+            background-color: #212121;
+            padding: 1rem;
+            text-align: center;
         }
         h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        main {
+            padding: 1rem;
+        }
+        .glossario {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .termo {
+            background-color: #333333;
+            padding: 1rem;
+            border-radius: 5px;
+            box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+        }
+        .termo h2 {
+            margin: 0 0 0.5rem;
+            font-size: 1.5rem;
+        }
+        .termo p {
+            margin: 0;
+            font-size: 1rem;
+        }
+        footer {
+            background-color: #212121;
             text-align: center;
-            margin-bottom: 20px;
-        }
-        .glossario-item {
-            margin-bottom: 20px;
-        }
-        .glossario-item h2 {
-            font-size: 18px;
-            margin-bottom: 5px;
-        }
-        .glossario-item p {
-            font-size: 14px;
-            margin-bottom: 5px;
-        }
-        .glossario-item span {
-            font-weight: bold;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Glossário de Mercado</h1>
-        <div class="glossario-item">
-            <h2><span>pip</span></h2>
-            <p>Pequena unidade de mudança no valor de um par de moedas. Por exemplo, 1 pip é igual a 0,0001 no par de moedas USD/JPY.</p>
+    <header>
+        <h1>Glossário de Termos de Mercado</h1>
+    </header>
+    <main>
+        <div class="glossario">
+            <div class="termo">
+                <h2>Pip</h2>
+                <p>Pequena unidade de medida para preços de câmbio. Por exemplo, um pip em 1.1300 é 0.0001.</p>
+            </div>
+            <div class="termo">
+                <h2>Spread</h2>
+                <p>Diferença entre o preço de compra e venda de um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Lote</h2>
+                <p>Tamanho padrão de uma transação em mercados financeiros.</p>
+            </div>
+            <div class="termo">
+                <h2>Alavancagem</h2>
+                <p>Utilização de alavancagem para amplificar os ganhos e perdas em uma posição.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem</h2>
+                <p>Depósito exigido para abrir uma posição.</p>
+            </div>
+            <div class="termo">
+                <h2>Stop</h2>
+                <p>Ordem que determina a venda automática de uma posição quando atinge um preço específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Take Profit</h2>
+                <p>Ordem que determina a venda automática de uma posição quando atinge um preço de lucro específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Long</h2>
+                <p>Posição comprada, esperando um aumento no preço.</p>
+            </div>
+            <div class="termo">
+                <h2>Short</h2>
+                <p>Posição vendida, esperando uma queda no preço.</p>
+            </div>
+            <div class="termo">
+                <h2>Gap</h2>
+                <p>Diferença entre os preços de fechamento e abertura de um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Volume</h2>
+                <p>Tamanho total de uma transação.</p>
+            </div>
+            <div class="termo">
+                <h2>RSI</h2>
+                <p>Índice de Força Relativa, usado para identificar overbought e oversold.</p>
+            </div>
+            <div class="termo">
+                <h2>MACD</h2>
+                <p>Índice de Diferença Móvel, usado para detectar tendências e divergências.</p>
+            </div>
+            <div class="termo">
+                <h2>Suporte</h2>
+                <p>Nível de preço em que a demanda é forte, impedindo um movimento de baixa.</p>
+            </div>
+            <div class="termo">
+                <h2>Resistência</h2>
+                <p>Nível de preço em que a oferta é forte, impedindo um movimento de alta.</p>
+            </div>
+            <div class="termo">
+                <h2>Drawdown</h2>
+                <p>Perda máxima de um ativo desde o ponto mais alto.</p>
+            </div>
+            <div class="termo">
+                <h2>Equity</h2>
+                <p>Capital total de um investidor, incluindo lucros e perdas não realizadas.</p>
+            </div>
+            <div class="termo">
+                <h2>Margem Livre</h2>
+                <p>Margem disponível para novas posições.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Limitada</h2>
+                <p>Ordem que especifica o preço exato em que uma posição deve ser aberta ou fechada.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Stop-Limit</h2>
+                <p>Ordem que combina um stop com uma ordem limitada.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Stop-Loss</h2>
+                <p>Ordem que determina a venda automática de uma posição quando atinge um preço específico de perda.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Take Profit</h2>
+                <p>Ordem que determina a venda automática de uma posição quando atinge um preço de lucro específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Limitada de Compra</h2>
+                <p>Ordem para comprar um ativo a um preço específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem Limitada de Venda</h2>
+                <p>Ordem para vender um ativo a um preço específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Mercado</h2>
+                <p>Ordem para comprar ou vender a melhor preço disponível.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Compra Stop</h2>
+                <p>Ordem para comprar um ativo quando o preço atinge um nível específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Venda Stop</h2>
+                <p>Ordem para vender um ativo quando o preço atinge um nível específico.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Venda Stop-Limit</h2>
+                <p>Ordem que combina um stop com uma ordem limitada para vender um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Compra Stop-Limit</h2>
+                <p>Ordem que combina um stop com uma ordem limitada para comprar um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Compra Stop-Loss</h2>
+                <p>Ordem para comprar um ativo quando o preço atinge um nível específico de perda.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Venda Stop-Loss</h2>
+                <p>Ordem para vender um ativo quando o preço atinge um nível específico de perda.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Compra Take Profit</h2>
+                <p>Ordem para comprar um ativo quando o preço atinge um nível específico de lucro.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Venda Take Profit</h2>
+                <p>Ordem para vender um ativo quando o preço atinge um nível específico de lucro.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Compra Take Profit Stop</h2>
+                <p>Ordem que combina um stop com uma ordem limitada para comprar um ativo.</p>
+            </div>
+            <div class="termo">
+                <h2>Ordem de Venda Take Profit Stop</h2>
+                <p>Ordem que combina um stop com uma ordem limitada para vender um ativo.</p>
+            </div>
         </div>
-        <div class="glossario-item">
-            <h2><span>spread</span></h2>
-            <p>A diferença entre o preço de compra e venda de uma moeda. Também chamado de margem de comércio.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>lote</span></h2>
-            <p>A quantidade mínima de moedas que pode ser negociada em uma transação.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>alavancagem</span></h2>
-            <p>O uso de empréstimos para aumentar o tamanho do investimento. Por exemplo, 1:100 alavancagem significa que o investimento real é 1% do tamanho total do comércio.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>margin</span></h2>
-            <p>O depósito exigido para abrir uma posição em um comércio.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>stop</span></h2>
-            <p>Uma ordem para fechar uma posição se o preço atingir um determinado nível.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>take profit</span></h2>
-            <p>Uma ordem para fechar uma posição se o preço atingir um determinado nível de lucro.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>long</span></h2>
-            <p>Uma posição que espera que o preço suba.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>short</span></h2>
-            <p>Uma posição que espera que o preço caia.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>gap</span></h2>
-            <p>Uma diferença de preço entre o fechamento de um dia e o abertura do próximo, geralmente causada por eventos imprevistos.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>volume</span></h2>
-            <p>A quantidade total de moedas negociadas em um período de tempo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>RSI</span></h2>
-            <p>O indicador RSI (Índice de Força Relativa) é usado para identificar o momento de compra ou venda.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>MACD</span></h2>
-            <p>O MACD (Movimento Médio Convergência Divergência) é usado para identificar tendências de mercado.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>suporte</span></h2>
-            <p>O nível de preço abaixo do qual o preço é menos provável de cair.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>resistência</span></h2>
-            <p>O nível de preço acima do qual o preço é menos provável de subir.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>drawdown</span></h2>
-            <p>A diminuição contínua do valor de uma posição ou carteira.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>equity</span></h2>
-            <p>O valor total da conta, incluindo depósitos, lucros e perdas.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>margin livre</span></h2>
-            <p>O valor da conta disponível para novas posições.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>ordem limitada</span></h2>
-            <p>Uma ordem para entrar no mercado a um preço específico ou melhor.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>spread</span></h2>
-            <p>A diferença entre o preço de compra e venda de uma moeda. Também chamado de margem de comércio.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing trade</span></h2>
-            <p>Uma estratégia de comércio a curto prazo que visa lucros com movimentos de curto prazo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing high</span></h2>
-            <p>O maior nível de preço atingido em um período de tempo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing low</span></h2>
-            <p>O menor nível de preço atingido em um período de tempo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>forex</span></h2>
-            <p>O mercado de câmbio global, onde moedas são negociadas.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>spread betting</span></h2>
-            <p>O comércio de preços de mercado sem posse real das moedas.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>day trade</span></h2>
-            <p>Uma estratégia de comércio a curto prazo que envolve a abertura e fechamento de posições no mesmo dia.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing trade</span></h2>
-            <p>Uma estratégia de comércio a curto prazo que visa lucros com movimentos de curto prazo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing high</span></h2>
-            <p>O maior nível de preço atingido em um período de tempo.</p>
-        </div>
-        <div class="glossario-item">
-            <h2><span>swing low</span></h2>
-            <p>O menor nível de preço atingido em um período de tempo.</p>
-        </div>
-    </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Glossário de Termos de Mercado</p>
+    </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
