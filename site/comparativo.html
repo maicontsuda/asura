@@ -5,158 +5,299 @@
     <title>Comparação: Asura, Freelancer e Agência</title>
     <style>
         body {
+            margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #121212;
-            color: #f5f5f5;
-            margin: 0;
-            padding: 0;
+            color: #f0f0f0;
+            line-height: 1.6;
         }
+
         header {
             background-color: #1e1e1e;
             padding: 1rem;
             text-align: center;
         }
+
         h1 {
             margin: 0;
             font-size: 2rem;
         }
+
         section {
             padding: 1.5rem;
-            margin: 1rem auto;
-            max-width: 900px;
-            background-color: #1a1a1a;
-            border-radius: 8px;
+            max-width: 1000px;
+            margin: 0 auto;
         }
+
         h2 {
-            color: #ff9800;
-            margin-top: 0;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
         }
+
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 1rem;
+            margin-bottom: 2rem;
         }
+
         th, td {
+            border: 1px solid #4a90e2;
             padding: 0.75rem;
-            text-align: center;
-            border: 1px solid #444;
+            text-align: left;
         }
+
         th {
             background-color: #2a2a2a;
         }
-        .conclusão {
-            margin-top: 2rem;
-            font-style: italic;
+
+        .highlight {
+            background-color: #262626;
         }
+
         footer {
             text-align: center;
             padding: 1rem;
             font-size: 0.9rem;
-            color: #888;
+            color: #aaa;
         }
-        script {
-            display: none;
+
+        .section-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
         }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Comparação: Asura, Freelancer e Agência</h1>
-    </header>
-    <section>
-        <h2>Preço Relativo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Preço</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Preço fixo com contratos de longo prazo, ideal para projetos contínuos.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Preço por hora ou tarefa, variável conforme experiência e demanda.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Preço mais alto, com custos fixos e custos de operação da equipe.</td>
-            </tr>
-        </table>
-    </section>
-    <section>
-        <h2>Prazo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Prazo</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Flexibilidade para ajustar prazos, mas depende da carga de trabalho.</td>
-            </tr>
-            <tr>
-                < <td>Freelancer</td>
-                <td>Prazo flexível, mas pode sofrer atrasos com demanda excessiva.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Prazo mais previsível, com planejamento e recursos dedicados.</td>
-            </tr>
-        </table>
-    </section>
-    <section>
-        <h2>Processo</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Processo</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Contrato claro, com revisão contínua e entrega em etapas.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Contrato mais simples, com entrega por tarefa ou por data.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Processo formal, com gestão de equipe, reuniões e relatórios.</td>
-            </tr>
-        </table>
-    </section>
-    <section>
-        <h2>Vantagens e Limitações</h2>
-        <table>
-            <tr>
-                <th>Opção</th>
-                <th>Vantagens</th>
-                <th>Limitações</th>
-            </tr>
-            <tr>
-                <td>Asura</td>
-                <td>Experiência consolidada, suporte contínuo, custo eficiente.</td>
-                <td>Menor flexibilidade com mudanças de demanda.</td>
-            </tr>
-            <tr>
-                <td>Freelancer</td>
-                <td>Flexibilidade, custo variável, adaptação rápida.</td>
-                <td>Pode ter inconsistência de qualidade e falta de suporte contínuo.</td>
-            </tr>
-            <tr>
-                <td>Agência</td>
-                <td>Recursos completos, gestão de equipe, qualidade padronizada.</td>
-                <td>Custo elevado, menos flexibilidade e tempo de resposta maior.</td>
-            </tr>
-        </table>
-    </section>
-    <section class="conclusão">
-        A escolha entre Asura, Freelancer e Agência depende do tipo de projeto, da necessidade de escala, da complexidade e do orçamento disponível. Cada opção tem suas vantagens e limitações, e a decisão deve ser feita com base em objetivos claros e prioridades definidas.
-    </section>
-    <footer>
-        &copy; 2025 - Comparação de Soluções de Contratação
-    </footer>
-    <script src="/assets/visit.js" defer></script>
-</body>
-</html>
+
+        .section-content {
+            font-size: 1rem;
+        }
+
+        .section-content p {
+            margin-bottom: 1rem;
+        }
+
+        .section-content ul {
+            margin-bottom: 1rem;
+        }
+
+        .section-content ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .section-content strong {
+            color: #4a90e2;
+        }
+
+        .section-content em {
+            color: #999;
+        }
+
+        .section-content .highlight {
+            background-color: #262626;
+            padding: 0.5rem;
+        }
+
+        .section-content .highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight p {
+            margin-bottom: 0.5rem;
+        }
+
+        .section-content .highlight ul {
+            margin-bottom: 0.5rem;
+        }
+
+        .section-content .highlight ul li {
+            margin-bottom: 0.25rem;
+        }
+
+        .section-content .highlight .sub-highlight {
+            background-color: #1e1e1e;
+            padding: 0.25rem;
+        }
+
+        .section-content .highlight .sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight p {
+            margin-bottom: 0.25rem;
+        }
+
+        .section-content .highlight .sub-highlight ul {
+            margin-bottom: 0.25rem;
+        }
+
+        .section-content .highlight .sub-highlight ul li {
+            margin-bottom: 0.1rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight {
+            background-color: #181818;
+            padding: 0.1rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight p {
+            margin-bottom: 0.1rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight ul {
+            margin-bottom: 0.1rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight ul li {
+            margin-bottom: 0.05rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight {
+            background-color: #121212;
+            padding: 0.05rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight p {
+            margin-bottom: 0.05rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight ul {
+            margin-bottom: 0.05rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight ul li {
+            margin-bottom: 0.025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight {
+            background-color: #0f0f0f;
+            padding: 0.025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight p {
+            margin-bottom: 0.025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight ul {
+            margin-bottom: 0.025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight ul li {
+            margin-bottom: 0.01rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight {
+            background-color: #0a0a0a;
+            padding: 0.01rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight p {
+            margin-bottom: 0.01rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight ul {
+            margin-bottom: 0.01rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight ul li {
+            margin-bottom: 0.005rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight {
+            background-color: #070707;
+            padding: 0.005rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight p {
+            margin-bottom: 0.005rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight ul {
+            margin-bottom: 0.005rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight ul li {
+            margin-bottom: 0.0025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight {
+            background-color: #040404;
+            padding: 0.0025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight em {
+            color: #aaa;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight p {
+            margin-bottom: 0.0025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight ul {
+            margin-bottom: 0.0025rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight ul li {
+            margin-bottom: 0.001rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-sub-highlight {
+            background-color: #020202;
+            padding: 0.001rem;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub-sub-highlight strong {
+            color: #4a90e2;
+        }
+
+        .section-content .highlight .sub-highlight .sub-sub-highlight .sub-sub-sub-highlight .sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-highlight .sub-sub-sub-sub-sub-sub-sub
