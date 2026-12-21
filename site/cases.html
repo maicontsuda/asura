@@ -1,67 +1,107 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Estudos de Caso Asura</title>
+    <title>Estudos de Caso - Asura</title>
     <style>
         body {
-            background-color: #121212;
-            color: #dce6ea;
-            font-family: 'Arial', sans-serif;
             margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        header {
-            padding: 20px;
-            background-color: #1c1c1c;
-        }
-        h1 {
-            color: #f59e0b;
-        }
-        .caso {
-            margin: 20px;
-            padding: 20px;
-            background-color: #222222;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-        }
-        .caso h2 {
-            color: #f59e0b;
-        }
-        .caso p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
             line-height: 1.6;
         }
-        footer {
-            margin-top: 20px;
-            padding: 10px;
-            background-color: #1c1c1c;
-            color: #dce6ea;
+
+        header {
+            background-color: #1e1e1e;
+            padding: 20px 0;
             text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #ffffff;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 10px;
+        }
+
+        .caso {
+            margin-bottom: 40px;
+        }
+
+        .caso h3 {
+            color: #ffffff;
+        }
+
+        .caso p {
+            margin-top: 10px;
+        }
+
+        .caso .resultado {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #4caf50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e1e1e;
+            color: #888;
+        }
+
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Estudos de Caso Asura</h1>
+        <h1>Estudos de Caso - Asura</h1>
     </header>
-    <div class="caso">
-        <h2>Loja de Plantas</h2>
-        <p>Nosso cliente, uma loja de plantas localizada em um shopping center, contratou os serviços da Asura para aumentar a presença de plantas em seu ambiente. O pedido inicial foi para a instalação de um canteiro de plantas comunitárias na área externa do shopping. Além disso, foram solicitadas plantas decorativas para a decoração interna, principalmente na entrada e nas áreas de espera. O resultado foi um ambiente mais agradável e arborizado, que não só agradou aos clientes, mas também ajudou a melhorar a qualidade do ar no ambiente. O cliente relatou uma redução significativa do estresse e um aumento na presença de clientes, o que resultou em um aumento nas vendas.</p>
-    </div>
-    <div class="caso">
-        <h2>Doceria Artesanal</h2>
-        <p>Um pequeno negócio de doces artesanais, localizado em um bairro residencial, contratou a Asura para aumentar a visibilidade de sua doceria. A proposta foi o planejamento e a execução de um projeto de jardim vertical na fachada da doceria, que não apenas tornava o local mais atraente visualmente, mas também criava um ambiente mais acolhedor para os clientes. Além disso, foram fornecidos plantas que poderiam ser utilizadas na decoração interna da doceria, como plantas aromáticas e de interior. O resultado foi um aumento significativo no tráfego de clientes, com muitos visitantes parando para apreciar o visual do jardim e muitos pedindo para entrar para comprar doces. A doceria também recebeu vários elogios por sua decoração única e natural.</p>
-    </div>
-    <div class="caso">
-        <h2>Estúdio de Tatuagem</h2>
-        <p>Um estúdio de tatuagem localizado em um prédio antigo no centro da cidade contratou a Asura para criar uma atmosfera mais relaxante e natural. O pedido foi para a criação de um pequeno jardim de plantas no pátio traseiro do estúdio, onde os clientes poderiam se sentar para relaxar antes ou depois de seus procedimentos de tatuagem. Além disso, foram fornecidos plantas e peças de arte naturais para a decoração interna do estúdio, criando um ambiente mais calmo e inspirador. O resultado foi uma melhora significativa na percepção do espaço, com clientes relatando sentir-se mais relaxados e inspirados. O estúdio também recebeu muitos elogios por sua decoração única e a atmosfera criada.</p>
-    </div>
+
+    <section>
+        <div class="caso">
+            <h2>Estudo de Caso 1: Loja de Plantas</h2>
+            <h3>Cliente: Verde & Cia</h3>
+            <p>Com o objetivo de expandir sua presença online, a loja de plantas Verde & Cia buscou criar uma presença digital que destacasse sua qualidade e variedade. O pedido incluiu um site com catálogo interativo, forma de contato e integração com sistema de pedidos.</p>
+            <p>Entregamos um site responsivo com galeria de plantas, filtros por tipo e preço, e um sistema de checkout integrado. Foi implementada uma seção de blog com dicas de jardinagem.</p>
+            <p class="resultado">Resultado esperado: Aumento de 30% nas vendas online em 6 meses, com maior engajamento dos clientes.</p>
+        </div>
+
+        <div class="caso">
+            <h2>Estudo de Caso 2: Doceria Artesanal</h2>
+            <h3>Cliente: Doce do Brasil</h3>
+            <p>A doceria artesanal Doce do Brasil precisava de uma forma de divulgar seus produtos de forma criativa e atrativa. O pedido envolveu um site com galeria de produtos, histórico da marca e opção de agendamento de pedidos.</p>
+            <p>Fornecemos um site com design moderno, galeria de fotos, e um sistema de agendamento de pedidos online. Também foi criado um sistema de cupons de desconto e um formulário de contato simplificado.</p>
+            <p class="resultado">Resultado esperado: Aumento de 40% nas vendas por meio de pedidos online após 3 meses de operação.</p>
+        </div>
+
+        <div class="caso">
+            < <h2>Estudo de Caso 3: Estúdio de Tatuagem</h2>
+            <h3>Cliente: Tatuagem Real</h3>
+            <p>O estúdio de tatuagem Tatuagem Real precisava de um site que mostrasse sua expertise e diversidade de estilos. O pedido incluiu um site com portfólio, agendamento online e informações sobre o processo de tatuagem.</p>
+            <p>Entregamos um site com portfólio interativo, galeria de tatuagens, calendário de agendamento e um blog com dicas sobre cuidados com a pele e tatuagens. O site também incluiu uma seção de depoimentos de clientes.</p>
+            <p class="resultado">Resultado esperado: Aumento de 25% na agendamento de consultas online e maior visibilidade na região.</p>
+        </div>
+    </section>
+
     <footer>
-        <p>&copy; 2023 Asura. Todos os direitos reservados.</p>
+        <p>Exemplos de estudos de caso. Todos os direitos reservados. &copy; 2025</p>
     </footer>
+
     <script src="/assets/visit.js" defer></script>
 </body>
 </html>
