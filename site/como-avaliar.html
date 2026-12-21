@@ -5,20 +5,15 @@
     <title>Critérios para Avaliação de Conteúdo</title>
     <style>
         body {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f5f5f5;
             margin: 0;
             padding: 20px;
         }
         h1 {
-            font-size: 2em;
+            color: #ffffff;
             margin-bottom: 20px;
-        }
-        h2 {
-            font-size: 1.5em;
-            margin-top: 30px;
-            margin-bottom: 10px;
         }
         p {
             line-height: 1.6;
@@ -26,126 +21,121 @@
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 30px;
+            background-color: #2e2e2e;
+            border: 1px solid #444;
         }
         th, td {
+            padding: 12px 15px;
+            text-align: left;
             border: 1px solid #444;
-            padding: 10px;
-            text-align: center;
         }
         th {
-            background-color: #2a2a2a;
+            background-color: #333;
         }
         tr:nth-child(even) {
-            background-color: #1a1a1a;
+            background-color: #222;
         }
-        .section {
-            margin-bottom: 40px;
-        }
-        .section h2 {
-            margin-top: 30px;
-        }
-        .section p {
-            margin-bottom: 15px;
-        }
-        .section ul {
-            margin-left: 20px;
-        }
-        .section ul li {
-            margin-bottom: 8px;
-        }
-        .note {
+        .nota {
             font-weight: bold;
-            color: #ff9800;
+            color: #00ff88;
         }
-        .note-description {
-            color: #e0e0e0;
+        .avaliacao {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #333;
+            border: 1px solid #555;
+        }
+        .avaliacao h2 {
+            color: #ffffff;
+        }
+        .avaliacao p {
+            margin-bottom: 10px;
+        }
+        .avaliacao ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .avaliacao li {
+            margin-bottom: 10px;
+        }
+        .avaliacao strong {
+            color: #00ff88;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+        .script {
+            display: none;
         }
     </style>
 </head>
 <body>
     <h1>Critérios para Avaliação de Conteúdo</h1>
-    <div class="section">
-        <h2>Clareza</h2>
-        <p>A clareza do conteúdo deve ser avaliada com base na capacidade de transmitir ideias de forma direta e compreensível. O texto deve ser objetivo, sem ambiguidades ou frases vagas. O leitor deve conseguir compreender o conteúdo sem esforço excessivo.</p>
-        <ul>
-            <li>Exemplo de clareza: "O cliente precisa de um relatório de vendas com dados atualizados até o final do mês."</li>
-            <li>Exemplo de falta de clareza: "O cliente precisa de algo que envolve vendas e dados."</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Aderência ao Briefing</h2>
-        <p>O conteúdo deve seguir rigorosamente os pontos do briefing fornecido, abordando todos os temas e objetivos estabelecidos. Qualquer desvio ou ausência de cobertura dos pontos principais pode impactar a pontuação.</p>
-        <ul>
-            <li>Exemplo de aderência: "O conteúdo aborda todos os pontos do briefing, incluindo público-alvo, objetivo e tonalidade."</li>
-            <li>Exemplo de falta de aderência: "O conteúdo menciona apenas o público-alvo e ignora o objetivo principal."</li>
-        </ul>
-    </div>
-    <div class="section">
-        < <h2>Tom</h2>
-        <p>O tom deve ser adequado ao público-alvo e ao contexto do conteúdo. Ele deve ser consistente e alinhar-se ao propósito da comunicação, se for formal, informal, técnico ou criativo.</p>
-        <ul>
-            <li>Exemplo de tom adequado: "O tom é formal e profissional, adequado para um relatório corporativo."</li>
-            <li>Exemplo de tom inadequado: "O tom é muito informal e não se adequa ao público-alvo de profissionais."</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Estrutura</h2>
-        <p>A estrutura do conteúdo deve ser lógica e bem organizada, com introdução, desenvolvimento e conclusão claros. Parágrafos devem ser curtos e coerentes, facilitando a leitura.</p>
-        <ul>
-            <li>Exemplo de estrutura adequada: "O conteúdo tem uma introdução clara, desenvolvimento bem organizado e uma conclusão que reforça o objetivo."</li>
-            <li>Exemplo de estrutura inadequada: "O conteúdo não tem uma estrutura clara, com parágrafos longos e sem organização."</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Erros de Português</h2>
-        <p>Os erros gramaticais, ortográficos e de pontuação devem ser minimizados. O conteúdo deve ser gramaticalmente correto e seguir as regras da língua portuguesa.</p>
-        <ul>
-            <li>Exemplo de correção: "O conteúdo não apresenta erros gramaticais ou ortográficos."</li>
-            <li>Exemplo de erro: "O conteúdo possui diversos erros gramaticais e uso incorreto de pontuação."</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Chamada para a Ação</h2>
-        <p>A chamada para a ação deve ser clara e direta, incentivando o leitor a tomar uma decisão ou ação. Ela deve estar presente e ser eficaz.</p>
-        <ul>
-            <li>Exemplo de chamada para ação adequada: "Entre em contato conosco para obter mais informações."</li>
-            <li>Exemplo de chamada para ação inadequada: "Você pode considerar entrar em contato."</li>
-        </ul>
-    </div>
-    <div class="section">
-        <h2>Tabela de Notas</h2>
-        <table>
+    <p>Avalie o conteúdo com base nos critérios abaixo, que visam garantir clareza, relevância e qualidade. Use a tabela de notas para registrar a pontuação de cada item.</p>
+
+    <table>
+        <thead>
             <tr>
                 <th>Critério</th>
-                <th>Nota (0-10)</th>
+                <th>Descrição</th>
+                <th>Nota</th>
             </tr>
+        </thead>
+        <tbody>
             <tr>
                 <td>Clareza</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                <td>O conteúdo é compreensível, direto e não apresenta ambiguidade ou linguagem confusa.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
             <tr>
-                <td>Aderência ao Briefing</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                <td>Aderência ao briefing</td>
+                <td>O conteúdo atende integralmente aos objetivos, informações e diretrizes estabelecidas no briefing.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
             <tr>
-                <td>Tom</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                < <td>Tom</td>
+                <td>O tom do conteúdo é adequado ao público-alvo, mantendo o tom de voz e o estilo definidos.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
             <tr>
                 <td>Estrutura</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                <td>O conteúdo possui uma organização lógica, com introdução, desenvolvimento e conclusão claros.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
             <tr>
-                <td>Erros de Português</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                <td>Erros de português</td>
+                <td>O conteúdo não apresenta erros gramaticais, ortográficos ou de pontuação.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
             <tr>
-                <td>Chamada para a Ação</td>
-                <td><span class="note">0</span><span class="note-description">a</span><span class="note">10</span></td>
+                <td>Chamada para ação</td>
+                <td>O conteúdo inclui uma chamada para ação clara e eficaz, incentivando o público a agir.</td>
+                <td class="nota"><input type="number" min="0" max="10" style="width: 50px; background-color: #1e1e1e; color: #e0e0e0;"></td>
             </tr>
-        </table>
+        </tbody>
+    </table>
+
+    <div class="avaliacao">
+        <h2>Avaliação Final</h2>
+        <p>Com base nos critérios acima, avalie o conteúdo e forneça um resumo da qualidade do material.</p>
+        <ul>
+            <li><strong>Clareza:</strong> O conteúdo foi compreensível e direto.</li>
+            <li><strong>Aderência ao briefing:</strong> O conteúdo atendeu integralmente às diretrizes.</li>
+            <li><strong>Tom:</strong> O tom foi adequado ao público-alvo.</li>
+            <li><strong>Estrutura:</strong> O conteúdo estava bem organizado.</li>
+            <li><strong>Erros de português:</strong> Não houve erros gramaticais ou ortográficos.</li>
+            <li><strong>Chamada para ação:</strong> A chamada para ação foi clara e eficaz.</li>
+        </ul>
+        <p><strong>Comentário geral:</strong> O conteúdo é de alta qualidade, com clareza, estrutura e tom adequados. Recomendo sua utilização.</p>
     </div>
-    <script src="/assets/visit.js" defer></script>
+
+    <footer>
+        <p>© 2025 - Todos os direitos reservados. Desenvolvido para uso interno.</p>
+    </footer>
+
+    <script src="/assets/visit.js" defer class="script"></script>
 </body>
 </html>
