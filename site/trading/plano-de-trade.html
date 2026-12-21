@@ -2,159 +2,147 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Plano de Trade - Modelo para Operações</title>
+    <title>Plano de Trade - Modelo para Operações de Investimento</title>
     <style>
         body {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f5f5f5;
             margin: 0;
             padding: 0;
         }
-
         header {
-            background-color: #1e1e1e;
+            background-color: #2a2a2a;
             padding: 20px;
             text-align: center;
         }
-
         h1 {
-            margin: 0;
-            color: #ffffff;
+            color: #00ffcc;
         }
-
         section {
-            margin: 30px auto;
-            max-width: 900px;
+            margin: 20px;
             padding: 20px;
             background-color: #1e1e1e;
-            border-radius: 8px;
+            border-left: 4px solid #00ffcc;
         }
-
         h2 {
-            color: #ffffff;
-            margin-top: 0;
+            color: #00ffcc;
         }
-
         p {
             line-height: 1.6;
-            color: #cccccc;
         }
-
         ul {
-            margin: 15px 0;
             padding-left: 20px;
         }
-
         .checklist {
-            margin-top: 20px;
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 4px solid #00ffcc;
         }
-
         .checklist li {
-            margin: 5px 0;
+            margin: 10px 0;
         }
-
-        .checklist input[type="checkbox"] {
-            margin-right: 10px;
-        }
-
         .registro {
-            margin-top: 30px;
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 4px solid #00ffcc;
         }
-
         .registro table {
             width: 100%;
             border-collapse: collapse;
         }
-
         .registro th, .registro td {
-            border: 1px solid #555;
+            border: 1px solid #444;
             padding: 10px;
-            text-align: center;
-            color: #ffffff;
         }
-
         .registro th {
-            background-color: #2e2e2e;
+            background-color: #333;
         }
-
         footer {
+            background-color: #2a2a2a;
             text-align: center;
-            margin-top: 40px;
-            font-size: 0.9em;
-            color: #888;
-        }
-
-        .aviso {
-            background-color: #2e2e2e;
             padding: 15px;
-            border: 1px solid #555;
-            margin: 20px 0;
-            border-radius: 6px;
+            margin-top: 40px;
         }
-
+        .aviso {
+            background-color: #2a2a2a;
+            padding: 15px;
+            border-left: 4px solid #00ffcc;
+            margin-top: 20px;
+        }
         .aviso p {
-            margin: 0;
+            font-style: italic;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Plano de Trade - Modelo para Operações</h1>
+        <h1>Plano de Trade - Modelo para Operações de Investimento</h1>
     </header>
 
     <section>
         <h2>Objetivos</h2>
-        <p>Defina claramente os objetivos do seu plano de trade. Por exemplo: obter um retorno médio de 3% por mês, manter um risco de 1% por operação, ou maximizar a consistência de operações bem-sucedidas.</p>
+        <p>Definir claramente o objetivo do plano de trade, como acumular rendimento, proteger capital ou gerar renda passiva. Este plano visa estabelecer uma estrutura consistente e disciplinada para todas as operações realizadas.</p>
+    </section>
 
+    <section>
         <h2>Mercados</h2>
-        <p>Selecione os mercados que você deseja operar: Forex, futuros, ações, criptomoedas, etc. Defina quais pares ou ativos estarão incluídos no seu plano, como EUR/USD, BTC/USD, etc.</p>
+        <p>Escolher o mercado de atuação (ex: ações, forex, criptomoedas) e definir os ativos específicos que serão negociados. Exemplo: ações de empresas de tecnologia no mercado brasileiro.</p>
+    </section>
 
+    <section>
         <h2>Horários</h2>
-        <p>Defina os horários de operação. Exemplo: operar apenas entre 08:00 e 16:00 (horário de Brasília), ou durante a sessão asiática e norte-americana.</p>
+        <p>Definir os horários de operação, como sendo de 9h às 15h, com pausas para análise de mercado e revisão de estratégias.</p>
+    </section>
 
+    <section>
         <h2>Regras de Entrada e Saída</h2>
-        <p>Estabeleça regras claras para entrada e saída de operações, como: entrar com uma ordem de compra quando a média móvel 50 cruza a média móvel 200 para cima, e sair com uma ordem de stop-loss em 2% abaixo da entrada.</p>
+        <ul>
+            <li>Entrada: Quando a média móvel de 50 dias cruza a de 200 dias para cima.</li>
+            <li>Saída: Quando o preço rompe a média móvel de 50 dias para baixo, ou quando o stop-loss é atingido.</li>
+            <li>Stop-loss: 2% do valor da posição.</li>
+        </ul>
+    </section>
 
+    <section>
         <h2>Limite de Perdas Diárias</h2>
-        <p>Defina o limite de perdas diários que você está disposto a aceitar. Exemplo: 1% do capital total, ou 5% do capital total em operações de alto risco.</p>
+        <p>Limitar as perdas diárias a 1%, garantindo que não se ultrapasse o capital mínimo de 5% do total investido.</p>
+    </section>
 
-        <div class="checklist">
-            <h2>Checklist Antes de Abrir Operação</h2>
-            <ul>
-                <li><input type="checkbox"> Verifique se o mercado está em tendência ou range.</li>
-                <li><input type="checkbox"> Confirme a validade da estratégia atual.</li>
-                <li><input type="checkbox"> Verifique o nível de risco em relação ao capital.</li>
-                <li><input type="checkbox"> Confirme a presença de indicadores ou sinais de entrada.</li>
-                <li><input type="checkbox"> Verifique se há condições de volatilidade elevada.</li>
-            </ul>
-        </div>
+    <section class="checklist">
+        <h2>Checklist Antes de Abrir Operação</h2>
+        <ul>
+            <li>Revisar os indicadores técnicos.</li>
+            <li>Confirmar o volume de negócios.</li>
+            <li>Verificar o impacto da notícia macroeconômica.</li>
+            <li>Avaliar o risco de mercado e a exposição.</li>
+        </ul>
+    </section>
 
-        <div class="registro">
-            <h2>Template de Registro</h2>
-            <table>
-                <tr>
-                    <th>Data</th>
-                    <th>Ativo</th>
-                    <th>Entrada</th>
-                    <th>Saída</th>
-                    <th>Resultado</th>
-                    <th>Risco</th>
-                </tr>
-                <tr>
-                    <td>2025-04-05</td>
-                    <td>EUR/USD</td>
-                    <td>1.0850</td>
-                    <td>1.0920</td>
-                    <td>+0.7%</td>
-                    <td>1%</td>
-                </tr>
-            </table>
-        </div>
+    <section class="registro">
+        <h2>Template de Registro</h2>
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Ativo</th>
+                <th>Entrada</th>
+                <th>Saída</th>
+                <th>Lucro/Perda</th>
+                <th>Anotações</th>
+            </tr>
+            <tr>
+                <td>01/05/2025</td>
+                <td>Ações da Empresa X</td>
+                <td>R$ 100,00</td>
+                <td>R$ 105,00</td>
+                <td>+5,00%</td>
+                <td>Confirmação de tendência de alta</td>
+            </tr>
+        </table>
     </section>
 
     <div class="aviso">
-        <p><strong>Aviso Legal:</strong> O conteúdo deste site é apenas educacional e não constitui recomendação de investimento. Qualquer operação financeira envolve riscos e você deve buscar aconselhamento profissional antes de investir.</p>
+        <p>Este conteúdo é educacional e não é uma recomendação de investimento. As estratégias apresentadas não garantem lucro e devem ser testadas em contas demo antes de serem aplicadas em operações reais.</p>
     </div>
 
     <script src="/assets/visit.js" defer></script>
