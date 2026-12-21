@@ -6,7 +6,7 @@
     <style>
         body {
             background-color: #121212;
-            color: #f5f5f5;
+            color: #e0e0e0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
@@ -27,8 +27,8 @@
             margin-bottom: 25px;
         }
         .termo h2 {
+            margin-top: 0;
             font-size: 1.2em;
-            margin-bottom: 5px;
         }
         .termo p {
             font-size: 1em;
@@ -38,11 +38,14 @@
             padding: 15px;
             text-align: center;
             font-size: 0.9em;
-            color: #aaa;
+            color: #888;
         }
-        .exemplo {
-            margin-top: 10px;
-            font-style: italic;
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -53,97 +56,83 @@
     <main>
         <div class="termo">
             <h2>Pip</h2>
-            <p>Unidade de medida de variação de preços em mercados financeiros. Representa 0,0001 em moedas como USD/JPY.</p>
-            <p class="exemplo">Se o USD/JPY sobe de 110,50 para 110,52, houve um ganho de 2 pips.</p>
+            <p>Unidade de medida de variação de preços em forex. Exemplo: EUR/USD vai de 1.1200 para 1.1205, variação de 5 pips.</p>
         </div>
         <div class="termo">
             <h2>Spread</h2>
-            <p>Diferença entre o preço de compra e venda de um ativo, geralmente expressa em pips.</p>
-            <p class="exemplo">O spread do EUR/USD pode ser de 1,5 pip.</p>
+            <p>Diferença entre o preço de compra e venda de um ativo. Exemplo: EUR/USD tem spread de 1.5 pips.</p>
         </div>
         <div class="termo">
             <h2>Lote</h2>
-            <p>Unidade de negociação padrão, geralmente equivalente a 100.000 unidades da moeda base.</p>
-            <p class="exemplo">Comprar 1 lote de EUR/USD significa adquirir 100.000 euros.</p>
+            <p>Unidade de negociação padrão, geralmente 100.000 unidades da moeda base. Exemplo: comprar 1 lote de EUR/USD.</p>
         </div>
         <div class="termo">
             <h2>Alavancagem</h2>
-            <p>Facilita a negociação com capital menor, ampliando potencial de lucro e risco.</p>
-            <p class="exemplo">Com alavancagem de 1:100, um investidor pode negociar 100.000 USD com 1.000 USD.</p>
+            <p>Capacidade de aumentar o potencial de ganho ou perda com um pequeno capital. Exemplo: alavancagem de 1:100.</p>
+        </div>
+        <div class="termo">
+            <h2>Margem</h2>
+            <p>Quantia mínima de capital que o investidor deve ter em conta para operar. Exemplo: margem de 50.000 USD.</p>
         </div>
         <div class="termo">
             <h2>Stop</h2>
-            <p>Ordem que limita perdas ao definir um preço de venda automática em caso de queda.</p>
-            <p class="exemplo">Um stop de 50 pips protege contra perdas se o preço cair 50 pips.</p>
+            <p>Ordem que limita perdas ao fechar uma posição em um preço específico. Exemplo: stop em 1.1180.</p>
         </div>
         <div class="termo">
             <h2>Take Profit</h2>
-            <p>Ordem que limita ganhos ao definir um preço de venda automática em caso de alta.</p>
-            <p class="exemplo">Um take profit de 100 pips garante lucro se o preço subir 100 pips.</p>
+            <p>Ordem que limita ganhos ao fechar uma posição em um preço específico. Exemplo: take profit em 1.1220.</p>
         </div>
         <div class="termo">
             <h2>Long</h2>
-            <p>Posição comprada com expectativa de aumento do preço.</p>
-            <p class="exemplo">Comprar EUR/USD em um long é investir na alta do euro.</p>
+            <p>Posição comprada, esperando que o preço suba. Exemplo: comprar EUR/USD em 1.1200.</p>
         </div>
         <div class="termo">
             <h2>Short</h2>
-            <p>Posição vendida com expectativa de queda do preço.</p>
-            <p class="exemplo">Vender EUR/USD em um short é apostar na queda do euro.</p>
+            <p>Posição vendida, esperando que o preço caia. Exemplo: vender EUR/USD em 1.1200.</p>
         </div>
         <div class="termo">
             <h2>Gap</h2>
-            <p>Variação abrupta de preços entre fechamento e abertura de mercado.</p>
-            <p class="exemplo">Um gap negativo pode indicar notícias ruins na abertura.</p>
+            <p>Variação abrupta de preços, geralmente em abertura de mercado. Exemplo: EUR/USD abre em 1.1210 após fechar em 1.1190.</p>
         </div>
         <div class="termo">
             <h2>Volume</h2>
-            <p>Quantidade de negócios realizados em um determinado período.</p>
-            <p class="exemplo">Um volume alto pode indicar maior volatilidade.</p>
+            <p>Quantidade de negócios realizados em um ativo. Exemplo: volume de 50.000 lotes para EUR/USD.</p>
         </div>
         <div class="termo">
             <h2>RSI</h2>
-            <p>Índice de Força Relativa que mede a força e a velocidade de uma tendência.</p>
-            <p class="exemplo">RSI acima de 70 sugere sobrecompra.</p>
+            <p>Índice de Força Relativa que mede o momentum de um ativo. Exemplo: RSI de 70 indica sobrecompra.</p>
         </div>
         <div class="termo">
             <h2>MACD</h2>
-            <p>Indicador que compara a média móvel rápida com a lenta para identificar tendências.</p>
-            <p class="exemplo">MACD cruzando para cima pode indicar compra.</p>
+            <p>Índice que compara médias móveis para identificar tendências. Exemplo: MACD positivo indica tendência de alta.</p>
         </div>
         <div class="termo">
             <h2>Suporte</h2>
-            <p>Nível de preço onde o ativo tende a encontrar demanda e parar de cair.</p>
-            <p class="exemplo">O suporte pode ser testado repetidamente antes de uma reversão.</p>
+            <p>Nível de preço onde o ativo tende a encontrar demanda. Exemplo: suporte em 1.1180.</p>
         </div>
         <div class="termo">
             <h2>Resistência</h2>
-            <p>Nível de preço onde o ativo tende a encontrar oferta e parar de subir.</p>
-            <p class="exemplo">A resistência pode ser rompida em uma tendência forte.</p>
+            <p>Nível de preço onde o ativo tende a encontrar oferta. Exemplo: resistência em 1.1220.</p>
         </div>
         <div class="termo">
             <h2>Drawdown</h2>
-            <p>Perda percentual de capital em relação ao pico mais alto.</p>
-            <p class="exemplo">Um drawdown de 20% pode indicar uma perda significativa.</p>
+            <p>Perda percentual de capital desde o pico máximo. Exemplo: drawdown de 15% em 6 meses.</p>
         </div>
         <div class="termo">
             <h2>Equity</h2>
-            <p>Valor total do capital em conta, incluindo lucros e perdas.</p>
-            <p class="exemplo">A equity pode ser afetada por operações bem-sucedidas ou fracassadas.</p>
+            <p>Valor total do capital + ganhos ou - perdas. Exemplo: equity de 50.000 USD após operações.</p>
         </div>
         <div class="termo">
             <h2>Margem Livre</h2>
-            <p>Quantidade de capital disponível para operar, após deduzir o uso da alavancagem.</p>
-            <p class="exemplo">Com margem livre de 50.000 USD, o investidor pode operar com alavancagem.</p>
+            <p>Quantia disponível para operar após considerar as posições abertas. Exemplo: margem livre de 40.000 USD.</p>
         </div>
         <div class="termo">
             <h2>Ordem Limitada</h2>
-            <p>Ordem que é executada apenas em um preço específico ou melhor.</p>
-            <p class="exemplo">Uma ordem limitada de compra a 1.200 USD só é executada se o preço for igual ou menor.</p>
+            <p>Ordem que é executada apenas no preço especificado. Exemplo: comprar EUR/USD a 1.1200.</p>
         </div>
     </main>
     <footer>
-        <p>© 2025 Glossário de Mercado Financeiro</p>
+        <p>© 2025 Glossário de Mercado Financeiro. Todos os direitos reservados.</p>
     </footer>
     <script src="/assets/visit.js" defer></script>
 </body>
